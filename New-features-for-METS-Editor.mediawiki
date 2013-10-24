@@ -1,4 +1,3 @@
-New features for the METS-Editor
 Proposal for an enhancement of the METS-Editor and all relating modules (MODS-Export, UGH-Library...)
 * to deal with corporate names in Goobi
 * to extend the dataset for personal names according to the "MODS-Anwendungsprofil für digitalisierte Drucke"
