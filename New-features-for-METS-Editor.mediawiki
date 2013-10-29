@@ -7,7 +7,7 @@ Proposal for an enhancement of the METS-Editor and all relating modules (MODS-Ex
 {| style="border-spacing:0;"
 | style="border:0.5pt solid #00000a;padding-top:0cm;padding-bottom:0cm;padding-left:0.199cm;padding-right:0.191cm;"| [ http://www.gbv.de/bibliotheken/verbundbibliotheken/02Verbund/01Erschliessung/02Richtlinien/01KatRicht/30xx.pdf Titeldatensatz] bzw. [http://nbn-resolving.de/urn:nbn:de:101-2013101513 GND-Datensatz]
 
-* '''Personen''' (X als Platzhalter für mögliche Varianten 028A, 028B, 028C ff.)
+ '''Personen''' (X als Platzhalter für mögliche Varianten 028A, 028B, 028C ff.)
 
 
 | style="border:0.5pt solid #00000a;padding-top:0cm;padding-bottom:0cm;padding-left:0.199cm;padding-right:0.191cm;"| MODSmods:name type=”personal”mods:namePart 
@@ -60,7 +60,7 @@ $a Beginn einer Zeitspanne und $b Ende einer Zeitspanne
 {| style="border-spacing:0;"
 | style="border:0.5pt solid #00000a;padding-top:0cm;padding-bottom:0cm;padding-left:0.199cm;padding-right:0.191cm;"| [http://www.gbv.de/bibliotheken/verbundbibliotheken/02Verbund/01Erschliessung/02Richtlinien/01KatRicht/310x.pdf Titeldatensatz] bzw. [http://nbn-resolving.de/urn:nbn:de:101-2013101513 GND-Datensatz]
 
-* '''Körperschaften - '''
+'''Körperschaften'''
 
 
 | style="border:0.5pt solid #00000a;padding-top:0cm;padding-bottom:0cm;padding-left:0.199cm;padding-right:0.191cm;"| MODSmods:name type=”corporate” mods:namePart
