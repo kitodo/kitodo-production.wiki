@@ -14,6 +14,8 @@ Beiden Gruppen dürften die beiden ersten Abschnitte dabei helfen, den grundsät
 
 # 1. Grundlegende Eigenschaften von Goobi.Production
 Goobi.Production dient der Workflowgestaltung und -steuerung von Digitalisierungsprozessen und der Nutzeradministration aller beteiligten registrierten Anwender. Bevor in späteren Abschnitten die Arbeitsabläufe und administrative Aufgaben erläutert werden, sollen in diesem Abschnitt einige grundlegende Bestandteile und Benennungen erläutert werden.
+[Aufgaben](https://github.com/goobi/goobi-production/wiki/Aufgaben) 
+[Benutzer](https://github.com/goobi/goobi-production/wiki/Benutzer)
 ...
 
 # 2. Projektorganisation mit Goobi.Production
