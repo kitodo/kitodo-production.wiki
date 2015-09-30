@@ -65,32 +65,36 @@ Die Eingabemaske für mehrbändige Werke verfügt über zusätzliche Felder, die
 
 Beispiele finden sich unter: Neuen Vorgang anlegen - Besonderheit bei mehrbändigen Werken.
 
+[hier fehlt eine Abbildung]
+
 _Erfahrungen aus der Praxis_
 
-* Es muss beachtet werden, dass für die Sortierung nicht nur die Nummer und die Reihenfolge ausschlaggebend ist, sondern dass sich auch die Anzahl der Stellen auf die Sortierung auswirkt. Wenn 05 kommt zum Beispiel vor 015. Dies ist in den Fällen wichtig, in denen Bände nachträglich "eingefügt" werden müssen. Deshalb wird eine "Pufferstelle" empfohlen, die es ermöglicht, im Nachhinein Bände an die korrekte Stelle einzufügen. 
+* Es muss beachtet werden, dass für die Sortierung nicht nur die Nummer und die Reihenfolge ausschlaggebend ist, sondern dass sich auch die Anzahl der Stellen auf die Sortierung auswirkt. _05_ kommt zum Beispiel vor _015_, weil zweistellige Nummern vor dreistelligen Nummern sortiert werden. Dies ist in den Fällen wichtig, in denen Bände nachträglich "eingefügt" werden müssen. Deshalb wird eine "Pufferstelle" empfohlen, die es ermöglicht, im Nachhinein Bände an die korrekte Stelle einzufügen. 
 * Das Feld Nummer (Benennung) ist kein Pflichtfeld, doch es wird empfohlen, es zu auszufüllen, da dieses im Vorgangstitel aufgeführt wird und so eine gute Übersicht über die Bände gibt.
 
-Eingabemaske für Zeitschriften 
+# Eingabemaske für Zeitschriften 
 
-Bei Zeitschriften werden in der SLUB die folgen Felder zusätzlich ausgefüllt , weil es dazu keine Daten aus dem SWB bereitgestellt werden:
+Bei Zeitschriften werden in der SLUB die folgen Felder zusätzlich ausgefüllt , weil dazu keine Daten aus dem SWB bereitgestellt werden:
 
-    Nummer (Sortierung):
-    Diese Nummer wird in der SLUB achtstellig gebildet durch Erscheinungsjahr und vier weiteren Ziffern, die genutzt werden können, um Heft- oder Bandangaben anzugeben. Es wird empfohlen, die letzte Stelle als Puffer frei zu lassen. Zum Beispiel bildet 19240080 die Augustausgabe 1924 einer Zeitschrift ab.
-    PPN digital Band:
-    Diese Nummer wird aus der PPN der Titelaufnahme der digitalen Ausgabe der Zeitschrift und der Nummer (Sortierung) gebildet, die mit "-" angefügt wird. Zum Beispiel: 397892187-19240080.
-    Bandnummer:
-    In diesem Feld kann die Ausgabenbezeichnung eingetragen werden. Zum Beispiel: 1.1924,8 für das achte Heft, des ersten Jahrgangs, der 1924 erschienen ist.
-    Erscheinungsjahr:
-    In diesem Feld kann das Erscheinungsjahr des Bandes/Heftes/Ausgabe eingetragen werden.
+* _Nummer (Sortierung)_:
+Diese Nummer wird in der SLUB achtstellig gebildet durch Erscheinungsjahr und vier weiteren Ziffern, die genutzt werden können, um Heft- oder Bandangaben anzugeben. Es wird empfohlen, die letzte Stelle als Puffer frei zu lassen. Zum Beispiel bildet 19240080 die Augustausgabe 1924 einer Zeitschrift ab.
+* _PPN digital Band_:
+Diese Nummer wird aus der PPN der Titelaufnahme der digitalen Ausgabe der Zeitschrift und der Nummer (Sortierung) gebildet, die mit "-" angefügt wird. Zum Beispiel: 397892187-19240080.
+* _Bandnummer_:
+In diesem Feld kann die Ausgabenbezeichnung eingetragen werden. Zum Beispiel: 1.1924,8 für das achte Heft, des ersten Jahrgangs, der 1924 erschienen ist.
+* _Erscheinungsjahr_:
+In diesem Feld kann das Erscheinungsjahr des Bandes/Heftes/Ausgabe eingetragen werden.
 
-Weiteren Vorgang anlegen
+[hier fehlt eine Abbildung]
+
+# Weiteren Vorgang anlegen
 
 Wenn ein Vorgang erfolgreich angelegt wurde, erscheint ein Menü mit drei Auwahlmöglichkeiten:
 
- 
+[hier fehlt eine Abbildung]
 
-    Durch die Funktion Laufzettel drucken wird ein Laufzettel im PDF-Format generiert
-    Durch die Funktion Weiteren Vorgang anlegen wird die Eingabemaske zum Anlegen eines Vorgangs wieder aufgerufen. Man bleibt jedoch im gleichen Workflow (Zum Beispiel VD_18)! Soll ein Vorgang in einem anderen Workflow angelegt werden, muss die Funktion Neuen Vorgang anlegen im linken Frame ausgewählt werden.
-    Durch die Funktion Den erzeugten Vorgang öffnen werden die Vorgangsdetails angezeigt.
+* Durch die Funktion _Laufzettel drucken_ wird ein Laufzettel im PDF-Format generiert
+* Durch die Funktion _Weiteren Vorgang anlegen_ wird die Eingabemaske zum Anlegen eines Vorgangs wieder aufgerufen. Man bleibt jedoch im gleichen Workflow (Zum Beispiel VD_18)! Soll ein Vorgang in einem anderen Workflow angelegt werden, muss die Funktion Neuen Vorgang anlegen im linken Frame ausgewählt werden.
+* Durch die Funktion _Den erzeugten Vorgang öffnen_ werden die Vorgangsdetails angezeigt.
 
  
