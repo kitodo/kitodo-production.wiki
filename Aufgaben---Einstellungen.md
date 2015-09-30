@@ -1,3 +1,7 @@
+Auf dieser Seite werden die Einstellungen der Aufgaben einer Produktionsvorlage der beispielhaft aufgeführt. Dies soll zeigen, welche Aktionen in einer Aufgabe möglich sind. So wird durch Aktivierung von _Images lesen_ und _Images schreiben_ die Verlinkung ins Homeverzeichnis ermöglicht, um Images nach Goobi verschieben zu können. Durch Aktivierung von _Metadaten_ wird der Metadateneditor gestartet, wenn eine Aufgabe übernommen wird.
+Kurzum, kann aus folgender Tabelle eine Einstellung übernommen werden, die die grundlegenden Funktionen der Aufgaben ermöglicht. 
+
+
 | Details | Aufgabe1 | Aufgabe2 | Aufgabe3 | Aufgabe4 | Aufgabe5 | Aufgabe6 |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Titel  | Anlegen eines Vorganges  | Scannen  | LZA Validierung  | Erfassen der Meta- und Strukturdaten  | OCR durchführen  | Export / Import in das DMS |
