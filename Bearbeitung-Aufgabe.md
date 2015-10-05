@@ -5,7 +5,7 @@ Unter den Vorgangsdetails einer Produktionsvorlage ist als zweiter Schritt die A
 * Nummer, die die Reihenfolge des Arbeitsschrittes ausweist;
 * Titel (Benennung) des Arbeitsschrittes - verbale Formulierung frei wählbar, sollte jedoch innerhalb eines Anwendersystems für ein und denselben Sachverhalt konstant verwendet werden;
 * Status der Bearbeitung;
-* Auswahl möglicher Aktionen über den Button Details der Aufgabe zur Weiterleitung zu Details der Aufgabe;
+* Auswahl möglicher Aktionen über den Button ![](images/Icon_Vorgang_bearbeiten.gif) zur Weiterleitung zu Details der Aufgabe;
 * Per Mausklick auf den Titel des Arbeitsschrittes erscheinen weitere Eigenschaften, etwa zu Priorität des Schrittes und Stand der Aktualisierung der Detailangaben.
 
 Über den Link _Aufgabe hinzufügen_ im unteren Bereich der Übersicht öffnet sich das entsprechende Formular (Funktionsbeschreibung siehe unten).
