@@ -26,6 +26,7 @@ Angaben zu _Details_ der Aufgabe ist verbindlich. Das Hinzufügen der Benutzergr
 
 ## 1 Details einer Aufgabe festlegen
 
+In dieser Tabelle werden die AAufgabendetails erläutert. 
 
 | Details | Beschreibung |
 | -- | -- |
@@ -48,6 +49,7 @@ Empfehlung: Vergabe für alle Aufgaben, die mit der Bearbeitung von Metadaten zu
 | Batch Schritt | ??? |
 | stepPlugin | ??? |
 | validationPlugin | ??? |
+
 
 ## 2 Eigenschaften hinzufügen
 
