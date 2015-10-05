@@ -19,4 +19,4 @@ Jede Aufgabe kann einen von vier Status annehmen und muss mindestens einer Benut
 
 In Goobi.Production sehen die Aufgaben so aus:
 
-![Aufgaben](Aufgaben3.jpg)
+![Aufgaben](images/Aufgaben3.jpg)

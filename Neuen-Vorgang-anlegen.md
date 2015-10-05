@@ -2,17 +2,17 @@
 
 Um einen neuen Vorgang anlegen zu können, wird auf der Startseite von Goobi der Menüpunkt _Neuen Vorgang anlegen_ ausgewählt:
 
-![](00001.jpg)
+![](images/00001.jpg)
 
 # Auswahl der korrekten Produktionsvorlage
 
 Als Produktionsvorlagen werden in Goobi all die Vorgänge bezeichnet, die als Template (Vorlage, Muster) für die Bearbeitung von Vorgangstiteln verwendet werden.
 
-![](00002.jpg)
+![](images/00002.jpg)
 
 Nach Auswählen des Menüpunktes _Neuen Vorgang anlegen_ (ab Version 1.10 bei Administratoren auch _Produktionsvorlagen_), werden alle dem Nutzer verfügbaren Produktionsvorlagen aufgelistet. Aus diesen muss die Korrekte ausgewählt werden.
 
-Ein Vorgang wird durch Auswahl des Symbols ![](icon21.png) anlegen neu angelegt und es öffnet sich eine neue Eingabemaske.
+Ein Vorgang wird durch Auswahl des Symbols ![](images/icon21.png) anlegen neu angelegt und es öffnet sich eine neue Eingabemaske.
 
 _Erfahrungen aus der Praxis:_
 
@@ -32,7 +32,7 @@ Diese Schritte sind im Folgendem anhand eines Beispiels einer Monographie ausfü
 
 Identifier des Digitalisats eingeben und Übernehmen anklicken.
 
-![](00003.jpg)
+![](images/00003.jpg)
 
 _Erfahrungen aus der Praxis:_
 
@@ -42,7 +42,7 @@ Schließt man eine Eingabe in einem Feld mit der Eingabetaste (Return) ab, wird 
 
 Vor allem bei mehrbändigen Werken und bei Zeitschriften müssen hier Angaben ergänzt werden. Ein Pflichtfeld bei allen Medientypen ist zudem die Auswahl mindestens einer Digitalen Kollektion.
 
-![](00004.jpg)
+![](images/00004.jpg)
 
 
 Digitale Kollektionen:
@@ -55,7 +55,7 @@ In der SLUB muss auch ein Eintrag in Schrifttyp ausgewählt werden (_Antiqua_, _
 
 Durch _Generieren_ wird nicht nur der Vorgangstitel (ATS_PPN digital), sondern auch _Tif-Header Documentname_ und _Tif-Header Image-Beschreibung_ automatisch erzeugt.
 
-![](00005.jpg)
+![](images/00005.jpg)
 
 Durch Betätigung des _Speichern_-Button wird der Vorgang mit Status Scannen angelegt und es erscheint ein neues Fenster. Zunächst wird jedoch die Eingabemaske für mehrbändige Werke und Zeitschriften erläutert, da in diesen Fällen zusätzliche Felder belegt werden müssen.
 
@@ -65,7 +65,7 @@ Die Eingabemaske für mehrbändige Werke verfügt über zusätzliche Felder, die
 
 Beispiele finden sich unter: Neuen Vorgang anlegen - Besonderheit bei mehrbändigen Werken.
 
-![](00006.jpg)
+![](images/00006.jpg)
 
 _Erfahrungen aus der Praxis_
 
@@ -85,13 +85,13 @@ In diesem Feld kann die Ausgabenbezeichnung eingetragen werden. Zum Beispiel: 1.
 * _Erscheinungsjahr_:
 In diesem Feld kann das Erscheinungsjahr des Bandes/Heftes/Ausgabe eingetragen werden.
 
-![](00007.jpg)
+![](images/00007.jpg)
 
 # Weiteren Vorgang anlegen
 
 Wenn ein Vorgang erfolgreich angelegt wurde, erscheint ein Menü mit drei Auwahlmöglichkeiten:
 
-![](00008.jpg)
+![](images/00008.jpg)
 
 * Durch die Funktion _Laufzettel drucken_ wird ein Laufzettel im PDF-Format generiert
 * Durch die Funktion _Weiteren Vorgang anlegen_ wird die Eingabemaske zum Anlegen eines Vorgangs wieder aufgerufen. Man bleibt jedoch im gleichen Workflow (Zum Beispiel VD_18)! Soll ein Vorgang in einem anderen Workflow angelegt werden, muss die Funktion Neuen Vorgang anlegen im linken Frame ausgewählt werden.
