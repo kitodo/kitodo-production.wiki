@@ -27,6 +27,29 @@ Angaben zu _Details_ der Aufgabe ist verbindlich. Das Hinzufügen der Benutzergr
 1 Details einer Aufgabe festlegen
 
 
+| Details | Beschreibung |
+|--|--|
+| Titel | verbale Benennung der Aufgabe - sollte für ein und dieselbe Tätigkeit stets identisch benannt werden |
+| Reihenfolge | Die Ziffer gibt an, in welcher Reihenfolge die Aufgaben bearbeitet werden sollen. |
+| Priorität | Vergabe einer Zahl zwischen 1 und 3, die eine Priorität angibt. Die Priorität hat keine systemabhängige qualitative Auswirkung. Sie dient lediglich der Mitarbeiterinformation. |
+| Metadaten | Diese Einstellung bewirkt, dass bei Annahme des entsprechenden Schrittes der Metadateneditor gestartet wird.
+Empfehlung: Vergabe für alle Aufgaben, die mit der Bearbeitung von Metadaten zu tun haben (z.B. Erfassen der Meta- und Strukturdaten etc.) |
+| Import mittels Dateiupload | ??? |
+| Images lesen | Es wird ein Benutzerverzeichnis angelegt, welches es ermöglicht Bilder auszulesen. Der Ordner, in dem die Bilder liegen, wird nach dem Vorgang und der Vorgangsidentifikation betitelt.
+Empfehlung: Vergabe für alle Aufgaben, die mit Scannen/Imagebearbeitung zu tun haben (z.B. Scannen, Imagenachbearbeitung, Qualitätskontrolle) |
+| Images schreiben | Es wird ein Benutzerverzeichnis angelegt, welches es ermöglicht, Bilder zu schreiben und zu lesen. Der Ordner, in dem die Bilder liegen, wird nach dem Vorgang und der Vorgangsidentifikation betitelt.
+Empfehlung: Vergabe für alle Aufgaben, die mit Scannen/Imagebearbeitung zu tun haben (z.B. Scannen, Imagenachbearbeitung, Qualitätskontrolle) |
+| Beim Abschließen verifizieren | Metadaten werden beim Abschließen verifiziert.
+Empfehlung: Vergabe für alle Aufgaben, die mit der Bearbeitung von Metadaten zu tun haben (z.B. Anlegen eines Vorganges; Erfassen der Meta- und Strukturdaten etc.) |
+| Export DMS | Letztendlich werden die fertigen Dateien (Bilder, Metadaten) in das Benutzerverzeichnis des Benutzers kopiert, der die Aufgabe angenommen hat. |
+| Aufgabe beim Annehmen abschließen | Sorgt dafür, dass die Aufgabe schon bei der Annahme auch automatisch abgeschlossen werden soll. Das ist hilfreich für automatische Schritte. |
+| Automatische Aufgabe | Wenn hier ein Haken gesetzt wird, wird die jeweilige Aufgabe automatisch bearbeitet. Natürlich müssen dazu alle technischen Voraussetzungen vorhanden sein. Ein Beispiel für diese Funktion ist der automatische Export. |
+| Script Schritt | Eine Aufgabe kann bzgl. des Status der Bearbeitung vier verschiedene Stufen erreichen. - Empfehlung: Da die erste Aufgabe keinen Vorgänger besitzt, sollte sie von Anbeginn auf den Status ‚abgeschlossen' gesetzt werden, die zweite Aufgabe auf den Status 'offen' und alle weiteren auf 'gesperrt'. |
+| Batch Schritt | ??? |
+| stepPlugin | ??? |
+| validationPlugin | ??? |
+
+
 2 Eigenschaften hinzufügen
 
 Diese Möglichkeit besteht ab der Version 1.10 nicht mehr.
@@ -35,7 +58,7 @@ Diese Möglichkeit besteht ab der Version 1.10 nicht mehr.
 
 'TIPP': Das Hinzufügen von Benutzergrupppen ist dem Zuweisen einzelner Benutzer generell vorzuziehen, da es vor allem bei Installationen mit vielen Benutzern aufwändig ist, diese an dieser Stelle zu verwalten. Da jeder Benutzer bestimmten Benutzergruppen zugeordnet ist, ist der Zugriff auf die Aufgabe auf diesem Weg schon gewährleistet.
 
-Per Mausklick auf den Link öffnet sich ein Fenster mit den aktuell verfügbaren Benutzern. Durch Klick auf den Button 'Übernehmen' Übernehmen werden die betreffenden Benutzer der Aufgabe zugewiesen; es können mehrere Benutzer in einem Zuge gewählt werden. Übernommen werden die Benutzer erst nach dem Schließen des Fensters über den Link schließen.
+Per Mausklick auf den Link öffnet sich ein Fenster mit den aktuell verfügbaren Benutzern. Durch Klick auf den Button *Übernehmen* ![](images/images/Icon Benutzergruppe hinzufügen.jpg) werden die betreffenden Benutzer der Aufgabe zugewiesen; es können mehrere Benutzer in einem Zuge gewählt werden. Übernommen werden die Benutzer erst nach dem Schließen des Fensters über den Link schließen.
 
 Beispiel:
 
@@ -44,8 +67,8 @@ Beispiel:
 
 4 Benutzergruppen hinzufügen
 
-Per Mausklick auf den Link öffnet sich ein Fenster mit den aktuell verfügbaren Benutzergruppen - Voraussetzung: Anlegen der gewünschten Benutzergruppen. Durch Klick auf den Button *Übernehmen* ![](images/Icon Benutzergruppe hinzufügen.jpg) wird die betreffende Benutzergruppe der Aufgabe zugewiesen; es können mehrere Benutzergruppen in einem Zuge gewählt werden. Übernommen werden diese Benutzergruppen erst nach dem Schließen des Fensters über den Link *schließen*.
+Per Mausklick auf den Link öffnet sich ein Fenster mit den aktuell verfügbaren Benutzergruppen - Voraussetzung: Anlegen der gewünschten Benutzergruppen. Durch Klick auf den Button *Übernehmen* ![](images/images/Icon Benutzergruppe hinzufügen.jpg) wird die betreffende Benutzergruppe der Aufgabe zugewiesen; es können mehrere Benutzergruppen in einem Zuge gewählt werden. Übernommen werden diese Benutzergruppen erst nach dem Schließen des Fensters über den Link *schließen*.
 
 Beispiel:
 
-
+![](images/Aufgaben5.jpg)
