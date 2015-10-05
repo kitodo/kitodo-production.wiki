@@ -46,6 +46,7 @@ Empfehlung: Vergabe für alle Aufgaben, die mit Scannen/Imagebearbeitung zu tun 
 | Batch Schritt | ??? |
 | stepPlugin | ??? |
 | validationPlugin | ??? |
+|  |  |
 
 
 ## 2 Eigenschaften hinzufügen
