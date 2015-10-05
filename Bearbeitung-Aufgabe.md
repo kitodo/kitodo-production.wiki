@@ -24,7 +24,7 @@ Angaben zu _Details_ der Aufgabe ist verbindlich. Das Hinzufügen der Benutzergr
 
 ![](images/Aufgaben2.jpg)
 
-1 Details einer Aufgabe festlegen
+## 1 Details einer Aufgabe festlegen
 
 
 | Details | Beschreibung |
@@ -49,12 +49,11 @@ Empfehlung: Vergabe für alle Aufgaben, die mit der Bearbeitung von Metadaten zu
 | stepPlugin | ??? |
 | validationPlugin | ??? |
 
-
-2 Eigenschaften hinzufügen
+## 2 Eigenschaften hinzufügen
 
 Diese Möglichkeit besteht ab der Version 1.10 nicht mehr.
 
-3 Benutzer hinzufügen
+## 3 Benutzer hinzufügen
 
 'TIPP': Das Hinzufügen von Benutzergrupppen ist dem Zuweisen einzelner Benutzer generell vorzuziehen, da es vor allem bei Installationen mit vielen Benutzern aufwändig ist, diese an dieser Stelle zu verwalten. Da jeder Benutzer bestimmten Benutzergruppen zugeordnet ist, ist der Zugriff auf die Aufgabe auf diesem Weg schon gewährleistet.
 
@@ -64,8 +63,7 @@ Beispiel:
 
 ![](images/Aufgaben10.jpg) 
 
-
-4 Benutzergruppen hinzufügen
+## 4 Benutzergruppen hinzufügen
 
 Per Mausklick auf den Link öffnet sich ein Fenster mit den aktuell verfügbaren Benutzergruppen - Voraussetzung: Anlegen der gewünschten Benutzergruppen. Durch Klick auf den Button *Übernehmen* ![](images/images/Icon Benutzergruppe hinzufügen.jpg) wird die betreffende Benutzergruppe der Aufgabe zugewiesen; es können mehrere Benutzergruppen in einem Zuge gewählt werden. Übernommen werden diese Benutzergruppen erst nach dem Schließen des Fensters über den Link *schließen*.
 
