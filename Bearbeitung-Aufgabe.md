@@ -20,28 +20,25 @@ Beispiel:
 
 Für das Anlegen einer neuen Aufgabe stehen mehrere Arbeitsschritte zur Verfügung:
 
-Angaben zu _Details_ der Aufgabe ist verbindlich. Das Hinzufügen der Benutzergruppe darf nicht vergessen werden, da ansonsten die Aufgabe nicht unter _Meine Aufgaben_ des jeweiligen Bearbeiters aufgeführt wird. Das Hinzufügen einzelner Benutzer bildet dann eine zusätzliche Option, die jedoch nur in Ausnahmefälle genutzt werden sollte, da die Verwaltung über Benutzergruppen viel Aufwand erspart und übersichtlicher ist.
+Angaben zu _Details_ der Aufgabe ist verbindlich. Das Hinzufügen der Benutzergruppe darf nicht vergessen werden, da ansonsten die Aufgabe nicht unter _Meine Aufgaben_ des jeweiligen Bearbeiters aufgeführt wird. Das Hinzufügen einzelner Benutzer bildet dann eine zusätzliche Option, die jedoch nur in Ausnahmefälle genutzt werden sollte, da die Verwaltung über Benutzergruppen viel Aufwand erspart und übersichtlicher ist. Alle Schritte wwerden im Folgenden genauer erläutert. 
 
 ![](images/Aufgaben2.jpg)
 
 ## 1 Details einer Aufgabe festlegen
 
-In dieser Tabelle werden die AAufgabendetails erläutert. 
+In dieser Tabelle werden die Aufgabendetails erläutert. 
 
 | Details | Beschreibung |
 | -- | -- |
 | Titel | verbale Benennung der Aufgabe - sollte für ein und dieselbe Tätigkeit stets identisch benannt werden |
 | Reihenfolge | Die Ziffer gibt an, in welcher Reihenfolge die Aufgaben bearbeitet werden sollen. |
 | Priorität | Vergabe einer Zahl zwischen 1 und 3, die eine Priorität angibt. Die Priorität hat keine systemabhängige qualitative Auswirkung. Sie dient lediglich der Mitarbeiterinformation. |
-| Metadaten | Diese Einstellung bewirkt, dass bei Annahme des entsprechenden Schrittes der Metadateneditor gestartet wird.
-Empfehlung: Vergabe für alle Aufgaben, die mit der Bearbeitung von Metadaten zu tun haben (z.B. Erfassen der Meta- und Strukturdaten etc.) |
+| Metadaten | Diese Einstellung bewirkt, dass bei Annahme des entsprechenden Schrittes der Metadateneditor gestartet wird. _Empfehlung_: Vergabe für alle Aufgaben, die mit der Bearbeitung von Metadaten zu tun haben (z.B. Erfassen der Meta- und Strukturdaten etc.) |
 | Import mittels Dateiupload | ??? |
-| Images lesen | Es wird ein Benutzerverzeichnis angelegt, welches es ermöglicht Bilder auszulesen. Der Ordner, in dem die Bilder liegen, wird nach dem Vorgang und der Vorgangsidentifikation betitelt.
-Empfehlung: Vergabe für alle Aufgaben, die mit Scannen/Imagebearbeitung zu tun haben (z.B. Scannen, Imagenachbearbeitung, Qualitätskontrolle) |
+| Images lesen | Es wird ein Benutzerverzeichnis angelegt, welches es ermöglicht Bilder auszulesen. Der Ordner, in dem die Bilder liegen, wird nach dem Vorgang und der Vorgangsidentifikation betitelt. _Empfehlung_: Vergabe für alle Aufgaben, die mit Scannen/Imagebearbeitung zu tun haben (z.B. Scannen, Imagenachbearbeitung, Qualitätskontrolle) |
 | Images schreiben | Es wird ein Benutzerverzeichnis angelegt, welches es ermöglicht, Bilder zu schreiben und zu lesen. Der Ordner, in dem die Bilder liegen, wird nach dem Vorgang und der Vorgangsidentifikation betitelt.
 Empfehlung: Vergabe für alle Aufgaben, die mit Scannen/Imagebearbeitung zu tun haben (z.B. Scannen, Imagenachbearbeitung, Qualitätskontrolle) |
-| Beim Abschließen verifizieren | Metadaten werden beim Abschließen verifiziert.
-Empfehlung: Vergabe für alle Aufgaben, die mit der Bearbeitung von Metadaten zu tun haben (z.B. Anlegen eines Vorganges; Erfassen der Meta- und Strukturdaten etc.) |
+| Beim Abschließen verifizieren | Metadaten werden beim Abschließen verifiziert. _Empfehlung_: Vergabe für alle Aufgaben, die mit der Bearbeitung von Metadaten zu tun haben (z.B. Anlegen eines Vorganges; Erfassen der Meta- und Strukturdaten etc.) |
 | Export DMS | Letztendlich werden die fertigen Dateien (Bilder, Metadaten) in das Benutzerverzeichnis des Benutzers kopiert, der die Aufgabe angenommen hat. |
 | Aufgabe beim Annehmen abschließen | Sorgt dafür, dass die Aufgabe schon bei der Annahme auch automatisch abgeschlossen werden soll. Das ist hilfreich für automatische Schritte. |
 | Automatische Aufgabe | Wenn hier ein Haken gesetzt wird, wird die jeweilige Aufgabe automatisch bearbeitet. Natürlich müssen dazu alle technischen Voraussetzungen vorhanden sein. Ein Beispiel für diese Funktion ist der automatische Export. |
