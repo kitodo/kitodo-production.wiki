@@ -28,11 +28,11 @@ Angaben zu _Details_ der Aufgabe ist verbindlich. Das Hinzufügen der Benutzergr
 
 In dieser Tabelle werden die Aufgabendetails erläutert. 
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| Details | Beschreibung |
+| ------------- | ------------- |
+| Titel | verbale Benennung der Aufgabe - sollte für ein und dieselbe Tätigkeit stets identisch benannt werden |
+| Reihenfolge | Die Ziffer gibt an, in welcher Reihenfolge die Aufgaben bearbeitet werden sollen. |
+| Priorität | Vergabe einer Zahl zwischen 1 und 3, die eine Priorität angibt. Die Priorität hat keine systemabhängige qualitative Auswirkung. Sie dient lediglich der Mitarbeiterinformation. |
 
 
 
