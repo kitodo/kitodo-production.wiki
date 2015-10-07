@@ -2,7 +2,9 @@
 
 Benutzer können von Administratoren angelegt werden. Dies ist möglich unter dem Menüpunkt Benutzer. Die Einstiegsseite bietet eine Übersichtstabelle über bereits vorhandene Benutzer (die Benutzernamen wurden im Beispiel entfernt).
 
-TIPP:
+![](images/Benutzer1.jpg)
+
+Tipp:
 
 Wahlweise kann man sich auch nur *aktive Nutzer* anzeigen lassen, indem das Häkchen in das entsprechende Feld rechts oberhalb der Tabelle gesetzt wird.
 Der *Filter* ermöglicht die Suche nach den Namen (Vor- und/oder Nachnamen) der Benutzer.
@@ -26,7 +28,7 @@ Benutzereinstellungen können jederzeit bearbeitet werden. Dazu gehören unter a
 
 Wird ein neuer Benutzer über den Link *Neuen Benutzer anlegen* angelegt, müssen einige Felder ausgefüllt, bzw. geändert werden. Es folgt eine Beschreibung der auszufüllenden Felder.
 
-![](file:///K:/Screenshots/Benutzer2.jpg)
+![](images/Benutzer2.jpg)
 
 | Details       | Beschreibung  |
 | ------------- | ------------- |
@@ -40,8 +42,8 @@ Wird ein neuer Benutzer über den Link *Neuen Benutzer anlegen* angelegt, müsse
 | Sprache für Metadaten | Die maßgebliche Sprache für die Metadaten - Voraussetzung: Die Sprache muss in der Metadatenkonfiguration definiert sein. Von der Konfiguration leitet sich ebenfalls ab, was an dieser Stelle eingetragen werden kann (meist ist ‚de’ eine gute Lösung). Diese Einstellung bestimmt die Sprache in der die Felder im Metadateneditor angezeigt werden. |
 | Benutzerkonto aktiv | Gibt an, ob der Benutzer aktiv ist, d.h aktuell im System arbeiten darf, oder nicht. Das Deaktivieren von Benutzern eignet sich für Personen, die nicht (mehr) im System arbeiten (z.B. Mitarbeiter abgeschlossener Projekte), deren Daten aber noch vorgehalten werden sollen. |
 | Massendownload | Mit dieser Berechtigung ist ein Benutzer in der Lage, mehrere Vorgänge gleichzeitig zu übernehmen und zu bearbeiten, was bspw. bei der Imagenachbearbeitung (Stapelverarbeitung von Titeln etc.) von Vorteil sein kann. |
-| Benutzergruppen | Per Mausklick auf den Link öffnet sich ein Fenster mit den aktuell verfügbaren Benutzergruppen - Voraussetzung: Anlegen der gewünschten Benutzergruppen. Durch Klick auf den Button *Übernehmen* ![](file:///K:/Screenshots/Icon_Benutzergruppe_hinzufügen.jpg) wird die betreffende Benutzergruppe dem Benutzer zugewiesen; es können mehrere Benutzergruppen in einem Zuge gewählt werden. Übernommen werden diese Benutzergruppen erst nach dem Schließen des externen Fensters über den Link 'schließen’. |
-| Projekte | Per Mausklick auf den Link öffnet sich ein Fenster mit den aktuell verfügbaren Projekten - Voraussetzung: Anlegen der gewünschten Projekte. Durch Klick auf den Button *Übernehmen* ![](file:///K:/Screenshots/Icon_Benutzergruppe_hinzufügen.jpg) wird das betreffende Projekt dem Benutzer zugewiesen; es können mehrere Projekte in einem Zuge ausgewählt werden. Übernommen werden diese Projekte erst nach dem Schließen des externen Fensters über den Link 'schließen’. |
+| Benutzergruppen | Per Mausklick auf den Link öffnet sich ein Fenster mit den aktuell verfügbaren Benutzergruppen - Voraussetzung: Anlegen der gewünschten Benutzergruppen. Durch Klick auf den Button *Übernehmen* ![](images/Icon_Benutzergruppe_hinzufuegen.jpg) wird die betreffende Benutzergruppe dem Benutzer zugewiesen; es können mehrere Benutzergruppen in einem Zuge gewählt werden. Übernommen werden diese Benutzergruppen erst nach dem Schließen des externen Fensters über den Link 'schließen’. |
+| Projekte | Per Mausklick auf den Link öffnet sich ein Fenster mit den aktuell verfügbaren Projekten - Voraussetzung: Anlegen der gewünschten Projekte. Durch Klick auf den Button *Übernehmen* ![](images/Icon_Benutzergruppe_hinzufuegen.jpg) wird das betreffende Projekt dem Benutzer zugewiesen; es können mehrere Projekte in einem Zuge ausgewählt werden. Übernommen werden diese Projekte erst nach dem Schließen des externen Fensters über den Link 'schließen’. |
 
 
 
