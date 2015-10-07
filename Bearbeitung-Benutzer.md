@@ -12,9 +12,11 @@ Der Filter ermöglicht die Suche nach den Namen (Vor- und/oder Nachnamen) der Be
 
 Die letzte Spalte bietet eine Auswahl folgender Aktionen:
 
-|  |  |  |
-|--|--|--|
-|  |  |  |
+
+| Symbol | Aktion | Beschreibung | 
+| ![](file:///K:/Screenshots/Icon_Benutzer_bearbeiten.gif) | Benutzer bearbeiten | Es öffnet sich ein Formular, in dem die Angaben der Benutzer bearbeitet werden können. Das Formular ist identisch mit dem zum Anlegen eines neuen Benutzers. |
+
+
 
 
 
