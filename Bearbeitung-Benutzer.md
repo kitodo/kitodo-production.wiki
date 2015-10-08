@@ -16,8 +16,8 @@ Die letzte Spalte der Übersichtstabelle bietet eine Auswahl folgender Aktionen:
 
 | Symbol | Aktion | Beschreibung | 
 | ------------- | ------------- | ----- |
-| ![](file:///K:/Screenshots/Icon_Benutzer_bearbeiten.gif) | Benutzer bearbeiten | Es öffnet sich ein Formular, in dem die Angaben der Benutzer bearbeitet werden können. Das Formular ist identisch mit dem zum Anlegen eines neuen Benutzers. |
-| ![](file:///K:/Screenshots/Icon_Benutzerprofil_laden.gif) | Benutzerprofil laden | Das aktuelle Benutzerprofil wird geändert, der Administrator nimmt die Rolle des ausgewählten Benutzers an. Das ermöglicht ihm bspw. die Simulation unterschiedlicher Einsatzszenarien oder kann bei der Fehlersuche hilfreich sein. |
+| ![](images/Icon_Benutzer_bearbeiten.gif) | Benutzer bearbeiten | Es öffnet sich ein Formular, in dem die Angaben der Benutzer bearbeitet werden können. Das Formular ist identisch mit dem zum Anlegen eines neuen Benutzers. |
+| ![](images/Icon_Benutzerprofil_laden.gif) | Benutzerprofil laden | Das aktuelle Benutzerprofil wird geändert, der Administrator nimmt die Rolle des ausgewählten Benutzers an. Das ermöglicht ihm bspw. die Simulation unterschiedlicher Einsatzszenarien oder kann bei der Fehlersuche hilfreich sein. |
 
 
 # Benutzer bearbeiten
