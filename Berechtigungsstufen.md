@@ -1,6 +1,6 @@
-Berechtigungsstufen dienen wie der Name schon andeutet, der Organisation der Berechtigungen in Goobi. Wie in fast allen Programmen, gibt es Zugänge mit administrativen Rechten, die umfassende Funktionen erlauben, jedoch wegen eines hohen Fehlerpotentials nur an bestimmte Nutzer vergeben werden.
+Berechtigungsstufen dienen wie der Name schon andeutet, der Organisation der Berechtigungen in Goobi.Production. Wie in fast allen Programmen, gibt es Zugänge mit unterschiedlichen Berechtigungen, wie zum Beispiel der Zugang mit administrativen Rechten. Dieser Zugang erlaubt dem [Benutzer](https://github.com/goobi/goobi-production/wiki/Benutzer) umfassende Funktionen. Dieser Zugang sollte nur an bestimmte Nutzer vergeben werden. 
 
-Im Folgenden werden die Stufen erläutert.
+Neben Administratoren gibt es in Goobi.Production zwei weitere Berechtigungsstufen: 
 
 | Berechtigungsstufe | Rechtebeschreibung |
 |---|---|
