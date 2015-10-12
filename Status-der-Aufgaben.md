@@ -6,8 +6,11 @@ Dadurch lässt sich vermeiden, dass Aufgaben „vergessen“ werden, mehrere Ben
 In Goobi gibt es für jede Aufgabe vier Status der Bearbeitung. Diese sind:
 
 rot:	Gesperrt
+
 orange:	Offen
+
 gelb:	In Bearbeitung
+
 grün: 	Abgeschlossen
 
 ![](images/statusaufgaben1.jpg)
