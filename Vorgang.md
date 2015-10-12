@@ -10,4 +10,4 @@ Somit werden in einem Vorgang inhaltliche, beschreibende und administrative Date
 
 Ein Vorgang hat immer einen Titel (der Vorgangstitel), der in der Regel aus einem Titelschlüssel und einer ID-Nummer besteht, zum Beispiel: _dreskuiml_351326405_. Es können auch weitere Angaben hinzugefügt werden, wie zum Beispiel __0002_, falls eine Bandnummer im Vorgangstitel abgebildet werden soll.
 
-![](images/Aufgaben3.jpg)
+![](images/Vorlage1.jpg.jpg)
