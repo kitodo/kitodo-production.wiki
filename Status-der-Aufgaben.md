@@ -1,5 +1,3 @@
-# Status der Aufgaben
-
 Um eine Arbeit mit vielen Benutzern zu ermöglichen, ist es wichtig, dass Aufgaben einen Status annehmen können die anzeigen, in welchem Bearbeitungsstand sich eine Aufgabe befindet.
 Dadurch lässt sich vermeiden, dass Aufgaben „vergessen“ werden, mehrere Benutzer gleichzeitig eine Aufgabe übernehmen und es wird sichergestellt, dass die vorgesehene Reihenfolge der Aufgaben eingehalten wird. 
 
