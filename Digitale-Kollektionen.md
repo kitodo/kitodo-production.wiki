@@ -1,6 +1,8 @@
 Die Digitale Kollektion ist in Goobi.Production ein Metadatum, das im Metadateneditor _Digitale Sammlung_ benannt ist.
 Zusätzlich kann dieses Metadatum dazu genutzt werden, um in der Präsentation alle Werke einer Sammlung in einer "Kollektion" zusammenzuführen. Um dies zu ermöglichen, sind Hintergrundeinstellungen außerhalb von Goobi.Production nötig, die von den IT-Administratoren durchgeführt werden. Wenn diese Einstellungen nicht durchgeführt werden, kann die Kollektion zwar im Metadateneditor vergeben, jedoch nicht angewendet werden.
 
+Wenn die Definition von Kollektionen für die Präsentation auf einem anderen Weg realisiert wird, kann auf die Belegung dieses Metadatums verzichtet werden. 
+
 
 Digitale Kollektion beim Anlegen eines Vorgangs in Goobi.Production:
 
