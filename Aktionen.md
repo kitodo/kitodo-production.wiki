@@ -4,18 +4,13 @@ Aktionen sind in diesem Abschnitt definiert als Befehle, die in Goobi ausgelöst
 
 Es gibt unterschiedliche Aktionen in mehreren Bereichen: 
 
-Prozessverwaltung:
-
-* Vorgangsaktionen
-* Benutzeraktionen
-
-
-Prozessbearbeitung:
-
-* Vorgangsaktionen
-* Benutzeraktionen
-
-Benutzerbearbeitung
+* Prozessverwaltung:
+	* Vorgangsaktionen
+	* Benutzeraktionen
+* Prozessbearbeitung:
+	* Vorgangsaktionen
+	* Benutzeraktionen
+* Benutzerbearbeitung
 
 
 
