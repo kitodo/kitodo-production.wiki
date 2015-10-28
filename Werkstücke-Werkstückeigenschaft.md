@@ -1,0 +1,16 @@
+Die Metadaten, die in die *xml.meta*-Datei eines Vorgangs gespeichert werden, sind in Goobi.Production nicht suchbar! Um dennoch Vorgänge suchen zu können, müssen bestimmte Angaben in der Datenbank von Goobi.Production gespeichert werden. Diese Daten können unter Vorgangsdetails abgerufen werden.
+
+In Goobi.Production werden Angaben zu dem digitalen Objekt unter Werkstücke gespeichert und dienen der Suche in Goobi Production. Mit dem Befehl *werk:*, (vor Goobi Version 1.10) bzw. *werkstück* (ab Goobi Version 1.10) lassen sie sich abrufen. 
+
+Ab der Version 1.10 ist durch eine erweiterte Suchmaske auch eine Auswahl der Werte über ein Dropdownmenü auswählbar. Diese lassen sich in den Vorgangsdetails einsehen, bzw. bearbeiten. Die Angaben lassen sich von den Entwicklern bestimmen. In der SLUB handelt es sich bei Monografien unter anderem um folgende Felder:
+
+* Autoren
+* Erscheinungsjahr
+* Erscheinungsort
+* PPN analog a-Satz
+* Signatur
+* Titel
+* Titel (Sortierung)
+* Verlag
+
+**Achtung**: Wird der Titel eines Vorgangs in den Metadaten (XML-Datei) geändert, wird er an dieser Stelle nicht automatisch korrigiert! Somit kann es sein, dass die Angaben dieser Felder von denen in den Metadaten (XML-Datei) abweichen.
