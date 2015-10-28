@@ -1,19 +1,14 @@
-In diesem Abschnitt wird zuerst die Suche nach Vorgängen in Goobi.Production mit der Suchmaske erklärt, bevor Suchbefehle erläutert werden, die ebenfalls angewendet werden können.
+In Goobi.Production kann in einer *Suchmaske* und in dem *Suchfeld* unter *Meine Aufgaben* und *Vorgang Suchen* nach Eigenschaften der Vorgänge gesucht werden. 
+Die unterschiedlichen Möglichkeiten werden auf dieser Seite erläutert. Abgeschlossen wird die seite mit nützlichen Hinweisen zur Suche. 
 
- 
-
-* Suche in Goobi.Production mit Suchmaske
-* Suche in Goobi.Production mit Suchbefehlen (Filter)
-* Nützliche Hinweise
 
 # Suche in Goobi.Production mit Suchmaske
 
-In Goobi.Production können Vorgänge über eine Erweiterte Suche gesucht werden.
+In Goobi.Production können Vorgänge über eine *Erweiterte Suche* gesucht werden. Die unterschiedlichen Suchfelder werden in diesem Abschnitt erläutert.
 
 ![](images/Suche1.jpg)
 
 *Vorgangstitel*:
-
 In diesem Feld kann nach Bestandteilen des Vorgangstitels gesucht werden. So kann der Titel chemad_349699747-19360000 auch mit der Eingabe chemad 1936 gefunden werden.
 
 *Projekt*:
@@ -55,7 +50,7 @@ Wird das Häkchen gesetzt, werden auch Vorgänge angezeigt, die schon abschlosse
  
 # Suche in Goobi.Production mit Suchbefehlen (Filter)
 
-Auch wenn in der Version 1.10 eine Erweiterte Suche verfügbar ist, die eine Suche über eine Suchmaske ermöglicht, kann weiterhin mit Filterbefehlen gesucht werden. Diese haben sich jedoch geändert. Im Folgenden wird die gültige Filtersyntax aufgelistet: 
+Auch wenn in der Version 1.10 eine Erweiterte Suche verfügbar ist, die eine Suche über eine Suchmaske ermöglicht, kann weiterhin mit Filterbefehlen unter *Meine Aufgaben* oder *Vorgänge suchen* gesucht werden.  
 
 ## Filtern nach Fortschritt des Vorgangs
 ### Suche nach einem Schritt:
@@ -63,7 +58,7 @@ Auch wenn in der Version 1.10 eine Erweiterte Suche verfügbar ist, die eine Suc
 * step:NAME
 * schritt:NAME
 
-NAME kann hier die gesamte oder auch nur ein Bestandteil der Benennung des Schrittes (zum Beispiel Scan) oder auch die Schrittnummer sein. 
+NAME steht für den gesamten oder ein Bestandteil der Benennung des Schrittes (zum Beispiel Scan) oder auch für die Schrittnummer sein. 
 
 ### Suche nach einem Schritt in Bearbeitung:
 
@@ -76,7 +71,7 @@ NAME kann hier die gesamte oder auch nur ein Bestandteil der Benennung des Schri
 
 Dies entspricht der Statusfarbe gelb.
 
-NAME kann hier Bestandteil der Benennung des Schrittes (zum Beispiel Scan) oder auch die Schrittnummer sein.
+NAME steht für den gesamten oder ein Bestandteil der Benennung des Schrittes (zum Beispiel Scan) oder auch für die Schrittnummer sein.
 
 ### Suche nach einem geschlossenen Schritt:
 
@@ -89,7 +84,7 @@ NAME kann hier Bestandteil der Benennung des Schrittes (zum Beispiel Scan) oder 
 
 Dies entspricht der Statusfarbe rot.
 
-NAME kann hier Bestandteil der Benennung des Schrittes (zum Beispiel Scan) oder auch die Schrittnummer sein.
+NAME steht für den gesamten oder ein Bestandteil der Benennung des Schrittes (zum Beispiel Scan) oder auch für die Schrittnummer sein.
 
 ### Suche nach einem offenen Schritt:
 
@@ -102,7 +97,7 @@ NAME kann hier Bestandteil der Benennung des Schrittes (zum Beispiel Scan) oder 
 
 Dies entspricht der Statusfarbe orange.
 
-NAME kann hier Bestandteil der Benennung des Schrittes (zum Beispiel Scan) oder auch die Schrittnummer sein.
+NAME steht für den gesamten oder ein Bestandteil der Benennung des Schrittes (zum Beispiel Scan) oder auch für die Schrittnummer sein.
 
  
 ## Filtern nach Projekt
@@ -111,6 +106,7 @@ NAME kann hier Bestandteil der Benennung des Schrittes (zum Beispiel Scan) oder 
 * project:NAME
 * projekt:NAME
 
+NAME steht für den Projektnamen oder ein Bestandteil des Projektnamens.
  
 ## Filtern nach Eigenschaften
 ### Filtern nach Angaben des Werkstücks
@@ -174,7 +170,6 @@ Angaben die gefiltert werden können, sind:
 * Template
 * TemplateID
 
- 
 
 Suche nach einer Eigenschaft:
 
@@ -215,7 +210,7 @@ WERT steht hier für die ID.
 
  
 ## Suche nach einem Prozess:
-
+Suche nach einem Prozess:
 
 * process:NAME
 * prozess:NAME
@@ -226,23 +221,20 @@ WERT steht hier für die ID.
 
 Wenn mehrere vorgänge gleichzeitig bearbeitet werden sollen (zum Beispiel hochsetzen,...) können mehrere IDs gleichzeitig gesucht werden.
 
-Suchmaske:
+*Suchmaske*:
 
-In der Suchmaske können einfach mehrere IDs in das Feld eingegeben werden.
+In der Suchmaske können einfach mehrere IDs in das Feld *ID* eingegeben werden.
 
-Filter:
+*Filter*:
 
-Wenn in dem Filter-Feld nach mehreren IDs gesucht werden soll, muss der ganze Befehl in Anführungszeichen gesetzt werden:
+Wenn in dem Filter-Feld unter *Meine Aufgaben* oder *Vorgang suchen* nach mehreren IDs gesucht wird, muss der ganze Befehl in Anführungszeichen gesetzt werden:
 
 "id:85200 85211 85212 85213 85214 85215 79010 85217 82737 85792 85308 83928 84312 84522 80491"
 
 ## Ausschließende Suche
 
-Es ist auch möglich, Vorgänge mit bestimmten Inhalte des Vorgangstitels aus der Treffermenge auszuschließen.
+Es ist auch möglich, Vorgänge mit bestimmten Inhalten des Vorgangstitels aus der Treffermenge auszuschließen.
 
 Bei Zeitschriften können so anhand der Bandangabe bestimmte Bände ausgeschlossen werden.
 
-Zum Beispiel werden bei der Suche "PPN:XXXXX 185" alle Bände der PPN XXXXX der 1850er Jahre aufgelistet. Wenn jedoch der Band 1855 nicht in der Trefferliste erscheinen soll, kann dies mit "-1855" erreicht werden. Letztendlich kann ein Suchbefehl so formuliert sein: "PPN:XXXXX 185 -1855"
-
-
-
+Zum Beispiel werden bei der Suche *PPN:XXXXX 185* alle Bände der PPN XXXXX der 1850er Jahre aufgelistet. Wenn jedoch der Band 1855 nicht in der Trefferliste angezeigt werden soll, kann dies mit "-1855" umgesetzt werden. Letztendlich kann ein Suchbefehl so formuliert sein: "*PPN:XXXXX 185 -1855*"
