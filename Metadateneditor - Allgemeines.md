@@ -85,13 +85,13 @@ Dieser Bereich befindet sich links oben der Bildschirmanzeige.
 ![](images/Metadateneditor1.jpg)
 
  
-* Hierarchiestufe
+*Hierarchiestufe*
 
 Wird dieser Text angeklickt, werden im Strukturbaum die Hierarchiestufen der jeweiligen Strukturelemente mit einer arabischen Ziffer angezeigt. 
 
 ![](file:///C:/Users/hohmann/Desktop/GitHub/goobi-production.wiki/images/Hierarchiestufe2.jpg)
 
-* Titel zeigen
+*Titel zeigen*
 
 Wird dieser Text angeklickt, werden anstatt der Benennung der Strukturelemente der Titel (falls vorhanden) angezeigt. Wenn Metadaten wie der Titel eingeben werden, werden diese nicht sofort in dem Strukturbaum aktuallisiert. Es muss zuvor der Editor geschlossen und erneut aufgerufen werden.
 
@@ -99,17 +99,17 @@ Wird dieser Text angeklickt, werden anstatt der Benennung der Strukturelemente d
 
 ![](images/Titelzeigen2.jpg)
 
-* Zugewiesene Seiten (zeigt an, welche Seiten und Images den Strukturelementen zugewiesen sind)
+*Zugewiesene Seiten* (zeigt an, welche Seiten und Images den Strukturelementen zugewiesen sind)
 
 Wird dieser Text angeklickt, werden jeweils die ersten und letzten zugewiesenen Seiten und Images des jeweiligen Strukturelements angezeigt.
 
 ![](images/zugewieseneseiten.jpg)
 
-* Strukturbaum
+*Strukturbaum*
 
 Wird dieser Text angeklickt, wird der Strukturbaum bis auf das erste Element reduziert, bzw. werden alle Elemente dargestellt. 
 
-* Bild fixieren
+*Bild fixieren*
 
 Wird dieser Text angeklickt, wird der Anzeigeteil im rechten Feld fixiert, so dass es, wie zum Beispiel beim Paginieren nicht mehr aus dem Bild gescrollt wird. 
 
@@ -118,15 +118,15 @@ Wird dieser Text angeklickt, wird der Anzeigeteil im rechten Feld fixiert, so da
 
 ![](images/Menue2.jpg)
 
-* Bildgröße (in Schritten oder Direkteingabe) ![](images/Metadateneditor3.jpg) 300% ![](images/Metadateneditor4.jpg) 
+*Bildgröße* (in Schritten oder Direkteingabe) ![](images/Metadateneditor3.jpg) 300% ![](images/Metadateneditor4.jpg) 
 
 Diese Funktion erlaubt es, die Vorschauimages zu vergrößern, bzw. zu verkleinern. Dies kann in Schritten durch die Lupensymbole oder durch die Eingabe eines Werts in dem Feld zwischen den Lupen durchgeführt werden.
 
-* Bilddrehung ![](images/Metadateneditor8.jpg) ![](images/Metadateneditor9.jpg)    
+*Bilddrehung* ![](images/Metadateneditor8.jpg) ![](images/Metadateneditor9.jpg)    
 
 Diese Funktion erlaubt es, die Vorschaubilder im Uhrzeigersinn und gegen den Uhrzeigersinn zu drehen.
 
-* Bildauswahl
+*Bildauswahl*
 
 Die Bildauswahl kann auf unterschiedliche Weise geändert werden. Zum einen kann auf der Zahlenleiste die Imagenummer angeklickt werden, bzw. kann über *Zurück* und *Vorwärts* immer ein Image vor bzw. zurück gegangen werden. In dem Feld *Gehe zu Bild* kann auch eine konkrete Imagenummer eingegeben werden.
 
@@ -137,7 +137,7 @@ Zudem sind Shortcuts möglich:
 	* Strg+Umschalt+ Pfeil (oben) -> 20 Images vor
 	* Strg+Umschalt+ Pfeil (unten) -> 20 Images zurück
 
-* Ordnerauswahl
+*Ordnerauswahl*
 
 Diese Funktion ist ggf. nicht in jeder Installation vorhanden. Es ermöglicht es, mit kleineren Images (die zuvor erstellt werden mussten) zu arbeiten, was die Belastung des Netzes verringert und auch den den Wechsel der Images beschleunigt. 
 
@@ -146,27 +146,30 @@ Diese Funktion ist ggf. nicht in jeder Installation vorhanden. Es ermöglicht es
 
 ![](images/Menue1.jpg)
 
-* Bild ausblenden
+*Bild ausblenden*
 
-Wenn Sie die Bilder über die Paginierung eingelesen haben, können Sie diese über diesen Punkt auf der rechten Seite einblenden lassen. Sind bereits Bilder vorhanden, besteht die Möglichkeit, diese wieder auszublenden.
+Werden die Images angezeigt, können sie mit dieser Funktion ausgeblendet werden. Sind die Images ausgeblendet, können sie mit dieser Funktion eingeblendet werden. 
 
-* Validieren
+Ein Ausblenden der Images ist in manchen Fällen sinnvoll, da die Ladezeiten 
+
+*Validieren*
 
 Die Metadaten werden auf ihre Gültigkeit überprüft. Sie erhalten im Hauptfeld Informationen bzgl. des Ergebnisses. Es wird geprüft, ob allen Strukturementen Seiten zugewiesen sind, bzw. ob alle Seiten mindestens einem Element zugewiesen sind. Je nach Regelsatz, können weitere Prüfungen hinzugefügt werden.
 
 Ab Version 1.10 wird auch beim Abschließen eines Vorgangs die Validierung durchgeführt. Somit kann die Validierung im Metadateneditor durchgeführt werden, um Fehler zu finden. Es ist jedoch nicht mehr obligatorisch, da die Validierung später durchgeführt wird. Es ist dadurch auch nicht mehr von Bedeutung, wenn das Validieren vergessen wird.
 
-* Speichern
+*Speichern*
 
-Dies speichert die erfassten Daten dauerhaft in der meta.xml. Dies sollte regelmäßig durchgeführt werden, da Fehlfunktionen des Browsers auch zu Datenverlust führen kann, sollten die Eingaben nicht gespeichert worden sein.
+Die erfassten Daten werden dauerhaft in der *meta.xml* des Vorgangs gespeichert. Dies sollte regelmäßig durchgeführt werden, da Fehlfunktionen des Browsers auch zu Datenverlust führen kann, sollten die Eingaben nicht gespeichert worden sein.
 
-* Speichern und zurück
+*Speichern und zurück*
 
-Speichert die Daten und es wird das vorige Fenster agezeigt.
+Die Daten werden gespeichert und es wird das vorige Fenster agezeigt.
 
-* Zurück
+*Zurück*
 
 Geht zurück zum vorigen Fenster. Nicht gespeicherten Daten gehen dadurch verloren, bzw. Änderungen werden nicht übernommen. Diese Funktion sollte in der Regel vermieden werden, kann aber nützlich sein, wenn viele fehlerhafte Daten eingegeben wurden.
+
 
 # Beenden der Arbeiten im Metadateneditor
 
