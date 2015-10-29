@@ -2,15 +2,13 @@ Die Metadaten, die in die xml.meta-Datei gespeichert werden, sind in Goobi.Produ
 
 In Goobi.Production werden bestimmte Angaben zu der **Vorlage** in der Datenbank gespeichert und ermöglichen eine Suche in Goobi.Production. Mit dem Befehl Vorlageneigenschaft (ab Goobi Version 1.10) lassen sich diese aufrufen. Ab der Version 1.10 ist durch eine erweiterte Suchmaske auch eine Auswahl der Werte über ein Dropdownmenü auswählbar. Diese lassen sich in den Vorgangsdetails einsehen, beziehungsweise bearbeiten. Die Angaben lassen sich von den Entwicklern bestimmen. In der SLUB handelt es sich bei Monografien unter anderem um die folgende Felder:
 
-* Artist
-* ATS
-* DocType
-* Fußleiste
-* Förderer
-* PPN digital a-Satz
-* Schrifttyp
-* TifHeaderDocumentname
-* TifHeaderImagedescription
-* VD18-Nummer
+* Autoren
+* Erscheinungsjahr
+* Erscheinungsort
+* PPN analog a-Satz
+* Signatur
+* Titel
+* Titel (Sortierung)
+* Verlag
 
 Achtung: Wird der Titel eines Vorgangs in den Metadaten (XML-Datei) geändert, wird die Information an dieser Stelle nicht automatisch korrigiert! Somit kann es sein, dass die Angaben dieser Felder von denen in den Metadaten (XML-Datei) abweichen.
