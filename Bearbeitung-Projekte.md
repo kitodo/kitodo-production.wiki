@@ -54,7 +54,7 @@ Unter *Mets Dateigruppen* werden Angaben zur Bereitstellung der Images, beziehun
 
 Über Dateigruppe hinzufügen kann eine Gruppe hinzugefügt werden. Über das Symbol ![](images/Icon_Benutzer_bearbeiten.gif) lässt sich eine vorhandene Gruppe bearbeiten, bzw. über das Symbol ![](images/Icon_Metadaten_löschen.jpg) löschen. Die Angaben müssen in jeder Einrichtung festgelegt werden. Es könnte zum Beispiel so aussehen:
 
-
+![](images/Projekt5.jpg)
 
 ## Statistik
 ![](images/Projekt6.jpg)
