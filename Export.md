@@ -34,6 +34,7 @@ In den Aufgabendetails des Export-Schrittes müssen Haken gesetzt sein bei:
 
 * *Export DMS*
 * *Automatische Aufgabe*
+
 ![](images/Exportautomatisch02.jpg)
 
  
