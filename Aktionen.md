@@ -75,7 +75,7 @@ Wenn das Symbol ausgegraut ist, bedeutet es, dass noch keine Images in dem Vorga
 # Benutzeraktionen
 In diesem Abschnitt werden die Aktionen beschrieben die unter *Mögliche Aktionen* angeboten werden und je nach Berechtigungsstufe variieren. Hier werden alle  Aktionen beschrieben, die dem Administrator zur Verfügung stehen. 
 
-![](file:///C:/Users/hohmann/Desktop/GitHub/goobi-production.wiki/images/Aktionen1.jpg)
+![](images/Aktionen1.jpg)
 
 ![](images/Icon_Export_in_das_DMS.png) Metadaten für DMS exportieren
 
@@ -195,7 +195,7 @@ Mit dieser Aktion können bestimme Informationen eines Vorgangs ausgewählt werd
 # Prozessbearbeitung 
 ## Vorgangsaktionen
 
-![](images/Icon_Die_Bearbeitung_dieser_Aufgabe_übernehmen.gif) Die Bearbeitung dieser Aufgabe übernehmen
+![](images/Icon_Die_Bearbeitung_dieser_Aufgabe_uebernehmen.gif) Die Bearbeitung dieser Aufgabe übernehmen
 
 Wenn diese Aktion ausgewählt wird, wird die Aufgabe übernommen und es stehen dem Benutzer je nach Arbeitsschritt die jewiligen Benutzeraktionen zur Verfügung.
 

@@ -16,14 +16,14 @@ Bevor ein zuvor angelegter Vorgang bearbeitet (paginiert, strukturiert,…) werd
 
 * Einloggen in Goobi.Production
 * Linke Menüleiste: *Meine Aufgaben*
-* Vorgang aus der Anzeigeliste über Anklicken des Icons *Aktion öffnen* ![](images/Icon_Die_Bearbeitung_dieser_Aufgabe_übernehmen.gif) 
+* Vorgang aus der Anzeigeliste über Anklicken des Icons *Aktion öffnen* ![](images/Icon_Die_Bearbeitung_dieser_Aufgabe_uebernehmen.gif) 
 * Mögliche Aktionen: *Metadaten bearbeiten* ![](images/Icon_Metadaten_bearbeiten.gif) auswählen
 
 oder:
 
 * Linke Menüleiste: Meine Aufgaben
 * Filter: Identifier des Digitalisats eingeben und mit <Enter> Vorgang gezielt anzeigen lassen
-* Vorgang aus der Anzeigeliste über Anklicken des Icons  *Aktion öffnen* ![](images/Icon_Die_Bearbeitung_dieser_Aufgabe_übernehmen.gif)
+* Vorgang aus der Anzeigeliste über Anklicken des Icons  *Aktion öffnen* ![](images/Icon_Die_Bearbeitung_dieser_Aufgabe_uebernehmen.gif)
 * Mögliche Aktionen: *Metadaten bearbeiten* ![](images/Icon_Metadaten_bearbeiten.gif) auswählen
 
 Es sollte folgende Anzeige auf dem Bildschirm erscheinen:
@@ -89,7 +89,7 @@ Dieser Bereich befindet sich links oben der Bildschirmanzeige.
 
 Wird dieser Text angeklickt, werden im Strukturbaum die Hierarchiestufen der jeweiligen Strukturelemente mit einer arabischen Ziffer angezeigt. 
 
-![](file:///C:/Users/hohmann/Desktop/GitHub/goobi-production.wiki/images/Hierarchiestufe2.jpg)
+![](images/Hierarchiestufe2.jpg)
 
 *Titel zeigen*
 
