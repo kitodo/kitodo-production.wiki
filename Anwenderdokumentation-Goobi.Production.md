@@ -27,15 +27,23 @@ Goobi.Production dient der Workflowgestaltung und -steuerung von Digitalisierung
 
 [Digitale Kollektionen](https://github.com/goobi/goobi-production/wiki/Digitale-Kollektionen)
 
+[Homeverzeichnis](https://github.com/goobi/goobi-production/wiki/Homeverzeichnis)
+
 [Produktionsvorlage](https://github.com/goobi/goobi-production/wiki/Produktionsvorlage)
 
 [Projekt](https://github.com/goobi/goobi-production/wiki/Projekt)
 
 [Status der Aufgaben](https://github.com/goobi/goobi-production/wiki/Status-der-Aufgaben)
 
+[Suche in GoobiProduction](https://github.com/goobi/goobi-production/wiki/Suche-in-GoobiProduction)
+
 [Vorgang](https://github.com/goobi/goobi-production/wiki/Vorgang)
 
 [Vorgangsdetails](https://github.com/goobi/goobi-production/wiki/Vorgangsdetails)
+
+[Vorgangsdetails Physische Vorlagen](https://github.com/goobi/goobi-production/wiki/Vorgangsdetails---Physische-Vorlagen)
+
+[Vorgangsdetails Werkstückeigenschaft](https://github.com/goobi/goobi-production/wiki/Vorgangsdetails---Werkst%C3%BCckeigenschaft)
 
 ...
 
