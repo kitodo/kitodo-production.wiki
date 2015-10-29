@@ -1,0 +1,69 @@
+# Einleitung
+
+Die Einstiegsseite unter dem Menüpunkt *Projekte* bietet eine Übersicht über bereits vorhandene Projekte. Diese lassen sich in der Spalte *Aktionen* über den Button Bearbeiten ![](images/Icon_Benutzer_bearbeiten.gif) editieren. Über den Link *Neues Projekt anlegen* öffnet sich die Tabelle zur Definition eines neuen Projektes.
+
+![](images/Projekt1.jpg)
+
+# Neues Projekt anlegen
+
+Die Angaben für ein neues Projekt sind auf mehrere Menüpunkte aufgeteilt, die im Folgenden einzeln erläutert werden:
+
+* Details
+* Technische Daten
+* Mets Parameter
+* Statistik
+
+Bei den meisten Feldern empfiehlt es sich, sich an bestehenden Projekten (falls vorhanden) zu orientieren. Zudem muss beachtet werden, dass in einer Konfigurationsdatei (*goobi_digitalCollections.xml*) die Projekte eingetragen müssen. Wenn dies nicht gemacht wird, werden keine Digitale Kollektionen beim Anlegen eines Vorgangs angezeigt. Da zumindest eine Kollektion gewählt werden muss, wäre das Anlegen des Vorgangs somit nicht möglich.
+
+## Details
+
+Hier sind die Parameter für jedes Projekt einzutragen. Besondere Relevanz besitzt die Angabe des Titels. Dieser dient später bei der Verknüpfung zwischen Benutzer, Produktionsvorlage und Projekt zur Identifizierung des Projektes. Der Titel sollte im Idealfall keine Leerzeichen oder Umlaute enthalten, um spätere Probleme im Dateisystem zu vermeiden (Abarbeitung von Batch-Scripten o.ä.).
+
+![](images/Projekt2.jpg)
+
+## Technische Daten
+
+![](images/Exportautomatisch03.jpg)
+
+In der SLUB werden unter Technische Daten nur die Felder Internes Speicherformat und DMS Exportformat mit Mets ausgefüllt. 
+
+Wenn die Vorgänge dieses Projekts automatisch exportiert werden sollen, muss
+
+* bei *Automatischer DMS-Export* ein Haken gesetzt werden
+* bei *Erzeuge Vorgangsordner* ein Haken gesetzt werden 
+* bei *DMS-Export-Ordner für XML-Datei* der entsprechende Pfad eingetragen werden
+* bei *DMS-Export-Images-Ordner* der entsprechende Pfad eingetragen werden
+
+Siehe auch: Export.
+
+## Mets Parameter
+
+![](images/Projekt7_fulltext.jpg) 
+
+Die Inhalte der Felder müssen in jeder Bibliothek bestimmt werden. Sie können aber zum Teil für weitere Projekte nachgenutzt werden.
+
+Unter *Mets Dateigruppen* werden Angaben zur Bereitstellung der Images in der Präsentation eingegeben.
+
+Über Dateigruppe hinzufügen kann eine Gruppe hinzugefügt werden. Über das Symbol ![](images/Icon_Benutzer_bearbeiten.gif) lässt sich eine vorhandene Gruppe bearbeiten, bzw. über das Symbol ![](images/Icon_Metadaten_löschen.jpg) löschen. Die Angaben müssen in jeder Einrichtung festgelegt werden. Es könnte zum Beispiel so aussehen:
+
+## Statistik
+![](images/Projekt6.jpg)
+
+Unter Statistik lassen sich unterschiedliche statistische Daten eines Projektes auswerten.
+
+
+# Anhang: Informationen zu Datenformate aus dem früheren Goobi Wiki
+
+Goobi unterstützt in der Version 1.5.1. insgesamt drei unterschiedliche Dateiformate. Diese können sowohl für die interne Speicherung in Goobi verwendet werden als auch für den Export in das Dokumenten-Management-System.
+
+RDF
+
+Beim RDF-Format handelt es sich um ein älteres proprietäres XML-Format, das sämtliche Struktur- und Metadaten sowie die Paginierungen weitestgehend abbilden kann. Problematisch ist dieses Format lediglich im Hinblick auf spezielle Paginierungssequenzen. Insbesondere bei der Blatt- und Spaltenzählung können die besonderen Zählweisen nicht durch dieses Format gespeichert werden, so dass die Paginierungssequenzen verloren gehen. Die Speicherung von der verbreiteten Seitenzählung ist jedoch vollkommen unproblematisch durch RDF.
+
+xStream
+
+Das Format xStream ist xml Serialisierung von kompletten Java-Objekten. Bei diesem Format handelt es sich um eine vollständige Speicherung aller Informationen, die zur Struktur- und Metadatenerfassung sowie zur Paginierung erfasst wurden, ohne dass diese in ein spezielles standardisiertes Format überführt werden. Das Format xStream ist daher für manuelle Änderungen und Nachnutzbarkeit in anderen Systemen am wenigsten geeignet. Es sollte ausschließlich für die interne Speicherung verwendet werden. Das Format wir in einer der nächsten Versionen deaktiviert.
+
+METS
+
+Das METS-Format wurde mit Goobi 1.5.1 erstmals vollständig sowohl für den DMS-Import als auch für die interne Speicherung eingeführt. Dieses verbreitete Format ermöglicht die maximale Nachnutzbarkeit in anderen Systemen. Darüber hinaus können sämtliche Informationen der Struktur- und Metadaten sowie der Paginierungssequenzen inklusive der FileGroups durch dieses Format abgebildet werden. Es ist das für den DMS-Import am besten geeignete Format. Auch für eine interne Speicherung in Goobi wird die Nutzung des METS-Formates empfohlen.
