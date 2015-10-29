@@ -45,9 +45,6 @@ Goobi.Production dient der Workflowgestaltung und -steuerung von Digitalisierung
 
 [Vorgangsdetails Werkstückeigenschaft](https://github.com/goobi/goobi-production/wiki/Vorgangsdetails---Werkst%C3%BCckeigenschaft)
 
-...
-
-
 # 2. Projektorganisation mit Goobi.Production
 Bevor die produktive Arbeit in Goobi.Production beginnt, müssen einige grundsätzliche Entscheidungen getroffen werden, um die Aufgaben und Benutzer zu organisieren. Dies sollte gut überlegt werden, da nachträgliche Änderungen in Goobi.Production in der Regel nur unter hohem Aufwand möglich sind. Im Folgenden werden die wichtigsten Bestandteile erläutert, die hier bedacht werden müssen. 
 ...
@@ -56,6 +53,18 @@ Bevor die produktive Arbeit in Goobi.Production beginnt, müssen einige grundsä
 Diese Anleitung beschreibt die Abläufe in Goobi.Production, die durchgeführt werden müssen, um ein Digitalisat zu erstellen. Die einzelnen Bestandteile werden hier in der Reihenfolge ihrer Bearbeitung benannt. Durch die flexible Gestaltung von Arbeitsabläufen können nicht alle möglichen Schritte benannt und erläutert werden. Es werden hier nur die grundlegenden Schritte beschrieben. Administrative Aufgaben werden im nächsten Abschnitt beschrieben. 
 
 [Neuen Vorgang anlegen](Neuen-Vorgang-anlegen)
+
+[Scannen oder Images einfügen](https://github.com/goobi/goobi-production/wiki/Scannen-oder-Images-einf%C3%BCgen)
+
+* [Metadateneditor Allgemeines](https://github.com/goobi/goobi-production/wiki/Metadateneditor---Allgemeines)
+
+* [Paginieren](https://github.com/goobi/goobi-production/wiki/Paginieren)
+
+* [Strukturdaten bearbeiten](https://github.com/goobi/goobi-production/wiki/Strukturdaten-bearbeiten)
+
+* [Metadaten bearbeiten](https://github.com/goobi/goobi-production/wiki/Metadaten-bearbeiten)
+
+[Export](https://github.com/goobi/goobi-production/wiki/Export)
 
 
 # 4. Administrative Aufgaben in Goobi.Production
