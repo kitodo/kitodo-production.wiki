@@ -56,6 +56,8 @@ Diese Anleitung beschreibt die Abläufe in Goobi.Production, die durchgeführt w
 
 [Scannen oder Images einfügen](https://github.com/goobi/goobi-production/wiki/Scannen-oder-Images-einf%C3%BCgen)
 
+[Erfassen der Meta und Strukturdaten](https://github.com/goobi/goobi-production/wiki/Erfassen-der-Meta--und-Strukturdaten)
+
 * [Metadateneditor Allgemeines](https://github.com/goobi/goobi-production/wiki/Metadateneditor---Allgemeines)
 
 * [Paginieren](https://github.com/goobi/goobi-production/wiki/Paginieren)
