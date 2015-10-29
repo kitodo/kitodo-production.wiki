@@ -4,13 +4,13 @@ In Goobi.Production werden Angaben zu dem digitalen Objekt unter Werkstücke ges
 
 Ab der Version 1.10 ist durch eine erweiterte Suchmaske auch eine Auswahl der Werte über ein Dropdownmenü auswählbar. Diese lassen sich in den Vorgangsdetails einsehen, bzw. bearbeiten. Die Angaben lassen sich von den Entwicklern bestimmen. In der SLUB handelt es sich bei Monografien unter anderem um folgende Felder:
 
-* Autoren
-* Erscheinungsjahr
-* Erscheinungsort
-* PPN analog a-Satz
-* Signatur
-* Titel
-* Titel (Sortierung)
-* Verlag
+* Artist
+* ATS
+* DocType
+* PPN digital a-Satz
+* Schrifttyp
+* TifHeaderDocumentname
+* TifHeaderImagedescription
+* VD18-Nummer
 
 **Achtung**: Wird der Titel eines Vorgangs in den Metadaten (XML-Datei) geändert, wird er an dieser Stelle nicht automatisch korrigiert! Somit kann es sein, dass die Angaben dieser Felder von denen in den Metadaten (XML-Datei) abweichen.
