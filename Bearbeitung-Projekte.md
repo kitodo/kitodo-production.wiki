@@ -42,7 +42,16 @@ Siehe auch: Export.
 
 Die Inhalte der Felder müssen in jeder Bibliothek bestimmt werden. Sie können aber zum Teil für weitere Projekte nachgenutzt werden.
 
-Unter *Mets Dateigruppen* werden Angaben zur Bereitstellung der Images in der Präsentation eingegeben.
+Unter *Mets Dateigruppen* werden Angaben zur Bereitstellung der Images, beziehungsweise des Volltextes in der Präsentation eingegeben. Diese Dateigruppen orientieren sich an den DFG Praxisregeln. Es handelt sich diese: 
+
+* DEFAULT
+* DOWNLOAD
+* FULLTEXT
+* MAX
+* MIN
+* ORIGINAL
+* THUMBS
+
 
 Über Dateigruppe hinzufügen kann eine Gruppe hinzugefügt werden. Über das Symbol ![](images/Icon_Benutzer_bearbeiten.gif) lässt sich eine vorhandene Gruppe bearbeiten, bzw. über das Symbol ![](images/Icon_Metadaten_löschen.jpg) löschen. Die Angaben müssen in jeder Einrichtung festgelegt werden. Es könnte zum Beispiel so aussehen:
 
