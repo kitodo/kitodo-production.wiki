@@ -40,8 +40,8 @@ Nach betätigen des Links erscheint eine Eingabemaske mit mehreren Eingabemögli
 
 * *Vorgangstitel*: Hier muss ein aussagekräftiger Titel eingegeben werden.
 * *Projekt*: Hier muss ein Projekt ausgewählt werden.
-* *Regelsatz*: Hier muss der Regelsatz für die betreffende Einrichtung ausgewählt werden
-* *Laufzettel*: Hier muss der entsprechende Laufzettel ausgewählt werden.
+* *Regelsatz*: Hier muss des Regelsatzes für die betreffende Einrichtung ausgewählt werden
+* *Laufzettel*: Hier muss der Dateiname des entsprechenden Laufzettels ausgewählt werden.
 * *In Auswahlliste anzeigen*: Über die Auswirkung dieses Felds gibt es keine gesicherten Erkenntnisse.
 * *Ist eine Vorlage*: Erst mit der Bestätigung dieses Feldes wird ein Vorgang als Produktionsvorlage definiert und entsprechend bereitgestellt.
 
