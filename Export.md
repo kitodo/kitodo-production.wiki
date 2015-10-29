@@ -12,8 +12,8 @@ Der automatische Export wird ausgelöst, wenn die vorige Aufgabe abgeschlossen w
 
 Um den automatischen Export zu aktivieren, müssen zwei Vorraussetzungen erfüllt werden:
 
-1 Einstellungen in dem jeweiligen Projekt
-2 Einstellungen in dem Export-Schritt von Vorgängen, bzw. in der jeweiligen Produktionsvorlage 
+1. Einstellungen in dem jeweiligen Projekt
+1. Einstellungen in dem Export-Schritt von Vorgängen, bzw. in der jeweiligen Produktionsvorlage 
 
 ## Projekteinstellungen
 
