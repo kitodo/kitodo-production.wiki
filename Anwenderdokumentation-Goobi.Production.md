@@ -76,4 +76,10 @@ In diesem Abschnitt werden Informationen zu administrativen Aufgaben verzeichnet
 
 [Bearbeitung Benutzer](https://github.com/goobi/goobi-production/wiki/Bearbeitung-Benutzer)
 
- 
+[Bearbeitung Benutzergruppen](https://github.com/goobi/goobi-production/wiki/Bearbeitung-Benutzergruppen)
+
+[Bearbeitung Produktionsvorlage](https://github.com/goobi/goobi-production/wiki/Bearbeitung-Produktionsvorlage)
+
+[Bearbeitung Projekte](https://github.com/goobi/goobi-production/wiki/Bearbeitung-Projekte)
+
+[Regelsatz](https://github.com/goobi/goobi-production/wiki/Regelsatz)
