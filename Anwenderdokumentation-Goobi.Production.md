@@ -82,4 +82,8 @@ In diesem Abschnitt werden Informationen zu administrativen Aufgaben verzeichnet
 
 [Bearbeitung Projekte](https://github.com/goobi/goobi-production/wiki/Bearbeitung-Projekte)
 
+[Benutzerkonfiguration](https://github.com/goobi/goobi-production/wiki/Benutzerkonfiguration)
+
+[Laufzettel](https://github.com/goobi/goobi-production/wiki/Laufzettel)
+
 [Regelsatz](https://github.com/goobi/goobi-production/wiki/Regelsatz)
