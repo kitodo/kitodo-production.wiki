@@ -1,0 +1,13 @@
+In Goobi besteht die Möglichkeit, nach dem Anlegen eines Vorgangs einen Laufzettel zu erstellen, der die wichtigsten Informationen eines Vorgangs (Vorgangstitel, Signatur, ...) beinhaltet.
+
+Das Layout oder die Inhalte des Laufzettels kann in Goobi.Production jedoch nicht bearbeitet werden. Die Laufzettelvorlagen werden im Hintergrund gespeichert und können in Goobi.Production unter dem Menüpunkt Laufzettel angezeigt werden:
+
+![](images/Laufzettel1.jpg)
+
+Beim Anlegen eines neuen Laufzettels kann in Goobi.Production nur dessen Benennung gewählt werden. In das zweite Feld wird der Name der Datei des Laufzettels (docket.xsl) eingetragen, die in einem bestimmten Ordner im Goobi-Verzeichnis liegen muss. Änderungen am Aufbau und Aussehen des Laufzettels müssen in dieser Datei durchgeführt werden.
+
+Nach der Goobi-Installationsanleitung (http://www.goobi.org/fileadmin/groups/goobi/pdf/2014_GoobiProduction-Installation.pdf) befindet sich die Datei (oder die Dateien) in dem in *goobi_config.properties* angegebene *xsltFolder*. 
+
+![](images/Laufzettel2.jpg)
+
+In der Goobi-Mailing-Liste gibt es einen Thread zu diesem Thema: https://maillist.slub-dresden.de/pipermail/goobi-community/Week-of-Mon-20130923/000310.html. 
