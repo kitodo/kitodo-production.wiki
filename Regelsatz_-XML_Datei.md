@@ -10,7 +10,7 @@ Die Datei besteht aus den drei Bereichen:
 
 
 # Metadaten-Bereich
-In diesem Bereich sind die Metadaten aufgelistet, die in Goobi verwendet werden können, um im Metadateneditor Strukturelemente zu beschreiben. Dieser Bereich untergliedert sich in folgende Bereiche:
+In diesem Bereich sind die Metadaten aufgelistet, die in Goobi.Production verwendet werden können, um im Metadateneditor Strukturelemente zu beschreiben. Dieser Bereich untergliedert sich in folgende Bereiche:
 
 * Metadaten für die physische Dokumentstruktur
 * Metadaten für die logische Dokumentstruktur
@@ -36,7 +36,7 @@ zum Beispiel:
 ---
 
 # Strukturelemente-Bereich
-In diesem Bereich sind die Strukturelemente aufgelistet, die in Goobi verwendet werden können. Zudem wird hier definiert, welche Kind-Strukturelemente ein Strukturelement enthalten darf und welche Metadata dem Strukturelement zugewiesen werden dürfen. Dieser Bereich untergliedert sich in folgende Bereiche:
+In diesem Bereich sind die Strukturelemente aufgelistet, die in Goobi.Production verwendet werden können. Zudem wird hier definiert, welche Kind-Strukturelemente ein Strukturelement enthalten darf und welche Metadata dem Strukturelement zugewiesen werden dürfen. Dieser Bereich untergliedert sich in folgende Bereiche:
 
 * allgemeine Strukturelemente
 * spezifische Strukturtypen der SLUB
