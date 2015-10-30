@@ -4,7 +4,7 @@ In den Regelsätzen werden grundlegende Regeln hinsichtlich der Metadatennutzung
 
 # Struktur der Regelsatz-Datei
 
-Die Regelsatz-Datei der SLUB beinhaltet drei Hauptbereiche mit weiteren Inhalten: 
+Die Regelsatz-Datei der SLUB beinhaltet drei Hauptbereiche mit weiteren die in weitere Bereiche gegliedert sind: 
 
 *Metadaten-Bereich*
 
