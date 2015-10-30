@@ -23,7 +23,7 @@ Die Regelsatz-Datei der SLUB beinhaltet drei Hauptbereiche mit weiteren die in w
 * PicaPlus 
 * ZVDD METS/MODS Format
 
-Ausführliche Informationen zur Regelsatz-Datei finden sich auf der Seite Regelsatz XML Datei. 
+Ausführliche Informationen zur Regelsatz-Datei finden sich auf der Seite [Regelsatz XML-Datei](https://github.com/goobi/goobi-production/wiki/Regelsatz-XML-Datei). 
 
 # Bearbeitung der Regelsatz-Datei
 
