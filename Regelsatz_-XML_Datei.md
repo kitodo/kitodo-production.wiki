@@ -43,13 +43,13 @@ In diesem Bereich sind die Strukturelemente aufgelistet, die in Goobi verwendet 
 
         <Name>: Diese Zeile definiert die Benennung des Elements im Dateisystem von Goobi.Production. 
 
-        <language name="de"> Diese Zeile definiert die deutsche Benennung des Metadatums, wie es dem Anwender im Metadateneditor angezeigt wird. 
+        <language name="de">: Diese Zeile definiert die deutsche Benennung des Metadatums, wie es dem Anwender im Metadateneditor angezeigt wird. 
 
-        <language name="en"> Diese Zeile definiert die englische Benennung des Metadatums, wie es dem Anwender im Metadateneditor angezeigt wird.
+        <language name="en">: Diese Zeile definiert die englische Benennung des Metadatums, wie es dem Anwender im Metadateneditor angezeigt wird.
 
-        <allowedchildtype> Diese Zeile benennt Strukturelemente, die als Kind-Elemente angelegt werden können.
+        <allowedchildtype>: Diese Zeile benennt Strukturelemente, die als Kind-Elemente angelegt werden können.
 
-        <metadata> Diese Zeile benennt Metadatenfelder, die zur Erschließung des Strukturelements genutzt werden können. Es enthält mehrere Attribute:
+        <metadata>: Diese Zeile benennt Metadatenfelder, die zur Erschließung des Strukturelements genutzt werden können. Es enthält mehrere Attribute:
 * num="*" Dieses Attribut bewirkt, dass das Feld mehrfach in einem Strukturelement angelegt werden kann.
 * num="1o" Dieses Attribut bewirkt, dass das Feld nur einmal in einem Strukturelement angelegt werden kann. 
 * DefaultDisplay="true" Dieses Attribut bewirkt, dass das Feld bei der Auswahl des Strukturelement angezeigt wird und nicht ausgewählt werden muss.
@@ -95,17 +95,17 @@ Pica Plus wird genutzt, um die Titeldaten aus dem SWB zu importieren. Es gibt ei
 
 Die **Personenmetadaten** bestehen aus den Feldern:
 
-    <picaMainTag> Diese Zeile definiert die Benennung des Elements im Dateisystem von Goobi.Production.
+    <picaMainTag>: Diese Zeile definiert die Benennung des Elements im Dateisystem von Goobi.Production.
 
-    <Name> Benennung des Feldes
+    <Name>: Benennung des Feldes
 
-    <picaSubTag type="firstname"> Hier wird das Subfeld benannt, das den Vornamen des Autors enthält.
+    <picaSubTag type="firstname">: Hier wird das Subfeld benannt, das den Vornamen des Autors enthält.
 
-    <picaSubTag type="lastname"> Hier wird das Subfeld benannt, das den Nachnamen des Autors enthält.
+    <picaSubTag type="lastname">: Hier wird das Subfeld benannt, das den Nachnamen des Autors enthält.
 
-    <picaSubTag type="identifier"> Hier wird das Subfeld benannt, das die PPN des Personendatensatzen des Autors enthält.
+    <picaSubTag type="identifier">: Hier wird das Subfeld benannt, das die PPN des Personendatensatzen des Autors enthält.
 
-    <picaSubTag type="expansion"> Hier wird das Subfeld benannt, das die Expansion (Anzeige des Namens) des bevorzugten Namens enthält
+    <picaSubTag type="expansion">: Hier wird das Subfeld benannt, das die Expansion (Anzeige des Namens) des bevorzugten Namens enthält
 
 
 *zum Beispiel:*
@@ -124,11 +124,11 @@ Die **Personenmetadaten** bestehen aus den Feldern:
 
 Die **Titelmetadaten** bestehen aus den Feldern:
 
-    <picaMainTag> Diese Zeile definiert die Benennung des Elements im Dateisystem von Goobi.Production.
+    <picaMainTag>: Diese Zeile definiert die Benennung des Elements im Dateisystem von Goobi.Production.
 
-    <Name> Benennung des Feldes
+    <Name>: Benennung des Feldes
 
-    <picaSubTag> Hier wird das Subfeld benannt, das den gewünschten Inhalt enthält.
+    <picaSubTag>: Hier wird das Subfeld benannt, das den gewünschten Inhalt enthält.
 
 *zum Beispiel:*
 
@@ -154,19 +154,19 @@ Das MODS Schema findet sich unter folgender URL: http://www.loc.gov/standards/mo
 
 Die **Personenmetadaten** bestehen aus den Feldern:
 
-    <InternalName> Dieses Feld beinhaltet die Goobi.Production-interne Bezeichnung des Feldes.
+    <InternalName>: Dieses Feld beinhaltet die Goobi.Production-interne Bezeichnung des Feldes.
 
-    <MODSName> Dieses Feld gibt an, dass es sich um Personenmetadatensatz handelt.
+    <MODSName>: Dieses Feld gibt an, dass es sich um Personenmetadatensatz handelt.
 
-    <WriteXPath> Dieses Feld gibt Art und Ort des MODS-Feld an, das zum Mapping genutzt wird.
+    <WriteXPath>: Dieses Feld gibt Art und Ort des MODS-Feld an, das zum Mapping genutzt wird.
 
-    <FirstnameXPath> Dieses Feld gibt Art und Ort des MODS-Feld an, das zum Mapping genutzt wird.
+    <FirstnameXPath>: Dieses Feld gibt Art und Ort des MODS-Feld an, das zum Mapping genutzt wird.
 
-    <LastnameXPath> Dieses Feld gibt Art und Ort des MODS-Feld an, das zum Mapping genutzt wird.
+    <LastnameXPath>: Dieses Feld gibt Art und Ort des MODS-Feld an, das zum Mapping genutzt wird.
 
-    <DisplayNameXPath> Dieses Feld gibt Art und Ort des MODS-Feld an, das zum Mapping genutzt wird.
+    <DisplayNameXPath>: Dieses Feld gibt Art und Ort des MODS-Feld an, das zum Mapping genutzt wird.
 
-    <IdentifierXPath> Dieses Feld gibt Art und Ort des MODS-Feld an, das zum Mapping genutzt wird.
+    <IdentifierXPath>: Dieses Feld gibt Art und Ort des MODS-Feld an, das zum Mapping genutzt wird.
 
 *zum Beispiel:*
 
@@ -185,9 +185,9 @@ Die **Personenmetadaten** bestehen aus den Feldern:
 
 Die **Titelmetadaten** bestehen aus den Feldern:
 
-    <InternalName> Dieses Feld beinhaltet die Goobi.Production-interne Bezeichnung des Feldes.
+    <InternalName>: Dieses Feld beinhaltet die Goobi.Production-interne Bezeichnung des Feldes.
 
-    <WriteXPath> Dieses Feld gibt Art und Ort des MODS-Feld an, das zum Mapping genutzt wird.
+    <WriteXPath>: Dieses Feld gibt Art und Ort des MODS-Feld an, das zum Mapping genutzt wird.
 
 
 *zum Beispiel:*
@@ -203,9 +203,9 @@ Die **Titelmetadaten** bestehen aus den Feldern:
 
 Die METS-Elemente bestehen aus den Feldern:
 
-    <InternalName> Dieses Feld beinhaltet die Goobi.Production-interne Bezeichnung des Feldes.
+    <InternalName>: Dieses Feld beinhaltet die Goobi.Production-interne Bezeichnung des Feldes.
 
-    <MetsType>  Dieses Feld beinhaltet die METS-Bezeichnung des Feldes.
+    <MetsType>: Dieses Feld beinhaltet die METS-Bezeichnung des Feldes.
 
 *zum Beispiel:*
 
