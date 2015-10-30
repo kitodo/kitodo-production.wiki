@@ -1,6 +1,6 @@
 # Einleitung
 
-In den Regelsätzen werden grundlegende Regeln hinsichtlich der Metadatennutzung einer Institution festgelegt. Da diese Regeln von jeder Institution festgelegt werden, ist es nicht möglich, ein allgemein anwendbare Regelsatzdatei bereitzustellen. Die Regelsatz der SLUB wird in diesem Wiki als Beispiel genutzt. 
+In den Regelsätzen werden grundlegende Regeln hinsichtlich der Metadatennutzung einer Institution festgelegt. Da diese Regeln von jeder Institution festgelegt werden, ist es nicht möglich, eine allgemein anwendbare Regelsatzdatei bereitzustellen. Die Regelsatz der SLUB wird in diesem Wiki als Beispiel genutzt. 
 
 # Struktur der Regelsatz-Datei
 
@@ -23,11 +23,11 @@ Die Regelsatz-Datei der SLUB beinhaltet drei Hauptbereiche mit weiteren die in w
 * PicaPlus 
 * ZVDD METS/MODS Format
 
-Ausführliche Informationen zur regelsatz-Datei finden sich auf der Seite Regelsatz XML Datei. 
+Ausführliche Informationen zur Regelsatz-Datei finden sich auf der Seite Regelsatz XML Datei. 
 
 # Bearbeitung der Regelsatz-Datei
 
-Ahnlich wie bei den Laufzetteln werden die Namen der Regelsatzdateien in Goobi.Production zwar angezeigt, jedoch sind die Dateien im Dateiverzeichnis abgelegt. Somit kann in Goobi.Production der Inhalt weder angesehen, noch geändert werden. 
+Ähnlich wie bei den Laufzetteln werden die Namen der Regelsatzdateien in Goobi.Production zwar angezeigt, jedoch sind die Dateien im Dateiverzeichnis abgelegt. Somit kann in Goobi.Production der Inhalt weder angesehen, noch geändert werden. 
 
 Der Pfad für die Regelsätze lautet: /usr/local/goobi/rulesets/ (siehe http://www.goobi.org/fileadmin/groups/goobi/pdf/2014_GoobiProduction-Installation.pdf)
 
