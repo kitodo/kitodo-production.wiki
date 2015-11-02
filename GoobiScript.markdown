@@ -42,108 +42,108 @@ Großgeschriebene Textteile (TITLE_STEP, USER_NAME,...) sind Variable, die vor d
 
  
 
-    addUser
+*addUser*: 
 
-action:addUser "steptitle:TITLE_STEP" username:USER_NAME
+	action:addUser "steptitle:TITLE_STEP" username:USER_NAME
 
 Mit diesem Befehl können den Vorgängen eines Trefferset einer Aufgabe ein bestimmter Benutzer zugewiesen werden. 
 
-    addUserGroup
+*addUserGroup*: 
 
-action:addUserGroup "steptitle:TITLE_STEP" group:GROUP_NAME
+	action:addUserGroup "steptitle:TITLE_STEP" group:GROUP_NAME
 
 Mit diesem Befehl können den Vorgängen eines Trefferset einer Aufgabe eine bestimmter Benutzergruppe zugewiesen werden. 
 
-    deleteTiffHeaderFile
+*deleteTiffHeaderFile*: 
 
-action:deleteTiffHeaderFile
-
-???
-
-    swapSteps
-
-action:swapSteps swap1nr:ORDER_NUMBER_FIRST_STEP "swap1title:TITLE_FIRST_STEP"swap2nr:ORDER_NUMBER_SECOND_STEP "swap2title:TITLE_SECOND_STEP"
+	action:deleteTiffHeaderFile
 
 ???
 
-    importFromFileSystem
+*swapSteps*: 
 
-action:importFromFileSystem sourcefolder:SOURCE_FOLDER
+	action:swapSteps swap1nr:ORDER_NUMBER_FIRST_STEP "swap1title:TITLE_FIRST_STEP"swap2nr:ORDER_NUMBER_SECOND_STEP "swap2title:TITLE_SECOND_STEP"
 
 ???
 
-    swapProzessesOut
+*importFromFileSystem*: 
 
-action:swapProzessesOut
+	action:importFromFileSystem sourcefolder:SOURCE_FOLDER
+
+???
+
+*swapProzessesOut*: 
+
+	action:swapProzessesOut
 
 ??? -> scheint nicht zu funktionieren: https://bugs.launchpad.net/goobi-production/+bug/789027
 
-    setRuleset
+*setRuleset*: 
 
-action:setRuleset "ruleset:TITLE_RULESET"
-
-???
-
-    swapProzessesIn
-
-action:swapProzessesIn
+	action:setRuleset "ruleset:TITLE_RULESET"
 
 ???
 
-    deleteStep
+*swapProzessesIn*: 
 
-action:deleteStep "steptitle:TITLE_STEP"
+	action:swapProzessesIn
+
+???
+
+*deleteStep*: 
+
+	action:deleteStep "steptitle:TITLE_STEP"
 
 Mit diesem Befehl können den in den Vorgängen eines Treffersets eine Aufgabe gelöscht werden. 
 
-    addStep
+*addStep*: 
 
-action:addStep "steptitle:TITLE_STEP" number:NUMBER_1_TO_?
+	action:addStep "steptitle:TITLE_STEP" number:NUMBER_1_TO_?
 
 Mit diesem Befehl können die Vorgänge eines Treffersets um eine weitere Aufgabe ergänzt werden. 
 
-    setStepStatus
+*setStepStatus*: 
 
-action:setStepStatus "steptitle:TITLE_STEP" status:NUMBER_0_TO_3
+	action:setStepStatus "steptitle:TITLE_STEP" status:NUMBER_0_TO_3
 
 Mit diesem Befehl können in den Vorgängen eines Treffersets der Status einer Aufgabe geändert werden. 
 
-    setStepNumber
+*setStepNumber*: 
 
-action:setStepNumber "steptitle:TITLE_STEP" number:NUMBER_1_TO_?
+	action:setStepNumber "steptitle:TITLE_STEP" number:NUMBER_1_TO_?
 
 Mit diesem Befehl können in den Vorgängen eines Treffersets die Nummer (Reihenfolge) einer Aufgabe geändert werden. 
 
-    addModuleToStep
+*addModuleToStep*: 
 
-action:addModuleToStep "steptitle:TITLE_STEP" "module:MODULE_NAME"
-
-???
-
-    addShellScriptToStep
-
-action:addShellScriptToStep "steptitle:TITLE_STEP" "label:LABEL_FOR_SCRIPT" "script:PATH_TO_SCRIPT"
+	action:addModuleToStep "steptitle:TITLE_STEP" "module:MODULE_NAME"
 
 ???
 
-    setTaskProperty
+*addShellScriptToStep*: 
 
-action:setTaskProperty "steptitle:TITLE_STEP" property:metadata_readimages_writeimages_validate_exportdms_automatic_batch value:true_OR_false
-
-???
-
-    tiffWriter
-
-action:tiffWriter
+	action:addShellScriptToStep "steptitle:TITLE_STEP" "label:LABEL_FOR_SCRIPT" "script:PATH_TO_SCRIPT"
 
 ???
 
-    exportDms
+*setTaskProperty*: 
 
-action:exportDms exportImages:false
+	action:setTaskProperty "steptitle:TITLE_STEP" property:metadata_readimages_writeimages_validate_exportdms_automatic_batch value:true_OR_false
 
-Mit diesem Befehl werden die Vorgänge eines Trefferset exportiert, jedoch ohne Metadaten. 
+???
 
-action:exportDms exportImages:true
+*tiffWriter*: 
 
-Mit diesem Befehl werden die Vorgänge eines Trefferset exportiert, jedoch mit Metadaten.  
+	action:tiffWriter
+
+???
+
+*exportDms*: 
+
+	action:exportDms exportImages:false
+
+Mit diesem Befehl werden die Vorgänge eines Trefferset exportiert, jedoch **ohne** Metadaten. 
+
+	action:exportDms exportImages:true
+
+Mit diesem Befehl werden die Vorgänge eines Trefferset exportiert, jedoch **mit** Metadaten.  
