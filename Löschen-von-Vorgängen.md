@@ -11,11 +11,11 @@ Zuerst müssen die Vorgangsdetails eines Vorgangs geöffnet werden:
 
 ![](images/Loeschen1.jpg)
  
-Danach kann das Symbol ![](images/Icon_Benutzer_bearbeiten.gif) unter Vorgang angeklickt werden:
+Danach kann das Symbol ![](images/Icon_Benutzer_bearbeiten.gif) unter _Vorgang_ angeklickt werden:
 
 ![](images/Loeschen2.jpg)
 
-Die Anzeige ändert sich und es kann der Button Speichern geklickt werden: 
+Die Anzeige ändert sich und es kann der Button _Speichern_ geklickt werden: 
 
 ![](images/Loeschen3.jpg)
 
