@@ -91,3 +91,5 @@ In diesem Abschnitt werden Informationen zu administrativen Aufgaben verzeichnet
 [Löschen von Vorgängen](https://github.com/goobi/goobi-production/wiki/L%C3%B6schen-von-Vorg%C3%A4ngen)
 
 [Regelsatz](https://github.com/goobi/goobi-production/wiki/Regelsatz)
+
+[Scriptschritte](https://github.com/goobi/goobi-production/wiki/Scriptschritte)
