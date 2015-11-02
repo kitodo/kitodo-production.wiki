@@ -84,6 +84,10 @@ In diesem Abschnitt werden Informationen zu administrativen Aufgaben verzeichnet
 
 [Benutzerkonfiguration](https://github.com/goobi/goobi-production/wiki/Benutzerkonfiguration)
 
+[GoobiScript](https://github.com/goobi/goobi-production/wiki/GoobiScript)
+
 [Laufzettel](https://github.com/goobi/goobi-production/wiki/Laufzettel)
+
+[Löschen von Vorgängen](https://github.com/goobi/goobi-production/wiki/L%C3%B6schen-von-Vorg%C3%A4ngen)
 
 [Regelsatz](https://github.com/goobi/goobi-production/wiki/Regelsatz)
