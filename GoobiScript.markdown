@@ -58,37 +58,37 @@ Mit diesem Befehl können den Vorgängen eines Trefferset einer Aufgabe eine bes
 
 	action:deleteTiffHeaderFile
 
-???
+Zu diesem Befehl liegen keine gesicherten Informationen vor. 
 
 *swapSteps*: 
 
 	action:swapSteps swap1nr:ORDER_NUMBER_FIRST_STEP "swap1title:TITLE_FIRST_STEP"swap2nr:ORDER_NUMBER_SECOND_STEP "swap2title:TITLE_SECOND_STEP"
 
-???
+Zu diesem Befehl liegen keine gesicherten Informationen vor.
 
 *importFromFileSystem*: 
 
 	action:importFromFileSystem sourcefolder:SOURCE_FOLDER
 
-???
+Zu diesem Befehl liegen keine gesicherten Informationen vor.
 
 *swapProzessesOut*: 
 
 	action:swapProzessesOut
 
-??? -> scheint nicht zu funktionieren: https://bugs.launchpad.net/goobi-production/+bug/789027
+Zu diesem Befehl liegen keine gesicherten Informationen vor. -> Das Script scheint nicht zu funktionieren: https://bugs.launchpad.net/goobi-production/+bug/789027
 
 *setRuleset*: 
 
 	action:setRuleset "ruleset:TITLE_RULESET"
 
-???
+Zu diesem Befehl liegen keine gesicherten Informationen vor.
 
 *swapProzessesIn*: 
 
 	action:swapProzessesIn
 
-???
+Zu diesem Befehl liegen keine gesicherten Informationen vor.
 
 *deleteStep*: 
 
@@ -118,25 +118,25 @@ Mit diesem Befehl können in den Vorgängen eines Treffersets die Nummer (Reihen
 
 	action:addModuleToStep "steptitle:TITLE_STEP" "module:MODULE_NAME"
 
-???
+Zu diesem Befehl liegen keine gesicherten Informationen vor.
 
 *addShellScriptToStep*: 
 
 	action:addShellScriptToStep "steptitle:TITLE_STEP" "label:LABEL_FOR_SCRIPT" "script:PATH_TO_SCRIPT"
 
-???
+Zu diesem Befehl liegen keine gesicherten Informationen vor.
 
 *setTaskProperty*: 
 
 	action:setTaskProperty "steptitle:TITLE_STEP" property:metadata_readimages_writeimages_validate_exportdms_automatic_batch value:true_OR_false
 
-???
+Zu diesem Befehl liegen keine gesicherten Informationen vor.
 
 *tiffWriter*: 
 
 	action:tiffWriter
 
-???
+Zu diesem Befehl liegen keine gesicherten Informationen vor.
 
 *exportDms*: 
 
