@@ -1,6 +1,6 @@
 # Einleitung
 
-Unter den Vorgangsdetails einer Produktionsvorlage ist als zweiter Schritt die Abfolge der Aufgaben (Workflow) festzulegen. Das Beispiel zeigt unter _Abfolge der Aufgaben_ einen bereits definierten Workflow mit folgenden Angaben:
+Unter den [Vorgangsdetails](https://github.com/goobi/goobi-production/wiki/Vorgangsdetails) einer [Produktionsvorlage](https://github.com/goobi/goobi-production/wiki/Vorgangsdetails) ist als zweiter Schritt die Abfolge der [Aufgaben](https://github.com/goobi/goobi-production/wiki/Aufgaben)n (Workflow) festzulegen. Das Beispiel zeigt unter _Abfolge der Aufgaben_ einen bereits definierten Workflow mit folgenden Angaben:
 
 * Nummer, die die Reihenfolge des Arbeitsschrittes ausweist;
 * Titel (Benennung) des Arbeitsschrittes - verbale Formulierung frei wählbar, sollte jedoch innerhalb eines Anwendersystems für ein und denselben Sachverhalt konstant verwendet werden;
@@ -44,7 +44,9 @@ Empfehlung: Vergabe für alle Aufgaben, die mit Scannen/Imagebearbeitung zu tun 
 | Export DMS | Letztendlich werden die fertigen Dateien (Bilder, Metadaten) in das Benutzerverzeichnis des Benutzers kopiert, der die Aufgabe angenommen hat. |
 | Aufgabe beim Annehmen abschließen | Sorgt dafür, dass die Aufgabe schon bei der Annahme auch automatisch abgeschlossen werden soll. Das ist hilfreich für automatische Schritte. |
 | Automatische Aufgabe | Wenn hier ein Haken gesetzt wird, wird die jeweilige Aufgabe automatisch bearbeitet. Natürlich müssen dazu alle technischen Voraussetzungen vorhanden sein. Ein Beispiel für diese Funktion ist der automatische Export. |
-| Script Schritt | Eine Aufgabe kann bzgl. des Status der Bearbeitung vier verschiedene Stufen erreichen. - Empfehlung: Da die erste Aufgabe keinen Vorgänger besitzt, sollte sie von Anbeginn auf den Status ‚abgeschlossen' gesetzt werden, die zweite Aufgabe auf den Status 'offen' und alle weiteren auf 'gesperrt'. |
+| Script Schritt | Beim Bestätigen dieses Feldes öffnet sich ein weiteres Fenster. Scripte dienen dazu, automatische Aufgaben außerhalb von Goobi auszulösen. Eine detailliertere Beschreibung findet sich unter [Scriptschritte](https://github.com/goobi/goobi-production/wiki/Scriptschritte). |
+| Status | Eine Aufgabe kann bzgl. des Status der Bearbeitung vier verschiedene Stufen erreichen. - Empfehlung: Da die erste Aufgabe keinen Vorgänger besitzt, sollte sie von Anbeginn auf den Status ‚abgeschlossen' gesetzt werden, die zweite Aufgabe auf den Status 'offen' und alle weiteren auf 'gesperrt'. |
+| Batch Schritt | ??? |
 | Batch Schritt | ??? |
 | stepPlugin | ??? |
 | validationPlugin | ??? |
