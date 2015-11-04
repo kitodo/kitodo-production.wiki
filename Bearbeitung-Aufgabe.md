@@ -47,7 +47,6 @@ Empfehlung: Vergabe für alle Aufgaben, die mit Scannen/Imagebearbeitung zu tun 
 | Script Schritt | Beim Bestätigen dieses Feldes öffnet sich ein weiteres Fenster. Scripte dienen dazu, automatische Aufgaben außerhalb von Goobi auszulösen. Eine detailliertere Beschreibung findet sich unter [Scriptschritte](https://github.com/goobi/goobi-production/wiki/Scriptschritte). |
 | Status | Eine Aufgabe kann bzgl. des Status der Bearbeitung vier verschiedene Stufen erreichen. - Empfehlung: Da die erste Aufgabe keinen Vorgänger besitzt, sollte sie von Anbeginn auf den Status ‚abgeschlossen' gesetzt werden, die zweite Aufgabe auf den Status 'offen' und alle weiteren auf 'gesperrt'. |
 | Batch Schritt | ??? |
-| Batch Schritt | ??? |
 | stepPlugin | ??? |
 | validationPlugin | ??? |
 
