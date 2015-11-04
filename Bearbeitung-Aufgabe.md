@@ -26,7 +26,9 @@ Angaben zu _Details_ der Aufgabe ist verbindlich. Das Hinzufügen der Benutzergr
 
 ## 1 Details einer Aufgabe festlegen
 
-In dieser Tabelle werden die Aufgabendetails erläutert. 
+Siehe hier als Beispiel [Aufgaben Einstellungen](https://github.com/goobi/goobi-production/wiki/Aufgaben-Einstellungen)
+
+Allgemeine Beschreibung der Details:
 
 | Details | Beschreibung |
 | ------------- | ------------- |
