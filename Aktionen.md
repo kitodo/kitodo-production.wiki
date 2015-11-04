@@ -21,43 +21,43 @@ In diesem Abschnitt werden die Aktionen beschrieben die unter *Vorgang suchen* f
 
 ![](images/Icon_Vorgang_bearbeiten.gif) Vorgang bearbeiten
 
-Mit dieser Aktion lassen sich die Vorgangsdetails aufrufen und bearbeiten. 
+Mit dieser Aktion lassen sich die [Vorgangsdetails](https://github.com/goobi/goobi-production/wiki/Vorgangsdetails) aufrufen und bearbeiten. 
 
 
 ![](images/Icon_Metadaten_bearbeiten.gif) Metadaten bearbeiten
 
-Mit dieser Aktion lässt sich der Metadateneditor aufrufen um die Metadaten zu bearbeiten.
+Mit dieser Aktion lässt sich der [Metadateneditor](https://github.com/goobi/goobi-production/wiki/Metadateneditor---Allgemeines) aufrufen um die Metadaten zu bearbeiten.
 **ACHTUNG!**: Dieser Weg sollte nur in Ausnahmefällen gewählt werden. Der Metadateneditor sollte normalerweise über  Meine Aufgaben geöffnet werden, um Meta- und Strukturdaten zu bearbeiten. 
 
 
 ![](images/Icon_Im_Homeverzeichnis_verlinken.gif) Im Homeverzeichnis verlinken
 
-Mit dieser Aktion werden die Ordner mit den Images in das Homeverzeichnis des Benutzers verlinkt, wo Images bearbeitet (Umbenennung, Löschen, Hinzufügen,...) werden können.
+Mit dieser Aktion werden die Ordner mit den Images in das [Homeverzeichnis](https://github.com/goobi/goobi-production/wiki/Homeverzeichnis) des Benutzers verlinkt, wo Images bearbeitet (Umbenennung, Löschen, Hinzufügen,...) werden können.
 
 
 ![](images/Icon_Verlinkung_aus_dem_Homeverzeichnis_entfernen.gif) Verlinkung aus dem Homeverzeichnis entfernen
 
-Mit dieser Aktion wird die Verlinkung aus dem Homeverzeichnis wieder entfernt.
+Mit dieser Aktion wird die Verlinkung aus dem [Homeverzeichnis](https://github.com/goobi/goobi-production/wiki/Homeverzeichnis) wieder entfernt.
 
 ![](images/Icon_Export_des_Logfiles_in_das_Homeverzeichnis.gif) Export des Logfiles in das Homeverzeichnis
 
-Mit dieser Aktion werden die Logfiles in das Homeverzeichnis exportiert.
+Mit dieser Aktion werden die Logfiles in das [Homeverzeichnis](https://github.com/goobi/goobi-production/wiki/Homeverzeichnis) exportiert.
 
 ![](images/Icon_Laufzettel_drucken.png) Laufzettel drucken
 
-Mit dieser Aktion kann ein Laufzettel auf Basis der docket.xls öffnen und ausdrucken.
+Mit dieser Aktion kann ein [Laufzettel](https://github.com/goobi/goobi-production/wiki/Laufzettel) auf Basis der docket.xls geöffnet und ausgedruckt werden.
 
-![](images/Icon_Export_der_Metadaten_als_METS-Datei_in_das_Homeverzeichnis.png) Export der Metadaten als METS-Datei in das Homeverzeichnis
+![](images/Icon_Export_der_Metadaten_als_METS-Datei_in_das_Homeverzeichnis.png) Export der Metadaten als METS-Datei in das [Homeverzeichnis](https://github.com/goobi/goobi-production/wiki/Homeverzeichnis)
 
 Mit dieser Aktion wird eine METS-Datei in das Homeverzeichnis exportiert. Es handelt sich hierbei nicht um die meta.xml Datei, die die Metadaten und Strukturdaten enthält, sondern um eine Datei, die Informationen zu Strukturen der unterschiedlichen Imageversionen (thumb, klein, PDF,...) in der Präsentation enthält.
 
-![](images/Icon_Export_der_Metadaten_als_METS-Datei_in_das_Homeverzeichnis_grau.png) Export der Metadaten als METS-Datei in das Homeverzeichnis
+![](images/Icon_Export_der_Metadaten_als_METS-Datei_in_das_Homeverzeichnis_grau.png) Export der Metadaten als METS-Datei in das Homeverzeichnis 
 
 Wenn das Symbol ausgegraut ist, bedeutet es, dass noch keine Images in dem Vorgang sind. Die Aktion kann nicht ausgeführt werden.
 
 ![](images/Icon_Export_der_Images_zusammen_mit_den_Metadaten_als_PDF-Datei_in_das_Homeverzeichnis.png) Export der Images zusammen mit den Metadaten als PDF-Datei in das Homeverzeichnis
 
-Mit dieser Aktion werden die Images mit den Metadaten als PDF-Datei in das Homeverzeichnis exportiert.
+Mit dieser Aktion werden die Images mit den Metadaten als PDF-Datei in das [Homeverzeichnis](https://github.com/goobi/goobi-production/wiki/Homeverzeichnis) exportiert.
 
 ![](images/Icon_Export_der_Images_zusammen_mit_den_Metadaten_als_PDF-Datei_in_das_Homeverzeichnis_grau.png) Export der Images zusammen mit den Metadaten als PDF-Datei in das Homeverzeichnis
 
@@ -84,7 +84,7 @@ Wenn der Nutzer die entsprechenden Rechte hat, kann mit dieser Aktion der Export
 
 ![](images/Icon_Bearbeitungsstatus_hochsetzen.gif) Bearbeitungsstatus hochsetzen
 
-Mit dieser Aktion kann der Status einer Aufgabe administrativ höher gesetzt werden, bis alle Aufgaben abgeschlossen sind. Es jeweils angewendet auf:
+Mit dieser Aktion kann der [Status](https://intranet.slub-dresden.de/display/GOOBI/Aktionen) einer Aufgabe administrativ höher gesetzt werden, bis alle Aufgaben abgeschlossen sind. Es jeweils angewendet auf:
 
 * Treffer dieser Seite 
 * Gesamtes Trefferset
@@ -93,7 +93,7 @@ Deshalb muss unbedingt darauf geachtet werden, dass nur die Vorgänge angezeigt 
 
 ![](images/Icon_Korrekturmeldung_an_vorherige_Station_senden.gif)Bearbeitungsstatus runtersetzen
 
-Mit dieser Aktion kann der Status einer Aufgabe administrativ herunter gesetzt werden, bis alle Aufgaben abgeschlossen sind. Es jeweils angewendet auf:
+Mit dieser Aktion kann der [Status](https://github.com/goobi/goobi-production/wiki/Status-der-Aufgaben) einer Aufgabe administrativ herunter gesetzt werden, bis alle Aufgaben abgeschlossen sind. Es jeweils angewendet auf:
 
 * Treffer dieser Seite 
 * Gesamtes Trefferset
@@ -103,7 +103,7 @@ Deshalb muss unbedingt darauf geachtet werden, dass nur die Vorgänge angezeigt 
 
 ![](images/Icon_GoobiScript_ausführen.gif) GoobiScript ausführen
 
-Hier werden unterschiedliche  Skripte angeboten. Sie können angewendet werden auf:
+Hier werden unterschiedliche [Skripte](https://github.com/goobi/goobi-production/wiki/GoobiScript) angeboten. Sie können angewendet werden auf:
 
 * Treffer dieser Seite 
 * Gesamtes Trefferset
