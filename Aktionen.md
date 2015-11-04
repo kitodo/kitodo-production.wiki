@@ -47,9 +47,9 @@ Mit dieser Aktion werden die Logfiles in das [Homeverzeichnis](https://github.co
 
 Mit dieser Aktion kann ein [Laufzettel](https://github.com/goobi/goobi-production/wiki/Laufzettel) auf Basis der docket.xls geöffnet und ausgedruckt werden.
 
-![](images/Icon_Export_der_Metadaten_als_METS-Datei_in_das_Homeverzeichnis.png) Export der Metadaten als METS-Datei in das [Homeverzeichnis](https://github.com/goobi/goobi-production/wiki/Homeverzeichnis)
+![](images/Icon_Export_der_Metadaten_als_METS-Datei_in_das_Homeverzeichnis.png) Export der Metadaten als METS-Datei in das Homeverzeichnis
 
-Mit dieser Aktion wird eine METS-Datei in das Homeverzeichnis exportiert. Es handelt sich hierbei nicht um die meta.xml Datei, die die Metadaten und Strukturdaten enthält, sondern um eine Datei, die Informationen zu Strukturen der unterschiedlichen Imageversionen (thumb, klein, PDF,...) in der Präsentation enthält.
+Mit dieser Aktion wird eine METS-Datei in das [Homeverzeichnis](https://github.com/goobi/goobi-production/wiki/Homeverzeichnis) exportiert. Es handelt sich hierbei nicht um die meta.xml Datei, die die Metadaten und Strukturdaten enthält, sondern um eine Datei, die Informationen zu Strukturen der unterschiedlichen Imageversionen (thumb, klein, PDF,...) in der Präsentation enthält.
 
 ![](images/Icon_Export_der_Metadaten_als_METS-Datei_in_das_Homeverzeichnis_grau.png) Export der Metadaten als METS-Datei in das Homeverzeichnis 
 
