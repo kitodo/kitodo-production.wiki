@@ -9,4 +9,4 @@ Es sollte jedoch auch bedacht werden, dass viele Projekte den Verwaltungsaufwand
 
 Hinweise:
 
-Einem Projekt können mehrere Produktionsvorlagen zugewiesen werden, zum Beispiel wenn einige Vorgänge in einem Projekt in die OCR sollen (Drucke) und andere Vorgänge nicht (Handschriften). Weitere Informationen zur Bearbeitung, bzw. Erstellen von Benutzergruppen finden sich unter Bearbeitung Projekte.
+Einem Projekt können mehrere Produktionsvorlagen zugewiesen werden, zum Beispiel wenn einige Vorgänge in einem Projekt in die OCR sollen (Drucke) und andere Vorgänge nicht (Handschriften). Weitere Informationen zur Bearbeitung, bzw. Erstellen von Benutzergruppen finden sich unter [Bearbeitung Projekte](https://github.com/goobi/goobi-production/wiki/Bearbeitung-Projekte).
