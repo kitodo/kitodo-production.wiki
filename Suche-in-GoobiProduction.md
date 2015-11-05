@@ -45,7 +45,7 @@ Wird das Häkchen gesetzt, werden auch Vorgänge von deaktivierten Projekten ang
 
 *Abgeschlossene Vorgänge zeigen*:
 
-Wird das Häkchen gesetzt, werden auch Vorgänge angezeigt, die schon abschlossen (alle Aufgaben = grün) sind.
+Wird das Häkchen gesetzt, werden auch Vorgänge angezeigt, die schon abschlossen ([alle Aufgaben = grün](https://github.com/goobi/goobi-production/wiki/Status-der-Aufgaben)) sind.
 
  
 # Suche in Goobi.Production mit Suchbefehlen (Filter)
