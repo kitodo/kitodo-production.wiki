@@ -94,9 +94,9 @@ Stand: Februar 2014. Kontakt und Rückfragen: Sebastian.Meyer@slub-dresden.de
 		* ApplicationHeaderBackground=goobi_meta_verlauf.jpg (in newpages/images/template/)
 		* ApplicationWebsiteMsg=goobiWebseite (Key aus der messages-Datei)
 		* ApplicationHomepageMsg=allgemeinesTextDem* (Key aus der messages-Datei)
-		* ApplicationTechnicalBackgroundMsg=technischerHintergrundTextDem* (Key aus der messa-ges-Datei)
+		* ApplicationTechnicalBackgroundMsg=technischerHintergrundTextDem* (Key aus der messages-Datei)
 		* ApplicationImpressumMsg=impressumTextDem* (Key aus der messages-Datei)
-		* ApplicationIndividualHeader=<a href\=”http://www.goobi.org” target=”_blank”>Goobi Com-munity</a>
+		* ApplicationIndividualHeader=<a href\=”http://www.goobi.org” target=”_blank”>Goobi Community</a>
 		* ApplicationHomepageMsg=
 		* ApplicationVersionLogo= (URL der Logo-Datei)
 		* ApplicationWebsiteUrl= (Base-URL der Goobi-Installation)
@@ -105,8 +105,8 @@ Stand: Februar 2014. Kontakt und Rückfragen: Sebastian.Meyer@slub-dresden.de
 		* superadminpassword=098f6bcd4621d373cade4e832627b4f6 (MD5-Hash des Kennworts für Zugang zur Administrationsoberfläche)
 		* anonymize=false (Benutzerinformationen in Statistik anonymisieren)
 	* Shell-Skripte konfigurieren (Vorlagen in Github unter Goobi/scripts/)
-		* script_createDirUserHome=/usr/local/goobi/scripts/script_createDirUserHome.sh (Neues Be-nutzerverzeichnis anlegen)
-		* script_createDirMeta=/usr/local/goobi/scripts/script_createDirMeta.sh (Neues Vorgangsver-zeichnis anlegen)
+		* script_createDirUserHome=/usr/local/goobi/scripts/script_createDirUserHome.sh (Neues Benutzerverzeichnis anlegen)
+		* script_createDirMeta=/usr/local/goobi/scripts/script_createDirMeta.sh (Neues Vorgangsverzeichnis anlegen)
 		* script_createSymLink=/usr/local/goobi/scripts/script_createSymLink.sh (Vorgang im Home-Verzeichnis verlinken)
 		* script_deleteSymLink=/usr/local/goobi/scripts/script_deleteSymLink.sh (Vorgang aus dem Home-Verzeichnis entfernen)
 	* Versionierung der Metadaten-Dateien:
@@ -192,10 +192,10 @@ Stand: Februar 2014. Kontakt und Rückfragen: Sebastian.Meyer@slub-dresden.de
 	* log4j.logger.org.goobi=ERROR, stdout, rolling
 	* log4j.logger.ugh=ERROR, stdout, rolling
 	* log4j.rootLogger=ERROR, stdout, rolling
-* Alle goobi_*.xml und modules.xml aus WEB-INF/classes/ in das in goobi_config.properties angegebene Konfigura-tionVerzeichnis verschieben 
+* Alle goobi_*.xml und modules.xml aus WEB-INF/classes/ in das in goobi_config.properties angegebene KonfigurationVerzeichnis verschieben 
 * docket.xsl aus WEB-INF/classes/ in das in goobi_config.properties angegebene xsltFolder verschieben
 * Shell-Skripte unter Goobi/scripts/*.sh von Github an die in goobi_config.properties angegebenen Stellen (script_*) legen, Ausführungsrechte geben und ggf. anpassen
-* Optional: Verzeichnis pages/imagesTemp/ in der WebApp als symbolischen Link auf ein temporäres Verzeichnis anlegen
+* _Optional_: Verzeichnis pages/imagesTemp/ in der WebApp als symbolischen Link auf ein temporäres Verzeichnis anlegen
 	* Damit Tomcat symbolischen Links folgt, muss auch dessen Konfiguration angepasst werden!
 * Datei goobi_projects.xml im KonfigurationVerzeichnis anpassen
 	* <project name="default"> wird als Standard-Projekt verwendet, weitere Projekte können definiert wer-den
