@@ -1,8 +1,8 @@
-Zum Anlegen von Zeitungen wurde in Goobi.Production ein neues Modul implementiert, das automatisch Vorgänge auf Ausgabeebene anlegt. Auf dieser Seite wird beschrieben, wie die Vorgänge angelegt werden.
+Zum Anlegen von Zeitungen wurde in Goobi.Production ein neues Modul implementiert, das automatisch [Vorgänge](https://github.com/goobi/goobi-production/wiki/Vorgang) auf Ausgabeebene anlegt. Auf dieser Seite wird beschrieben, wie die Vorgänge angelegt werden.
 
 ![](images/Anlegen_Vorgang_Zeitung_01.jpg)
 
-Durch *Neuen Vorgang anlegen* auswählen, erhält man eine Übersicht der Produktionsvorlagen.
+Durch *Neuen Vorgang anlegen* auswählen, erhält man eine Übersicht der [Produktionsvorlagen](https://github.com/goobi/goobi-production/wiki/Produktionsvorlage).
 
 ![](images/Anlegen_Vorgang_Zeitung_02.jpg)
 
@@ -31,11 +31,9 @@ Mit *Weiter* wird der Schritt abgeschlossen und es öffnet sich ein neues Fenste
 
 ![](images/Anlegen_Vorgang_Zeitung_07.jpg)
 
-In diesem Modul lassen sich die Ausgaben von Zeitungen eintragen, die danach automatisch als Vorgänge in Goobi angelegt werden sollen.
+In diesem Modul lassen sich die Ausgaben von Zeitungen eintragen, die danach automatisch als Vorgänge in Goobi.Production angelegt werden sollen.
 
 Hierzu wird zuerst der Zeitraum definiert, in dem die Zeitung erschienen ist (zum Beispiel 01.01.1815 bis 31.12.1815). Mit ![](images/Anlegen_Vorgang_Zeitung_000.jpg) (*Block erstellen*) wird der Block erstellt und der Kalender wird "heller"
-
-
 
 Jetzt kann der korrekte Block ausgewählt werden und über das linke Symbol ![](images/Anlegen_Vorgang_Zeitung_00.jpg) (*Ausgabe hinzufügen*) werden weitere Optionen angeboten.
 
