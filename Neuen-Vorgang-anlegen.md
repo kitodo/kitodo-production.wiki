@@ -29,9 +29,8 @@ Es öffnet sich eine Eingabemaske und es erfolgen folgende Schritte:
 
 Diese Schritte sind im Folgendem anhand eines Beispiels einer Monographie ausführlich beschrieben.
 
-Das Anlegen von Mehrbändigen Werken ist in [Neuen Vorgang anlegen I Mehrbändige Werke](https://github.com/goobi/goobi-production/wiki/Neuen-Vorgang-anlegen-I-Mehrb%C3%A4ndige-Werke) beschrieben. 
-
-Das Anlegen von Zeitungen ist in [Neuen Vorgang anlegen I Zeitungen](https://github.com/goobi/goobi-production/wiki/Neuen-Vorgang-anlegen-I-Zeitungen) beschrieben. 
+* Das Anlegen von Mehrbändigen Werken ist in [Neuen Vorgang anlegen I Mehrbändige Werke](https://github.com/goobi/goobi-production/wiki/Neuen-Vorgang-anlegen-I-Mehrb%C3%A4ndige-Werke) beschrieben. 
+* Das Anlegen von Zeitungen ist in [Neuen Vorgang anlegen I Zeitungen](https://github.com/goobi/goobi-production/wiki/Neuen-Vorgang-anlegen-I-Zeitungen) beschrieben. 
 
 Identifier des Digitalisats eingeben und Übernehmen anklicken.
 
