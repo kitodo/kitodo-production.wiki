@@ -38,12 +38,12 @@ Nach betätigen des Links erscheint eine Eingabemaske mit mehreren Eingabemögli
 
 ![](images/Produktionsvorlagen2.jpg)
 
-* *Vorgangstitel*: Hier muss ein aussagekräftiger Titel eingegeben werden.
-* *Projekt*: Hier muss ein Projekt ausgewählt werden.
-* *Regelsatz*: Hier muss der Regelsatz für die betreffende Einrichtung ausgewählt werden
-* *Laufzettel*: Hier muss der entsprechende Laufzettel ausgewählt werden.
+* *Vorgangstitel*: Hier muss ein aussagekräftiger Titel für die Vorlage eingegeben werden.
+* *Projekt*: Hier muss ein [Projekt](https://github.com/goobi/goobi-production/wiki/Projekt) ausgewählt werden.
+* *Regelsatz*: Hier muss der [Regelsatz](https://github.com/goobi/goobi-production/wiki/Regelsatz) für die betreffende Einrichtung ausgewählt werden
+* *Laufzettel*: Hier muss der entsprechende [Laufzettel](https://github.com/goobi/goobi-production/wiki/Regelsatz) ausgewählt werden.
 * *In Auswahlliste anzeigen*: Über die Auswirkung dieses Felds gibt es keine gesicherten Erkenntnisse.
-* *Ist eine Vorlage*: Erst mit der Bestätigung dieses Feldes wird ein Vorgang als Produktionsvorlage definiert und entsprechend bereitgestellt.
+* *Ist eine Vorlage*: Erst mit der Bestätigung dieses Feldes wird ein Vorgang als [Produktionsvorlage](https://github.com/goobi/goobi-production/wiki/Produktionsvorlage) definiert und entsprechend bereitgestellt.
 
  
 ## 2 Abfolge der Aufgabe und Eigenschaften hinzufügen
