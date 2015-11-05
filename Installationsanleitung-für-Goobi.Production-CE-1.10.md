@@ -5,18 +5,19 @@ Goobi.Production benötigt mindestens 1 leistungsstarke CPU und 2 GB RAM sowie c
 Stand: Februar 2014. Kontakt und Rückfragen: Sebastian.Meyer@slub-dresden.de
 
 # Grundinstallation
-1. Debian7 installieren
+
+##1. Debian7 installieren
 
 - OpenJDK7
 - Tomcat7
 - MySQL-Server 5.5
 
-2. MySQL-Konfiguration für InnoDB anpassen (in `/etc/mysql/my.cnf`)
+##2. MySQL-Konfiguration für InnoDB anpassen (in `/etc/mysql/my.cnf`)
 
 - `[mysqld] innodb_file_per_table`
 - MySQL-Dienst neustarten
 
-3. MySQL-Datenbank und -Nutzer für Goobi anlegen
+##3. MySQL-Datenbank und -Nutzer für Goobi anlegen
 
 - `mysql -uroot -p`
 - `create database goobi;`
@@ -24,13 +25,12 @@ Stand: Februar 2014. Kontakt und Rückfragen: Sebastian.Meyer@slub-dresden.de
 - `flush privileges;`
 - `exit;`
 
-
-4. Tomcat-Konfiguration für Speichermanagement anpassen (in /`etc/default/tomcat7`)
+##4. Tomcat-Konfiguration für Speichermanagement anpassen (in /`etc/default/tomcat7`)
 
 - `JAVA_OPTS="-Djava.awt.headless=true -Xmx1920m -XX:MaxPermSize=128m -XX:+UseConcMarkSweepGC"`
 - Tomcat-Dienst neustarten
 
-5. Goobi.Production CE-WAR-Datei von Github ins `webapps` Verzeichnis des Tomcat kopieren
+##5. Goobi.Production CE-WAR-Datei von Github ins `webapps` Verzeichnis des Tomcat kopieren
 
 - Deployment läuft automatisch
 - `WEB-INF/classes/hibernate.cfg.xml` anpassen
@@ -39,7 +39,7 @@ Stand: Februar 2014. Kontakt und Rückfragen: Sebastian.Meyer@slub-dresden.de
   - `hibernate.connection.password`
 - Goobi initialisiert die Datenbank beim ersten Zugriff
 
-6. Administrator-Nutzer (admin/goobi) für Goobi anlegen
+##6. Administrator-Nutzer (admin/goobi) für Goobi anlegen
 
 - Vorlage [default.sql von Github](https://github.com/goobi/goobi-production/blob/1.10.x/Goobi/setup/) herunterladen
 - Dateikodierung beachten (muss UTF-8 sein)!
@@ -47,7 +47,7 @@ Stand: Februar 2014. Kontakt und Rückfragen: Sebastian.Meyer@slub-dresden.de
 
 # Grundkonfiguration
 
-1. Verzeichnisse anlegen (Pfade nach Bedarf anpassen)
+##1. Verzeichnisse anlegen (Pfade nach Bedarf anpassen)
 
 - `/usr/local/goobi/config/` (Konfiguration)
 - `/usr/local/goobi/debug/` (*) (Debug-Meldungen des OPAC-Beautifiers)
@@ -68,12 +68,12 @@ Stand: Februar 2014. Kontakt und Rückfragen: Sebastian.Meyer@slub-dresden.de
 - `/usr/local/goobi/users/` (Benutzer-Verzeichnisse)
 - `/usr/local/goobi/xslt/` (XSL-Stylesheets)
 
-2. Zugriffsrechte für Tomcat-User (z.B. tomcat7) für die
+##2. Zugriffsrechte für Tomcat-User (z.B. tomcat7) für die Verzeichnisse anpassen
 
 - Lese-/Schreibzugriff als auch Ausführungsrecht für mit * markierte Verzeichnisse
 - Lesezugriff und Ausführungsrecht für alle anderen Verzeichnisse
 
-3. `WEB-INF/classes/goobi_config.properties` anpassen
+##3. `WEB-INF/classes/goobi_config.properties` anpassen
 
 - Verzeichnisse konfigurieren
   - `MetadatenVerzeichnis=/usr/local/goobi/metadata/`
@@ -86,11 +86,13 @@ Stand: Februar 2014. Kontakt und Rückfragen: Sebastian.Meyer@slub-dresden.de
   - `swapPath=/usr/local/goobi/swap/`
   - `tempfolder=/usr/local/goobi/temp/`
   - `localMessages=/usr/local/goobi/messages/`
+
 - Verzeichnisse für Scans konfigurieren
   - `DIRECTORY_SUFFIX=tif`
   - `DIRECTORY_PREFIX=orig`
   - `useOrigFolder=true` (Orig-Verzeichnis wird als Standard verwendet)
   - `createOrigFolderIfNotExists=true` (Goobi legt Orig-Verzeichnis automatisch an)
+
 - Visuelle Konfiguration
   - `language.force-default=en`
   - `ApplicationHeaderTitle=Goobi`
@@ -107,23 +109,28 @@ Stand: Februar 2014. Kontakt und Rückfragen: Sebastian.Meyer@slub-dresden.de
   - `ApplicationVersionLogo=` (URL der Logo-Datei)
   - `ApplicationWebsiteUrl=` (Base-URL der Goobi-Installation)
   - `showStatisticsOnStartPage=true` (Statistik auf Startseite anzeigen)
+
 - Sicherheitseinstellungen
   - `superadminpassword=098f6bcd4621d373cade4e832627b4f6` (MD5-Hash des Kennworts für Zugang zur Administrationsoberfläche)
   - `anonymize=false` (Benutzerinformationen in Statistik anonymisieren)
+
 - Shell-Skripte konfigurieren (Vorlagen in Github unter Goobi/scripts/)
   - `script_createDirUserHome=/usr/local/goobi/scripts/script_createDirUserHome.sh` (Neues Benutzerverzeichnis anlegen)
   - `script_createDirMeta=/usr/local/goobi/scripts/script_createDirMeta.sh` (Neues Vorgangsverzeichnis anlegen)
   - `script_createSymLink=/usr/local/goobi/scripts/script_createSymLink.sh` (Vorgang im Home-Verzeichnis verlinken)
   - `script_deleteSymLink=/usr/local/goobi/scripts/script_deleteSymLink.sh` (Vorgang aus dem Home-Verzeichnis entfernen)
+
 - Versionierung der Metadaten-Dateien:
   - `formatOfMetaBackups=meta.*\\.xml.*+`
   - `numberOfMetaBackups=8` (Anzahl der aufzuhebenden Versionen)
+
 - Error-Handling
   - `err_userHandling=true` (Hinweistext zur Exception anzeigen)
   - `err_linkToPage=../newpages/statischTechnischerHintergrund.jsf` (Hinweislink bei Exception)
   - `err_emailEnabled=false` (Ansprechpartner bei Exception anzeigen)
   - `err_emailAddress1=` (Adresse des ersten Ansprechpartners)
   - `err_emailAddressX=` (Adresse des X-ten Ansprechpartners)
+
 - LDAP-Konfiguration
   - `ldap_use=false`
   - `ldap_cert_root=/usr/local/goobi/config/cacert.crt`
@@ -140,23 +147,28 @@ Stand: Februar 2014. Kontakt und Rückfragen: Sebastian.Meyer@slub-dresden.de
   - `ldap_encryption=SHA`
   - `ldap_AttributeToTest=memberUid`
   - `ldap_ValueOfAttribute=cn\=goobi\,cn\=groups\,dc\=goobi\,dc\=org`
+
 - Module aktivieren
   - `show_taskmanager=false` (TaskManager in der Navigation einblenden)
   - `show_modulmanager=false` (ModulManager in der Navigation einblenden)
   - `goobiModuleServerPort=8000` (Port für die Modul-Kommunikation)
   - `massImportAllowed=false` (Massendaten-Import aktivieren; erfordert separates Modul)
   - `useWebApi=true` (Schnittstelle zu „command“-Plugins aktivieren)
+
 - Seitenbasierte OCR im Metadateneditor
   - `showOcrButton=false` (OCR im Editor aktivieren)
   - `ocrUrl=` (URL des OCR-Servers mit Parametern)
+
 - Namenskonventionen
   - `ImagePrefix=\\d{8}` (Namenskonvention für Image-Dateien)
   - `ImageSorting=number` (Numerische oder alphanumerische Sortierung)
   - `validateProzessTitelRegex=[\\w-]+` (Zulässige Zeichen für Vorgangstitel)
+
 - Goobi ContentServer für PDF-Erzeugung
   - `pdfAsDownload=true` (PDF mit externem ContentServer erzeugen)
   - `goobiContentServerUrl=` (URL des externen Goobi-ContentServers)
   - `goobiContentServerTimeOut=30000` (Timeout für Aufrufe des Goobi-ContentServers)
+
 - Metadateneditor konfigurieren
   - `MetsEditorDisplayFileManipulation=false` (Seiten in der Paginierungsansicht umsortieren)
   - `MetsEditorDefaultSuffix=jpeg` (Standardverzeichnis für Vorschaubilder)
@@ -166,34 +178,38 @@ Stand: Februar 2014. Kontakt und Rückfragen: Sebastian.Meyer@slub-dresden.de
   - `MetsEditorLockingTime=1800000`
   - `useMetadatenvalidierung=true` (Metadateneditor validiert gegen Regelsatz)
   - `batchMaxSize=500` (Maximale Anzahl angezeigter Vorgänge eines Batches)
+
 - Konfiguration für DMS-Export
   - `createSourceFolder=false`
   - `automaticExportWithImages=true` (Image-Verzeichnisse exportieren)
   - `automaticExportWithOcr=true` (OCR-Verzeichnisse exportieren)
   - `exportWithoutTimeLimit=true` (Kein Timeout beim Export)
+
 - ActiveMQ-Schnittstelle konfigurieren
   - `activeMQ.hostURL=failover:(tcp://localhost:61616?closeAsync=false)` (URL des ActiveMQ-Servers)
   - `activeMQ.results.topic=GoobiProduction.ResultMessages.Topic`
   - `activeMQ.results.timeToLive=604800000` (entspricht 7 Tagen in Millisekunden)
   - `activeMQ.createNewProcess.queue=GoobiProduction.CreateNewProcesses.Queue` (Lese-Queue für Goobi.Production zum Anlegen eines Vorgangs)
   - `activeMQ.finaliseStep.queue=GoobiProduction.FinaliseStep.Queue` (Lese-Queue für Goobi.Production zum Beenden eines Arbeitsschritts)
-- `storageCalculationSchedule=-1` (automatische Ermittlung des Speicherbedarfs)
-- `useSwapping=false`
-- `importUseOldConfiguration=false`
-- `ContentServerUrl`
-- `DatabaseAutomaticRefreshList`
-- `DatabaseRefreshSessionWithoutUser`
-- `DatabaseShareHibernateSessionWithUser`
-- `doneDirectoryName`
-- `ExportValidateImages`
-- `MassImportUniqueTitle`
-- `runHotfolder`
-- `TiffHeaderArtists`
-- `useLocalDirectory`
-- `UserForImageReading`
-- `useSimpleAuthentification`
 
-4. `WEB-INF/classes/log4j.properties` anpassen:
+- weitere Parameter
+  - `storageCalculationSchedule=-1` (automatische Ermittlung des Speicherbedarfs)
+  - `useSwapping=false`
+  - `importUseOldConfiguration=false`
+  - `ContentServerUrl`
+  - `DatabaseAutomaticRefreshList`
+  - `DatabaseRefreshSessionWithoutUser`
+  - `DatabaseShareHibernateSessionWithUser`
+  - `doneDirectoryName`
+  - `ExportValidateImages`
+  - `MassImportUniqueTitle`
+  - `runHotfolder`
+  - `TiffHeaderArtists`
+  - `useLocalDirectory`
+  - `UserForImageReading`
+  - `useSimpleAuthentification`
+
+##4. `WEB-INF/classes/log4j.properties` anpassen:
 
 - `log4j.appender.rolling.File=/usr/local/goobi/logs/goobi.log`
 - `log4j.logger.de.sub.goobi=ERROR, stdout, rolling`
@@ -201,16 +217,20 @@ Stand: Februar 2014. Kontakt und Rückfragen: Sebastian.Meyer@slub-dresden.de
 - `log4j.logger.ugh=ERROR, stdout, rolling`
 - `log4j.rootLogger=ERROR, stdout, rolling`
 
-5. Alle `goobi_*.xml` und `modules.xml` aus `WEB-INF/classes/` in das in `goobi_config.properties` angegebene `KonfigurationVerzeichnis` verschieben 
+##5. Schritt:
+- Alle `goobi_*.xml` und `modules.xml` aus `WEB-INF/classes/` in das in `goobi_config.properties` angegebene `KonfigurationVerzeichnis` verschieben 
 
-6. `docket.xsl` aus `WEB-INF/classes/` in das in `goobi_config.properties` angegebene `xsltFolder` verschieben
+##6. Schritt
+- `docket.xsl` aus `WEB-INF/classes/` in das in `goobi_config.properties` angegebene `xsltFolder` verschieben
 
-7. Shell-Skripte unter `Goobi/scripts/*.sh` von Github an die in `goobi_config.properties` angegebenen Stellen (`script_*`) legen, Ausführungsrechte geben und ggf. anpassen
+##7. Schritt:
+- Shell-Skripte unter `Goobi/scripts/*.sh` von Github an die in `goobi_config.properties` angegebenen Stellen (`script_*`) legen, Ausführungsrechte geben und ggf. anpassen
 
-8. _Optional_: Verzeichnis `pages/imagesTemp/` in der WebApp als symbolischen Link auf ein temporäres Verzeichnis anlegen
-- Damit Tomcat symbolischen Links folgt, muss auch dessen Konfiguration angepasst werden!
+##8. _Optional_: 
+- Verzeichnis `pages/imagesTemp/` in der WebApp als symbolischen Link auf ein temporäres Verzeichnis anlegen
+  - Damit Tomcat symbolischen Links folgt, muss auch dessen Konfiguration angepasst werden!
 
-9. Datei `goobi_projects.xml` im `KonfigurationVerzeichnis` anpassen:
+##9. Datei `goobi_projects.xml` im `KonfigurationVerzeichnis` anpassen:
 
 - `<project name="default">` wird als Standard-Projekt verwendet, weitere Projekte können definiert werden
 - `<item>/<hide>` definiert das Mapping einzelner Metadatenfelder, wobei "hide"-Felder in der Oberfläche nicht angezeigt, aber dennoch prozessiert werden
@@ -235,15 +255,18 @@ Stand: Februar 2014. Kontakt und Rückfragen: Sebastian.Meyer@slub-dresden.de
   - `endswith` (Metadatenfeld endet mit dieser Zeichenfolge)
   - `createelementfrom` (Namen der zusammenzuführenden Metadatenfelder)
 
-10. Datei `goobi_metadataDisplayRules.xml` im `KonfigurationVerzeichnis` anpassen
+##10. Schritt:
+- Datei `goobi_metadataDisplayRules.xml` im `KonfigurationVerzeichnis` anpassen
 
-11. Datei `goobi_processProperties.xml` im `KonfigurationVerzeichnis` anpassen
+##11. Schritt:
+- Datei `goobi_processProperties.xml` im `KonfigurationVerzeichnis` anpassen
 
-12. Datei `goobi_digitalCollections.xml` im `KonfigurationVerzeichnis` anpassen
+##12. Schritt:
+- Datei `goobi_digitalCollections.xml` im `KonfigurationVerzeichnis` anpassen
 
 # Plugins installieren
 
-- OPAC-Import-Plugin
+##1. OPAC-Import-Plugin
   - Datei `picaOpacImportClass.jar` aus Verzeichnis [Goobi/plugins/opac/ von Github](https://github.com/goobi/goobi-production/blob/1.10.x/Goobi/plugins/opac/) herunterladen
   - Datei `picaOpacImportClass.jar` in das Unterverzeichnis `opac` des in `goobi_config.properties` angegebenen `pluginFolder` kopieren
   - `goobi_opac.xml` im KonfigurationVerzeichnis anpassen
