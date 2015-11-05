@@ -213,7 +213,7 @@ Stand: Februar 2014. Kontakt und Rückfragen: Sebastian.Meyer@slub-dresden.de
 	* <templates use="true"/>
 	* <metadatageneration use="true"/>
 	* <tifheader> bestimmt die Bildungsvorschrift der TIF-Header
-	* <<dmsImport/>>
+	* <><dmsImport/><>
 	* <validate> bestimmt Validierungs- und Umformungsregeln für einzelne Metadatenfelder
 		* docstruct (Regel trifft nur auf bestimmte Dokumenttypen zu)
 		* metadata (Regel trifft nur auf bestimmtes Metadatenfeld zu)
