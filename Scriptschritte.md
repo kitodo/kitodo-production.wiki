@@ -1,4 +1,4 @@
-Scriptschritte werden unter Aufgabendetails definiert.
+Scriptschritte werden unter [Aufgabendetails](https://github.com/goobi/goobi-production/wiki/Bearbeitung-Aufgabe) definiert.
 
 Dies erfolgt, wenn eine Aufgabe nicht direkt von Goobi durchgeführt werden kann. Zum Beispiel kann dies eine eine OCR-Anbindung sein, in der die OCR zwar von einem anderen Programm durchgeführt wird, der Datentransfer jedoch automatisch erfolgen soll. Mit einem Kommandozeilenaufruf lässt sich das Script auslösen.
 
