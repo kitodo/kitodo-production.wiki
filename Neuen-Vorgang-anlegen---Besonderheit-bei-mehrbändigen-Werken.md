@@ -16,7 +16,7 @@ Diese Angaben müssen beim Anlegen des Vorgangs manuell eingegeben werden.
 ![](images/Neuen_Vorgang_anlegen6.jpg)
 
 
-# Nummer (Sortierung)
+## Nummer (Sortierung)
 
 Dieses Feld ist notwendig, dass die Bände eines mehrbändigen Werks in der Präsentation in der richtigen Reihenfolge dargestellt werden.
 
@@ -37,7 +37,7 @@ Diese Lösung bietet zwei Vorteile:
 * es lassen sich bis zu 99 Bände abbilden. 
 
 
-# Nummer (Benennung)
+## Nummer (Benennung)
 
 Dieses Feld dient der Wiedererkennung der Bandstruktur in den Vorgangstiteln. Ohne diese Benennung müsste man die Metadaten oder Vorgangseigenschaften aufrufen, um die jeweilige Bandnummer zu ermitteln.
 
@@ -65,8 +65,6 @@ In aller Regel ist folgende Sortierzählung anwendbar:
 * 100
 * 110
 * …
-
- 
 
 Hier könnten zwischen den Bänden durch die Puffer noch Nachträge eingefügt werden, ohne dass die Sortierung negativ beeinflußt wird.
 
