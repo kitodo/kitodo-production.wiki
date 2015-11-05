@@ -1,0 +1,87 @@
+Um Kollektionen vergeben zu können, müssen diese in einer Datei *goobi_digitalCollections.xml* (https://github.com/goobi/goobi-production/tree/1.11.x/Goobi/config) verzeichnet werden. Die Datei befindet sich laut Installationanleitung (http://www.goobi.org/fileadmin/groups/goobi/pdf/2014_GoobiProduction-Installation.pdf) im Konfigurations-Verzeichnis.
+
+Es ist möglich, die Kollektionen projektspezifisch zu vergeben (in jedem Projekt werden spezifische Kollektionen angeboten), jedoch ist dies nur sinnvoll, wenn viele Kollektionen verwendet werden. Außerdem sollten nachträgliche Änderungen der Kollektionsnamen in der Datei vermieden werden, da diese Änderungen KEINE Auswirkung auf den Kollektionsnamen in bestehenden Vorgängen hat. 
+
+Wenn beim Anlegen aller Vorgänge alle Kollektionen auswählbar sein sollen, sieht es so aus:
+
+    <?xml version="1.0" encoding="UTF-8"?>
+        <DigitalCollections>
+            <default>
+                <DigitalCollection>Bestandsschutz digitaler Objekte</DigitalCollection>
+                <DigitalCollection>Drucke des 15. Jahrhunderts</DigitalCollection>
+                <DigitalCollection>Drucke des 16. Jahrhunderts</DigitalCollection>
+                <DigitalCollection>Drucke des 17. Jahrhunderts</DigitalCollection>
+                <DigitalCollection>Drucke des 18. Jahrhunderts</DigitalCollection>
+                [...]
+                <DigitalCollection>Projekt: Uhrmacher-Zeitschriften</DigitalCollection>
+                <DigitalCollection>Sammlung Fürsten- und Landesschule Grimma</DigitalCollection>
+                <DigitalCollection>Saxonica</DigitalCollection>
+                <DigitalCollection>Staatliche Kunstsammlungen Dresden</DigitalCollection>
+                <DigitalCollection>Stenografische Sammlung</DigitalCollection>
+                <DigitalCollection>Technikgeschichte</DigitalCollection>
+                <DigitalCollection>Varia</DigitalCollection>
+                <DigitalCollection>Virtuelle Schatzkammer</DigitalCollection>
+                <DigitalCollection>Wissenschaftsgeschichte</DigitalCollection>
+                <DigitalCollection>Zeitgenössische Kunst</DigitalCollection>
+                <DigitalCollection>Zeitungen</DigitalCollection>
+            </default>
+            [...] 
+
+
+Wenn die Kollektionen projektspezifisch angezeigt werden sollen, sieht es so aus:
+
+    <?xml version="1.0" encoding="UTF-8"?>
+    <DigitalCollections>
+        <!-- projektunspezifische Kollektion -->
+        <default>
+            <DigitalCollection>Bestandsschutz digitaler Objekte</DigitalCollection>
+            <DigitalCollection>Drucke des 15. Jahrhunderts</DigitalCollection>
+            <DigitalCollection>Drucke des 16. Jahrhunderts</DigitalCollection>
+            <DigitalCollection>Drucke des 17. Jahrhunderts</DigitalCollection>
+            <DigitalCollection>Drucke des 18. Jahrhunderts</DigitalCollection>
+            [...]
+            <DigitalCollection>Projekt: Uhrmacher-Zeitschriften</DigitalCollection>
+            <DigitalCollection>Sammlung Fürsten- und Landesschule Grimma</DigitalCollection>
+            <DigitalCollection>Saxonica</DigitalCollection>
+            <DigitalCollection>Staatliche Kunstsammlungen Dresden</DigitalCollection>
+            <DigitalCollection>Stenografische Sammlung</DigitalCollection>
+            <DigitalCollection>Technikgeschichte</DigitalCollection>
+            <DigitalCollection>Varia</DigitalCollection>
+            <DigitalCollection>Virtuelle Schatzkammer</DigitalCollection>
+            <DigitalCollection>Wissenschaftsgeschichte</DigitalCollection>
+            <DigitalCollection>Zeitgenössische Kunst</DigitalCollection>
+            <DigitalCollection>Zeitungen</DigitalCollection>
+        </default>
+        <!-- projektspezifische Kollektionen-->
+        <project>
+            <name>Adressbücher</name>
+            <DigitalCollection>Bestandsschutz digitaler Objekte</DigitalCollection>
+            <DigitalCollection>Drucke des 18. Jahrhunderts</DigitalCollection>
+            <DigitalCollection>Projekt: Dresdner Adressbücher</DigitalCollection>
+            <DigitalCollection>Projekt: Sächsische Adressbücher</DigitalCollection>
+            <DigitalCollection>Saxonica</DigitalCollection>
+        </project>
+        <project>
+            <name>DigislubM</name>
+            <name>DigislubM_OCR</name>
+            <name>DigislubZ</name>
+            <name>DigislubZ_OCR</name>
+            <DigitalCollection>Bestandsschutz digitaler Objekte</DigitalCollection>
+            <DigitalCollection>Drucke des 15. Jahrhunderts</DigitalCollection>
+            <DigitalCollection>Drucke des 16. Jahrhunderts</DigitalCollection>
+            <DigitalCollection>Drucke des 17. Jahrhunderts</DigitalCollection>
+            <DigitalCollection>Drucke des 18. Jahrhunderts</DigitalCollection>
+            <DigitalCollection>Kunst</DigitalCollection>
+            <DigitalCollection>Musik</DigitalCollection>
+            <DigitalCollection>Saxonica</DigitalCollection>
+            <DigitalCollection>Technikgeschichte</DigitalCollection>
+            <DigitalCollection>Varia</DigitalCollection>
+        </project>
+        <project>
+            <name>Digitalisierte_Zettelkataloge</name>
+            <DigitalCollection>Projekt: Digitalisierte Zettelkataloge</DigitalCollection>
+        </project>
+    </DigitalCollections>
+
+
+Im Metadateneditor können für jedes Projekt weiterhin alle Kollektionen vergeben werden können. Das Ziel der projektabhängigen Kollektionsvergabe ist eine überschaubare Liste an Kollektionen beim Anlegen der Vorgänge.
