@@ -1,4 +1,4 @@
-In Goobi besteht die Möglichkeit, nach dem Anlegen eines Vorgangs einen Laufzettel zu erstellen, der die wichtigsten Informationen eines Vorgangs (Vorgangstitel, Signatur, ...) beinhaltet.
+In Goobi besteht die Möglichkeit, nach dem Anlegen eines [Vorgangs](https://github.com/goobi/goobi-production/wiki/Vorgang) einen Laufzettel zu erstellen, der die wichtigsten Informationen eines Vorgangs (Vorgangstitel, Signatur, ...) beinhaltet.
 
 Das Layout oder die Inhalte des Laufzettels kann in Goobi.Production jedoch nicht bearbeitet werden. Die Laufzettelvorlagen werden im Hintergrund gespeichert und können in Goobi.Production unter dem Menüpunkt Laufzettel angezeigt werden:
 
