@@ -12,4 +12,4 @@ Beispiele für Benutzergruppen:
 * Qualitätskontrolle
 * Import DMS
 
-Die  werden in einem eigenen Abschnitt erläutert. Weitere Informationen zur Bearbeitung, beziehungsweise zum Erstellen von [Benutzergruppen](https://github.com/goobi/goobi-production/wiki/Benutzergruppen) finden sich unter [Benutzergruppen](https://github.com/goobi/goobi-production/wiki/Bearbeitung-Benutzergruppen).
+Die  werden in einem eigenen Abschnitt erläutert. Weitere Informationen zur Bearbeitung, beziehungsweise zum Erstellen von [Benutzergruppen](https://github.com/goobi/goobi-production/wiki/Benutzergruppen) finden sich unter [Bearbeitung Benutzergruppen](https://github.com/goobi/goobi-production/wiki/Bearbeitung-Benutzergruppen).
