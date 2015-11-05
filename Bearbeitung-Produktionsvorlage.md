@@ -51,11 +51,11 @@ Der vorige Schritt erstellt zwar eine Produktionsvorlage, jedoch müsen dieser a
 
 ![](images/Produktionsvorlagen3.jpg)
 
-Wenn *Aufgabe hinzufügen* ausgewählt wird, erscheint eine Eingabemaske, in der Angaben zur Aufgabe eingetragen werden müssen. Eine ausführliche Anleitung dazu findet sich unter Bearbeitung Aufgabe.
+Wenn *Aufgabe hinzufügen* ausgewählt wird, erscheint eine Eingabemaske, in der Angaben zur Aufgabe eingetragen werden müssen. Eine ausführliche Anleitung dazu findet sich unter [Bearbeitung Aufgabe](https://github.com/goobi/goobi-production/wiki/Bearbeitung-Aufgabe). Beispiele zu bestimmten Einstellungen der Aufgaben finden sich unter [Aufgaben Einstellungen](https://github.com/goobi/goobi-production/wiki/Aufgaben-Einstellungen).
 
 ![](images/Produktionsvorlagen4.jpg)
 
-Es muss daran gedacht werden, dass jeder Aufgabe auch die entsprechende  Benutzergruppe zugeordnet wird. Ansonsten finden die Benutzer der Benutzergruppe die Aufgabe nicht unter Meine Aufgaben.
+Es muss daran gedacht werden, dass jeder Aufgabe auch die entsprechende [Benutzergruppe](https://github.com/goobi/goobi-production/wiki/Benutzergruppen) zugeordnet wird. Ansonsten finden die Benutzer der Benutzergruppe die Aufgabe nicht unter Meine Aufgaben.
 
 Dies muss für jede Aufgabe (Scannen, Metadaten, ...) wiederholt werden.
 
