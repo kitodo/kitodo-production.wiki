@@ -13,7 +13,8 @@ Die Angaben für ein neues Projekt sind auf mehrere Menüpunkte aufgeteilt, die 
 * Mets Parameter
 * Statistik
 
-Bei den meisten Feldern empfiehlt es sich, sich an bestehenden Projekten (falls vorhanden) zu orientieren. Zudem muss beachtet werden, dass in einer Konfigurationsdatei (*goobi_digitalCollections.xml*) die Projekte eingetragen müssen. Wenn dies nicht gemacht wird, werden keine Digitale Kollektionen beim Anlegen eines Vorgangs angezeigt. Da zumindest eine Kollektion gewählt werden muss, wäre das Anlegen des Vorgangs somit nicht möglich.
+Bei den meisten Feldern empfiehlt es sich, sich an bestehenden Projekten (falls vorhanden) zu orientieren. Zudem muss beachtet werden, dass in der Konfigurationsdatei _goobi_digitalCollections.xml_ die Projekte eingetragen müssen (siehe [Installationsanleitung](http://www.goobi.org/fileadmin/groups/goobi/pdf/2014_GoobiProduction-Installation.pdf)). Wenn dies nicht gemacht wird, werden keine Digitale Kollektionen beim Anlegen eines Vorgangs angezeigt. Da zumindest eine Kollektion gewählt werden muss, wäre das Anlegen des Vorgangs somit nicht möglich. 
+Eine Beispiel _goobi_digitalCollections.xml_-Datei findet sich unter [https://github.com/goobi/goobi-production/tree/1.11.x/Goobi/config](https://github.com/goobi/goobi-production/tree/1.11.x/Goobi/config). 
 
 ## Details
 
@@ -34,7 +35,7 @@ Wenn die Vorgänge dieses Projekts automatisch exportiert werden sollen, muss
 * bei *DMS-Export-Ordner für XML-Datei* der entsprechende Pfad eingetragen werden
 * bei *DMS-Export-Images-Ordner* der entsprechende Pfad eingetragen werden
 
-Siehe auch: Export.
+Siehe auch: [Export](https://github.com/goobi/goobi-production/wiki/Export).
 
 ## Mets Parameter
 
