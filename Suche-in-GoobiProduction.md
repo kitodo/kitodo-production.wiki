@@ -13,19 +13,19 @@ In diesem Feld kann nach Bestandteilen des Vorgangstitels gesucht werden. So kan
 
 *Projekt*:
 
-In dieser Dropdown-Liste kann ein Projekt ausgewählt werden, auf das die Suche beschränkt wird.
+In dieser Dropdown-Liste kann ein [Projekt](https://github.com/goobi/goobi-production/wiki/Projekt) ausgewählt werden, auf das die Suche beschränkt wird.
 
 *Vorgangseigenschaft*:
 
-In der Dropdown-Liste kann eine Vorgangseigenschaft ausgewählt werden, die nach dem Wert durchsucht wird, der in das Eingabefeld rechts daneben eingegeben wird.
+In der Dropdown-Liste kann eine [Vorgangseigenschaft](https://github.com/goobi/goobi-production/wiki/Vorgangsdetails) ausgewählt werden, die nach dem Wert durchsucht wird, der in das Eingabefeld rechts daneben eingegeben wird.
 
 *Werkstückeigenschaft*:
 
-In der Dropdown-Liste kann eine Werkstückeigenschaft ausgewählt werden, die nach dem Wert durchsucht wird, der in das Eingabefeld rechts daneben eingegeben wird.
+In der Dropdown-Liste kann eine [Werkstückeigenschaft ](https://github.com/goobi/goobi-production/wiki/Vorgangsdetails---Werkst%C3%BCckeigenschaft)ausgewählt werden, die nach dem Wert durchsucht wird, der in das Eingabefeld rechts daneben eingegeben wird.
 
 *Vorlageneigenschaft*:
 
-In der Dropdown-Liste kann eine Vorlageneigenschaft ausgewählt werden, die nach dem Wert durchsucht wird, der in das Eingabefeld rechts daneben eingegeben wird.
+In der Dropdown-Liste kann eine [Vorlageneigenschaft](https://github.com/goobi/goobi-production/wiki/Vorgangsdetails---Physische-Vorlagen) ausgewählt werden, die nach dem Wert durchsucht wird, der in das Eingabefeld rechts daneben eingegeben wird.
 
 *Schritteigenschaft*:
 
@@ -33,7 +33,7 @@ In der Dropdown-Liste kann eine Schritteigenschaft ausgewählt werden, die nach 
 
 *Schritt*:
 
-In der ersten Dropdown-Liste kann der Status ausgewählt werden, den die Aufgabe haben soll, welche in der zweiten Dropdown-Liste ausgewählt wird.
+In der ersten Dropdown-Liste kann der [Status](https://github.com/goobi/goobi-production/wiki/Status-der-Aufgaben) ausgewählt werden, den die Aufgabe haben soll, welche in der zweiten Dropdown-Liste ausgewählt wird.
 
 *ID*:
 
@@ -111,14 +111,14 @@ NAME steht für den Projektnamen oder ein Bestandteil des Projektnamens.
 ## Filtern nach Eigenschaften
 ### Filtern nach Angaben des Werkstücks
 
-Für jeden Vorgang in Goobi werden Angaben des Werkstücks (Digitalisat) in der Datenbank (nicht in der Metadaten-XML-Datei) gespeichert, welche gefiltert werden können.
+Für jeden Vorgang in Goobi werden Angaben des [Werkstücks](https://github.com/goobi/goobi-production/wiki/Vorgangsdetails---Werkst%C3%BCckeigenschaft) (Digitalisat) in der Datenbank (nicht in der Metadaten-XML-Datei) gespeichert, welche gefiltert werden können.
 
 Angaben die gefiltert werden können, sind:
 
 * PPN digital
 * Schrifttyp
 
-Eine umfassende Angabe der suchbaren Daten erhält man unter "Physische Vorlagen", wenn man die Vorgangsdetails eines beliebigen Vorgangs öffnet.
+Eine umfassende Angabe der suchbaren Daten erhält man unter "Physische Vorlagen", wenn man die [Vorgangsdetails](https://github.com/goobi/goobi-production/wiki/Vorgangsdetails) eines beliebigen [Vorgangs](https://github.com/goobi/goobi-production/wiki/Vorgang) öffnet.
 
 Wichtig ist der Befehl, um alle Bände der zu einer Zeitschrift oder eines mehrbändigen Werks aufzulisten. Wenn mit dem Befehl die PPN digital der betreffenden Gesamtheit gesucht wird, werden alle Vorgänge, die diesen Wert in den Werkstückeigensschaften gespeichert haben, angezeigt.
 
@@ -134,7 +134,7 @@ WERT steht hier für den zugewiesen Wert (zum Beispiel Fraktur).
 
 ### Filtern nach Angaben der Vorlage
 
-Für jeden Vorgang in Goobi werden Angaben der Vorlage in der Datenbank (nicht in der Metadaten-XML-Datei) gespeichert, welche gefiltert werden können.
+Für jeden Vorgang in Goobi werden Angaben der [Vorlage](https://github.com/goobi/goobi-production/wiki/Vorgangsdetails---Physische-Vorlagen) in der Datenbank (nicht in der Metadaten-XML-Datei) gespeichert, welche gefiltert werden können.
 
 Angaben die gefiltert werden können, sind:
 
@@ -142,7 +142,7 @@ Angaben die gefiltert werden können, sind:
 * Signatur
 * Titel
 
-Eine umfassende Angabe der suchbaren Daten erhält man unter "Physische Vorlagen", wenn man die Vorgangsdetails eines beliebigen Vorgangs öffnet.
+Eine umfassende Angabe der suchbaren Daten erhält man unter "Physische Vorlagen", wenn man die [Vorgangsdetails](https://github.com/goobi/goobi-production/wiki/Vorgangsdetails) eines beliebigen [Vorgangs](https://github.com/goobi/goobi-production/wiki/Vorgang) öffnet.
 
 Sind zum Beispiel in der Signatur Leerzeichen enthalten, muss der Suchterm (inklusive Befehl) in Anführungszeichengesetzt werden.
 
