@@ -1,8 +1,8 @@
-Um Kollektionen vergeben zu können, müssen diese in einer Datei *goobi_digitalCollections.xml* (https://github.com/goobi/goobi-production/tree/1.11.x/Goobi/config) verzeichnet werden. Die Datei befindet sich laut Installationanleitung (http://www.goobi.org/fileadmin/groups/goobi/pdf/2014_GoobiProduction-Installation.pdf) im Konfigurations-Verzeichnis.
+Um [Digitale Kollektionen](https://github.com/goobi/goobi-production/wiki/Digitale-Kollektionen) vergeben zu können, müssen diese in einer Datei *goobi_digitalCollections.xml* (https://github.com/goobi/goobi-production/tree/1.11.x/Goobi/config) verzeichnet werden. Die Datei befindet sich laut Installationanleitung (http://www.goobi.org/fileadmin/groups/goobi/pdf/2014_GoobiProduction-Installation.pdf) im Konfigurations-Verzeichnis.
 
-Es ist möglich, die Kollektionen projektspezifisch zu vergeben (in jedem [Projekt](https://github.com/goobi/goobi-production/wiki/Projekt) werden spezifische Kollektionen angeboten), jedoch ist dies nur sinnvoll, wenn viele Kollektionen verwendet werden. Außerdem sollten nachträgliche Änderungen der Kollektionsnamen in der Datei vermieden werden, da diese Änderungen KEINE Auswirkung auf den Kollektionsnamen in bestehenden Vorgängen hat. 
+Es ist möglich, die Digitalen Kollektionen projektspezifisch zu vergeben (in jedem [Projekt](https://github.com/goobi/goobi-production/wiki/Projekt) werden spezifische Kollektionen angeboten), jedoch ist dies nur sinnvoll, wenn viele Kollektionen verwendet werden. Außerdem sollten nachträgliche Änderungen der Kollektionsnamen in der Datei vermieden werden, da diese Änderungen KEINE Auswirkung auf den Kollektionsnamen in bestehenden Vorgängen hat. 
 
-Wenn beim Anlegen aller Vorgänge alle Kollektionen auswählbar sein sollen, sieht es so aus:
+Wenn beim Anlegen aller Vorgänge alle Digitalen Kollektionen auswählbar sein sollen, sieht es so aus:
 
     <?xml version="1.0" encoding="UTF-8"?>
         <DigitalCollections>
@@ -28,7 +28,7 @@ Wenn beim Anlegen aller Vorgänge alle Kollektionen auswählbar sein sollen, sie
             [...] 
 
 
-Wenn die Kollektionen projektspezifisch angezeigt werden sollen, sieht es so aus:
+Wenn die Digitalen Kollektionen projektspezifisch angezeigt werden sollen, sieht es so aus:
 
     <?xml version="1.0" encoding="UTF-8"?>
     <DigitalCollections>
@@ -84,4 +84,4 @@ Wenn die Kollektionen projektspezifisch angezeigt werden sollen, sieht es so aus
     </DigitalCollections>
 
 
-Im [Metadateneditor](https://github.com/goobi/goobi-production/wiki/Metadateneditor---Allgemeines) können für jedes Projekt weiterhin alle Kollektionen vergeben werden können. Das Ziel der projektabhängigen Kollektionsvergabe ist eine überschaubare Liste an Kollektionen beim Anlegen der Vorgänge.
+Im [Metadateneditor](https://github.com/goobi/goobi-production/wiki/Metadateneditor---Allgemeines) können für jedes Projekt weiterhin alle Digitalen Kollektionen vergeben werden können. Das Ziel der projektabhängigen Kollektionsvergabe ist eine überschaubare Liste an Digitalen Kollektionen beim [Anlegen der Vorgänge](https://github.com/goobi/goobi-production/wiki/Neuen-Vorgang-anlegen).
