@@ -4,7 +4,7 @@ See http://wiki.goobi.org/index.php/Hauptseite for the German Goobi wiki.
 
 
 
-**Dieses Wiki befindet sich zur Zeit im Aufbau.** 
+**Dieses Wiki befindet sich zur Zeit im Aufbau.** Folgende Inhalte werden zur Zeit eingepflegt: 
 
 [Anwenderdokumentation Goobi.Production](https://github.com/goobi/goobi-production/wiki/Anwenderdokumentation-Goobi.Production): Diese Seite enthält Informationen für Benutzer, die in Goobi.Production Digitalisate erstellen/bearbeiten wollen. 
 
