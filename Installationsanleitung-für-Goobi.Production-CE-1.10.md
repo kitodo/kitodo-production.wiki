@@ -153,7 +153,7 @@ Stand: Februar 2014. Kontakt und Rückfragen: Sebastian.Meyer@slub-dresden.de
   - `show_modulmanager=false` (ModulManager in der Navigation einblenden)
   - `goobiModuleServerPort=8000` (Port für die Modul-Kommunikation)
   - `massImportAllowed=false` (Massendaten-Import aktivieren; erfordert separates Modul)
-  - `useWebApi=true` (Schnittstelle zu „command“-Plugins aktivieren)
+  - `useWebApi=true` (Schnittstelle zu "command"-Plugins aktivieren)
 
 - Seitenbasierte OCR im Metadateneditor
   - `showOcrButton=false` (OCR im Editor aktivieren)
