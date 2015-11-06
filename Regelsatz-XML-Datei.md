@@ -18,11 +18,11 @@ In diesem Bereich sind die Metadaten aufgelistet, die in Goobi.Production verwen
 
 Jedes Element besteht aus den Feldern:
 
-´<Name>´: Diese Zeile definiert die Benennung des Elements im Dateisystem von Goobi.Production.
+`<Name>`: Diese Zeile definiert die Benennung des Elements im Dateisystem von Goobi.Production.
 
-	<language name="de">: Diese Zeile definiert die deutsche Benennung des Metadatums, wie es dem Anwender im Metadateneditor angezeigt wird. 
+`<language name="de">`: Diese Zeile definiert die deutsche Benennung des Metadatums, wie es dem Anwender im Metadateneditor angezeigt wird. 
 
-	<language name="en">: Diese Zeile definiert die englische Benennung des Metadatums, wie es dem Anwender im Metadateneditor angezeigt wird.
+`<language name="en">`: Diese Zeile definiert die englische Benennung des Metadatums, wie es dem Anwender im Metadateneditor angezeigt wird.
 
 
 zum Beispiel: 
