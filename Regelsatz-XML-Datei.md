@@ -50,9 +50,9 @@ In diesem Bereich sind die Strukturelemente aufgelistet, die in Goobi.Production
 `<allowedchildtype>`: Diese Zeile benennt Strukturelemente, die als Kind-Elemente angelegt werden können.
 
 `<metadata>`: Diese Zeile benennt Metadatenfelder, die zur Erschließung des Strukturelements genutzt werden können. Es enthält mehrere Attribute:
-* num="*" Dieses Attribut bewirkt, dass das Feld mehrfach in einem Strukturelement angelegt werden kann.
-* num="1o" Dieses Attribut bewirkt, dass das Feld nur einmal in einem Strukturelement angelegt werden kann. 
-* DefaultDisplay="true" Dieses Attribut bewirkt, dass das Feld bei der Auswahl des Strukturelement angezeigt wird und nicht ausgewählt werden muss.
+* `num="*"` Dieses Attribut bewirkt, dass das Feld mehrfach in einem Strukturelement angelegt werden kann.
+* `num="1o"` Dieses Attribut bewirkt, dass das Feld nur einmal in einem Strukturelement angelegt werden kann. 
+* `DefaultDisplay="true"` Dieses Attribut bewirkt, dass das Feld bei der Auswahl des Strukturelement angezeigt wird und nicht ausgewählt werden muss.
 
 *zum Beispiel:*
 
