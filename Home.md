@@ -12,7 +12,7 @@ See http://wiki.goobi.org/index.php/Hauptseite for the German Goobi wiki.
 
 [New features for METS Editor](https://github.com/goobi/goobi-production/wiki/New-features-for-METS-Editor): Diese Seite enthält Vorschläge zur Verbesserung des METS-Editors. 
 
-Weitere Informationen: 
+Weitere Informationen zu Goobi: 
 
 _Webseite Goobi_:
 
