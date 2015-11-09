@@ -47,7 +47,8 @@ Goobi.Production dient der Workflowgestaltung und -steuerung von Digitalisierung
 
 # 2. Projektorganisation mit Goobi.Production
 Bevor die produktive Arbeit in Goobi.Production beginnt, müssen einige grundsätzliche Entscheidungen getroffen werden, um die Aufgaben und Benutzer zu organisieren. Dies sollte gut überlegt werden, da nachträgliche Änderungen in Goobi.Production in der Regel nur unter hohem Aufwand möglich sind. Im Folgenden werden die wichtigsten Bestandteile erläutert, die hier bedacht werden müssen. 
-...
+
+[Projektorganisation](https://github.com/goobi/goobi-production/wiki/Projektorganisation)
 
 # 3. Anleitung für Goobi.Production
 Diese Anleitung beschreibt die Abläufe in Goobi.Production, die durchgeführt werden müssen, um ein Digitalisat zu erstellen. Die einzelnen Bestandteile werden hier in der Reihenfolge ihrer Bearbeitung benannt. Durch die flexible Gestaltung von Arbeitsabläufen können nicht alle möglichen Schritte benannt und erläutert werden. Es werden hier nur die grundlegenden Schritte beschrieben. Administrative Aufgaben werden im nächsten Abschnitt beschrieben. 
