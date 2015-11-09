@@ -29,16 +29,16 @@ Wenn eine Produktionsvorlage erstellt wird, muss ein Projekt angegeben werden. D
 
 Angaben, die notwendig sind:
 
-* Titel der Produktionsvorlage
-* Arbeitsschritte und deren Reihenfolge 
-* Projekt
-* Regelsatz
-* Laufzettel
+* Titel der [Produktionsvorlage](https://github.com/goobi/goobi-production/wiki/Produktionsvorlage)
+* [Aufgaben](https://github.com/goobi/goobi-production/wiki/Aufgaben) und deren Reihenfolge 
+* [Projekt](https://github.com/goobi/goobi-production/wiki/Projekt)
+* [Regelsatz](https://github.com/goobi/goobi-production/wiki/Regelsatz)
+* [Laufzettel](https://github.com/goobi/goobi-production/wiki/Laufzettel)
 
 
 # Digitale Kollektion
 
-Bevor ein neues Projekt erstellt wird, müssen die digitalen Kollektionen benannt und gegebenenfalls erstellt werden, die den Vorgängen des Projekts zugewiesen werden sollen. Wenn eine neue Digitale Kollektion angelegt wird, sind auch Einstellungen außerhalb von Goobi.Production notwendig, weshalb hier je nach Einrichtung die IT-Administratoren tätig werden müssen.
+Bevor ein neues Projekt erstellt wird, müssen die [Digitalen Kollektionen](https://github.com/goobi/goobi-production/wiki/Digitale-Kollektionen) benannt und gegebenenfalls erstellt werden, die den Vorgängen des Projekts zugewiesen werden sollen. Wenn eine neue Digitale Kollektion angelegt wird, sind auch Einstellungen außerhalb von Goobi.Production notwendig, weshalb hier je nach Einrichtung die IT-Administratoren tätig werden müssen.
 
 Angaben, die notwendig sind:
 
@@ -49,4 +49,4 @@ Angaben, die notwendig sind:
 
 # Benutzer
 
-Selbstverständlich müssen alle notwendigen Benutzer für das Projekt zugelassen werden. Hier müssen auch die Berechtigungsstufen beachtet werden, die angeben, welcher Benutzer bestimmte Aufgaben übernehmen darf.
+Selbstverständlich müssen alle notwendigen [Benutzer](https://github.com/goobi/goobi-production/wiki/Benutzer) für das Projekt zugelassen werden. Hier müssen auch die [Berechtigungsstufen](https://github.com/goobi/goobi-production/wiki/Berechtigungsstufen) beachtet werden, die angeben, welcher Benutzer bestimmte Aufgaben übernehmen darf.
