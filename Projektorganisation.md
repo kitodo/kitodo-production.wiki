@@ -2,7 +2,12 @@
 
 Es muss entschieden werden, ob in Goobi ein neues Projekt angelegt werden soll. Dies ist unter anderem sinnvoll, beziehungsweise notwendig, wenn Nutzerbeschränkungen eingeführt werden sollen und wenn projektbezogene, statistische Auswertungen geplant sind. 
 
-Es ist jedoch darauf zu achten, dass nicht zu viele Projekte angelegt werden, da dies den Verwaltungaufwand in Goobi.Production erhöht. Hier muss beachtet werden, dass ein Projekt in der *goobi_digitalCollections.xml* eingetragen ist, da ansonsten keine digitalen Kollektionen vergeben werden können. Projekte können zum Beispiel in Anlehnung von Drittmittelprojekten angelegt werden.
+Es ist jedoch darauf zu achten, dass nicht zu viele Projekte angelegt werden, da dies den Verwaltungaufwand in Goobi.Production erhöht. Hier muss beachtet werden, dass ein Projekt in der *[goobi_digitalCollections.xml](https://github.com/goobi/goobi-production/blob/1.11.x/Goobi/config/goobi_digitalCollections.xml)* eingetragen ist, da ansonsten keine digitalen Kollektionen vergeben werden können. 
+
+Wenn projektspezifische Einstellungen vorgenommen werden, muss dies zusätzlich in der _[goobi_projects.xml](https://github.com/goobi/goobi-production/blob/1.11.x/Goobi/config/goobi_projects.xml)_ eingetragen werden. 
+ 
+
+Projekte können zum Beispiel in Anlehnung von Drittmittelprojekten angelegt werden.
 
 Angaben, die notwendig sind (Beispiel SLUB):
 
@@ -38,7 +43,7 @@ Bevor ein neues Projekt erstellt wird, müssen die digitalen Kollektionen benann
 Angaben, die notwendig sind:
 
 * Titel der Kollektion
-* Die Kollektion muss in der Datei *goobi_digitalCollections.xml* eingetragen werden 
+* Die Kollektion muss in der Datei *[goobi_digitalCollections.xml](https://github.com/goobi/goobi-production/blob/1.11.x/Goobi/config/goobi_digitalCollections.xml)* eingetragen werden 
 * Wenn Kollektionen projektabhängig vergeben werden, muss auch noch definiert werden, welche Kollektion in welchem Projekt angezeigt werden soll.
 
 
