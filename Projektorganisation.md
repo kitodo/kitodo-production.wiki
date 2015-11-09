@@ -1,0 +1,47 @@
+# Projekt
+
+Es muss entschieden werden, ob in Goobi ein neues Projekt angelegt werden soll. Dies ist unter anderem sinnvoll, beziehungsweise notwendig, wenn Nutzerbeschränkungen eingeführt werden sollen und wenn projektbezogene, statistische Auswertungen geplant sind. 
+
+Es ist jedoch darauf zu achten, dass nicht zu viele Projekte angelegt werden, da dies den Verwaltungaufwand in Goobi.Production erhöht. Hier muss beachtet werden, dass ein Projekt in der *goobi_digitalCollections.xml* eingetragen ist, da ansonsten keine digitalen Kollektionen vergeben werden können. Projekte können zum Beispiel in Anlehnung von Drittmittelprojekten angelegt werden.
+
+Angaben, die notwendig sind (Beispiel SLUB):
+
+* Projektname 
+* Zugelassene Benutzer 
+* Fußleisteninhalt 
+* Förderer
+* OCR-fähig -> "FULLTEXT"-FileGroup muss angelegt werden
+
+Hinweis:
+
+In der Regel können die Feldinhalte aus bestehenden Projekten übernommen werden. 
+
+
+
+# Produktionsvorlage
+
+Wenn eine Produktionsvorlage erstellt wird, muss ein Projekt angegeben werden. Dieses Projekt wird allen Vorgängen zugeordnet, die mit dieser Vorlage angelegt werden. In der Produktionsvorlage müssen alle Aufgaben, die für das Projekt notwendig sind, benannt und in der korrekten Reihenfolge angelegt werden. Es ist darauf zu achten, dass keine unnötigen Arbeitsschritte eingefügt werden.
+
+Angaben, die notwendig sind:
+
+* Titel der Produktionsvorlage
+* Arbeitsschritte und deren Reihenfolge 
+* Projekt
+* Regelsatz
+* Laufzettel
+
+
+# Digitale Kollektion
+
+Bevor ein neues Projekt erstellt wird, müssen die digitalen Kollektionen benannt und gegebenenfalls erstellt werden, die den Vorgängen des Projekts zugewiesen werden sollen. Wenn eine neue Digitale Kollektion angelegt wird, sind auch Einstellungen außerhalb von Goobi.Production notwendig, weshalb hier je nach Einrichtung die IT-Administratoren tätig werden müssen.
+
+Angaben, die notwendig sind:
+
+* Titel der Kollektion
+* Die Kollektion muss in der Datei *goobi_digitalCollections.xml* eingetragen werden 
+* Wenn Kollektionen projektabhängig vergeben werden, muss auch noch definiert werden, welche Kollektion in welchem Projekt angezeigt werden soll.
+
+
+# Benutzer
+
+Selbstverständlich müssen alle notwendigen Benutzer für das Projekt zugelassen werden. Hier müssen auch die Berechtigungsstufen beachtet werden, die angeben, welcher Benutzer bestimmte Aufgaben übernehmen darf.
