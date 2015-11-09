@@ -15,7 +15,9 @@ Danach muss unter *Zurück zu Aufgabe* der jeweilige Arbeitsschritt ausgewählt 
 
 ![](images/Korrekturmeldung2.jpg)
 
-Nach dieser Aktion findet der Empfänger den Vorgang wieder in seinen Aufgaben und kann die Korrektur durchführen. Danach wird mit Meldung über *Problemlösung an nachfolgende station senden* die Korrektur beendet. 
+**Problemlösung an nachfolgende Station senden**
+
+Nach dieser Aktion findet der Empfänger den Vorgang wieder in seinen Aufgaben und kann die Korrektur durchführen. Danach wird mit Meldung über *Problemlösung an nachfolgende Station senden* die Korrektur beendet. 
 
 ![](images/Korrekturmeldung3.jpg)
 
