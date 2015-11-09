@@ -16,16 +16,16 @@ Weitere Informationen:
 
 _Webseite Goobi_:
 
-  http://www.goobi.org/
-  Auf dieser Seite finden sich Informationen zum Goobi-Verein, Anwendertreffen, ....
+http://www.goobi.org/
+Auf dieser Seite finden sich Informationen zum Goobi-Verein, Anwendertreffen, ....
 
 _Bountysource_:
 
-  https://www.bountysource.com/teams/goobi
-  Hier kann für Goobi-Entwicklungen gespendet werden.
+https://www.bountysource.com/teams/goobi
+Hier kann für Goobi-Entwicklungen gespendet werden.
 
 _Mailingliste_:
 
 
-  http://wiki.goobi.org/index.php/Mailingliste
-  Hier kann man sich in die Goobi-Mailingliste eintragen
+http://wiki.goobi.org/index.php/Mailingliste
+Hier kann man sich in die Goobi-Mailingliste eintragen
