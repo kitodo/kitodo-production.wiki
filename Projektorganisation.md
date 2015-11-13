@@ -9,7 +9,7 @@ Dieses Dokument enthält grundlegende Standards und Anforderungen an Digitalisie
 
 ## Checkliste 
 Dieses Dokument wurde in der SLUB entwickelt, um den Workflow eines Projekts zu planen. Nicht alle Schritte müsen bei jedem Projekt beachtet werden. 
-
+* http://wiki.goobi.org/images/a/a7/Checkliste_Projektkoord.pdf
 
 # Goobi.Production
 ## Projekt
@@ -19,7 +19,6 @@ Es muss entschieden werden, ob in Goobi ein neues Projekt angelegt werden soll. 
 Es ist jedoch darauf zu achten, dass nicht zu viele Projekte angelegt werden, da dies den Verwaltungaufwand in Goobi.Production erhöht. Hier muss beachtet werden, dass ein Projekt in der *[goobi_digitalCollections.xml](https://github.com/goobi/goobi-production/blob/1.11.x/Goobi/config/goobi_digitalCollections.xml)* eingetragen ist, da ansonsten keine digitalen Kollektionen vergeben werden können. 
 
 Wenn projektspezifische Einstellungen vorgenommen werden, muss dies zusätzlich in der _[goobi_projects.xml](https://github.com/goobi/goobi-production/blob/1.11.x/Goobi/config/goobi_projects.xml)_ eingetragen werden. 
- 
 
 Projekte können zum Beispiel in Anlehnung von Drittmittelprojekten angelegt werden.
 
@@ -34,8 +33,6 @@ Angaben, die notwendig sind (Beispiel SLUB):
 Hinweis:
 
 In der Regel können die Feldinhalte aus bestehenden Projekten übernommen werden. 
-
-
 
 # Produktionsvorlage
 
