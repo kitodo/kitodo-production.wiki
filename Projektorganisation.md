@@ -1,4 +1,18 @@
-# Projekt
+# Einleitung
+
+Um ein Digitalisierungsprojekt in Goobi.Production erfolgreich durchführen zu können, sind einige Vorüberlegungen, beziehungsweise Vorbereitungen notwendig. Je nach Institution unterscheiden sich diese. Trotzdem werden hier Beispiele und Hilfen bereitgestellt.  
+
+# Allgemein
+## DFG-Praxisregeln
+Dieses Dokument enthält grundlegende Standards und Anforderungen an Digitalisierungsprojekte: 
+* http://www.dfg.de/formulare/12_151/12_151_de.pdf 
+
+## Checkliste 
+Dieses Dokument wurde in der SLUB entwickelt, um den Workflow eines Projekts zu planen. Nicht alle Schritte müsen bei jedem Projekt beachtet werden. 
+
+
+# Goobi.Production
+## Projekt
 
 Es muss entschieden werden, ob in Goobi ein neues Projekt angelegt werden soll. Dies ist unter anderem sinnvoll, beziehungsweise notwendig, wenn Nutzerbeschränkungen eingeführt werden sollen und wenn projektbezogene, statistische Auswertungen geplant sind. 
 
