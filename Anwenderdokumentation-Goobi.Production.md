@@ -29,6 +29,8 @@ Goobi.Production dient der Workflowgestaltung und -steuerung von Digitalisierung
 
 [Homeverzeichnis](https://github.com/goobi/goobi-production/wiki/Homeverzeichnis)
 
+[Laufzettel](https://github.com/goobi/goobi-production/wiki/Laufzettel)
+
 [Produktionsvorlage](https://github.com/goobi/goobi-production/wiki/Produktionsvorlage)
 
 [Projekt](https://github.com/goobi/goobi-production/wiki/Projekt)
@@ -67,6 +69,8 @@ Diese Anleitung beschreibt die Abläufe in Goobi.Production, die durchgeführt w
 
 * [Metadaten bearbeiten](https://github.com/goobi/goobi-production/wiki/Metadaten-bearbeiten)
 
+[OCR](https://github.com/goobi/goobi-production/wiki/OCR)
+
 [Export](https://github.com/goobi/goobi-production/wiki/Export)
 
 
@@ -86,8 +90,6 @@ In diesem Abschnitt werden Informationen zu administrativen Aufgaben verzeichnet
 [Benutzerkonfiguration](https://github.com/goobi/goobi-production/wiki/Benutzerkonfiguration)
 
 [GoobiScript](https://github.com/goobi/goobi-production/wiki/GoobiScript)
-
-[Laufzettel](https://github.com/goobi/goobi-production/wiki/Laufzettel)
 
 [Löschen von Vorgängen](https://github.com/goobi/goobi-production/wiki/L%C3%B6schen-von-Vorg%C3%A4ngen)
 
