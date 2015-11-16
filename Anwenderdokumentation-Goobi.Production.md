@@ -27,6 +27,8 @@ Goobi.Production dient der Workflowgestaltung und -steuerung von Digitalisierung
 
 [Digitale Kollektionen](https://github.com/goobi/goobi-production/wiki/Digitale-Kollektionen)
 
+[Hauptmenueleiste](https://github.com/goobi/goobi-production/wiki/Hauptmenueleiste)
+
 [Homeverzeichnis](https://github.com/goobi/goobi-production/wiki/Homeverzeichnis)
 
 [Laufzettel](https://github.com/goobi/goobi-production/wiki/Laufzettel)
