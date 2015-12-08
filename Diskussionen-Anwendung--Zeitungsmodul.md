@@ -1,0 +1,1 @@
+# Erkenntnisaustausch rund um die Anwendung des Zeitungsmoduls
