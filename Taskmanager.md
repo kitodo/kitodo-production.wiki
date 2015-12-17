@@ -45,7 +45,7 @@ Die Aktionen in dieser Spalte bieten folgende Möglichkeiten
 
 
 # Funktionen
-Der Taskmanager bietet wenige Funktionen, um auf die Prozesse Einfluss zu nehmen. Über die Konfigurationsdatei nur dahingehend gesteuert werden:
+Über die Konfigurationsdatei kann Einfluss auf einige Eigenchaften des Taskmanagers genommen werden: 
 
 * Anzahl der parallel laufenden Aufgaben 
 * Wie oft die Übersicht aktualisiert werden soll
@@ -53,4 +53,4 @@ Der Taskmanager bietet wenige Funktionen, um auf die Prozesse Einfluss zu nehmen
 * Dauer der vorgehalten fehlgeschlagene / erfolgreiche Aufgaben (genutzte Ressourcen werden solange nicht wieder freigegeben, jeweils getrennt konfiguriert)
 * Ob der Taskmanager in der Goobi.Production-Übersicht angezeigt werden soll. Er läuft unabhängig davon permanent.
 
-Der Taskmanager ist zum Teil in der Zeutschel Doku (Punkt 2.1 DMS-Export als langlaufende Aufgabe) beschrieben.
+Der Taskmanager ist zum Teil in der [Zeutschel Dokumentation](http://www.goobi.org/fileadmin/groups/goobi/dokumentation/TS-1105_Weiterentwicklungen-GOOBI-WLB.pdf) (Punkt 2.1 DMS-Export als langlaufende Aufgabe) beschrieben.
