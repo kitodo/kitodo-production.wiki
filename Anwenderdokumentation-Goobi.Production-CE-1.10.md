@@ -1,5 +1,5 @@
 # Vorwort
-In dieser Dokumentation werden alle relevanten Informationen für die Anwender von Goobi.Production 1.10 verzeichnet. Neben den Informationen über die Bestandteile und Funktionen von Goobi.Production werden auch die Zusammenhänge und Abläufe, insbesondere die Arbeitsabläufe im Metadateneditor dargestellt. Hierzu wurden vier Bereiche erstellt:
+In dieser Dokumentation werden alle relevanten Informationen für die Anwender von Goobi.Production verzeichnet. Neben den Informationen über die Bestandteile und Funktionen von Goobi.Production werden auch die Zusammenhänge und Abläufe, insbesondere die Arbeitsabläufe im Metadateneditor dargestellt. Hierzu wurden vier Bereiche erstellt:
 
 1. **Grundlegende Eigenschaften von Goobi.Production**: In diesem Abschnitt werden grundlegende Elemente erläutert, deren Kenntnis nötig ist, um mit Goobi.Production arbeiten zu können.
 1. **Projektorganisation mit Goobi.Production**: In diesem Abschnitt werden Informationen verzeichnet, die nötig sind, um ein Projekt in Goobi.Production zu erstellen.
