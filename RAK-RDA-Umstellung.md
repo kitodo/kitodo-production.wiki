@@ -1,4 +1,4 @@
-# RAK-RDA Umstellung (SWB)
+# RAK-RDA Umstellung (SLUB - SWB)
 ## Vorbemerkung 
 Für die RDA-Umstellung muss in Goobi.Production der Regelsatz angepasst werden, so dass weiterhin die Inhalte der benötigten Felder in den Verbünden in die dafür vorgesehenen Felder in Goobi.Production, beziehungsweise nach MODS gemappt werden können. 
 
