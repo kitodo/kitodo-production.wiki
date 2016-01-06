@@ -55,7 +55,6 @@ Die Daten werden in folgenden Unterfeldern gespeichert:
 Bisher werden diese Daten nicht über die Schnittstelle bereitgestellt und können somit nicht genutzt werden. Ob und wann diese Daten angeboten werden, wird noch entschieden. Die Vorrausetzungen in den Verbünden können sich jedoch unterscheiden. 
 
 
-
 ## Feld 3010 
 In RDA werden die Felder 3001, 3030 und 3040 nicht mehr verwendet. Alle dort aufgeführten Personen werden in dem Feld 3010 eingetragen. 
 
@@ -79,16 +78,14 @@ Folgende Szenarien stehen zur Verfügung:
 
 Dies sind erste Überlegungen, die gerne verbessert und ergänzt werden dürfen. 
 
-
 ## Felder 4110, 4119, 4120
 
 Gesamttitel und ungezählte Schriftenreihen der Sekundärausgabe werden in RDA in den Feldern 4170, 4180 und 4190 angegeben. 
 
 Es sollte geprüft werden werden, ob die Inhalte dieser Felder in Goobi.Production verarbeitet werden sollen, wie die Inhalte der Felder der Vorlage. Da nur die Felder 4170 - 4174, beziehungsweise 4180 - 4184 zur Verfügung stehen, sollte überlegt werden, auf welche Angaben unter Umständen verzichtet werden kann. 
 
-# Feld 3210 
+## Feld 3210 
 Das Feld 3210 (022A) bleibt zwar erhalten. Jedoch werden die Inhalte in Unterfelder aufgeteilt. Je nachdem, welche Inhalte man benötigt, muss dies im Regelsatz berücksichtigt werden. 
-
 
 
 ## Quellen 
@@ -124,5 +121,4 @@ Modul 5A.05 - Reproduktionen:
 
 - https://vitruv.uni-tuebingen.de/ilias3/goto_bsz1_file_1063_download.html
 - In dieser Präsentation wird erläutert, wie Reproduktionen nach RDA katalogisiert werden.
-
 
