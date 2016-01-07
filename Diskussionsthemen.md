@@ -1,0 +1,6 @@
+Auf dieser Seite kann zu Artikeln verlinkt werden, die Erkenntnisse zu bestimmten Themen enthalten. 
+
+Bisher wurden folgende Themen eröffnet: 
+
+* [RAK RDA Umstellung](https://github.com/goobi/goobi-production/wiki/RAK-RDA-Umstellung)
+
