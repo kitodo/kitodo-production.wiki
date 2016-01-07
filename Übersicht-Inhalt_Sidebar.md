@@ -6,4 +6,4 @@
 
 [Diskussionen Anwendung Zeitungsmodul](https://github.com/goobi/goobi-production/wiki/Diskussionen-Anwendung- Zeitungsmodul)
 
-[Diskussionsthemen](https://github.com/goobi/goobi-production/wiki/Diskussionsthemen)
+[Anwendungsfälle und weitere Themen](https://github.com/goobi/goobi-production/wiki/Anwendungsf%C3%A4lle-und-weitere-Themen)
