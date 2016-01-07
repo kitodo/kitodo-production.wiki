@@ -26,6 +26,8 @@ Hier kann für Goobi-Entwicklungen gespendet werden.
 
 _Mailingliste_:
 
+Zur Kommunikation innerhalb der Community wurde eine Mailingliste eingerichtet, die jedem Interessierten offensteht. Darüber können alle Goobi betreffenden Themen diskutiert werden, angefangen bei technischen Fragen zur Installation, über den Erfahrungsaustausch zu Aspekten des Arbeitsalltags bis hin zu strategischen Überlegungen zur Zukunft von Goobi.
 
-http://wiki.goobi.org/index.php/Mailingliste
-Hier kann man sich in die Goobi-Mailingliste eintragen
+Wie funktioniert's?
+
+Mails an die Mailingliste richten Sie einfach an die Adresse community@goobi.org. Beachten Sie jedoch, dass Antworten von den Community-Mitgliedern in aller Regel wiederum an die Liste geschickt werden. Damit die Antwort Sie erreicht, müssen Sie die Liste deshalb [abonnieren](https://maillist.slub-dresden.de/cgi-bin/mailman/listinfo/goobi-community). Als Abonnent haben Sie dann auch Zugriff auf das [Listenarchiv](https://maillist.slub-dresden.de/cgi-bin/mailman/private/goobi-community/).
