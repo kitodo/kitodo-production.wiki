@@ -88,6 +88,34 @@ Zudem muss bedacht werden, dass die Datenbank je nach Zeichenkodierung nicht all
 Folgende METS/MODS-Dateien wurden beim Export erstellt:
 
 - [NamKol_435213504](images/NamKol_435213504.xml)
-- [PeleEdi_435218530.xml](images/PeleEdi_435218530.xml)
-- [YazbRi_429542852.xml](images/YazbRi_429542852.xml)
+- [PeleEdi_435218530](images/PeleEdi_435218530.xml)
+- [YazbRi_429542852](images/YazbRi_429542852.xml)
+
+---
+	<mods:titleInfo>
+	<mods:title>הספרות הברסלבית בתוספת פרקי מבוא והקשרי הסיפורים</mods:title>
+	<mods:subTitle>ha-maʻaśiyot, ha-sipurim ha-sodiyim, ha-ḥalomot ṿe-ha-ḥezyonot ; liḳuṭ ha-nusaḥim mi-kitve yad nedirim u-mi-mikhlol ha-sifrut ha-Braslavit be-tosefet pirḳe mavo ṿe-heḳshere ha-sipurim</mods:subTitle>
+	<mods:subTitle>המעשיות, הסיפורים הסודיים, החלומות והחזיונות ; ליקוט הנוסחים מכתבי יד נדירים וממכלול הספרות הברסלבית בתוספת פרקי מבוא והקשרי הסיפורים</mods:subTitle>
+	</mods:titleInfo>
+	<mods:language>
+	<mods:languageTerm authority="rfc3066" type="code">heb</mods:languageTerm>
+	<mods:scriptTerm authority="iso15924" type="code">Latf</mods:scriptTerm>
+	</mods:language>
+	<mods:originInfo>
+	<mods:place>
+	<mods:placeTerm type="text">Jerusalem</mods:placeTerm>
+	</mods:place>
+	<mods:dateOther encoding="w3cdtf" type="order">2014</mods:dateOther>
+	<mods:publisher>Bialik Institute</mods:publisher>
+	</mods:originInfo><mods:name type="personal">
+	<mods:role><mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm></mods:role>
+	<mods:namePart type="family">Naḥmān Ben-Śimḥā</mods:namePart>
+	<mods:displayForm>Naḥmān Ben-Śimḥā</mods:displayForm></mods:name>
+	<mods:name type="personal"><mods:role>
+	<mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm></mods:role>
+	<mods:namePart type="family">נחמן<מברסלב>,</mods:namePart>
+	<mods:displayForm>נחמן<מברסלב>,</mods:displayForm>
+
+---
+
  
