@@ -87,6 +87,8 @@ Es sollte geprüft werden werden, ob die Inhalte dieser Felder in Goobi.Producti
 ## Feld 3210 
 Das Feld 3210 (022A) bleibt zwar erhalten. Jedoch werden die Inhalte in Unterfelder aufgeteilt. Je nachdem, welche Inhalte man benötigt, muss dies im Regelsatz berücksichtigt werden. 
 
+Erste Versuche haben ergebn, dass die Inhalte mehrerer Unterfelder in PICA in ein Metadatumfeld in Goobi.Production gemappt werden können. Problematisch sind wiederholbare Unterfelder wie im SWB zum Beispiel $m (Besetzungsangaben) oder $n (Zählung eines Musikwerks). Diese werden überschrieben, so dass letztendlich nur der letzte Wert übernommen wird. 
+
 
 ## Quellen 
 
