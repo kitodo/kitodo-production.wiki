@@ -3,4 +3,5 @@ Auf dieser Seite kann zu Artikeln verlinkt werden, die Erkenntnisse zu bestimmte
 Bisher wurden folgende Themen eröffnet: 
 
 * [RAK RDA Umstellung](https://github.com/goobi/goobi-production/wiki/RAK-RDA-Umstellung)
+* [Bearbeitung von Titeln in nicht lateinischer Sprache in Goobi](https://github.com/goobi/goobi-production/wiki/Bearbeitung-von-Titeln-in-nicht-lateinischer-Sprache-in-Goobi)
 
