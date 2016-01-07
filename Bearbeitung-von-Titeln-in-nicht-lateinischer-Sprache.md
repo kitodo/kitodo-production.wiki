@@ -91,6 +91,9 @@ Folgende METS/MODS-Dateien wurden beim Export erstellt:
 - [PeleEdi_435218530](images/PeleEdi_435218530.xml)
 - [YazbRi_429542852](images/YazbRi_429542852.xml)
 
+
+NamKol_435213504: 
+
 ---
 	<mods:titleInfo>
 	<mods:title>הספרות הברסלבית בתוספת פרקי מבוא והקשרי הסיפורים</mods:title>
