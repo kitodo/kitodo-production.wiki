@@ -110,7 +110,8 @@ NamKol_435213504:
 	</mods:place>
 	<mods:dateOther encoding="w3cdtf" type="order">2014</mods:dateOther>
 	<mods:publisher>Bialik Institute</mods:publisher>
-	</mods:originInfo><mods:name type="personal">
+	</mods:originInfo>
+	<mods:name type="personal">
 	<mods:role><mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm></mods:role>
 	<mods:namePart type="family">Naḥmān Ben-Śimḥā</mods:namePart>
 	<mods:displayForm>Naḥmān Ben-Śimḥā</mods:displayForm></mods:name>
@@ -127,7 +128,8 @@ YazbRi_429542852:
 ---
 
 	<mods:titleInfo>
-	<mods:title>رائحة القرف</mods:title><mods:subTitle>riwāya</mods:subTitle>
+	<mods:title>رائحة القرف</mods:title>
+	<mods:subTitle>riwāya</mods:subTitle>
 	<mods:subTitle>رواية</mods:subTitle>
 	</mods:titleInfo>
 	<mods:language>
@@ -135,9 +137,12 @@ YazbRi_429542852:
 	<mods:scriptTerm authority="iso15924" type="code">Latf</mods:scriptTerm>
 	</mods:language>
 	<mods:originInfo>
-	<mods:place><mods:placeTerm type="text">Bairūt</mods:placeTerm>
+	<mods:place>
+	<mods:placeTerm type="text">Bairūt</mods:placeTerm>
 	</mods:place>
-	<mods:place><mods:placeTerm type="text">بيروت</mods:placeTerm></mods:place>
+	<mods:place>
+	<mods:placeTerm type="text">بيروت</mods:placeTerm>
+	</mods:place>
 	<mods:dateOther encoding="w3cdtf" type="order">2015</mods:dateOther>
 	<mods:publisher>Dār al-Ādāb</mods:publisher>
 	<mods:publisher>دار الآداب</mods:publisher>
