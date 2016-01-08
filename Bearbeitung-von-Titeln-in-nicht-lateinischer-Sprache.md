@@ -122,3 +122,37 @@ NamKol_435213504:
 ---
 
  
+YazbRi_429542852: 
+
+---
+
+	<mods:titleInfo>
+	<mods:title>رائحة القرف</mods:title><mods:subTitle>riwāya</mods:subTitle>
+	<mods:subTitle>رواية</mods:subTitle>
+	</mods:titleInfo>
+	<mods:language>
+	<mods:languageTerm authority="rfc3066" type="code">ara</mods:languageTerm>
+	<mods:scriptTerm authority="iso15924" type="code">Latf</mods:scriptTerm>
+	</mods:language>
+	<mods:originInfo>
+	<mods:place><mods:placeTerm type="text">Bairūt</mods:placeTerm>
+	</mods:place>
+	<mods:place><mods:placeTerm type="text">بيروت</mods:placeTerm></mods:place>
+	<mods:dateOther encoding="w3cdtf" type="order">2015</mods:dateOther>
+	<mods:publisher>Dār al-Ādāb</mods:publisher>
+	<mods:publisher>دار الآداب</mods:publisher>
+	</mods:originInfo>
+	<mods:name type="personal">
+	<mods:role><mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm></mods:role>
+	<mods:namePart type="family">Yazbak</mods:namePart><mods:namePart type="given">Samar</mods:namePart>
+	<mods:displayForm>Yazbak, Samar</mods:displayForm></mods:name>
+	<mods:name type="personal">
+	<mods:role><mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm></mods:role>
+	<mods:namePart type="family">يزبك</mods:namePart><mods:namePart type="given">سمر</mods:namePart>
+	<mods:displayForm>يزبك, سمر</mods:displayForm></mods:name>
+	<mods:originInfo>
+	<mods:edition>Aṭ-Ṭabʿa 3</mods:edition></mods:originInfo>
+
+---
+
+
