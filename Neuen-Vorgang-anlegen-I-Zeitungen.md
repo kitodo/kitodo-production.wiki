@@ -35,9 +35,25 @@ In diesem Modul lassen sich die Ausgaben von Zeitungen eintragen, die danach aut
 
 Hierzu wird zuerst der Zeitraum definiert, in dem die Zeitung erschienen ist (zum Beispiel 01.01.1815 bis 31.12.1815). Mit ![](images/Anlegen_Vorgang_Zeitung_000.jpg) (*Block erstellen*) wird der Block erstellt und der Kalender wird "heller"
 
+![](images/Anlegen_Vorgang_Zeitung_08.jpg)
+
 Jetzt kann der korrekte Block ausgewählt werden und über das linke Symbol ![](images/Anlegen_Vorgang_Zeitung_00.jpg) (*Ausgabe hinzufügen*) werden weitere Optionen angeboten.
 
+![](images/Anlegen_Vorgang_Zeitung_09.jpg)
+
 Jetzt können die Tage ausgewählt werden, an denen eine Ausgabe der Zeitung erschienen ist und die auch in Goobi angelegt werden sollen. Unregelmäßigkeiten können durch An- und Abwählen der roten Punkte, bzw. roten Kreise ausgeglichen werden. Mit *Weiter* wird das nächste Fenster geöffnet.
+
+**Anlegen weiterer Blöcke**
+
+Wenn ein weiterer Block erstellt werden soll, kann nicht über "Block hinzufügen" die Ausgaben ausgewählt werden. Folgende Vorgehensweise muss eingehalten werden:
+
+1. Löschen des vorigen Ausgabenblocks mit dem Symbol ![](images/Anlegen_Vorgang_Zeitung_076.jpg).
+2. Eingabe des Erscheinungsdauer in den Feldern *von* und *bis*. 
+3. Erstellen des neuen Blocks mit dem Symbol ![](images/Anlegen_Vorgang_Zeitung_00.jpg) (Ausgabe hinzufügen), nicht mit dem gleich aussehenden Symbol Block kopieren (siehe folgendes Bilddatei)!
+
+![](images/Anlegen_Vorgang_Zeitung_08.jpg)
+
+**Mehrere Ausgaben pro Tag**
 
 Sollen weitere Ausgaben für einem Tag angelegt werden, an dem schon eine Ausgabe erschienen ist, können über das Symbol (Ausgabe hinzufügen) weitere Ausgaben hinzugefügt werden. Es muss jedoch beachtet werden, dass die PPN digital im Vorgangstitel (zum Beispiel von *DresVo_**416951805-19241208**_sond* zu *DresVo**_416951805-1924120802**_sond*) geändert werden muss.
 
