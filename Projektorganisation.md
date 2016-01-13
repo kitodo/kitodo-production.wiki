@@ -9,7 +9,8 @@ Dieses Dokument enthält grundlegende Standards und Anforderungen an Digitalisie
 
 ## Checkliste 
 Dieses Dokument wurde in der SLUB entwickelt, um den Workflow eines Projekts zu planen. Nicht alle Schritte müsen bei jedem Projekt beachtet werden. 
-* http://wiki.goobi.org/images/a/a7/Checkliste_Projektkoord.pdf
+[Beispiel Checkliste](images/Checkliste_leer-neu.xls)
+
 
 # Goobi.Production
 ## Projekt
