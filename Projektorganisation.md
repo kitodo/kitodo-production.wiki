@@ -8,8 +8,8 @@ Dieses Dokument enthält grundlegende Standards und Anforderungen an Digitalisie
 * http://www.dfg.de/formulare/12_151/12_151_de.pdf 
 
 ## Checkliste 
-Dieses Dokument wurde in der SLUB entwickelt, um den Workflow eines Projekts zu planen. Nicht alle Schritte müsen bei jedem Projekt beachtet werden. 
-[Beispiel Checkliste](images/Checkliste_leer-neu.xls)
+Dieses Dokument wurde in der SLUB entwickelt, um den Workflow eines Projekts zu planen. Nicht alle Schritte müsen bei jedem Projekt beachtet werden: 
+* [Beispiel Checkliste](images/Checkliste_leer-neu.xls)
 
 
 # Goobi.Production
