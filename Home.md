@@ -6,11 +6,13 @@ See http://wiki.goobi.org/index.php/Hauptseite for the German Goobi wiki.
 
 **Dieses Wiki befindet sich zur Zeit im Aufbau.** Folgende Inhalte werden zur Zeit eingepflegt: 
 
-[Anwenderdokumentation Goobi.Production CE 1.10](https://github.com/goobi/goobi-production/wiki/Anwenderdokumentation-Goobi.Production-CE-1.10): Diese Seite enthält Informationen für Benutzer, die in Goobi.Production Digitalisate erstellen/bearbeiten wollen. 
+* [Anwenderdokumentation Goobi.Production CE 1.10](https://github.com/goobi/goobi-production/wiki/Anwenderdokumentation-Goobi.Production-CE-1.10): Diese Seite enthält Informationen für Benutzer, die in Goobi.Production Digitalisate erstellen/bearbeiten wollen. 
 
-[Installationsanleitung für Goobi.Production CE 1.10](https://github.com/goobi/goobi-production/wiki/Installationsanleitung-f%C3%BCr-Goobi.Production-CE-1.10): Diese Seite enthält Informationen für Benutzer, die in Goobi.Production installieren wollen. 
+* [Installationsanleitung für Goobi.Production CE 1.10](https://github.com/goobi/goobi-production/wiki/Installationsanleitung-f%C3%BCr-Goobi.Production-CE-1.10): Diese Seite enthält Informationen für Benutzer, die in Goobi.Production installieren wollen. 
 
-[New features for METS Editor](https://github.com/goobi/goobi-production/wiki/New-features-for-METS-Editor): Diese Seite enthält Vorschläge zur Verbesserung des METS-Editors. 
+* [New features for METS Editor](https://github.com/goobi/goobi-production/wiki/New-features-for-METS-Editor): Diese Seite enthält Vorschläge zur Verbesserung des METS-Editors. 
+
+* [Anwendungsfälle und weitere Themen](https://github.com/goobi/goobi-production/wiki/Anwendungsf%C3%A4lle-und-weitere-Themen): Diese Seite enhält Links zu Anwenderthemen. 
 
 Weitere Informationen: 
 
