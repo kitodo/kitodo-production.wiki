@@ -9,11 +9,14 @@ Es lassen sich folgende Änderungen unterscheiden:
 1. Felder, die schon vorhanden sind, jedoch inhaltlich anders belegt werden
 2. Felder, die entfallen, deren Inhalt jedoch in einem anderen Feld eingetragen werden
 3. Felder, die neu hinzukommen 
+4. Felder, die entfallen
 
 Damit lassen sich zum Beispiel im SWB folgende Felder kategorisieren: 
 
 - 1100 (011@) -> 1
 - 3210 (022A) -> 1
+- 3220 (025@) -> 4
+- 4022 (032C) -> 4
 - 4030 (033A) -> 1 
 - 4060 (034D) -> 1 
 - 4110 (036L/00) -> 2 
