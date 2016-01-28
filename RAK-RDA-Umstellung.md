@@ -92,6 +92,8 @@ Das Feld 3210 (022A) bleibt zwar erhalten. Jedoch werden die Inhalte in Unterfel
 
 Erste Versuche haben ergebn, dass die Inhalte mehrerer Unterfelder in PICA in ein Metadatumfeld in Goobi.Production gemappt werden können. Problematisch sind wiederholbare Unterfelder wie im SWB zum Beispiel $m (Besetzungsangaben) oder $n (Zählung eines Musikwerks). Diese werden überschrieben, so dass letztendlich nur der letzte Wert übernommen wird. 
 
+Auf der Seite [Zeutschel Dokumentation](https://github.com/goobi/goobi-production/wiki/Zeutschel-Dokumentation) finden Sie einen Link auf das Dokument [Goobi.Production 1.11 : Beauftragte Weiterentwicklungen](http://www.goobi.org/fileadmin/groups/goobi/dokumentation/TS-1105_Weiterentwicklungen-GOOBI-WLB.pdf). Dieses enthält mehrere Beschreibungen zum Import und Mappen von Datenfeldern. 
+
 
 ## Quellen 
 
