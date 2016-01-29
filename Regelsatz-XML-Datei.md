@@ -25,7 +25,7 @@ Jedes Element besteht aus den Feldern:
 
 `<language name="en">`: Diese Zeile definiert die englische Benennung des Metadatums, wie es dem Anwender im Metadateneditor angezeigt wird.
 
-Die Inhalte in den drei Bereichen folgen dem gleichen Schema, zum Beispiel: 
+Die Inhalte in den zwei Bereichen folgen dem gleichen Schema, zum Beispiel: 
 
 ---
 	<MetadataType>
