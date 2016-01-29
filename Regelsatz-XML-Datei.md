@@ -25,7 +25,7 @@ Jedes Element besteht aus den Feldern:
 
 `<language name="en">`: Diese Zeile definiert die englische Benennung des Metadatums, wie es dem Anwender im Metadateneditor angezeigt wird.
 
-zum Beispiel: 
+Die Inhalte in den drei Bereichen folgen dem gleichen Schema, zum Beispiel: 
 
 ---
 	<MetadataType>
@@ -55,11 +55,12 @@ In diesem Bereich sind die Strukturelemente aufgelistet, die in Goobi.Production
 
 `<language name="en">`: Diese Zeile definiert die englische Benennung des Metadatums, wie es dem Anwender im Metadateneditor angezeigt wird.
 
-`<allowedchildtype>`: Diese Zeile benennt Strukturelemente, die als Kind-Elemente angelegt werden können.
+`<allowedchildtype>`: Diese Zeilen benennen Strukturelemente, die als Kind-Elemente angelegt werden können.
 
-`<metadata>`: Diese Zeile benennt Metadatenfelder, die zur Erschließung des Strukturelements genutzt werden können. Es enthält mehrere Attribute:
-* `num="*"` Dieses Attribut bewirkt, dass das Feld mehrfach in einem Strukturelement angelegt werden kann.
-* `num="1o"` Dieses Attribut bewirkt, dass das Feld nur einmal in einem Strukturelement angelegt werden kann. 
+`<metadata>`: Diesen Zeilen benennen Metadatenfelder, die zur Erschließung des Strukturelements genutzt werden können. Es enthält mehrere Attribute:
+* `num="*"` Dieses Attribut bewirkt, dass das Feld mehrfach beliebig oft in einem Strukturelement angelegt werden kann (0 - n Mal).
+* `num="1o"` Dieses Attribut bewirkt, dass das Feld nur einmal in einem Strukturelement angelegt werden kann (0 - 1 Mal).  
+* `num="1m"` Dieses Attribut bewirkt, dass das Feld genau einmal in einem Strukturelement angelegt werden muss (1 Mal). 
 * `DefaultDisplay="true"` Dieses Attribut bewirkt, dass das Feld bei der Auswahl des Strukturelement angezeigt wird und nicht ausgewählt werden muss.
 
 *zum Beispiel:*
@@ -86,6 +87,44 @@ In diesem Bereich sind die Strukturelemente aufgelistet, die in Goobi.Production
 		<metadata num="*">slub_Finance</metadata>
 	</DocStrctType>
 ---
+Die Überordnungen von mehrbändigen Werken (sog. "anchor") werden durch das Attribut anchor="true" gekennzeichnet. In der Regel besitzen diese Anker-Elemente nur ein einziges <allowedchildtype>:
+---
+	<DocStrctType>
+		<Name>Bibliography</Name>
+		<language name="de">Bibliographie</language>
+		<language name="en">Bibliography</language>
+		<allowedchildtype>Appendix</allowedchildtype>
+		<allowedchildtype>Introduction</allowedchildtype>
+		<allowedchildtype>Chapter</allowedchildtype>
+		<allowedchildtype>Errata</allowedchildtype>
+		<allowedchildtype>IllustrationDescription</allowedchildtype>
+		<allowedchildtype>OtherDocStrct</allowedchildtype>
+		<allowedchildtype>Preface</allowedchildtype>
+		<allowedchildtype>TableDescription</allowedchildtype>
+		<metadata num="*">Author</metadata>
+		<metadata DefaultDisplay="true" num="1o">TitleDocMain</metadata>
+		<metadata num="1o">TitleDocMainShort</metadata>
+		<metadata num="*">DocLanguage</metadata>
+		<metadata num="*">slub_Digitizer</metadata>
+		<metadata num="*">slub_Finance</metadata>
+	</DocStrctType>
+---
+---
+	<DocStrctType anchor="true">
+        	<Name>Periodical</Name>
+			<language name="de">Zeitschrift</language>
+			<language name="en">periodical</language>
+			<allowedchildtype>PeriodicalVolume</allowedchildtype>
+			<metadata num="1o">ProcessID</metadata>
+			<metadata DefaultDisplay="true" num="1m">CatalogIDDigital</metadata>
+			<metadata DefaultDisplay="true" num="*">CatalogIDSource</metadata>
+			<metadata DefaultDisplay="true" num="*">PublicationRun</metadata>
+			<metadata num="1o">PublicationStart</metadata>
+			<metadata num="1o">PublicationEnd</metadata>
+			<metadata DefaultDisplay="true" num="*">ISSN</metadata>
+  	  </DocStrctType>
+---
+
 
 # Formate-Bereich
 In diesem Bereich ist dokumentiert, wie die Metadaten und Strukturelemente aus den ersten beiden Bereichen in andere Formate gemappt werden. Dieser Bereich untergliedert sich in folgende Bereiche:
