@@ -66,7 +66,6 @@ In diesem Bereich sind die Strukturelemente aufgelistet, die in Goobi.Production
 *zum Beispiel:*
 
 ---
-
 	<DocStrctType>
 		<Name>Bibliography</Name>
 		<language name="de">Bibliographie</language>
@@ -109,12 +108,12 @@ Die Überordnungen von mehrbändigen Werken (sog. "anchor") werden durch das Att
 # Formate-Bereich
 In diesem Bereich ist dokumentiert, wie die Metadaten und Strukturelemente aus den ersten beiden Bereichen in andere Formate gemappt werden. Dieser Bereich untergliedert sich in folgende Bereiche:
 
-* RDF
+* RDF (nicht mehr in Verwendung)
 * PicaPlus 
-* ZVDD METS/MODS Format
+* MODS
 
 ## RDF
-Dies ist obsolet und soll nicht genutzt werden
+Dies ist obsolet und soll sollte nicht genutzt werden. Er diente früher dem Export von AgoraXML.
 
 ## PicaPlus 
 
@@ -141,7 +140,6 @@ Die **Personenmetadaten** bestehen aus den Feldern:
 	<Person>
 		<picaMainTag>028A</picaMainTag>
 		<Name>Author</Name>
-		<!-- internal name MetadataType -->
 		<picaSubTag type="firstname">d</picaSubTag>
 		<picaSubTag type="lastname">a</picaSubTag>
 		<picaSubTag type="identifier">9</picaSubTag>
@@ -164,14 +162,13 @@ Die **Titelmetadaten** bestehen aus den Feldern:
 		<picaMainTag>021A</picaMainTag>
 		<picaSubTag>a</picaSubTag>
 		<Name>TitleDocMain</Name>
-		<!-- internal name MetadataType -->
 	</Metadata>
 ---
 
 
-## ZVDD METS/MODS Format
+## MODS
 
-ZVDD METS/MODS Format ist das Format, das ausgegeben wird. METS-Elemente beschreiben die Struktur des Dokuments und MODS-Elemente beschreiben deskriptive Eigenschaften des Dokuments.
+MODS ist das Format, das ausgegeben wird. METS-Elemente beschreiben die Struktur des Dokuments und MODS-Elemente beschreiben deskriptive Eigenschaften des Dokuments.
 
 In diesem Bereich werden die intern genutzen Benennungen nach MODS oder METS gemappt.
 
@@ -214,10 +211,12 @@ Die **Titelmetadaten** bestehen aus den Feldern:
 
 `<InternalName>`: Dieses Feld beinhaltet die Goobi.Production-interne Bezeichnung des Feldes.
 
-`<WriteXPath>`: Dieses Feld gibt Art und Ort des MODS-Feld an, das zum Mapping genutzt wird.
+`<WriteXPath>`: Dieses Feld gibt Art und Ort des MODS-Feld an, das zum Mapping genutzt wird. Achtung: Es dürfen keine doppelten Anführungszeichen verwendet werden! Das Rautensymbol "#" gibt an, ab welcher Ebene im XML ein neues Subelement angelegt werden soll.
 
 
 *zum Beispiel:*
+
+(wenn ./mods:mods/mods:titleInfo bereits existiert, wird darin ein neues /mods:title angelegt, andernfalls wird der ganze Pfad neu angelegt):
 
 ---
 	<Metadata>
@@ -226,9 +225,46 @@ Die **Titelmetadaten** bestehen aus den Feldern:
 	</Metadata>
 ---
 
+Zusätzlich können über die folgenden Angabe weitere Manipulationen der Feldinhalte vorgenommen werden:
+
+`<valueCondition>`: Dieses Feld enthält einen regulären Ausdruck. Nur wenn dieser Ausdruck auf den Inhalt des Feldes zutrifft, wird das Feld ausgegeben.
+`<valueRegExp>`: Dieses Feld enthält einen regulären Ausdruck, der auf den Feldinhalt angewendet wird. Das Ergebnis wird dann ausgegeben.
+
+Das sieht zum Beispiel so aus (nur wenn der Schrifttyp "fraktur" ist, soll das Feld ausgegeben werden, wobei "fraktur" dabei durch "Latf" ersetzt werden soll):
+
+---
+	<Metadata>
+		<InternalName>slub_script</InternalName>
+		<ValueCondition>/^fraktur$/i</ValueCondition>
+		<ValueRegExp>s/(.*)/Latf/</ValueRegExp>
+		<WriteXPath>./mods:mods/mods:language/#mods:scriptTerm[@type='code'][@authority='iso15924']</WriteXPath>
+	</Metadata>
+---
+
+Zu beachten ist, dass ein internes Feld im MODS-Mapping mehrfach vorkommen darf und dann auch mehrfach ausgegeben wird. Zum Beispiel:
+
+---
+	<Metadata>
+		<InternalName>CatalogIDDigital</InternalName>
+		<ValueRegExp>s/(.*)/oai:de:slub-dresden:db:id-$1/</ValueRegExp>
+		<WriteXPath>./mods:mods/#mods:recordInfo/mods:recordIdentifier[@source='http://digital.slub-dresden.de/oai/']</WriteXPath>
+	</Metadata>
+	<Metadata>
+		<InternalName>CatalogIDDigital</InternalName>
+		<ValueCondition>/^[0-9]{8}[0-9X]{1}$/</ValueCondition>
+		<WriteXPath>./mods:mods/#mods:identifier[@type='swb-ppn']</WriteXPath>
+	</Metadata>
+	<Metadata>
+		<InternalName>CatalogIDDigital</InternalName>
+		<ValueRegExp>s/(.*)/http:\/\/digital\.slub-dresden\.de\/id$1/</ValueRegExp>
+		<WriteXPath>./mods:mods/#mods:identifier[@type='purl']</WriteXPath>
+	</Metadata>
+---
+
+
 ### METS
 
-Die METS-Elemente bestehen aus den Feldern:
+Beim METS-Mapping handelt es sich nicht um METS im strengen Sinne. Eigentlich werden hier nur die internen Bezeichnungen für Strukturelemente in standardisierte Begriffe übertragen (z.B. entsprechend des DFG-Viewer-Strukturdatensets). Diese Begriffe werden dann innterhalb der METS-Struktur als "type" der Strukturelemente verwendet.
 
 `<InternalName>`: Dieses Feld beinhaltet die Goobi.Production-interne Bezeichnung des Feldes.
 
