@@ -178,7 +178,7 @@ Das MODS Schema findet sich unter folgender URL: http://www.loc.gov/standards/mo
 
 Die **Personenmetadaten** bestehen aus den Feldern:
 
-`<InternalName>: Dieses Feld beinhaltet die Goobi.Production-interne Bezeichnung des Feldes.
+`<InternalName>`: Dieses Feld beinhaltet die Goobi.Production-interne Bezeichnung des Feldes.
 
 `<MODSName>`: Dieses Feld gibt an, dass es sich um Personenmetadatensatz handelt.
 
