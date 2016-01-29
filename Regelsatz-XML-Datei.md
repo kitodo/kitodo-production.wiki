@@ -228,6 +228,7 @@ Die **Titelmetadaten** bestehen aus den Feldern:
 Zusätzlich können über die folgenden Angabe weitere Manipulationen der Feldinhalte vorgenommen werden:
 
 `<valueCondition>`: Dieses Feld enthält einen regulären Ausdruck. Nur wenn dieser Ausdruck auf den Inhalt des Feldes zutrifft, wird das Feld ausgegeben.
+
 `<valueRegExp>`: Dieses Feld enthält einen regulären Ausdruck, der auf den Feldinhalt angewendet wird. Das Ergebnis wird dann ausgegeben.
 
 Das sieht zum Beispiel so aus (nur wenn der Schrifttyp "fraktur" ist, soll das Feld ausgegeben werden, wobei "fraktur" dabei durch "Latf" ersetzt werden soll):
