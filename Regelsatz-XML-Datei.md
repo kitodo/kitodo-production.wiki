@@ -8,6 +8,7 @@ Die Datei besteht aus den drei Bereichen:
 * Strukturelemente-Bereich
 * Formate-Bereich 
  * PicaPlus
+ * MODS
 
 
 # Metadaten-Bereich
@@ -37,10 +38,7 @@ zum Beispiel:
 ---
 
 # Strukturelemente-Bereich
-In diesem Bereich sind die Strukturelemente aufgelistet, die in Goobi.Production verwendet werden können. Zudem wird hier definiert, welche Kind-Strukturelemente ein Strukturelement enthalten darf und welche Metadata dem Strukturelement zugewiesen werden dürfen. Dieser Bereich untergliedert sich in folgende Bereiche:
-
-* allgemeine Strukturelemente
-* spezifische Strukturtypen der SLUB
+In diesem Bereich sind die Strukturelemente aufgelistet, die in Goobi.Production verwendet werden können. Zudem wird hier definiert, welche Kind-Strukturelemente ein Strukturelement enthalten darf und welche Metadata dem Strukturelement zugewiesen werden dürfen. Dieser Bereich ist nicht weiter untergliedert. 
 
 `<Name>`: Diese Zeile definiert die Benennung des Elements im Dateisystem von Goobi.Production. 
 
