@@ -87,28 +87,9 @@ In diesem Bereich sind die Strukturelemente aufgelistet, die in Goobi.Production
 		<metadata num="*">slub_Finance</metadata>
 	</DocStrctType>
 ---
+
 Die Überordnungen von mehrbändigen Werken (sog. "anchor") werden durch das Attribut anchor="true" gekennzeichnet. In der Regel besitzen diese Anker-Elemente nur ein einziges <allowedchildtype>:
----
-	<DocStrctType>
-		<Name>Bibliography</Name>
-		<language name="de">Bibliographie</language>
-		<language name="en">Bibliography</language>
-		<allowedchildtype>Appendix</allowedchildtype>
-		<allowedchildtype>Introduction</allowedchildtype>
-		<allowedchildtype>Chapter</allowedchildtype>
-		<allowedchildtype>Errata</allowedchildtype>
-		<allowedchildtype>IllustrationDescription</allowedchildtype>
-		<allowedchildtype>OtherDocStrct</allowedchildtype>
-		<allowedchildtype>Preface</allowedchildtype>
-		<allowedchildtype>TableDescription</allowedchildtype>
-		<metadata num="*">Author</metadata>
-		<metadata DefaultDisplay="true" num="1o">TitleDocMain</metadata>
-		<metadata num="1o">TitleDocMainShort</metadata>
-		<metadata num="*">DocLanguage</metadata>
-		<metadata num="*">slub_Digitizer</metadata>
-		<metadata num="*">slub_Finance</metadata>
-	</DocStrctType>
----
+
 ---
 	<DocStrctType anchor="true">
         	<Name>Periodical</Name>
@@ -124,7 +105,6 @@ Die Überordnungen von mehrbändigen Werken (sog. "anchor") werden durch das Att
 			<metadata DefaultDisplay="true" num="*">ISSN</metadata>
   	  </DocStrctType>
 ---
-
 
 # Formate-Bereich
 In diesem Bereich ist dokumentiert, wie die Metadaten und Strukturelemente aus den ersten beiden Bereichen in andere Formate gemappt werden. Dieser Bereich untergliedert sich in folgende Bereiche:
