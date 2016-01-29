@@ -7,6 +7,7 @@ Die Datei besteht aus den drei Bereichen:
 * Metadaten-Bereich
 * Strukturelemente-Bereich
 * Formate-Bereich 
+** PicaPlus
 
 
 # Metadaten-Bereich
