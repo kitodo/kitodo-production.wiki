@@ -16,7 +16,6 @@ In diesem Bereich sind die Metadaten aufgelistet, die in Goobi.Production verwen
 
 * Metadaten für die physische Dokumentstruktur
 * Metadaten für die logische Dokumentstruktur
-* spezifische Metadaten der SLUB
 
 Jedes Element besteht aus den Feldern:
 
@@ -25,7 +24,6 @@ Jedes Element besteht aus den Feldern:
 `<language name="de">`: Diese Zeile definiert die deutsche Benennung des Metadatums, wie es dem Anwender im Metadateneditor angezeigt wird. 
 
 `<language name="en">`: Diese Zeile definiert die englische Benennung des Metadatums, wie es dem Anwender im Metadateneditor angezeigt wird.
-
 
 zum Beispiel: 
 
@@ -36,6 +34,17 @@ zum Beispiel:
         	<language name="en">main title</language>
 	</MetadataType>
 ---
+
+Einen Sonderfall stellen dabei Personenmetadaten dar. Diese werden durch ein zusätzliches Attribut gekennzeichnet. Das führt dazu, dass Goobi dieses Metadatum automatisch in Form mehrerer gruppierter Unterfelder behandelt. Statt eines einzigen Eingabefeldes erscheinen separate Felder für Vor- und Nachname, Rolle der Person und GND-Identifier:
+
+---
+	<MetadataType type="person">
+        	<Name>Author</Name>
+        	<language name="de">Autor</language>
+        	<language name="en">Author</language>
+	</MetadataType>
+---
+
 
 # Strukturelemente-Bereich
 In diesem Bereich sind die Strukturelemente aufgelistet, die in Goobi.Production verwendet werden können. Zudem wird hier definiert, welche Kind-Strukturelemente ein Strukturelement enthalten darf und welche Metadata dem Strukturelement zugewiesen werden dürfen. Dieser Bereich ist nicht weiter untergliedert. 
