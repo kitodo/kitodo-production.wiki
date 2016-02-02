@@ -1,4 +1,4 @@
-*Der Inhalt dieser Seite und auf externe Inhalte wurde vom alten Goobi-Wiki übernommen.*
+*Der Inhalt dieser Seite wurde vom alten Goobi-Wiki übernommen.*
 
 **HINWEIS**: Die hier vorgestellten Verfahrensabläufe werden an Beispielen der SUB Göttingen demonstriert.
 Neben den allgemein gültigen Basiskomponenten werden somit auch bestimmte Spezifika der Verbundkatalogisierung
