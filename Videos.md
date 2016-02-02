@@ -4,6 +4,8 @@
 Neben den allgemein gültigen Basiskomponenten werden somit auch bestimmte Spezifika der Verbundkatalogisierung
 und Bearbeitung in Goobi vorgestellt; Letztere sind von jedem Anwender an die jeweiligen Gegebenheiten vor Ort anzupassen. 
 
+Beim Öffnen der Videos bitte nach Möglichkeit nicht Internet-Explorer, sondern einen anderen Webbrowser verwenden.
+
 Aktuell vorhanden sind:
 
 Katalogisierung der Online-Ressource 
