@@ -4,9 +4,11 @@
 In diesem Wiki sind folgende Informationen zum Zeitungsmodul vorhanden: 
 
 _Anlegen von Vorgängen mit dem Zeitungsmodul auf Ausgabenebene_: 
+
 https://github.com/goobi/goobi-production/wiki/Neuen-Vorgang-anlegen-I-Zeitungen 
 
 _Zeutschel-Dokumentation des Zeitungsmoduls_: 
+
 http://www.goobi.org/fileadmin/groups/goobi/pdf/TS-1090_TechnInfo_Zeitungsdigital.pdf
 
 ##Auswahl Granularität
