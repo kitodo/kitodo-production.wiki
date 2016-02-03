@@ -18,6 +18,7 @@ Es muss entschieden werden, in welcher Granularität die Zeitungen in Goobi.Prod
 Vorteile: 
 * Flexibles Hinzufügen und Löschen von Ausgaben ohne Auswirkung auf andere Ausgaben 
 * Keine Strukturierung in den Vorgängen notwendig, um Ausgaben auszuzeichnen 
+
 Nachteile: 
 * Sehr großer Aufwand, um die Images aufzuteilen und nach Goobi zu verschieben 
 * Es muss vor dem Anlegen der Vorgänge bekannt sein, welche Ausgaben tatsächlich vorhanden sind (ansonsten sind „leere“ Vorgänge  vorhanden oder die Vorgänge müssen gelöscht werden)
