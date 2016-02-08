@@ -16,15 +16,30 @@ Die Angaben für ein neues Projekt sind auf mehrere Menüpunkte aufgeteilt, die 
 Bei den meisten Feldern empfiehlt es sich, sich an bestehenden Projekten (falls vorhanden) zu orientieren. Zudem muss beachtet werden, dass in der Konfigurationsdatei _goobi_digitalCollections.xml_ die Projekte eingetragen müssen (siehe [Installationsanleitung](http://www.goobi.org/fileadmin/groups/goobi/pdf/2014_GoobiProduction-Installation.pdf)). Wenn dies nicht gemacht wird, werden keine Digitale Kollektionen beim Anlegen eines Vorgangs angezeigt. Da zumindest eine Kollektion gewählt werden muss, wäre das Anlegen des Vorgangs somit nicht möglich. 
 Eine Beispiel _goobi_digitalCollections.xml_-Datei findet sich unter [https://github.com/goobi/goobi-production/tree/1.11.x/Goobi/config](https://github.com/goobi/goobi-production/tree/1.11.x/Goobi/config). 
 
+Es ist nicht möglich, allgemein gültige Feldbelegungen zu nennen. Diese hängen von den Bedingungen in en jeweiligen Institutionen ab. In deieser Dokumentation können Inhalte nur **beispielhaft** genannt werden.   
+
 ## Details
 
-Hier sind die Parameter für jedes Projekt einzutragen. Besondere Relevanz besitzt die Angabe des Titels. Dieser dient später bei der Verknüpfung zwischen Benutzer, Produktionsvorlage und Projekt zur Identifizierung des Projektes. Der Titel sollte im Idealfall keine Leerzeichen oder Umlaute enthalten, um spätere Probleme im Dateisystem zu vermeiden (Abarbeitung von Batch-Scripten o.ä.).
+Hier sind die Parameter für jedes Projekt einzutragen. Besondere Relevanz besitzt die Angabe des Titels. Dieser dient später bei der Verknüpfung zwischen Benutzer, Produktionsvorlage und Projekt zur Identifizierung des Projektes. Der Titel sollte keine Leerzeichen oder Umlaute enthalten, um spätere Probleme im Dateisystem zu vermeiden (Abarbeitung von Batch-Scripten o.ä.).
 
 ![](images/Projekt2.jpg)
 
 ## Technische Daten
 
 ![](images/Exportautomatisch03.jpg)
+
+Folgende Felder können belegt werden: 
+
+Internes Speicherformat 
+DMS-Export 
+Automatischer DMS-Export
+DMS-Export-Ordner für XML-Datei
+DMS-Export-Images-Ordner
+DMS-Export-Success-Ordner
+DMS-Export-Error-Ordner
+Erzeuge Vorgangsordner
+Zeitüberschreitung (ms)
+
 
 In der SLUB werden unter Technische Daten nur die Felder Internes Speicherformat und DMS Exportformat mit Mets ausgefüllt. 
 
