@@ -83,7 +83,7 @@ Siehe auch: [Export](https://github.com/goobi/goobi-production/wiki/Export).
 
 ![](images/Projekt7_fulltext.jpg) 
 
-Die Inhalte der Felder müssen in jeder Bibliothek bestimmt werden. Sie können aber zum Teil für weitere Projekte nachgenutzt werden.
+Die Inhalte der Felder sind für den METS-Export notwendig und müssen in jeder Institution bestimmt werden. Sie können aber für weitere Projekte nachgenutzt werden.
 
 Folgende Felder können belegt werden: 
 
