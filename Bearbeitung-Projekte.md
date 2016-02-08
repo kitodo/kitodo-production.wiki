@@ -54,19 +54,19 @@ Hier wird der Verzeichnis-Pfad zu dem Speicherort eingetragen, an dem die Images
 
 _DMS-Export-Success-Ordner_
 
-
+Es gibt bislang keine Informationen über diesen Ordner. Wenn Institutionen diesen nutzen, kann dies hier ergänzt werden. Dieses Feld kann leer gelassen werden. 
 
 _DMS-Export-Error-Ordner_
 
-
+Es gibt bislang keine Informationen über diesen Ordner. Wenn Institutionen diesen nutzen, kann dies hier ergänzt werden. Dieses Feld kann leer gelassen werden. 
 
 _Erzeuge Vorgangsordner_
 
-
+Wenn dieses Feld mit einem Haken aktiviert wird, wird im definierten "DMS-Export-Ordner für XML-Datei" oder "DMS-Export-Images-Ordner" noch ein Unterverzeichnis, benannt nach dem Prozesstitel, erzeugt.
 
 _Zeitüberschreitung (ms)_
 
-
+Hier kann festgelegt werden, wie lange ein Export maximal laufen kann. 
 
 In der SLUB werden unter Technische Daten nur die Felder Internes Speicherformat und DMS Exportformat mit Mets ausgefüllt. 
 
