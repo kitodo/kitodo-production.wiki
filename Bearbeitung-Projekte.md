@@ -30,15 +30,40 @@ Hier sind die Parameter für jedes Projekt einzutragen. Besondere Relevanz besit
 
 Folgende Felder können belegt werden: 
 
-Internes Speicherformat 
-DMS-Export 
-Automatischer DMS-Export
-DMS-Export-Ordner für XML-Datei
-DMS-Export-Images-Ordner
-DMS-Export-Success-Ordner
+_Internes Speicherformat_ 
+
+Dies gibt das Format an, welches zur internen Speicherung in Goobi.Production angewendet wird. Es ist möglich zwischen Mets und XStream zu wählen. Siehe Anhang unten zur Erläuterung der Formate. 
+
+_DMS Exportformat_ 
+
+Dies gibt das Format an, welches zum Export aus Goobi.Production angewendet wird. Siehe Anhang unten zur Erläuterung der Formate. 
+
+_Automatischer DMS-Export_
+
+Wenn dieses Feld mit einem Haken aktiviert wird, wird der Export automatisch ausgelöst, sofern alle weiteren Einstellungen korrekt vorgenommen wurden. 
+
+_DMS-Export-Ordner für XML-Datei_
+
+Hier wird der Verzeichnis-Pfad zu dem Speicherort eingetragen, an dem die XML-Datei (Metadatendatei) nach dem Export gespeichert wird. 
+
+_DMS-Export-Images-Ordner_
+
+Hier wird der Verzeichnis-Pfad zu dem Speicherort eingetragen, an dem die Images nach dem Export gespeichert werden. 
+
+_DMS-Export-Success-Ordner_
+
+
+
 DMS-Export-Error-Ordner
-Erzeuge Vorgangsordner
-Zeitüberschreitung (ms)
+
+
+
+_Erzeuge Vorgangsordner_
+
+
+
+_Zeitüberschreitung (ms)_
+
 
 
 In der SLUB werden unter Technische Daten nur die Felder Internes Speicherformat und DMS Exportformat mit Mets ausgefüllt. 
@@ -85,6 +110,9 @@ Goobi unterstützt in der Version 1.5.1. insgesamt drei unterschiedliche Dateifo
 RDF
 
 Beim RDF-Format handelt es sich um ein älteres proprietäres XML-Format, das sämtliche Struktur- und Metadaten sowie die Paginierungen weitestgehend abbilden kann. Problematisch ist dieses Format lediglich im Hinblick auf spezielle Paginierungssequenzen. Insbesondere bei der Blatt- und Spaltenzählung können die besonderen Zählweisen nicht durch dieses Format gespeichert werden, so dass die Paginierungssequenzen verloren gehen. Die Speicherung von der verbreiteten Seitenzählung ist jedoch vollkommen unproblematisch durch RDF.
+
+Update Februar 2016: Dies ist obsolet und soll sollte nicht genutzt werden. Er diente früher dem Export von AgoraXML. 
+Siehe auch [Regelsatz XML Datei](https://github.com/goobi/goobi-production/wiki/Regelsatz-XML-Datei)
 
 xStream
 
