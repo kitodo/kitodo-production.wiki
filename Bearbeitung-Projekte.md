@@ -1,5 +1,7 @@
 # Einleitung
 
+[Projekte](https://github.com/goobi/goobi-production/wiki/Projekt) dienen der Verwaltung von Digitalisierungsprojekten. Um dies zu ermöglichen, sind mehrere Einstellungen notwendig. Darunter unter anderem die Speicherorte für die Metadaten und Images, die Bildung der PURL, die URL des Rechteinhabers, und weitere. Diese werden in den folgenden Abschnitten erläutert. 
+
 Die Einstiegsseite unter dem Menüpunkt *Projekte* bietet eine Übersicht über bereits vorhandene Projekte. Diese lassen sich in der Spalte *Aktionen* über den Button Bearbeiten ![](images/Icon_Benutzer_bearbeiten.gif) editieren. Über den Link *Neues Projekt anlegen* öffnet sich die Tabelle zur Definition eines neuen Projektes.
 
 ![](images/Projekt1.jpg)
@@ -54,7 +56,7 @@ _DMS-Export-Success-Ordner_
 
 
 
-DMS-Export-Error-Ordner
+_DMS-Export-Error-Ordner_
 
 
 
@@ -82,6 +84,57 @@ Siehe auch: [Export](https://github.com/goobi/goobi-production/wiki/Export).
 ![](images/Projekt7_fulltext.jpg) 
 
 Die Inhalte der Felder müssen in jeder Bibliothek bestimmt werden. Sie können aber zum Teil für weitere Projekte nachgenutzt werden.
+
+Folgende Felder können belegt werden: 
+
+_METS Rechteinhaber_
+
+Hier wird der offizielle Name der Institution eingetragen, die die Rechte an den Dokumenten hält. 
+
+_METS Rechteinhaber Logo_
+
+Hier wird der Verzeichnis-Pfad zu dem Speicherort eingetragen, an dem das Logo des Rechteinhabers vorgehalten wird.
+
+_METS Rechteinhaber URL_
+
+Hier wird die URL des Rechteinhabers eingetragen. 
+
+_METS Rechteinhaber Kontakt_
+
+Hier wird eine gültige E-Mail-Adresse des Rechteinhabers eingetragen. 
+
+_METS Digiprov Referenz_
+
+
+
+_METS Digiprov Präsentation_
+
+
+
+_METS Digiprov Referenz (Anker)_ 
+
+
+
+_METS Digiprov Präsentation (Anker)_
+
+
+
+_METS Pointer Pfad_
+
+
+
+_METS Pointer Pfad (Anker)_
+
+
+
+_METS PURL (logische Struktur)_
+
+Hier wird die Struktur der PURL der Digitalisate festgelegt. Diese besteht aus einem zu definierenden Prefix (zum Beispiel: _http://digital.slub-dresden.de/id_) und einem automatisch ergänzten eindeutigen Identifier (zum Beispiel: _$(meta.CatalogIDDigital)_). Der Identifier besteht in diesem Beispiel aus der ID der Titelaufnahme im genutzten Katalog. 
+
+_METS ContentIDs (physische Struktur)_
+
+
+
 
 Unter *Mets Dateigruppen* werden Angaben zur Bereitstellung der Images, beziehungsweise des Volltextes in der Präsentation eingegeben. Diese Dateigruppen orientieren sich an den DFG Praxisregeln. Es handelt sich diese: 
 
