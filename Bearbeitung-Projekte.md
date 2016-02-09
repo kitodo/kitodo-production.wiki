@@ -105,19 +105,27 @@ Hier wird eine gültige E-Mail-Adresse des Rechteinhabers eingetragen.
 
 _METS Digiprov Referenz_
 
+Hier wird der Pfad eingegeben, der auf den Nachweis des Digitalisats führt. Dies kann zum Beispiel ein Katalog sein. 
 
+Der Pfad kann aus zwei Elementen erstellt werden: Einem festen Prefix (zum Beispiel: _http://dienste.slub-dresden.de/cgi-bin/FOZK.pl?PPN=_) und einer Variablen, die automatisch durch den eindeutigen Identifier (zum Beispiel: _$(meta.topstruct.CatalogIDDigital)_) ersetzt werden kann. Der Identifier besteht in diesem Beispiel aus der ID der Titelaufnahme im genutzten Katalog (SWB).
 
 _METS Digiprov Präsentation_
 
+Hier wird der Pfad eingegeben, der zu dem Digitalisat führt. 
 
+Der Pfad kann aus zwei Elementen erstellt werden: Einem festen Prefix (zum Beispiel: _http://digital.slub-dresden.de/id_) und einer Variablen, die automatisch durch den eindeutigen Identifier (zum Beispiel: _meta.CatalogIDDigital_) ersetzt werden kann. Der Identifier besteht in diesem Beispiel aus der ID der Titelaufnahme im genutzten Katalog (SWB).
 
 _METS Digiprov Referenz (Anker)_ 
 
+Hier wird der Pfad eingegeben, der auf den Nachweis der Gesamtheit des Digitalisats (Anker) führt. Dies kann zum Beispiel ein Katalog sein. 
 
+In der SLUB wird dieser Pfad zusammengesetzt wie derjenige in _METS Digiprov Referenz_. 
 
 _METS Digiprov Präsentation (Anker)_
 
+Hier wird der Pfad eingegeben, der auf die Gesamtheit des Digitalisats (Anker) führt. Dies kann zum Beispiel ein Katalog sein. 
 
+In der SLUB wird dieser Pfad zusammengesetzt wie derjenige in _METS Digiprov Präsentation_. 
 
 _METS Pointer Pfad_
 
@@ -129,7 +137,7 @@ _METS Pointer Pfad (Anker)_
 
 _METS PURL (logische Struktur)_
 
-Hier wird die Struktur der PURL der Digitalisate festgelegt. Diese besteht aus einem zu definierenden Prefix (zum Beispiel: _http://digital.slub-dresden.de/id_) und einem automatisch ergänzten eindeutigen Identifier (zum Beispiel: _$(meta.CatalogIDDigital)_). Der Identifier besteht in diesem Beispiel aus der ID der Titelaufnahme im genutzten Katalog. 
+Hier wird die Struktur der PURL der Digitalisate festgelegt. Diese besteht aus einem zu definierenden Prefix (zum Beispiel: _http://digital.slub-dresden.de/id_) und einem automatisch ergänzten eindeutigen Identifier (zum Beispiel: _$(meta.CatalogIDDigital)_). Der Identifier besteht in diesem Beispiel aus der ID der Titelaufnahme im genutzten Katalog (SWB). 
 
 _METS ContentIDs (physische Struktur)_
 
