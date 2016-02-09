@@ -121,10 +121,10 @@ Hier zum Beispiel in den Bereich Digitale Herkunftsangaben (DIGIPROV):
 			<mets:xmlData>
 				<dv:links>
 					<dv:reference>
-					http://dienste.slub-dresden.de/cgi-bin/FOZK.pl?PPN=364572701
+					http://dienste.slub-dresden.de/cgi-bin/FOZK.pl?PPN=38192260X
 					</dv:reference>
 					<dv:presentation>
-					http://digital.slub-dresden.de/id364572701-19231000
+					http://digital.slub-dresden.de/id38192260X-19030000
 					</dv:presentation>
 				</dv:links>
 			</mets:xmlData>
@@ -225,6 +225,23 @@ _Validierung gegen Ordner_
 
 Für den Inhalt dieses Felds gibt es keine gesicherten Erkenntnisse.  
 
+In der METS-Datei sieht das Ergebnis zum Beispiel so aus: 
+
+---
+
+<mets:file ID="FILE_0096_FULLTEXT" MIMETYPE="text/xml">
+<mets:FLocat LOCTYPE="URL" xlink:href="http://digital.slub-dresden.de/fileadmin/data/351392440/351392440_ocr/00000096.xml"/>
+</mets:file>
+
+
+<mets:file ID="FILE_0046_DEFAULT" MIMETYPE="image/jpeg">
+<mets:FLocat LOCTYPE="URL" xlink:href="http://digital.slub-dresden.de/fileadmin/data/38192260X-19030000/38192260X-19030000_tif/jpegs/00000046.tif.medium.jpg"/>
+</mets:file>
+
+
+<mets:file ID="FILE_0113_ORIGINAL" MIMETYPE="image/jpeg"><mets:FLocat LOCTYPE="URL" xlink:href="http://digital.slub-dresden.de/fileadmin/data/364572701-19231000/364572701-19231000_tif/jpegs/00000096.tif.original.jpg"/></mets:file>
+
+---
 
 
 Über Dateigruppe hinzufügen kann eine Gruppe hinzugefügt werden. Über das Symbol ![](images/Icon_Benutzer_bearbeiten.gif) lässt sich eine vorhandene Gruppe bearbeiten, bzw. über das Symbol ![](images/Icon_Metadaten_löschen.jpg) löschen. Die Angaben müssen in jeder Einrichtung festgelegt werden. Es könnte zum Beispiel so aussehen:
