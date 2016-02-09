@@ -83,54 +83,7 @@ Siehe auch: [Export](https://github.com/goobi/goobi-production/wiki/Export).
 
 ![](images/Projekt7_fulltext.jpg) 
 
-Die Inhalte der Felder sind für den METS-Export notwendig und müssen in jeder Institution bestimmt werden. Sie können aber für weitere Projekte nachgenutzt werden. 
-
-Vorbemerkung: 
-
-Die Angaben werden in die Mets/MODS geschrieben. 
-
-Hier zum Beispiel in den Bereich Rechte (RIGHTS): 
-
----
-	<mets:rightsMD ID="RIGHTS">
-		<mets:mdWrap MDTYPE="OTHER" MIMETYPE="text/xml" OTHERMDTYPE="DVRIGHTS">
-			<mets:xmlData>
-				<dv:rights>
-					<dv:owner>
-					Sächsische Landesbibliothek - Staats- und Universitätsbibliothek Dresden
-					</dv:owner>
-					<dv:ownerLogo>
-					http://digital.slub-dresden.de/fileadmin/images/dfgviewer_logo_slub.gif
-					</dv:ownerLogo><dv:ownerSiteURL>
-					http://www.slub-dresden.de/
-					</dv:ownerSiteURL>
-					<dv:ownerContact>
-					mailto:sebastian.meyer@slub-dresden.de
-					</dv:ownerContact>
-				</dv:rights>
-			</mets:xmlData>
-		</mets:mdWrap>
-	</mets:rightsMD>
----
-
-Hier zum Beispiel in den Bereich Digitale Herkunftsangaben (DIGIPROV): 
-
----
-	<mets:digiprovMD ID="DIGIPROV">
-		<mets:mdWrap MDTYPE="OTHER" MIMETYPE="text/xml" OTHERMDTYPE="DVLINKS">
-			<mets:xmlData>
-				<dv:links>
-					<dv:reference>
-					http://dienste.slub-dresden.de/cgi-bin/FOZK.pl?PPN=38192260X
-					</dv:reference>
-					<dv:presentation>
-					http://digital.slub-dresden.de/id38192260X-19030000
-					</dv:presentation>
-				</dv:links>
-			</mets:xmlData>
-		</mets:mdWrap>
-	</mets:rightsMD>
----
+Die Inhalte der Felder sind für den METS-Export notwendig und müssen in jeder Institution bestimmt werden. Sie können aber für weitere Projekte nachgenutzt werden, wenn sich zum Beispiel die Rechtesituation nicht ändert. 
 
 
 Folgende Felder können belegt werden: 
@@ -191,6 +144,49 @@ _METS ContentIDs (physische Struktur)_
 
 
 
+**Beispiel**: Hier zum Beispiel in dem Bereich Rechte (RIGHTS): 
+
+---
+	<mets:rightsMD ID="RIGHTS">
+		<mets:mdWrap MDTYPE="OTHER" MIMETYPE="text/xml" OTHERMDTYPE="DVRIGHTS">
+			<mets:xmlData>
+				<dv:rights>
+					<dv:owner>
+					Sächsische Landesbibliothek - Staats- und Universitätsbibliothek Dresden
+					</dv:owner>
+					<dv:ownerLogo>
+					http://digital.slub-dresden.de/fileadmin/images/dfgviewer_logo_slub.gif
+					</dv:ownerLogo><dv:ownerSiteURL>
+					http://www.slub-dresden.de/
+					</dv:ownerSiteURL>
+					<dv:ownerContact>
+					mailto:sebastian.meyer@slub-dresden.de
+					</dv:ownerContact>
+				</dv:rights>
+			</mets:xmlData>
+		</mets:mdWrap>
+	</mets:rightsMD>
+---
+
+**Beispiel**: Hier zum Beispiel in den Bereich Digitale Herkunftsangaben (DIGIPROV): 
+
+---
+	<mets:digiprovMD ID="DIGIPROV">
+		<mets:mdWrap MDTYPE="OTHER" MIMETYPE="text/xml" OTHERMDTYPE="DVLINKS">
+			<mets:xmlData>
+				<dv:links>
+					<dv:reference>
+					http://dienste.slub-dresden.de/cgi-bin/FOZK.pl?PPN=38192260X
+					</dv:reference>
+					<dv:presentation>
+					http://digital.slub-dresden.de/id38192260X-19030000
+					</dv:presentation>
+				</dv:links>
+			</mets:xmlData>
+		</mets:mdWrap>
+	</mets:rightsMD>
+---
+
 _METS Dateigruppen_
 
 Unter *Mets Dateigruppen* werden Angaben zur Bereitstellung der Images, beziehungsweise des Volltextes in der Präsentation eingegeben. Diese Dateigruppen orientieren sich an den DFG Praxisregeln. Es handelt sich um diese: 
@@ -229,7 +225,7 @@ In der METS-Datei sieht das Ergebnis zum Beispiel so aus:
 
 
 
-Dateigruppe FULLTEXT: 
+**Beispiel**: Dateigruppe FULLTEXT: 
 
 ---
 	<mets:file ID="FILE_0096_FULLTEXT" MIMETYPE="text/xml">
@@ -238,7 +234,7 @@ Dateigruppe FULLTEXT:
 ---
 
 
-Dateigruppe MEDIUM: 
+**Beispiel**: Dateigruppe MEDIUM: 
 
 ---
 
@@ -248,7 +244,7 @@ Dateigruppe MEDIUM:
 
 ---
 
-Dateigruppe ORIGINAL: 
+**Beispiel**: Dateigruppe ORIGINAL: 
 
 ---
 
