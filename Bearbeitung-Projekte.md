@@ -207,7 +207,7 @@ In diesem Feld wird der Name der Dateigruppe eingetragen. Dieser sollte die Art 
 
 _Pfad_
 
-In diesem Feld wird der Pfad eingetragen, der den Ort benennt, an dem die Dateien gespeichert werden. Dies ist notwendig, um in der METS-Datei die Dateiverlinkungen abbilden zu können. Der Identifier muss hier als Variable angegeben werden (zum Beispiel $(meta.CatalogIDDigital))!  
+In diesem Feld wird der Pfad eingetragen, der den Ort benennt, an dem die Dateien gespeichert werden. Dies ist notwendig, um in der METS-Datei die Dateiverlinkungen abbilden zu können. Der Identifier muss hier als Variable angegeben werden (zum Beispiel _$(meta.CatalogIDDigital)_)!  
 
 _Mime Typ_
 
@@ -232,7 +232,6 @@ In der METS-Datei sieht das Ergebnis zum Beispiel so aus:
 	<mets:FLocat LOCTYPE="URL" xlink:href="http://digital.slub-dresden.de/fileadmin/data/351392440/351392440_ocr/00000096.xml"/>
 	</mets:file>
 ---
-
 
 **Beispiel**: Dateigruppe MEDIUM: 
 
