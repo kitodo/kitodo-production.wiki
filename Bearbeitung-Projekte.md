@@ -113,8 +113,8 @@ Hier zum Beispiel in den Bereich Rechte (RIGHTS):
 	</mets:rightsMD>
 ---
 
-
 Hier zum Beispiel in den Bereich Digitale Herkunftsangaben (DIGIPROV): 
+
 ---
 	<mets:digiprovMD ID="DIGIPROV">
 		<mets:mdWrap MDTYPE="OTHER" MIMETYPE="text/xml" OTHERMDTYPE="DVLINKS">
@@ -131,7 +131,6 @@ Hier zum Beispiel in den Bereich Digitale Herkunftsangaben (DIGIPROV):
 		</mets:mdWrap>
 	</mets:rightsMD>
 ---
-
 
 
 Folgende Felder können belegt werden: 
@@ -191,6 +190,9 @@ Hier wird die Struktur der PURL der Digitalisate festgelegt. Diese besteht aus e
 _METS ContentIDs (physische Struktur)_
 
 
+
+_METS Dateigruppen_
+
 Unter *Mets Dateigruppen* werden Angaben zur Bereitstellung der Images, beziehungsweise des Volltextes in der Präsentation eingegeben. Diese Dateigruppen orientieren sich an den DFG Praxisregeln. Es handelt sich um diese: 
 
 * DEFAULT
@@ -203,23 +205,23 @@ Unter *Mets Dateigruppen* werden Angaben zur Bereitstellung der Images, beziehun
 
 Jede Dateigruppe muss mit zusätzlichen Informationen angereichert werden: 
 
-* Name
+_Name_
 
 In diesem Feld wird der Name der Dateigruppe eingetragen. Dieser sollte die Art der Gruppe beschreiben, wie zum Beispiel THUMBS für Vorschaubilder oder FULLTEXT für Volltext-Dateien. 
 
-* Pfad
+_Pfad_
 
 In diesem Feld wird der Pfad eingetragen, der den Ort benennt, an dem die Dateien gespeichert werden. Dies ist notwendig, um in der METS-Datei die Dateiverlinkungen abbilden zu können. Der Identifier muss hier als Variable angegeben werden (zum Beispiel $(meta.CatalogIDDigital))!  
 
-* Mime Typ
+_Mime Typ_
 
 In diesem Feld wird angegeben um welche Datei es sich handelt. "image/jpeg" zum Beispiel gibt an, dass es sich um eine Bilddatei im JPG-Format handelt. 
 
-* Suffix
+_Suffix_
 
 In diesem Feld wird eingetragen, wie der Pfad enden soll, zum Beispiel "tif.medium.jpg" 
 
-* Validierung gegen Ordner
+_Validierung gegen Ordner_
 
 Für den Inhalt dieses Felds gibt es keine gesicherten Erkenntnisse.  
 
