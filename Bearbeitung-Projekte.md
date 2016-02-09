@@ -233,6 +233,9 @@ In der METS-Datei sieht das Ergebnis zum Beispiel so aus:
 <mets:FLocat LOCTYPE="URL" xlink:href="http://digital.slub-dresden.de/fileadmin/data/351392440/351392440_ocr/00000096.xml"/>
 </mets:file>
 
+---
+
+---
 
 <mets:file ID="FILE_0046_DEFAULT" MIMETYPE="image/jpeg">
 <mets:FLocat LOCTYPE="URL" xlink:href="http://digital.slub-dresden.de/fileadmin/data/38192260X-19030000/38192260X-19030000_tif/jpegs/00000046.tif.medium.jpg"/>
