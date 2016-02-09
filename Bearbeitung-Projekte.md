@@ -230,6 +230,7 @@ In der METS-Datei sieht das Ergebnis zum Beispiel so aus:
 
 
 Dateigruppe FULLTEXT: 
+
 ---
 	<mets:file ID="FILE_0096_FULLTEXT" MIMETYPE="text/xml">
 	<mets:FLocat LOCTYPE="URL" xlink:href="http://digital.slub-dresden.de/fileadmin/data/351392440/351392440_ocr/00000096.xml"/>
