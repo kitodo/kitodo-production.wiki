@@ -83,7 +83,34 @@ Siehe auch: [Export](https://github.com/goobi/goobi-production/wiki/Export).
 
 ![](images/Projekt7_fulltext.jpg) 
 
-Die Inhalte der Felder sind für den METS-Export notwendig und müssen in jeder Institution bestimmt werden. Sie können aber für weitere Projekte nachgenutzt werden.
+Die Inhalte der Felder sind für den METS-Export notwendig und müssen in jeder Institution bestimmt werden. Sie können aber für weitere Projekte nachgenutzt werden. 
+
+Vorbemerkung: 
+
+Die Angaben werden in die Mets/MODS geschrieben: 
+
+---
+	<MetadataType>
+	<mets:rightsMD ID="RIGHTS">
+		<mets:mdWrap MDTYPE="OTHER" MIMETYPE="text/xml" OTHERMDTYPE="DVRIGHTS">
+			<mets:xmlData><dv:rights>
+				<dv:owner>
+				Sächsische Landesbibliothek - Staats- und Universitätsbibliothek Dresden
+				</dv:owner>
+				<dv:ownerLogo>
+				http://digital.slub-dresden.de/fileadmin/images/dfgviewer_logo_slub.gif
+				</dv:ownerLogo><dv:ownerSiteURL>
+				http://www.slub-dresden.de/
+				</dv:ownerSiteURL>
+				<dv:ownerContact>
+				mailto:sebastian.meyer@slub-dresden.de
+				</dv:ownerContact>
+				</dv:rights>
+			</mets:xmlData>
+		</mets:mdWrap>
+	</mets:rightsMD>
+---
+
 
 Folgende Felder können belegt werden: 
 
