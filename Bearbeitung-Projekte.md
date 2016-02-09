@@ -87,30 +87,50 @@ Die Inhalte der Felder sind für den METS-Export notwendig und müssen in jeder 
 
 Vorbemerkung: 
 
-Die Angaben werden in die Mets/MODS geschrieben (als Beispiel die Angaben für den Bereich Rechte): 
+Die Angaben werden in die Mets/MODS geschrieben. 
+
+Hier zum Beispiel in den Bereich Rechte (RIGHTS): 
 
 ---
-	<MetadataType>
 	<mets:rightsMD ID="RIGHTS">
 		<mets:mdWrap MDTYPE="OTHER" MIMETYPE="text/xml" OTHERMDTYPE="DVRIGHTS">
-			<mets:xmlData><dv:rights>
-				<dv:owner>
-				Sächsische Landesbibliothek - Staats- und Universitätsbibliothek Dresden
-				</dv:owner>
-				<dv:ownerLogo>
-				http://digital.slub-dresden.de/fileadmin/images/dfgviewer_logo_slub.gif
-				</dv:ownerLogo><dv:ownerSiteURL>
-				http://www.slub-dresden.de/
-				</dv:ownerSiteURL>
-				<dv:ownerContact>
-				mailto:sebastian.meyer@slub-dresden.de
-				</dv:ownerContact>
+			<mets:xmlData>
+				<dv:rights>
+					<dv:owner>
+					Sächsische Landesbibliothek - Staats- und Universitätsbibliothek Dresden
+					</dv:owner>
+					<dv:ownerLogo>
+					http://digital.slub-dresden.de/fileadmin/images/dfgviewer_logo_slub.gif
+					</dv:ownerLogo><dv:ownerSiteURL>
+					http://www.slub-dresden.de/
+					</dv:ownerSiteURL>
+					<dv:ownerContact>
+					mailto:sebastian.meyer@slub-dresden.de
+					</dv:ownerContact>
 				</dv:rights>
 			</mets:xmlData>
 		</mets:mdWrap>
 	</mets:rightsMD>
 ---
 
+
+Hier zum Beispiel in den Bereich Digitale Herkunftsangaben (DIGIPROV): 
+---
+	<mets:digiprovMD ID="DIGIPROV">
+		<mets:mdWrap MDTYPE="OTHER" MIMETYPE="text/xml" OTHERMDTYPE="DVLINKS">
+			<mets:xmlData>
+				<dv:links>
+					<dv:reference>
+					http://dienste.slub-dresden.de/cgi-bin/FOZK.pl?PPN=364572701
+					</dv:reference>
+					<dv:presentation>
+					http://digital.slub-dresden.de/id364572701-19231000
+					</dv:presentation>
+				</dv:links>
+			</mets:xmlData>
+		</mets:mdWrap>
+	</mets:rightsMD>
+---
 
 
 
@@ -126,7 +146,7 @@ Hier wird der Verzeichnis-Pfad zu dem Speicherort eingetragen, an dem das Logo d
 
 _METS Rechteinhaber URL_
 
-Hier wird die URL des Rechteinhabers eingetragen. 
+Hier wird die URL der Webseite des Rechteinhabers eingetragen. 
 
 _METS Rechteinhaber Kontakt_
 
@@ -171,9 +191,7 @@ Hier wird die Struktur der PURL der Digitalisate festgelegt. Diese besteht aus e
 _METS ContentIDs (physische Struktur)_
 
 
-
-
-Unter *Mets Dateigruppen* werden Angaben zur Bereitstellung der Images, beziehungsweise des Volltextes in der Präsentation eingegeben. Diese Dateigruppen orientieren sich an den DFG Praxisregeln. Es handelt sich diese: 
+Unter *Mets Dateigruppen* werden Angaben zur Bereitstellung der Images, beziehungsweise des Volltextes in der Präsentation eingegeben. Diese Dateigruppen orientieren sich an den DFG Praxisregeln. Es handelt sich um diese: 
 
 * DEFAULT
 * DOWNLOAD
@@ -182,6 +200,30 @@ Unter *Mets Dateigruppen* werden Angaben zur Bereitstellung der Images, beziehun
 * MIN
 * ORIGINAL
 * THUMBS
+
+Jede Dateigruppe muss mit zusätzlichen Informationen angereichert werden: 
+
+* Name
+
+In diesem Feld wird der Name der Dateigruppe eingetragen. Dieser sollte die Art der Gruppe beschreiben, wie zum Beispiel THUMBS für Vorschaubilder oder FULLTEXT für Volltext-Dateien. 
+
+* Pfad
+
+In diesem Feld wird der Pfad eingetragen, der den Ort benennt, an dem die Dateien gespeichert werden. Dies ist notwendig, um in der METS-Datei die Dateiverlinkungen abbilden zu können. Der Identifier muss hier als Variable angegeben werden (zum Beispiel $(meta.CatalogIDDigital))!  
+
+* Mime Typ
+
+In diesem Feld wird angegeben um welche Datei es sich handelt. "image/jpeg" zum Beispiel gibt an, dass es sich um eine Bilddatei im JPG-Format handelt. 
+
+* Suffix
+
+In diesem Feld wird eingetragen, wie der Pfad enden soll, zum Beispiel "tif.medium.jpg" 
+
+* Validierung gegen Ordner
+
+Für den Inhalt dieses Felds gibt es keine gesicherten Erkenntnisse.  
+
+
 
 Über Dateigruppe hinzufügen kann eine Gruppe hinzugefügt werden. Über das Symbol ![](images/Icon_Benutzer_bearbeiten.gif) lässt sich eine vorhandene Gruppe bearbeiten, bzw. über das Symbol ![](images/Icon_Metadaten_löschen.jpg) löschen. Die Angaben müssen in jeder Einrichtung festgelegt werden. Es könnte zum Beispiel so aussehen:
 
