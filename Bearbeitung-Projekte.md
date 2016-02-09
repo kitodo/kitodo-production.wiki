@@ -87,7 +87,7 @@ Die Inhalte der Felder sind für den METS-Export notwendig und müssen in jeder 
 
 Vorbemerkung: 
 
-Die Angaben werden in die Mets/MODS geschrieben: 
+Die Angaben werden in die Mets/MODS geschrieben (als Beispiel die Angaben für den Bereich Rechte): 
 
 ---
 	<MetadataType>
@@ -112,6 +112,8 @@ Die Angaben werden in die Mets/MODS geschrieben:
 ---
 
 
+
+
 Folgende Felder können belegt werden: 
 
 _METS Rechteinhaber_
@@ -120,7 +122,7 @@ Hier wird der offizielle Name der Institution eingetragen, die die Rechte an den
 
 _METS Rechteinhaber Logo_
 
-Hier wird der Verzeichnis-Pfad zu dem Speicherort eingetragen, an dem das Logo des Rechteinhabers vorgehalten wird.
+Hier wird der Verzeichnis-Pfad zu dem Speicherort eingetragen, an dem das Logo des Rechteinhabers vorgehalten wird. Dieser Pfad kann auch dafür genutzt werden, dass im DFG-Viewer das Logo der Institution angezeigt wird, die das Digitalisat bereitstellt. 
 
 _METS Rechteinhaber URL_
 
