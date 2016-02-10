@@ -14,7 +14,7 @@ See http://wiki.goobi.org/index.php/Hauptseite for the German Goobi wiki.
 
 * [Anwendungsfälle und weitere Themen](https://github.com/goobi/goobi-production/wiki/Anwendungsf%C3%A4lle-und-weitere-Themen): Diese Seite enhält Links zu Anwenderthemen. 
 
-Weitere Informationen: 
+Weitere Informationen zu Goobi finden Sie unter: 
 
 _Webseite Goobi_:
 
@@ -24,7 +24,7 @@ Auf dieser Seite finden sich Informationen zum Goobi-Verein, Anwendertreffen, ..
 _Bountysource_:
 
 https://www.bountysource.com/teams/goobi
-Hier kann für Goobi-Entwicklungen gespendet werden.
+Auf dieser Seite kann für Goobi-Entwicklungen gespendet werden.
 
 _Mailingliste_:
 
