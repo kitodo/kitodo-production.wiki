@@ -1,9 +1,5 @@
 Welcome to the goobi-production wiki!
 
-See http://wiki.goobi.org/index.php/Hauptseite for the German Goobi wiki.
-
-
-
 **Dieses Wiki befindet sich zur Zeit im Aufbau.** Folgende Inhalte werden zur Zeit eingepflegt: 
 
 * [Anwenderdokumentation Goobi.Production CE 1.10](https://github.com/goobi/goobi-production/wiki/Anwenderdokumentation-Goobi.Production-CE-1.10): Diese Seite enthält Informationen für Benutzer, die in Goobi.Production Digitalisate erstellen/bearbeiten wollen. 
@@ -25,6 +21,11 @@ _Bountysource_:
 
 * https://www.bountysource.com/teams/goobi 
 * Auf dieser Seite kann für Goobi-Entwicklungen gespendet werden.
+
+_Goobi-Wiki_
+
+* http://wiki.goobi.org/index.php/Hauptseite 
+* Auf dieser Seite findet sich das Vorgänger-Wiki. 
 
 _Mailingliste_:
 
