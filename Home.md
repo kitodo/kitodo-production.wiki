@@ -1,15 +1,26 @@
-Welcome to the goobi-production wiki!
+**Willkommen auf dem Goobi.Production-Wiki. Dieses Wiki befindet sich zur Zeit im Aufbau.** Folgende Inhalte werden zur Zeit eingepflegt: 
 
-**Dieses Wiki befindet sich zur Zeit im Aufbau.** Folgende Inhalte werden zur Zeit eingepflegt: 
+[Anwenderdokumentation Goobi.Production CE 1.10](https://github.com/goobi/goobi-production/wiki/Anwenderdokumentation-Goobi.Production-CE-1.10): 
 
-* [Anwenderdokumentation Goobi.Production CE 1.10](https://github.com/goobi/goobi-production/wiki/Anwenderdokumentation-Goobi.Production-CE-1.10): Diese Seite enthält Informationen für Benutzer, die in Goobi.Production Digitalisate erstellen/bearbeiten wollen. 
+Diese Seite enthält Informationen für Benutzer, die in Goobi.Production Digitalisate erstellen/bearbeiten wollen. 
 
-* [Installationsanleitung für Goobi.Production CE 1.10](https://github.com/goobi/goobi-production/wiki/Installationsanleitung-f%C3%BCr-Goobi.Production-CE-1.10): Diese Seite enthält Informationen für Benutzer, die in Goobi.Production installieren wollen. 
+[Installationsanleitung für Goobi.Production CE 1.10](https://github.com/goobi/goobi-production/wiki/Installationsanleitung-f%C3%BCr-Goobi.Production-CE-1.10): 
 
-* [New features for METS Editor](https://github.com/goobi/goobi-production/wiki/New-features-for-METS-Editor): Diese Seite enthält Vorschläge zur Verbesserung des METS-Editors. 
+Diese Seite enthält Informationen für Benutzer, die in Goobi.Production installieren wollen. 
 
-* [Anwendungsfälle und weitere Themen](https://github.com/goobi/goobi-production/wiki/Anwendungsf%C3%A4lle-und-weitere-Themen): Diese Seite enhält Links zu Anwenderthemen. 
+[New features for METS Editor](https://github.com/goobi/goobi-production/wiki/New-features-for-METS-Editor): 
 
+Diese Seite enthält Vorschläge zur Verbesserung des METS-Editors. 
+
+[Anwendungsfälle und weitere Themen](https://github.com/goobi/goobi-production/wiki/Anwendungsf%C3%A4lle-und-weitere-Themen): 
+
+Diese Seite enhält Links zu Anwenderthemen. 
+
+
+Sie finden die Links zu diesen Bereichen auch in der Siderbar, die sich immer auf der linken Seite befindet. Unter "Pages", das sich darüber befindet, können alle vorhandenen Artikel des Wikis alphabetisch aufgelistet werden. 
+ 
+--- 
+ 
 Weitere Informationen zu Goobi finden Sie unter: 
 
 _Webseite Goobi_:
