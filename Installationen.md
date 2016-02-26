@@ -1,8 +1,8 @@
 Diese Auflistung von Goobi-Installationen soll Anwendern und Entwicklern bei der Entscheidung, welche Softwareversionen relevant sind, helfen. Für Entwickler ist wichtig zu wissen, ob noch ältere Softwareversionen abgekündigt werden können. Anwender interessiert vielleicht, ob die Kombination Goobi.Production Version x mit Tomcat Version y funktioniert.
 
-| Institution | OS            | Goobi.Production | Webserver   | JSP Engine  | Viewer             | Notes |
-| :---        | :---          | :---             | :---        | :---        | :---               | :---  |
-| [UB Mannheim](https://www.bib.uni-mannheim.de/) | Debian Jessie | 1.11.0 | Apache2 2.4 | Tomcat 6.0 | [Goobi.Presentation](http://digi.bib.uni-mannheim.de/) | |
+| Institution | OS   | Goobi.Production | Webserver   | JSP Engine  | Database | Viewer | Notes |
+| :---        | :--- | :---             | :---        | :---        | :---     | :---   | :---  |
+| [UB Mannheim](https://www.bib.uni-mannheim.de/) | Debian Jessie | 1.11.0 | Apache2 2.4 | Tomcat 6.0 | MySQL 5.5 | [Goobi.Presentation](http://digi.bib.uni-mannheim.de/) | |
 
 **Legende**:
 
@@ -11,5 +11,6 @@ Diese Auflistung von Goobi-Installationen soll Anwendern und Entwicklern bei der
 * **Goobi.Production** Version der Software
 * **Webserver** Name und Version des Webservers (typischerweise Apache2, Version 2.2 oder 2.4)
 * **JSP Engine** Name und Version der Software für Java Server Pages (JSP) (typischerweise Tomcat)
+* **Database** Name und Version der Datenbank (typischerweise MySQL oder MariaDB)
 * **Viewer** Name (und optional Version, optional mit Link auf Website) der Viewer Software (beispielsweise Goobi.Presentation oder Intranda Viewer)
 * **Notes** Anmerkungen (optional)
