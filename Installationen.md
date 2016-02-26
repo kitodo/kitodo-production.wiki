@@ -2,8 +2,9 @@ Diese Auflistung von Goobi-CE-Installationen soll Anwendern und Entwicklern bei 
 
 | Institution | OS   | Goobi.Production | Webserver   | JSP Engine  | Database | Viewer | Notes |
 | :---        | :--- | :---             | :---        | :---        | :---     | :---   | :---  |
-| [UB Mannheim](https://www.bib.uni-mannheim.de/) | Debian Jessie | 1.11.0 | Apache2 2.4 | Tomcat 6.0 | MySQL 5.5 | [Goobi.Presentation](http://digi.bib.uni-mannheim.de/) | |
 | [SLUB Dresden](https://www.slub-dresden.de.de/) | Debian Wheezy | 1.11.0 | Apache2 2.2 | Tomcat 7.0 | MySQL 5.5 | [Goobi.Presentation](http://digital.slub-dresden.de/) | MySQL mit MyISAM Engine und latin1_swedish_ci als Collation / Charset |
+| [UB Mannheim](https://www.bib.uni-mannheim.de/) | Debian Jessie | 1.11.0 | Apache2 2.4 | Tomcat 6.0 | MySQL 5.5 | [Goobi.Presentation](http://digi.bib.uni-mannheim.de/) | |
+
 
 **Legende**:
 
