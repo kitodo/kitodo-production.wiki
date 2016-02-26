@@ -9,7 +9,7 @@ Diese Auflistung von Goobi-CE-Installationen soll Anwendern und Entwicklern bei 
 
 * **Institution** Name der Institution (optional mit Link auf Website). Bitte Liste alphabetisch nach diesem Namen sortieren.
 * **OS** Betriebsystem (typischerweise Name und Version der Linux-Distribution)
-* **Goobi.Production** Version der Software
+* **Goobi.Production CE** Version der CE Software
 * **Webserver** Name und Version des Webservers (typischerweise Apache2, Version 2.2 oder 2.4)
 * **JSP Engine** Name und Version der Software für Java Server Pages (JSP) (typischerweise Tomcat)
 * **Database** Name und Version der Datenbank (typischerweise MySQL oder MariaDB)
