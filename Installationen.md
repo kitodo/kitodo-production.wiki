@@ -1,8 +1,9 @@
-Diese Auflistung von Goobi-Installationen soll Anwendern und Entwicklern bei der Entscheidung, welche Softwareversionen relevant sind, helfen. Für Entwickler ist wichtig zu wissen, ob noch ältere Softwareversionen abgekündigt werden können. Anwender interessiert vielleicht, ob die Kombination Goobi.Production Version x mit Tomcat Version y funktioniert.
+Diese Auflistung von Goobi-CE-Installationen soll Anwendern und Entwicklern bei der Entscheidung, welche Softwareversionen relevant sind, helfen. Für Entwickler ist wichtig zu wissen, ob noch ältere Softwareversionen abgekündigt werden können. Anwender interessiert vielleicht, ob die Kombination Goobi.Production CE Version x mit Tomcat Version y funktioniert.
 
 | Institution | OS   | Goobi.Production | Webserver   | JSP Engine  | Database | Viewer | Notes |
 | :---        | :--- | :---             | :---        | :---        | :---     | :---   | :---  |
 | [UB Mannheim](https://www.bib.uni-mannheim.de/) | Debian Jessie | 1.11.0 | Apache2 2.4 | Tomcat 6.0 | MySQL 5.5 | [Goobi.Presentation](http://digi.bib.uni-mannheim.de/) | |
+| [SLUB Dresden](https://www.slub-dresden.de.de/) | Debian Wheezy | 1.11.0 | Apache2 2.2 | Tomcat 7.0 | MySQL 5.5 | [Goobi.Presentation](http://digital.slub-dresden.de/) | MySQL mit MyISAM Engine und latin1_swedish_ci als Collation / Charset |
 
 **Legende**:
 
