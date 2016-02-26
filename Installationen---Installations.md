@@ -1,0 +1,14 @@
+Diese Auflistung von Goobi-Installationen soll Anwendern und Entwicklern bei der Entscheidung, welche Softwareversionen relevant sind, helfen. Für Entwickler ist wichtig zu wissen, ob noch ältere Softwareversionen abgekündigt werden können. Anwender interessiert vielleicht, ob die Kombination Goobi.Production Version x mit Tomcat Version y funktioniert.
+
+| Institution | OS            | Goobi.Production | Webserver   | JSP Engine  | Viewer             |
+| :---        | :---          | :---             | :---        | :---        | :---               |
+| UB Mannheim | Debian Jessie | 1.11.0           | Apache2 2.4 | Tomcat 6.0  | Goobi.Presentation |
+
+Legende:
+
+* **Institution** Name der Institution. Bitte Liste alphabetisch nach diesem Namen sortieren.
+* **OS** Betriebsystem (typischerweise Name und Version der Linux-Distribution)
+* **Goobi.Production** Version der Software
+* **Webserver** Name und Version des Webservers (typischerweise Apache2, Version 2.2 oder 2.4)
+* **JSP Engine** Name und Version der Software für Java Server Pages (JSP) (typischerweise Tomcat)
+* **Viewer** Name (und optional Version) der Viewer Software (beispielsweise Goobi.Presentation oder Intranda Viewer)
