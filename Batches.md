@@ -1,5 +1,7 @@
 # Einleitung
-Auf dieser Seite wird beschrieben, wie die Benutzeroberfläche der Batches-Seite aufgebaut ist und welche Funktionen verfügbar sind
+Batches können genutzt werden, um Zeitungen oder fortlaufende Sammelwerke so zu exportieren, dass in den METS-Dateien mehr Referenzierungen zu einander enthalten sind, die die Präsentation erleichtern. 
+
+Auf dieser Seite wird beschrieben, wie die Benutzeroberfläche der Batches-Seite aufgebaut ist und welche Funktionen verfügbar sind. 
 
 Weitere Informationen zur Batches-Funktion finden Sie in der Zeutschel-Dokumentation Goobi.Production 1.11 - TS-1090 (siehe https://github.com/goobi/goobi-production/wiki/Zeutschel-Dokumentation) unter *4.6 Erweiterung des Batches-Moduls*.
 
@@ -48,7 +50,23 @@ angezeigt. Vorgänge können nach allen Bestandteilen des Vorgangstitels gefilte
 
 # Funktionen
 
-In diesem Abschnitt werden die Funktionen erläutert, die in dem Bereich Batches angeboten werden. 
+In diesem Abschnitt werden die Funktionen erläutert, die in dem Bereich Batches angeboten werden: 
+
+- Gesamten Batch ins DMS exportieren
+- Typ setzen: Logistik, Zeitung, fortlaufendes Sammelwerk
+- Vorgänge des/der ausgewählten Batches laden
+- Alle Vorgänge laden
+- Laufzettel drucken
+- Eigenschaft bearbeiten
+- Den ausgewählten Batch löschen
+- Die enthaltenden Batches der gewählten Vorgänge auswählen
+- Selektierte Vorgänge zu ausgewähltem Batch hinzufügen
+- Selektierte Vorgänge von ihren zugewiesenen Batches entfernen
+- Batch umbenennen
+- Neuen Batch aus den gewählten Vorgängen erzeugen
+- "Normaler" Export
+- Batch-Export 
+
 
 ## Gesamten Batch ins DMS exportieren
 
@@ -68,7 +86,7 @@ Es werden drei verschiedene Typen von Batches verwaltet, die unterschiedliche Au
 
 | Angezeigter Text  |      Erläuterung     |
 |----------|---------------|
-| Logistik |  Um die Logistik des Aushebens, des Transports und der Verarbeitung der physischen Zeitungsbände optimal gestalten zu können, können können Schritte, die als Batch-Schritt konfiguriert sind, für Vorgänge, die in einem Logistik-Batch zusammengefasst sind, gemeinsam übernommen und abgeschlossen werden. Beim Export werden die Vorgänge eines Logistik-Batches einzeln exportiert, ohne miteinander in Beziehung gesetzt zu werden. |
+| Logistik |  Um die Logistik des Aushebens, des Transports und der Verarbeitung der physischen Zeitungsbände optimal gestalten zu können, können Schritte, die als Batch-Schritt konfiguriert sind, für Vorgänge, die in einem Logistik-Batch zusammengefasst sind, gemeinsam übernommen und abgeschlossen werden. Beim Export werden die Vorgänge eines Logistik-Batches einzeln exportiert, ohne miteinander in Beziehung gesetzt zu werden. |
 | Zeitung | Die Vorgänge in diesem Batch werden als Gesamtausgabe einer Zeitung exportiert. Dabei werden alle Ausgaben eines Jahres ermittelt und in den Jahres-Ankerdateien aller Vorgänge desselben Jahres verzeichnet sowie alle Erscheinungsjahre ermittelt und in allen Ankerdateien alle jeweils anderen Jahre verzeichnet. |
 | Fortlaufendes Sammelwerk | Die Vorgänge in diesem Batch werden als fortlaufendes Sammelwerk exportiert. Dabei werden in allen Ankerdateien alle Bände verzeichnet. |
 
