@@ -143,7 +143,7 @@ Ob das Hinzufügen funktioniert hat, kann am Batch-Titel überprüft werden. Wen
 Mit dieser Funktion können Vorgänge aus bestehenden Batches entfernt werden. Voraussetzung ist, dass
 
 - im linken Feld *Batches* ein Batch (oder mehrere Batches) ausgewählt (blau hinterlegt) ist, aus dem Vorgänge entfernt werden sollen.
-- im rechten Feld *Vorgänge* die Vorgänge ausgewählt (blau hinterlegt) sind, welche aus dem dem Batch entfernt werden sollen.
+- im rechten Feld *Vorgänge* die Vorgänge ausgewählt (blau hinterlegt) sind, welche aus dem Batch entfernt werden sollen.
 
 Ob das Entfernen funktioniert hat, kann am Batch-Titel überprüft werden. Wenn sich die Zahl der enthaltenen Vorgänge geändert hat, war das Entfernen erfolgreich.
 
