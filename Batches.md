@@ -48,9 +48,9 @@ Im Bereich *Vorgänge* werden
 angezeigt. Vorgänge können nach allen Bestandteilen des Vorgangstitels gefiltert werden. Zum Beispiel "417009437-1932", um alle 1932er Vorgänge eines Titels zu filtern.
 
 
-# Funktionen
+## Funktionen
 
-In diesem Abschnitt werden die Funktionen erläutert, die in dem Bereich Batches angeboten werden: 
+Folgende Funktionen werden anbeboten: 
 
 - Gesamten Batch ins DMS exportieren
 - Typ setzen: Logistik, Zeitung, fortlaufendes Sammelwerk
@@ -67,6 +67,8 @@ In diesem Abschnitt werden die Funktionen erläutert, die in dem Bereich Batches
 - "Normaler" Export
 - Batch-Export 
 
+# Funktionen
+In diesem Abschnitt werden die Funktionen erläutert, die in dem Bereich Batches angeboten werden: 
 
 ## Gesamten Batch ins DMS exportieren
 
