@@ -40,6 +40,9 @@ _Erfahrungen aus der Praxis:_
 
 Schließt man eine Eingabe in einem Feld mit der Eingabetaste (Return) ab, wird der Datensatz erneut importiert und alle eingegebenen Daten werden überschrieben (auch mit leeren Feldern). Über die Browserfunktion Zurück lässt sich dies wieder rückgängig machen und die ggf. schon eingetragenen Daten finden sich in den betreffenden Feldern.
 
+Die eingegebene PPN wird je Session durch ein Goobi-Feature gespeichert. Dies bedeutet, dass beim Anlegen des nächsten Vorgangs die zuvor eingegebene PPN angezeigt wird. Dies ist beim Anlegen von Zeitschriften-Bänden hilfreich, weil immer die gleiche PPN genutzt wird. Allerdings muss sie überschrieben werden, wenn die Metadaten eines anderen Titels importiert werden sollen. 
+
+
 # Vervollständigen der Metadaten
 
 Vor allem bei mehrbändigen Werken und bei Zeitschriften müssen hier Angaben ergänzt werden. Ein Pflichtfeld bei allen Medientypen ist zudem die Auswahl mindestens einer Digitalen Kollektion.
