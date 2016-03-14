@@ -19,6 +19,8 @@ Goobi.Production dient der Workflowgestaltung und -steuerung von Digitalisierung
 
 [Aufgaben](https://github.com/goobi/goobi-production/wiki/Aufgaben)
 
+[Batches](https://github.com/goobi/goobi-production/wiki/Batches)
+
 [Benutzergruppen](https://github.com/goobi/goobi-production/wiki/Benutzergruppen)
 
 [Berechtigungsstufen](https://github.com/goobi/goobi-production/wiki/Berechtigungsstufen)
