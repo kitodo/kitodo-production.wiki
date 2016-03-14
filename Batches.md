@@ -1,10 +1,12 @@
 # Einleitung
-Batches können genutzt werden, um Zeitungen oder fortlaufende Sammelwerke so zu exportieren, dass in den METS-Dateien mehr Referenzierungen zu einander enthalten sind, die die Präsentation erleichtern. 
+
+Batches wurden ursprünglich dafür genutzt, um die Laufzettel von mehreren Vorgängen gleichzeitig drucken zu können. Eine Weiterentwicklung ermöglicht jetzt dass Zeitungen oder fortlaufende Sammelwerke exportieren werden können, so dass in den METS-Dateien mehr Referenzierungen zu einander enthalten sind, die die Präsentation erleichtern. 
+
+Im Gegensatz zu [GoobiScripten](https://github.com/goobi/goobi-production/wiki/GoobiScript) lassen sich Batches auch ohne administrative Rechte auslösen.  
 
 Auf dieser Seite wird beschrieben, wie die Benutzeroberfläche der Batches-Seite aufgebaut ist und welche Funktionen verfügbar sind. 
 
-Weitere Informationen zur Batches-Funktion finden Sie in der Zeutschel-Dokumentation Goobi.Production 1.11 - TS-1090 (siehe https://github.com/goobi/goobi-production/wiki/Zeutschel-Dokumentation) unter *4.6 Erweiterung des Batches-Moduls*.
-
+Weitere Informationen zur Batches-Funktion finden Sie in der Zeutschel-Dokumentation Goobi.Production 1.11 - TS-1090 (siehe https://github.com/goobi/goobi-production/wiki/Zeutschel-Dokumentation) unter *4.6 Erweiterung des Batches-Moduls*. 
 
 # Benutzeroberfläche
 
