@@ -1,6 +1,6 @@
 **Willkommen auf dem Goobi.Production-Wiki. Dieses Wiki befindet sich zur Zeit im Aufbau.** Folgende Inhalte werden zur Zeit eingepflegt: 
 
-[Anwenderdokumentation Goobi.Production CE 1.10](https://github.com/goobi/goobi-production/wiki/Anwenderdokumentation-Goobi.Production-CE-1.10): 
+[Anwenderdokumentation Goobi.Production CE 1.11](https://github.com/goobi/goobi-production/wiki/Anwenderdokumentation-Goobi.Production-CE-1.11): 
 
 Diese Seite enthält Informationen für Benutzer, die in Goobi.Production Digitalisate erstellen/bearbeiten wollen. 
 
