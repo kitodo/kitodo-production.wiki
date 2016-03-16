@@ -103,6 +103,7 @@ Die Überordnungen von mehrbändigen Werken (sog. "anchor") werden durch das Att
 			<metadata num="1o">PublicationEnd</metadata>
 			<metadata DefaultDisplay="true" num="*">ISSN</metadata>
   	  </DocStrctType>
+
 ---
 
 # Formate-Bereich
