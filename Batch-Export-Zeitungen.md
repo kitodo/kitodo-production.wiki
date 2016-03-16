@@ -48,7 +48,7 @@ Dieser Batch-Export muss mit allem zu dem Titel gehörigen Ausgaben durchgeführ
 # Anhang: Beispiele
 
 ## *[Beispiel]*_anchor.xml
-In der *[Beispiel]*_anchor.xml-Datei werden zum Beispiel in mets:structMap TYPE="LOGICAL" Verweise auf die year.xml-Dateien der im Batch enhaltenen Jahre eingetragen. Zum Beispiel: *LABEL="1822" TYPE="year"*
+In der *[Beispiel]*_anchor.xml-Datei werden zum Beispiel in mets:structMap TYPE="LOGICAL" Verweise auf die year.xml-Dateien der im Batch enthaltenen Jahre eingetragen. Zum Beispiel: *LABEL="1822" TYPE="year"*
 
 ```
 
@@ -86,7 +86,7 @@ In der *[Beispiel]*_anchor.xml-Datei werden zum Beispiel in mets:structMap TYPE=
 
 ## *[Beispiel]*_year.xml
 
-In der *[Beispiel]*year.xml-Datei werden zum Beispiel in mets:structMap TYPE="LOGICAL" Verweise auf die xml-Dateien der im Batch enhaltenen Ausgaben eingetragen.
+In der *[Beispiel]*year.xml-Datei werden zum Beispiel in mets:structMap TYPE="LOGICAL" Verweise auf die xml-Dateien der im Batch enthaltenen Ausgaben eingetragen.
 Unter einem Monat werden alle Tage des Monats aufgeführt. Zum Beispiel *ORDERLABEL="1" TYPE="month"* (Monat), *ORDERLABEL="7" TYPE="day"* (Tag).
 
 
