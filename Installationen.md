@@ -1,9 +1,9 @@
 Diese Auflistung von Goobi-CE-Installationen soll Anwendern und Entwicklern bei der Entscheidung, welche Softwareversionen relevant sind, helfen. Für Entwickler ist wichtig zu wissen, ob noch ältere Softwareversionen abgekündigt werden können. Anwender interessiert vielleicht, ob die Kombination Goobi.Production CE Version x mit Tomcat Version y funktioniert.
 
-| Institution | OS   | Goobi.Production | Webserver   | JSP Engine  | Database | Viewer | Notes |
-| :---        | :--- | :---             | :---        | :---        | :---     | :---   | :---  |
-| [SLUB Dresden](https://www.slub-dresden.de.de/) | Debian Wheezy | 1.11.0 | Apache2 2.2 | Tomcat 7.0 | MySQL 5.5 | [Goobi.Presentation](http://digital.slub-dresden.de/) | MySQL mit MyISAM Engine und latin1_swedish_ci als Collation / Charset |
-| [UB Mannheim](https://www.bib.uni-mannheim.de/) | Debian Jessie | 1.11.0 | Apache2 2.4 | Tomcat 6.0 | MySQL 5.5 | [Goobi.Presentation](http://digi.bib.uni-mannheim.de/) | |
+| Institution | OS   | Goobi.Production | Webserver   | JSP Engine  | Java JRE | Database | Viewer | Notes |
+| :---        | :--- | :---             | :---        | :---        | :---     | :---   | :---  | :---  |
+| [SLUB Dresden](https://www.slub-dresden.de.de/) | Debian Wheezy | 1.11.0 | Apache2 2.2 | Tomcat 7.0 | openjdk-7-jre (7u95-2.6.4-1~deb7u1) | MySQL 5.5 | [Goobi.Presentation](http://digital.slub-dresden.de/) | MySQL mit MyISAM Engine und latin1_swedish_ci als Collation / Charset |
+| [UB Mannheim](https://www.bib.uni-mannheim.de/) | Debian Jessie | 1.11.0 | Apache2 2.4 | Tomcat 6.0 | | MySQL 5.5 | [Goobi.Presentation](http://digi.bib.uni-mannheim.de/) | |
 
 
 **Legende**:
@@ -13,6 +13,7 @@ Diese Auflistung von Goobi-CE-Installationen soll Anwendern und Entwicklern bei 
 * **Goobi.Production CE** Version der CE Software
 * **Webserver** Name und Version des Webservers (typischerweise Apache2, Version 2.2 oder 2.4)
 * **JSP Engine** Name und Version der Software für Java Server Pages (JSP) (typischerweise Tomcat)
+* **Java JRE* Name und Version der genutzten Java Runtime Environment (JRE) 
 * **Database** Name und Version der Datenbank (typischerweise MySQL oder MariaDB)
 * **Viewer** Name (und optional Version, optional mit Link auf Website) der Viewer Software (beispielsweise Goobi.Presentation oder Intranda Viewer)
 * **Notes** Anmerkungen (optional)
