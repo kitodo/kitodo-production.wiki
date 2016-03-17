@@ -51,7 +51,6 @@ Dieser Batch-Export muss mit allem zu dem Titel gehörigen Ausgaben durchgeführ
 In der *[Beispiel]*_anchor.xml-Datei werden zum Beispiel in mets:structMap TYPE="LOGICAL" Verweise auf die year.xml-Dateien der im Batch enthaltenen Jahre eingetragen. Zum Beispiel: *LABEL="1822" TYPE="year"*
 
 ```
-
 <mets:div DMDID="DMDLOG_0001" ID="LOG_0001" LABEL="1822" TYPE="year">
 	<mets:mptr LOCTYPE="URL" xlink:href="http://digital.slub-dresden.de/fileadmin/data/ArtiNo_425390144-18220101/ArtiNo_425390144-18220101_year.xml"/>
 </mets:div>
@@ -79,7 +78,6 @@ In der *[Beispiel]*_anchor.xml-Datei werden zum Beispiel in mets:structMap TYPE=
 <mets:div DMDID="DMDLOG_0009" ID="LOG_0009" LABEL="1833" ORDERLABEL="1833" TYPE="year">
 	<mets:mptr LOCTYPE="URL" xlink:href="http://digital.slub-dresden.de/fileadmin/data/ArtiNo_425390144-18331102/ArtiNo_425390144-18331102_year.xml"/>
 </mets:div>
-
 ```
 
 
@@ -91,7 +89,6 @@ Unter einem Monat werden alle Tage des Monats aufgeführt. Zum Beispiel *ORDERLA
 
 
 ```
-
 <mets:structMap TYPE="LOGICAL">
 	<mets:div CONTENTIDS="http://digital.slub-dresden.de/idArtiNo_425390144-18220101" DMDID="DMDLOG_0010" ID="LOG_0010" LABEL="Artistisches Notizenblatt" ORDERLABEL="Artistisches Notizenblatt" TYPE="newspaper">
 		<mets:mptr LOCTYPE="URL" xlink:href="http://digital.slub-dresden.de/fileadmin/data/ArtiNo_425390144-18220101/ArtiNo_425390144-18220101_anchor.xml"/>
@@ -159,8 +156,6 @@ Unter einem Monat werden alle Tage des Monats aufgeführt. Zum Beispiel *ORDERLA
 	</mets:div>
 	</mets:div>
 </mets:structMap>
-
-
 ```
 
 
@@ -168,11 +163,10 @@ Unter einem Monat werden alle Tage des Monats aufgeführt. Zum Beispiel *ORDERLA
 
 ## *[Beispiel]*.xml
 
-In der *[Beispiel]*.xml-Datei werden zum Beispiel in mets:structMap TYPE="LOGICAL" Verweise auf die zugehörige anchor.xml-Datei (Zeile 3) und die übergeordnete year.xml-Datei (Zeile 5) eingetragen.
-Zudem enthält sie Informationen zu Tag (Zeile 7) und Monat (Zeile 6) des Erscheinungsdatums.
+In der *[Beispiel]*.xml-Datei werden zum Beispiel in mets:structMap TYPE="LOGICAL" Verweise auf die zugehörige anchor.xml-Datei (Zeile 3) und die übergeordnete year.xml-Datei eingetragen.
+Zudem enthält sie Informationen zu Tag und Monat des Erscheinungsdatums.
 
 ```
-
 <mets:structMap TYPE="LOGICAL">
 	<mets:div CONTENTIDS="http://digital.slub-dresden.de/idArtiNo_425390144-18220101" ID="LOG_0072" LABEL="Artistisches Notizenblatt" ORDERLABEL="Artistisches Notizenblatt" TYPE="newspaper">
 		<mets:mptr LOCTYPE="URL" xlink:href="http://digital.slub-dresden.de/fileadmin/data/ArtiNo_425390144-18220101/ArtiNo_425390144-18220101_anchor.xml"/>
@@ -186,6 +180,4 @@ Zudem enthält sie Informationen zu Tag (Zeile 7) und Monat (Zeile 6) des Ersche
 		</mets:div>
 	</mets:div>
 </mets:structMap>
-
 ```
-
