@@ -13,7 +13,7 @@ Diese Auflistung von Goobi-CE-Installationen soll Anwendern und Entwicklern bei 
 * **Goobi.Production CE** Version der CE Software
 * **Webserver** Name und Version des Webservers (typischerweise Apache2, Version 2.2 oder 2.4)
 * **JSP Engine** Name und Version der Software für Java Server Pages (JSP) (typischerweise Tomcat)
-* **Java JRE* Name und Version der genutzten Java Runtime Environment (JRE) 
+* **Java JRE** Name und Version der genutzten Java Runtime Environment (JRE) 
 * **Database** Name und Version der Datenbank (typischerweise MySQL oder MariaDB)
 * **Viewer** Name (und optional Version, optional mit Link auf Website) der Viewer Software (beispielsweise Goobi.Presentation oder Intranda Viewer)
 * **Notes** Anmerkungen (optional)
