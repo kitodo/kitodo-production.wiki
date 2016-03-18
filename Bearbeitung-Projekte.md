@@ -130,11 +130,11 @@ In der SLUB wird dieser Pfad zusammengesetzt wie derjenige in _METS Digiprov Pr√
 
 _METS Pointer Pfad_
 
-
+Dazu liegen keine gesicherten Erkenntnisse vor. 
 
 _METS Pointer Pfad (Anker)_
 
-
+Dazu liegen keine gesicherten Erkenntnisse vor. 
 
 _METS PURL (logische Struktur)_
 
@@ -142,6 +142,7 @@ Hier wird die Struktur der PURL der Digitalisate festgelegt. Diese besteht aus e
 
 _METS ContentIDs (physische Struktur)_
 
+Dazu liegen keine gesicherten Erkenntnisse vor. 
 
 
 **Beispiel**: Hier zum Beispiel in dem Bereich Rechte (RIGHTS): 
