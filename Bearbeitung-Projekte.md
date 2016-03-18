@@ -157,7 +157,8 @@ Dazu liegen keine gesicherten Erkenntnisse vor.
 					</dv:owner>
 					<dv:ownerLogo>
 					http://digital.slub-dresden.de/fileadmin/images/dfgviewer_logo_slub.gif
-					</dv:ownerLogo><dv:ownerSiteURL>
+					</dv:ownerLogo>
+					<dv:ownerSiteURL>
 					http://www.slub-dresden.de/
 					</dv:ownerSiteURL>
 					<dv:ownerContact>
