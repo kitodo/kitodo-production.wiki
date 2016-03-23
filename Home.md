@@ -2,11 +2,11 @@
 
 [Anwenderdokumentation Goobi.Production CE 1.11](https://github.com/goobi/goobi-production/wiki/Anwenderdokumentation-Goobi.Production-CE-1.11): 
 
-Diese Seite enthält Informationen für Benutzer, die Goobi.Production Digitalisate erstellen/bearbeiten wollen. 
+Diese Seite enthält Informationen für Benutzer, die in Goobi.Production Digitalisate erstellen/bearbeiten wollen. 
 
 [Installationsanleitung für Goobi.Production CE 1.10](https://github.com/goobi/goobi-production/wiki/Installationsanleitung-f%C3%BCr-Goobi.Production-CE-1.10): 
 
-Diese Seite enthält Informationen für Benutzer, die in Goobi.Production installieren wollen. 
+Diese Seite enthält Informationen für Benutzer, die Goobi.Production installieren wollen. 
 
 [New features for METS Editor](https://github.com/goobi/goobi-production/wiki/New-features-for-METS-Editor): 
 
