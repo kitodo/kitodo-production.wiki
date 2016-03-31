@@ -6,6 +6,6 @@
 
 [New features for METS Editor](https://github.com/goobi/goobi-production/wiki/New-features-for-METS-Editor)
 
-[Anwendungsfälle und weitere Themen](https://github.com/goobi/goobi-production/wiki/Anwendungsf%C3%A4lle-und-weitere-Themen)
+[Anwendungsfälle, Entwicklungswünsche und weitere Themen](https://github.com/goobi/goobi-production/wiki/Anwendungsf%C3%A4lle,-Entwicklungsw%C3%BCnsche-und-weitere-Themen)
 
 [Zeutschel Dokumentation](https://github.com/goobi/goobi-production/wiki/Zeutschel-Dokumentation)
