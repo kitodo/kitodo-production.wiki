@@ -164,7 +164,7 @@ Unter einem Monat werden alle Tage des Monats aufgeführt. Zum Beispiel *ORDERLA
 
 ## *[Beispiel]*.xml
 
-In der *[Beispiel]*.xml-Datei werden zum Beispiel in mets:structMap TYPE="LOGICAL" Verweise auf die zugehörige anchor.xml-Datei (Zeile 3) und die übergeordnete year.xml-Datei (Zeile 5) eingetragen.
+In der *[Beispiel]*.xml-Datei werden zum Beispiel in mets:structMap TYPE="LOGICAL" Verweise auf die zugehörige anchor.xml-Datei und die übergeordnete year.xml-Datei eingetragen.
 Zudem enthält sie Informationen zu Tag und Monat des Erscheinungsdatums.
 
 ---
