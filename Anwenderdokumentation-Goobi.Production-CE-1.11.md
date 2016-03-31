@@ -9,7 +9,7 @@ In dieser Dokumentation werden alle relevanten Informationen für die Anwender v
 # Ziele und Zielgruppen
 Die Hauptfunktion von Goobi.Production ist die Bearbeitung der Digitalisate, so dass Images und Metadaten zusammengeführt werden, um eine sinnvolle Präsentation zu ermöglichen. Um diese Bearbeitung effektiv zu gestalten, sind administrative Funktionen wie zum Beispiel Nutzerverwaltung notwendig.
 
-Für bibliothekarische Anwender ist somit der Abschnitt _Anleitung Goobi.Production_ , in der alle Abläufe zur Metadatenanreicherung beschrieben sind das Kernstück dieser Anleitung. Für Personen, deren Aufgabe auch die administrative Betreuung von Goobi.Production beinhaltet, ist der Abschnitt _Administrative Aufgaben_ zusätzlich von hoher Bedeutung.
+Für bibliothekarische Anwender ist somit der Abschnitt _Anleitung Goobi.Production_, in der alle Abläufe zur Metadatenanreicherung beschrieben sind das Kernstück dieser Anleitung. Für Personen, deren Aufgabe auch die administrative Betreuung von Goobi.Production beinhaltet, ist der Abschnitt _Administrative Aufgaben_ zusätzlich von hoher Bedeutung.
 Beiden Gruppen dürften die beiden ersten Abschnitte dabei helfen, den grundsätzlichen Aufbau von Goobi.Production und dessen grundsätzlichen Funktionalitäten zu verstehen.
 
 # 1. Grundlegende Eigenschaften von Goobi.Production
