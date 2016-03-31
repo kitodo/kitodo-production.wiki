@@ -7,12 +7,12 @@ In dieser Dokumentation werden alle relevanten Informationen für die Anwender v
 1. **Administrative Aufgaben in Goobi.Production**: In diesem Abschnitt werden die wichtigsten administrativen Aufgaben beschrieben.
 
 # Ziele und Zielgruppen
-Die Hauptfunktion von Kitodo.Production ist die Bearbeitung der Digitalisate, so dass Images und Metadaten zusammengeführt werden, um eine sinnvolle Präsentation zu ermöglichen. Um diese Bearbeitung effektiv zu gestalten, sind administrative Funktionen wie zum Beispiel Nutzerverwaltung notwendig.
+Die Hauptfunktion von Goobi.Production ist die Bearbeitung der Digitalisate, so dass Images und Metadaten zusammengeführt werden, um eine sinnvolle Präsentation zu ermöglichen. Um diese Bearbeitung effektiv zu gestalten, sind administrative Funktionen wie zum Beispiel Nutzerverwaltung notwendig.
 
-Für bibliothekarische Anwender ist somit der Abschnitt _Anleitung Goobi.Production_ , in der alle Abläufe zur Metadatenanreicherung beschrieben sind das Kernstück dieser Anleitung. Für Personen, deren Aufgabe auch die administrative Betreuung von Kitodo.Production beinhaltet, ist der Abschnitt _Administrative Aufgaben_ zusätzlich von hoher Bedeutung.
-Beiden Gruppen dürften die beiden ersten Abschnitte dabei helfen, den grundsätzlichen Aufbau von Kitodo.Production und dessen grundsätzlichen Funktionalitäten zu verstehen.
+Für bibliothekarische Anwender ist somit der Abschnitt _Anleitung Goobi.Production_ , in der alle Abläufe zur Metadatenanreicherung beschrieben sind das Kernstück dieser Anleitung. Für Personen, deren Aufgabe auch die administrative Betreuung von Goobi.Production beinhaltet, ist der Abschnitt _Administrative Aufgaben_ zusätzlich von hoher Bedeutung.
+Beiden Gruppen dürften die beiden ersten Abschnitte dabei helfen, den grundsätzlichen Aufbau von Goobi.Production und dessen grundsätzlichen Funktionalitäten zu verstehen.
 
-# 1. Grundlegende Eigenschaften von Kitodo.Production
+# 1. Grundlegende Eigenschaften von Goobi.Production
 Goobi.Production dient der Workflowgestaltung und -steuerung von Digitalisierungsprozessen und der Nutzeradministration aller beteiligten registrierten Anwender. Bevor in späteren Abschnitten die Arbeitsabläufe und administrative Aufgaben erläutert werden, sollen in diesem Abschnitt einige grundlegende Bestandteile und Benennungen erläutert werden.
 
 [Aktionen](https://github.com/goobi/goobi-production/wiki/Aktionen)
@@ -78,8 +78,8 @@ Diese Anleitung beschreibt die Abläufe in Goobi.Production, die durchgeführt w
 [Export](https://github.com/goobi/goobi-production/wiki/Export)
 
 
-# 4. Administrative Aufgaben in Kitodo.Production
-In diesem Abschnitt werden Informationen zu administrativen Aufgaben verzeichnet. Dies betrifft Funktionen, die über die reinen Anwenderfunktionen wie das Anlegen der Vorgänge und das Bearbeiten der Metadaten hinausgehen, jedoch nicht unbedingt von der IT betreut werden müssen. Es kann sogar von Vorteil sein, wenn eine Person aus dem Anwenderbereich einige dieser Aufgaben übernimmt. Dazu zählen zum Beispiel die Nutzeradministration und das Ausführen einiger Scripte. Die Aufgabenzuweisung obliegt natürlich jeder Einrichtung. Hier werden auch Hinweise aufgeführt, die durch die praktische Arbeit mit Kitodo.Production entstanden sind.
+# 4. Administrative Aufgaben in Goobi.Production
+In diesem Abschnitt werden Informationen zu administrativen Aufgaben verzeichnet. Dies betrifft Funktionen, die über die reinen Anwenderfunktionen wie das Anlegen der Vorgänge und das Bearbeiten der Metadaten hinausgehen, jedoch nicht unbedingt von der IT betreut werden müssen. Es kann sogar von Vorteil sein, wenn eine Person aus dem Anwenderbereich einige dieser Aufgaben übernimmt. Dazu zählen zum Beispiel die Nutzeradministration und das Ausführen einiger Scripte. Die Aufgabenzuweisung obliegt natürlich jeder Einrichtung. Hier werden auch Hinweise aufgeführt, die durch die praktische Arbeit mit Goobi.Production entstanden sind.
 
 [Bearbeitung Aufgabe](https://github.com/goobi/goobi-production/wiki/Bearbeitung-Aufgabe)
 
