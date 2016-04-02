@@ -81,6 +81,8 @@ Folgende Szenarien stehen zur Verfügung:
 
 Dies sind erste Überlegungen, die gerne verbessert und ergänzt werden dürfen. 
 
+Im Zuge der RDA-Umstellung sollte unbedingt auch der generelle Wunsch nach einem verbessertem Personen- und Körperschaften-Metadaten-Import beachtet werden. Zum Beispiel: [New features for METS Editor](https://github.com/goobi/goobi-production/wiki/New-features-for-METS-Editor). 
+
 ## Felder 4110, 4119, 4120
 
 Gesamttitel und ungezählte Schriftenreihen der Sekundärausgabe werden in RDA in den Feldern 4170, 4180 und 4190 angegeben. 
