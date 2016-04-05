@@ -189,7 +189,7 @@ Dazu liegen keine gesicherten Erkenntnisse vor.
 	</mets:rightsMD>
 ---
 
-Weiterführende Informationen über METS finden sich unter [METS: Überblick und Anleitung](http://www.loc.gov/standards/mets/METSOverview.v2_de.html). In dem Bereich [Verwaltungsangaben (Administrative Metadata)](http://www.loc.gov/standards/mets/METSOverview.v2_de.html#admMD) werden die Elemente <rightsMD> und <digiprovMD> vorgestellt. 
+Weiterführende Informationen über METS finden sich unter [METS: Überblick und Anleitung](http://www.loc.gov/standards/mets/METSOverview.v2_de.html). In dem Bereich [Verwaltungsangaben (Administrative Metadata)](http://www.loc.gov/standards/mets/METSOverview.v2_de.html#admMD) werden die Elemente `<rightsMD>` und `<digiprovMD>` vorgestellt. 
 
 
 _METS Dateigruppen_
