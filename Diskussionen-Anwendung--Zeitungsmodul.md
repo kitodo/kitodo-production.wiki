@@ -26,3 +26,25 @@ Nachteile:
 ###Tages-, Wochen-, Monats-, Quartals-,  Jahres-Granularität
 Theoretisch müssen die Ausgaben in den Vorgängen strukturiert werden, wenn man die einzelnen Ausgaben identifizieren will. Es muss unbedingt sichergestellt werden, dass diese Strukturelemente auch von der jeweiligen Präsentation (Kalenderansicht) erkannt und verarbeitet werden können. 
 
+##Skizze des geplanten Ablaufs in der SBB
+Vorbemerkung: der Ablauf bezieht sich auf Ausgaben-Granularität
+* Anlegen eines (temporären) _goobi_-Vorgangs zwecks Scannen das vorliegenden Originals (z.B. gebundener Jahrgang)
+* Scannen des physikalisch vorliegenden Originals
+* Erfassung erster Metadaten mittels ``CreateMetadata`` (siehe unten)
+ * es entstehen die Einträge in der _goobi_-Datenbank
+ * es entstehen die _goobi_-XML-Metadaten im Filesystem
+ * es entstehen die Verzeichnisse mit Images
+* temporärer Vorgang kann (nach Prüfung, ggf. automatisch) gelöscht werden
+
+###Programm CreateMetadata
+In Java geschriebenes Programm zur Metadaten-Erfassung mit grafischer Unterstützung. Damit zügiges Arbeiten ermöglicht wird, werden Derivate der Master-Images abgelegt (
+* Vorteile
+ * intuitives, zügiges Arbeiten (1 Jahrgang mit knapp 1000 Images in 20 Minuten)
+ * Unterstützung der Fehlererkennung
+ * funktionell getestet (Eropean Newspaper Projekt)
+ * nur relativ geringe Anpassungen der vorhandenen Software nötig
+ * jederzeit an veränderte Anforderungen anpassbar (Java-Kompetenz ist im Haus vorhanden)
+* Nachteile
+ * Vorverarbeitung (für Thumbnails) notwendig, könnte aber ggf. automatisiert werden
+ * proprietäre Software
+
