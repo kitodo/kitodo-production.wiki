@@ -39,6 +39,7 @@ Vorbemerkung: der Ablauf bezieht sich auf Ausgaben-Granularität
 ###Programm CreateMetadata
 In Java geschriebenes Programm zur Metadaten-Erfassung mit grafischer Unterstützung. Damit zügiges Arbeiten ermöglicht wird, werden Derivate der Master-Images abgelegt (
 * Vorteile
+ * die oben aufgeführten Nachteile der Ausgaben-Granularität treten nicht auf
  * intuitives, zügiges Arbeiten (1 Jahrgang mit knapp 1000 Images in 20 Minuten)
  * Unterstützung der Fehlererkennung
  * funktionell getestet (Eropean Newspaper Projekt)
