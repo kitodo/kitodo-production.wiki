@@ -8,10 +8,6 @@ Diese Seite enthält Informationen für Benutzer, die in Goobi.Production Digita
 
 Diese Seite enthält Informationen für Benutzer, die Goobi.Production installieren wollen. 
 
-[New features for METS Editor](https://github.com/goobi/goobi-production/wiki/New-features-for-METS-Editor): 
-
-Diese Seite enthält Vorschläge zur Verbesserung des METS-Editors. 
-
 [Anwendungsfälle und weitere Themen](https://github.com/goobi/goobi-production/wiki/Anwendungsf%C3%A4lle-und-weitere-Themen): 
 
 Diese Seite enhält Links zu Anwenderthemen. 
