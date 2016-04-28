@@ -8,4 +8,4 @@
 
 [Zeutschel Dokumentation](https://github.com/goobi/goobi-production/wiki/Zeutschel-Dokumentation)
 
-[Dokumentation der Anwenderbibliotheken](https://github.com/goobi/goobi-production/wiki/Dokumentation-der-Anwenderbibliotheken)
+[Dokumentationen der Anwenderbibliotheken](https://github.com/goobi/goobi-production/wiki/Dokumentationen-der-Anwenderbibliotheken)
