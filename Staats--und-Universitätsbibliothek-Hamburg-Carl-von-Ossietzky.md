@@ -1,1 +1,1 @@
-Die Staats- und Universitätsbibliothek Hamburg Carl von Ossietzky hat Ihre Anwenderdokumentation bereitgestellt, um anderen Anwendern Einblick in den Workflow zu ermöglichen. 
+In der Anwenderdokumentation der _Staats- und Universitätsbibliothek Hamburg Carl von Ossietzky_ wird der Workflow von Digitalisierungsprojekten beschrieben. Sie wird für interne Schulungen von Mitarbeitern genutzt. 
