@@ -1,7 +1,7 @@
 # Paginierung einlesen
-Seit der Goobi Version 1.10 werden die Images automatisch eingelesen und als uncounted bezeichnet. Zudem werden alle Images dem Band, bzw. der Monografie als ungezählte Seite zugewiesen. 
+Seit der Version 1.10 werden die Images automatisch eingelesen und als _uncounted_ bezeichnet. Zudem werden alle Images dem Band, beziehungsweise der Monografie als ungezählte Seite zugewiesen. 
 
-Da dies in aller Regel nicht mit der Paginierung des Originals übereinstimmt, kann die Paginierung anhand des Originals eingegeben werden. Die Paginierung dient jedoch nur der besseren Benutzbarkeit. Technisch gesehen, kann in Goobi jedem Image eine beliebige Seitenummerierung zugewiesen werden. Bevor der Ablauf an einem Beispiel demonstriert wird, werden einige allgemeine Funktionen beschrieben.
+Da dies in aller Regel nicht mit der Paginierung des Originals übereinstimmt, kann die Paginierung anhand des Originals eingegeben werden. Die Paginierung dient jedoch nur der besseren Benutzbarkeit. Technisch gesehen, kann jedem Image eine beliebige Seitenummerierung zugewiesen werden. Bevor der Ablauf an einem Beispiel demonstriert wird, werden einige allgemeine Funktionen beschrieben.
 
 # Auswahlflächen
 
