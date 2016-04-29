@@ -6,6 +6,8 @@
 
 [Anwendungsfälle, Entwicklungswünsche und weitere Themen](https://github.com/goobi/goobi-production/wiki/Anwendungsf%C3%A4lle,-Entwicklungsw%C3%BCnsche-und-weitere-Themen)
 
-[Zeutschel Dokumentation](https://github.com/goobi/goobi-production/wiki/Zeutschel-Dokumentation)
-
 [Dokumentationen der Anwenderbibliotheken](https://github.com/goobi/goobi-production/wiki/Dokumentationen-der-Anwenderbibliotheken)
+
+[FAQ](https://github.com/goobi/goobi-production/wiki/FAQ)
+
+[Zeutschel Dokumentation](https://github.com/goobi/goobi-production/wiki/Zeutschel-Dokumentation)
