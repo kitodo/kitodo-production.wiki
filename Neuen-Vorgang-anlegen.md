@@ -6,7 +6,7 @@ Um einen neuen Vorgang anlegen zu können, wird auf der Startseite der Menüpunk
 
 # Auswahl der korrekten Produktionsvorlage
 
-Als [Produktionsvorlagen](https://github.com/goobi/goobi-production/wiki/Produktionsvorlage) werden in Goobi all die Vorgänge bezeichnet, die als Template (Vorlage, Muster) für die Bearbeitung von Vorgangstiteln verwendet werden.
+Als [Produktionsvorlagen](https://github.com/goobi/goobi-production/wiki/Produktionsvorlage) werden die Vorgänge bezeichnet, die als Template (Vorlage, Muster) für die Bearbeitung von Vorgangstiteln verwendet werden.
 
 ![](images/00002.jpg)
 
