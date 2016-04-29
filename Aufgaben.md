@@ -17,6 +17,6 @@ Je nach Projektziel können auch beliebige andere erstellt werden, wie zum Beisp
 
 Jede Aufgabe kann einen von vier [Status](https://github.com/goobi/goobi-production/wiki/Status-der-Aufgaben) annehmen und muss mindestens einer [Benutzergruppe](https://intranet.slub-dresden.de/display/GOOBI/Aufgaben) zugeordnet sein. Dies ist notwendig, um die Zugriffsberechtigung für die Schritte zu ermöglichen. Weitere Informationen zur Bearbeitung, bzw. zum Erstellen von Aufgaben finden sich unter [Bearbeitung Aufgabe](https://github.com/goobi/goobi-production/wiki/Bearbeitung-Aufgabe).
 
-In Goobi.Production sehen die Aufgaben so aus:
+Zum Beispiel:  
 
 ![Aufgaben](images/Aufgaben3.jpg)
