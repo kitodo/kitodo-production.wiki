@@ -1,6 +1,6 @@
 # Einleitung
 
-Ein Kernstück von Goobi.Production ist der Metadateneditor, da im Gegenteil zu vielen anderen Aufgaben (wie zum Beispiel das Scannen oder der OCR) die Daten hier direkt in Goobi eingegeben werden können und man keine Daten wie die Images aus anderen Quellen importiert. In diesem Editor lassen sich die Images mit Informationen anreichern, so dass die Benutzung vereinfacht wird. Dies beinhaltet:
+Ein Kernstück von Goobi.Production ist der Metadateneditor, da im Gegenteil zu vielen anderen Aufgaben (wie zum Beispiel das Scannen oder der OCR) die Daten direkt eingegeben werden können und keine Daten wie die Images aus anderen Quellen importiert werden. In diesem Editor lassen sich die Images mit Informationen anreichern, so dass die Benutzung vereinfacht wird. Dies beinhaltet:
 
 * Paginieren
 * Strukturerfassung
@@ -14,7 +14,7 @@ In den folgenden Abschnitten wird der Aufbau des Metadateneditors und dessen Fun
 
 Bevor ein zuvor angelegter Vorgang bearbeitet (paginiert, strukturiert,…) werden kann, muss man ihn erst aufrufen. Dazu gibt es zwei Möglichkeiten:  
 
-* Einloggen in Goobi.Production
+* Einloggen
 * Linke Menüleiste: *Meine Aufgaben*
 * Vorgang aus der Anzeigeliste über Anklicken des Icons *Aktion öffnen* ![](images/Icon_Die_Bearbeitung_dieser_Aufgabe_uebernehmen.gif) 
 * Mögliche Aktionen: *Metadaten bearbeiten* ![](images/Icon_Metadaten_bearbeiten.gif) auswählen
@@ -35,7 +35,7 @@ Es sollte folgende Anzeige auf dem Bildschirm erscheinen:
 
 **ACHTUNG**:
 
-Aufruf eines Vorgangs über Funktion *Nach einem Band suchen / Eingabe der PPN* zeigt den Vorgang unabhängig von der Bearbeitungsstufe an und sollte an dieser Stelle nicht verwendet werden, da der Vorgang gerade von einem anderen Benutzer bearbeitet werden kann. Die Bearbeitung eines solchen Vorgangs durch einen weiteren Beutzer kann zum Verlust der eingegebenen Meta- und Strukturdaten führen.
+Aufruf eines Vorgangs über Funktion *Nach einem Band suchen / Eingabe der PPN* zeigt den Vorgang unabhängig von der Bearbeitungsstufe an und sollte an dieser Stelle nicht verwendet werden, da der Vorgang gerade von einem anderen Benutzer bearbeitet werden kann. Die Bearbeitung eines solchen Vorgangs durch einen weiteren Benutzer kann zum Verlust der eingegebenen Meta- und Strukturdaten führen.
 
 ![](images/Metadateneditor.jpg)
 
@@ -58,7 +58,7 @@ Die Benutzeroberfläche des Metadateneditors besteht aus vier verschiedenen Sekt
 
 **ACHTUNG**:
 
-Der Zurück-Button des  Browsers darf während der Bearbeitung in Goobi.Production nicht verwendet werden, da damit die Bearbeitung eines Vorganges nicht abgeschlossen wird! Der Vorgang bleibt für andere Benutzer gesperrt.
+Der Zurück-Button des Browsers darf während der Bearbeitung nicht verwendet werden, da damit die Bearbeitung eines Vorganges nicht abgeschlossen wird! Der Vorgang bleibt für andere Benutzer gesperrt.
 
 # Funktionen
 
