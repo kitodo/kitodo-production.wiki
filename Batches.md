@@ -22,7 +22,7 @@ Der Bereich *Batches* besteht aus zwei Feldern:
 - Feld zum Filtern von Batches
 - Feld zur Anzeige der Batches
 
-Der Bereich *Batches* enthält in Goobi.Production vorhandenen Batches, darunter sowohl
+Der Bereich *Batches* enthält vorhandenen Batches, darunter sowohl
 
 - manuell zusammengestellte Batches aus bestimmten Vorgängen
 - automatisch zusammengestellte Batches (zum Beispiel beim Anlegen der Zeitungsvorgänge)
@@ -81,7 +81,7 @@ Mit dieser Funktion kann der Batch-Typ geändert werden. Ein Batch wird beim Ers
 
 Der Typ steht immer in Klammern hinter einem Batch-Namen.
 
-Es werden drei verschiedene Typen von Batches verwaltet, die unterschiedliche Aufgaben im Goobi-System erfüllen:
+Es werden drei verschiedene Typen von Batches verwaltet, die unterschiedliche Aufgaben erfüllen:
 
 
 | Angezeigter Text  |      Erläuterung     |
