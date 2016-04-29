@@ -58,11 +58,11 @@ Die Startseite bietet dem Benutzer die Funktionen an, die ihm durch die Berechti
 
 * Technischer Hintergrund
 
-  Dieser Link führt zu der Seite, auf der der technische Hintergrund und Grundfunkionalität von Goobi.Production beschrieben ist.
+  Dieser Link führt zu der Seite, auf der der technische Hintergrund und Grundfunktionalität beschrieben ist.
 
 * Aktive Benutzer
 
-  Dieser Link führt zu der Seite, auf der alle aktiven Benutzer der Goobi.Production-Installation angezeigt werden. 
+  Dieser Link führt zu der Seite, auf der alle aktiven Benutzer angezeigt werden. 
 
 * Meine Aufgaben
 
@@ -70,11 +70,11 @@ Die Startseite bietet dem Benutzer die Funktionen an, die ihm durch die Berechti
 
 * Vorgang suchen
 
-  Dieser Link führt zu der Seite, auf der alle Vorgänge in Goobi.Production gesucht werden können. Zudem wird hier der Workflow angezeigt. 
+  Dieser Link führt zu der Seite, auf der Vorgänge gesucht werden können. Zudem wird hier der Workflow angezeigt. 
 
 * Vorgänge
 
-  Dieser Link führt zu der Seite, auf der alle Vorgänge in Goobi.Production angezeigt werden. 
+  Dieser Link führt zu der Seite, auf der alle Vorgänge angezeigt werden. 
 
 * Batches
 
@@ -82,35 +82,35 @@ Die Startseite bietet dem Benutzer die Funktionen an, die ihm durch die Berechti
 
 * Produktionsvorlagen / neuen Vorgang anlegen
 
-  Dieser Link führt zu der Seite, auf der alle verfügbaren Produktionsvorlagen in Goobi.Production angezeigt werden. 
+  Dieser Link führt zu der Seite, auf der alle verfügbaren Produktionsvorlagen angezeigt werden. 
 
 * Benutzer
 
-  Dieser Link führt zu der Seite, auf der alle registrierten Benutzer in Goobi.Production angezeigt werden.
+  Dieser Link führt zu der Seite, auf der alle registrierten Benutzer angezeigt werden.
 
 * Benutzergruppen
 
-  Dieser Link führt zu der Seite, auf der alle verfügbaren Benutzergruppen in Goobi.Production angezeigt werden.
+  Dieser Link führt zu der Seite, auf der alle verfügbaren Benutzergruppen angezeigt werden.
 
 * Projekte
 
-  Dieser Link führt zu der Seite, auf der alle verfügbaren Projekte in Goobi.Production angezeigt werden.
+  Dieser Link führt zu der Seite, auf der alle verfügbaren Projekte angezeigt werden.
 
 * Regelsätze
 
-  Dieser Link führt zu der Seite, auf der alle verfügbaren Regelsätze in Goobi.Production angezeigt werden.
+  Dieser Link führt zu der Seite, auf der alle verfügbaren Regelsätze angezeigt werden.
 
 * Laufzettel
 
-  Dieser Link führt zu der Seite, auf der alle verfügbaren Laufzettel in Goobi.Production angezeigt werden.
+  Dieser Link führt zu der Seite, auf der alle verfügbaren Laufzettel angezeigt werden.
 
 * LDAP-Gruppen
 
-  Dieser Link führt zu der Seite, auf der alle verfügbaren LDAP-Gruppen in Goobi.Production angezeigt werden.
+  Dieser Link führt zu der Seite, auf der alle verfügbaren LDAP-Gruppen angezeigt werden.
 
 * Taskmanager
 
-  Dieser Link führt zu der Seite, auf der die lang laufenden Aufgaben (Export, OCR, ...) in Goobi.Production angezeigt werden.
+  Dieser Link führt zu der Seite, auf der die lang laufenden Aufgaben (Export, OCR, ...) angezeigt werden.
 
 * Benutzerkonfiguration
 
