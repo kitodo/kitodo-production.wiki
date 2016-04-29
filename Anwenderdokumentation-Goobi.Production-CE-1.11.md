@@ -41,7 +41,7 @@ Goobi.Production dient der Workflowgestaltung und -steuerung von Digitalisierung
 
 [Status der Aufgaben](https://github.com/goobi/goobi-production/wiki/Status-der-Aufgaben)
 
-[Suche in GoobiProduction](https://github.com/goobi/goobi-production/wiki/Suche-in-GoobiProduction)
+[Suche und Filtern](https://github.com/goobi/goobi-production/wiki/Suche-und-Filtern)
 
 [Vorgang](https://github.com/goobi/goobi-production/wiki/Vorgang)
 
