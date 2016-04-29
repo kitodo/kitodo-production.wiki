@@ -1,6 +1,6 @@
 # Neuen Vorgang anlegen
 
-Um einen neuen Vorgang anlegen zu können, wird auf der Startseite von Goobi der Menüpunkt _Neuen Vorgang anlegen_ ausgewählt:
+Um einen neuen Vorgang anlegen zu können, wird auf der Startseite der Menüpunkt _Neuen Vorgang anlegen_ ausgewählt:
 
 ![](images/00001.jpg)
 
