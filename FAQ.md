@@ -10,6 +10,6 @@ _[Wie können die Scan Verzeichnisse hinzugefügt | entfernt | umbenannt werden?
 
 _[Ist es möglich, mehrere Regelsätze in Goobi zu nutzen?](https://github.com/goobi/goobi-production/wiki/Ist-es-m%C3%B6glich,-mehrere-Regels%C3%A4tze-in-Goobi-zu-nutzen%3F)_
 
-_Wie können die Metadaten aus anderen Datenquellen importiert werden?_
+_[Wie können die Metadaten aus anderen Datenquellen importiert werden?](https://github.com/goobi/goobi-production/wiki/Wie-k%C3%B6nnen-die-Metadaten-aus-anderen-Datenquellen-importiert-werden%3F)_
 
 
