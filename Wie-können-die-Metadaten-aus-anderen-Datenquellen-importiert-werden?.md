@@ -2,6 +2,8 @@ Goobi.Production CE kann standardmäßig nur PICA OPACs nutzen. Die Verbindungsd
 
 In der goobi_opac.xml können mehrere PICA-OPACs als Quelle angegeben werden. Beim Anlegen von Vorgängen kann über ein Drop-Down-Menü der jeweilige Katalog ausgewählt werden.
 
+Zum Beispiel: 
+
 ```
 ...
 <catalogue title="SWB">
@@ -17,7 +19,6 @@ In der goobi_opac.xml können mehrere PICA-OPACs als Quelle angegeben werden. Be
 </catalogue>
 ...
 ```
-
 
 Über einen Identifier werden die Metadaten abgerufen. Je nach Dokumenttyp müssen noch zusätzliche Felder belegt werden [2]. 
 
