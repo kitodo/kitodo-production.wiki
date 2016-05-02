@@ -7,8 +7,14 @@ siehe auch:
 - [Status der Aufgaben](https://github.com/goobi/goobi-production/wiki/Status-der-Aufgaben)
 
 Anlegen von Vorgängen
+
 Scanaufträge annehmen und ausführen
+
 Struktur- und Metadatenerfassung
+
 Hinweise für die Erfassung der Struktur- und Metadaten
+
 Suche nach Vorgängen über Filter
+
+
 
