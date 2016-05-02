@@ -8,7 +8,7 @@
 
 [Was kann mit dem OPAC Beautifier geändert werden?](https://github.com/goobi/goobi-production/wiki/FAQs#was-kann-mit-dem-opac-beautifier-ge%C3%A4ndert-werden)
 
-
+---
 
 
 ### Was macht man mit Goobi.Production?
