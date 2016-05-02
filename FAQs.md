@@ -3,12 +3,15 @@ _Was ist Goobi.Production?_
 Goobi.Production ist eine Softwaresuite, die es ermöglicht, Digitalisierungsprozesse zu steuern. Dies beinhaltet unter anderem das Erstellen und Verwalten von Workflows als auch die Benutzerverwaltung. 
 
 Weitere allgemeine Informationen zu Goobi.Production finden sich unter http://www.goobi.org/software/goobiproduction/. 
-----
+
+---
 
 
 _[Was macht man mit Goobi.Production?](http://www.goobi.org/referenzen/)_
 
 
+
+---
 
 _Wie können die Scan Verzeichnisse hinzugefügt, entfernt oder umbenannt werden?_
 
@@ -16,8 +19,8 @@ Das Hinzufügen / Entfernen / Umbenennen von Scan-Verzeichnissen kann in Goobi.P
 
 In der Installationsanleitung finden sich Informationen zu diesem Thema an zwei Stellen unter WEB-INF/classes/goobi_config.properties anpassen [1]:
 
-    Unter „Verzeichnisse für Scans konfigurieren“ sind die Konfigurationsparameter genannt  
-    Unter „Shell-Skripte konfigurieren (Vorlagen in Github unter Goobi/scripts/)“ sind die Pfade zu den Shell-Skripten genannt. Vorlagen finden sich in GitHub [2].  
+- Unter „Verzeichnisse für Scans konfigurieren“ sind die Konfigurationsparameter genannt  
+- Unter „Shell-Skripte konfigurieren (Vorlagen in Github unter Goobi/scripts/)“ sind die Pfade zu den Shell-Skripten genannt. Vorlagen finden sich in GitHub [2].  
 
 
 
@@ -25,6 +28,7 @@ In der Installationsanleitung finden sich Informationen zu diesem Thema an zwei 
 
 [2] https://github.com/goobi/goobi-production/tree/master/Goobi/scripts
 
+---
 
 _Ist es möglich, mehrere Regelsätze in Goobi zu nutzen?_
 
@@ -45,6 +49,8 @@ Im Wiki finden sich an Informationen an mehreren Stellen:
 
 [3] https://github.com/goobi/goobi-production/wiki/Bearbeitung-Produktionsvorlage#1-festlegen-der-details-f%C3%BCr-einen-vorgang-produktionsvorlage
 
+
+---
 
 _Wie werden die Metadaten aus Datenquellen importiert?_
 
@@ -77,3 +83,4 @@ Zum Beispiel:
 
 [2] https://github.com/goobi/goobi-production/wiki/Neuen-Vorgang-anlegen
 
+---
