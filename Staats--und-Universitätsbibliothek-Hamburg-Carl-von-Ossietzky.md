@@ -2,21 +2,17 @@ In der Anwenderdokumentation der _Staats- und Universitätsbibliothek Hamburg Ca
 
 _[Allgemeines zum Workflow](SUBHH_Doku_goobi/Allgemeines zum Workflow – Medienwerkstatt.pdf)_
 
-  siehe auch: 
+Siehe: [Produktionsvorlage](https://github.com/goobi/goobi-production/wiki/Produktionsvorlage),  [Benutzergruppen](https://github.com/goobi/goobi-production/wiki/Benutzergruppen), [Status der Aufgaben](https://github.com/goobi/goobi-production/wiki/Status-der-Aufgaben)
 
- - [Produktionsvorlage](https://github.com/goobi/goobi-production/wiki/Produktionsvorlage) 
- - [Benutzergruppen](https://github.com/goobi/goobi-production/wiki/Benutzergruppen)
- - [Status der Aufgaben](https://github.com/goobi/goobi-production/wiki/Status-der-Aufgaben)
+_[Anlegen von Vorgängen](SUBHH_Doku_goobi/Anlegen von Vorgängen – Medienwerkstatt.pdf)_
 
-Anlegen von Vorgängen
+_[Scanaufträge annehmen und ausführen](SUBHH_Doku_goobi/Scanaufträge annehmen und ausführen – Medienwerkstatt.pdf)_
 
-Scanaufträge annehmen und ausführen
+_[Struktur- und Metadatenerfassung](SUBHH_Doku_goobi/Struktur- und Metadatenerfassung – Medienwerkstatt.pdf)_
 
-Struktur- und Metadatenerfassung
+_[Hinweise für die Erfassung der Struktur- und Metadaten](SUBHH_Doku_goobi/Hinweise für die Erfassung der Struktur- und Metadaten – Medienwerkstatt.pdf)_
 
-Hinweise für die Erfassung der Struktur- und Metadaten
-
-Suche nach Vorgängen über Filter
+_[Suche nach Vorgängen über Filter](SUBHH_Doku_goobi/Suche nach Vorgängen über Filter – Medienwerkstatt.pdf)_
 
 
 
