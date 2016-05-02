@@ -1,3 +1,16 @@
+[Was macht man mit Goobi.Production?](https://github.com/goobi/goobi-production/wiki/FAQs#was-macht-man-mit-goobiproduction)
+
+[Wie können die Scan Verzeichnisse hinzugefügt, entfernt oder umbenannt werden?](https://github.com/goobi/goobi-production/wiki/FAQs#wie-k%C3%B6nnen-die-scan-verzeichnisse-hinzugef%C3%BCgt-entfernt-oder-umbenannt-werden)
+
+[Ist es möglich, mehrere Regelsätze in Goobi zu nutzen?](https://github.com/goobi/goobi-production/wiki/FAQs#ist-es-m%C3%B6glich-mehrere-regels%C3%A4tze-in-goobi-zu-nutzen)
+
+[Wie werden die Metadaten aus Datenquellen importiert?](https://github.com/goobi/goobi-production/wiki/FAQs#wie-werden-die-metadaten-aus-datenquellen-importiert) 
+
+[Was kann mit dem OPAC Beautifier geändert werden?](https://github.com/goobi/goobi-production/wiki/FAQs#was-kann-mit-dem-opac-beautifier-ge%C3%A4ndert-werden)
+
+
+
+
 ### Was macht man mit Goobi.Production?
 
 Goobi.Production ist Teil von Goobi und ermöglicht die Steuerung von Digitalisierungsprozessen. Dies beinhaltet unter anderem das Management von Arbeitsschritten wie Scannen, Strukturdatenerfassung und somit das Erstellen und Verwalten von Workflows als auch die Benutzerverwaltung. 
