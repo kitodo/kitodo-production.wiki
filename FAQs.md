@@ -1,19 +1,12 @@
-_Was ist Goobi.Production?_
+### Was macht man mit Goobi.Production?
 
-Goobi.Production ist eine Softwaresuite, die es ermöglicht, Digitalisierungsprozesse zu steuern. Dies beinhaltet unter anderem das Erstellen und Verwalten von Workflows als auch die Benutzerverwaltung. 
+Goobi.Production ist Teil von Goobi und ermöglicht die Steuerung von Digitalisierungsprozessen. Dies beinhaltet unter anderem das Management von Arbeitsschritten wie Scannen, Strukturdatenerfassung und somit das Erstellen und Verwalten von Workflows als auch die Benutzerverwaltung. 
 
 Weitere allgemeine Informationen zu Goobi.Production finden sich unter http://www.goobi.org/software/goobiproduction/. 
 
 ---
 
-
-_[Was macht man mit Goobi.Production?](http://www.goobi.org/referenzen/)_
-
-
-
----
-
-_Wie können die Scan Verzeichnisse hinzugefügt, entfernt oder umbenannt werden?_
+### Wie können die Scan Verzeichnisse hinzugefügt, entfernt oder umbenannt werden?
 
 Das Hinzufügen / Entfernen / Umbenennen von Scan-Verzeichnissen kann in Goobi.Production nicht einfach umgesetzt werden. Der Grund ist die Auswirkung der Ordnerstruktur auf die Verlinkung in das Homeverzeichnis. Wenn die Ordnerstruktur geändert wird, muss auch das Shell-Skript für die Verlinkung geändert werden.
 
@@ -30,7 +23,7 @@ In der Installationsanleitung finden sich Informationen zu diesem Thema an zwei 
 
 ---
 
-_Ist es möglich, mehrere Regelsätze in Goobi zu nutzen?_
+### Ist es möglich, mehrere Regelsätze in Goobi zu nutzen?
 
 Es ist möglich, mehrere Regelsätze für eine Institution zu erstellen. Die Regelsätze müssen in dem dafür vorgesehenen Ordner [1] vorliegen. In der Produktionsvorlage kann der Regelsatz ausgewählt werden [2].
 
@@ -52,7 +45,7 @@ Im Wiki finden sich an Informationen an mehreren Stellen:
 
 ---
 
-_Wie werden die Metadaten aus Datenquellen importiert?_
+### Wie werden die Metadaten aus Datenquellen importiert?
 
 Goobi.Production CE kann standardmäßig nur PICA OPACs nutzen. Die Verbindungsdaten werden in der goobi_opac.xml [1] angegeben. Nur wenn diese korrekt angegeben sind, ist es möglich, Metadaten automatisch beim Anlegen der Vorgänge zu importieren.
 
@@ -84,3 +77,42 @@ Zum Beispiel:
 [2] https://github.com/goobi/goobi-production/wiki/Neuen-Vorgang-anlegen
 
 ---
+
+### Was kann mit dem OPAC Beautifier geändert werden?
+
+Mit dem OPAC Beautifier [1] kann der Import der Metadaten korrigiert werden. Dies wird in der goobi_opac.xml [2] Datei konfiguriert. 
+
+Mögliche Anwendungsbeispiele sind:
+
+- Zusammenmappen mehrerer Metadatenfelder ([1] Seite 13)
+- Löschen aller "@"-Zeichen in einem Metadatum ([1] Seite 14)
+- Definition des Dokumenttyps anhand der Inhalte aus mehreren Feldern
+
+ 
+
+Zum Beispiel kann das Digitalisat einer Handschrift durch die Inhalte der beiden PICA-Felder "002@" und "013H" definiert werden:
+
+
+```
+...
+<catalogue title="SWB">
+    <config
+        description="Südwestdeutscher Bibliotheksverbund Baden-Württemberg, Saarland, Sachsen (SWB)"
+        address="swb.bsz-bw.de" port="80" database="2.1" iktlist="IKTLIST-SWB.xml" charset="UTF-8" />
+    <beautify>
+        <setvalue tag="002@" subtag="0" value="Oz">
+            <condition tag="002@" subtag="0" value="Oa.*" />
+            <condition tag="013H" subtag="0" value="hand" /> 
+        </setvalue>
+    </beautify>
+</catalogue>
+...
+```
+
+
+[1] http://www.goobi.org/fileadmin/groups/goobi/dokumentation/TS-1105_Weiterentwicklungen-GOOBI-WLB.pdf
+
+[2] https://github.com/goobi/goobi-production/blob/master/Goobi/config/goobi_opac.xml
+
+---
+
