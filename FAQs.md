@@ -1,15 +1,79 @@
-_[Was ist Goobi.Production?](http://www.goobi.org/software/goobiproduction/)_
+_Was ist Goobi.Production?_
+
+Goobi.Production ist eine Softwaresuite, die es ermöglicht, Digitalisierungsprozesse zu steuern. Dies beinhaltet unter anderem das Erstellen und Verwalten von Workflows als auch die Benutzerverwaltung. 
+
+Weitere allgemeine Informationen zu Goobi.Production finden sich unter http://www.goobi.org/software/goobiproduction/. 
+----
 
 
 _[Was macht man mit Goobi.Production?](http://www.goobi.org/referenzen/)_
 
 
 
-_[Wie können die Scan Verzeichnisse hinzugefügt | entfernt | umbenannt werden?](https://github.com/goobi/goobi-production/wiki/Wie-k%C3%B6nnen-die-Scan-Verzeichnisse-hinzugef%C3%BCgt-|-entfernt-|-umbenannt-werden%3F)_
+_Wie können die Scan Verzeichnisse hinzugefügt, entfernt oder umbenannt werden?_
+
+Das Hinzufügen / Entfernen / Umbenennen von Scan-Verzeichnissen kann in Goobi.Production nicht einfach umgesetzt werden. Der Grund ist die Auswirkung der Ordnerstruktur auf die Verlinkung in das Homeverzeichnis. Wenn die Ordnerstruktur geändert wird, muss auch das Shell-Skript für die Verlinkung geändert werden.
+
+In der Installationsanleitung finden sich Informationen zu diesem Thema an zwei Stellen unter WEB-INF/classes/goobi_config.properties anpassen [1]:
+
+    Unter „Verzeichnisse für Scans konfigurieren“ sind die Konfigurationsparameter genannt  
+    Unter „Shell-Skripte konfigurieren (Vorlagen in Github unter Goobi/scripts/)“ sind die Pfade zu den Shell-Skripten genannt. Vorlagen finden sich in GitHub [2].  
 
 
-_[Ist es möglich, mehrere Regelsätze in Goobi zu nutzen?](https://github.com/goobi/goobi-production/wiki/Ist-es-m%C3%B6glich,-mehrere-Regels%C3%A4tze-in-Goobi-zu-nutzen%3F)_
 
-_[Wie werden die Metadaten aus Datenquellen importiert?](https://github.com/goobi/goobi-production/wiki/Wie-werden-die-Metadaten-aus-Datenquellen-importiert%3F)_
+[1] https://github.com/goobi/goobi-production/wiki/Installationsanleitung-f%C3%BCr-Goobi.Production-CE-1.10#3-web-infclassesgoobi_configproperties-anpassen
 
+[2] https://github.com/goobi/goobi-production/tree/master/Goobi/scripts
+
+
+_Ist es möglich, mehrere Regelsätze in Goobi zu nutzen?_
+
+Es ist möglich, mehrere Regelsätze für eine Institution zu erstellen. Die Regelsätze müssen in dem dafür vorgesehenen Ordner [1] vorliegen. In der Produktionsvorlage kann der Regelsatz ausgewählt werden [2].
+
+Mehrere Regelsätze bieten die Möglichkeit, Quelldaten für bestimmte Vorgänge unterschiedlich zu importieren, beziehungsweise zu exportieren. Dies kann genutzt werden, um zum Beispiel Metadaten von RAK- und RDA-Aufnahmen in Goobi verarbeiten zu können. Es kann jedoch nicht ausgeschlossen werden, dass Konfigurationen an anderer Stelle in Goobi.Production eine parallele Verarbeitung von RAK und RDA verhindern. Zusätzlich bedeuten mehrere Regelsätze einen höheren Pflegeaufwand.
+
+Im Wiki finden sich an Informationen an mehreren Stellen: 
+
+* Pfad zu dem Verzeichnis, an dem die Regelsatz-Dateien gespeichert werden [1] 
+* Erläuterungen zur Regelsatz-Datei [2]
+* Auswahl des Regelsatzes für eine Produktionsvorlage [3]
+
+
+[1] https://github.com/goobi/goobi-production/wiki/Installationsanleitung-f%C3%BCr-Goobi.Production-CE-1.10#1-verzeichnisse-anlegen-pfade-nach-bedarf-anpassen
+
+[2] https://github.com/goobi/goobi-production/wiki/Regelsatz-XML-Datei
+
+[3] https://github.com/goobi/goobi-production/wiki/Bearbeitung-Produktionsvorlage#1-festlegen-der-details-f%C3%BCr-einen-vorgang-produktionsvorlage
+
+
+_Wie werden die Metadaten aus Datenquellen importiert?_
+
+Goobi.Production CE kann standardmäßig nur PICA OPACs nutzen. Die Verbindungsdaten werden in der goobi_opac.xml [1] angegeben. Nur wenn diese korrekt angegeben sind, ist es möglich, Metadaten automatisch beim Anlegen der Vorgänge zu importieren.
+
+In der goobi_opac.xml können mehrere PICA-OPACs als Quelle angegeben werden. Beim Anlegen von Vorgängen kann über ein Drop-Down-Menü der jeweilige Katalog ausgewählt werden.
+
+Zum Beispiel: 
+
+```
+...
+<catalogue title="SWB">
+<config
+    description="Südwestdeutscher Bibliotheksverbund Baden-Württemberg, Saarland, Sachsen (SWB)"
+    address="swb.bsz-bw.de" port="80" database="2.1" iktlist="IKTLIST-SWB.xml" charset="UTF-8" />
+</catalogue>
+ 
+<catalogue title="GBV">
+<config
+    description="Gemeinsamer Bibliotheksverbund"
+    address="gso.gbv.de" port="80" database="2.1" iktlist="IKTLIST-GBV.xml" />
+</catalogue>
+...
+```
+
+Über einen Identifier werden die Metadaten abgerufen. Je nach Dokumenttyp müssen noch zusätzliche Felder belegt werden [2]. 
+
+
+[1] https://github.com/goobi/goobi-production/blob/master/Goobi/config/goobi_opac.xml
+
+[2] https://github.com/goobi/goobi-production/wiki/Neuen-Vorgang-anlegen
 
