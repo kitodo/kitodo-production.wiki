@@ -10,4 +10,4 @@
 
 [Zeutschel Dokumentation](https://github.com/goobi/goobi-production/wiki/Zeutschel-Dokumentation)
 
-[FAQ](https://github.com/goobi/goobi-production/wiki/FAQ)
+[FAQs](https://github.com/goobi/goobi-production/wiki/FAQs)
