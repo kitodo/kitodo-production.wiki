@@ -129,3 +129,19 @@ Zum Beispiel kann das Digitalisat einer Handschrift durch die Inhalte der beiden
 
 ---
 
+### Wie können Vorgänge in unterschiedliche Präsentationen exportiert werden?  
+
+Wenn Vorgänge in unterschiedliche Präsentationen exportiert werden sollen, kann dies in den Projekteinstellungen [1] unter Technische Daten [2] geändert werden.
+
+Dazu muss in den folgenden Feldern der Pfad angepasst werden:
+
+- DMS-Export-Ordner für XML-Datei
+- DMS-Export-Images-Ordner
+
+ 
+
+[1] https://github.com/goobi/goobi-production/wiki/Bearbeitung-Projekte
+
+[2] https://github.com/goobi/goobi-production/wiki/Bearbeitung-Projekte#technische-daten
+
+---
