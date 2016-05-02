@@ -1,6 +1,7 @@
 In der Anwenderdokumentation der _Staats- und Universitätsbibliothek Hamburg Carl von Ossietzky_ wird der Workflow von Digitalisierungsprojekten beschrieben. Sie wird für interne Schulungen von Mitarbeitern genutzt. 
 
 Allgemeines zum Workflow
+
 siehe auch: 
 - [Produktionsvorlage](https://github.com/goobi/goobi-production/wiki/Produktionsvorlage) 
 - [Benutzergruppen](https://github.com/goobi/goobi-production/wiki/Benutzergruppen)
