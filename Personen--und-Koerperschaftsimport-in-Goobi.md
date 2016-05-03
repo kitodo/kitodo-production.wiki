@@ -28,11 +28,11 @@ Wenn MODS keine anderen Felder oder Attribute bietet, um diese Informationen zu 
 
 ## Gruppieren von Metadaten
 
-Da der Import von Körperschafts-Metadaten bisher nicht implementiert ist, kann eine Gruppierung der Metadaten genutzten werden, wie sie in der [Zeutschel Dokumentation](http://www.goobi.org/fileadmin/groups/goobi/dokumentation/TS-1105_Weiterentwicklungen-GOOBI-WLB.pdf) auf Seite 14 ff. beschrieben ist. 
+Da der Import von Körperschafts-Metadaten bisher nicht implementiert ist, kann eine Gruppierung der Metadaten genutzt werden, wie sie in der [Zeutschel Dokumentation](http://www.goobi.org/fileadmin/groups/goobi/dokumentation/TS-1105_Weiterentwicklungen-GOOBI-WLB.pdf) auf Seite 14 ff. beschrieben ist. 
 
-Es muss jedoch unbedingt beachtet werden, dass die Verarbeitung grundlegend anders durchgeführt wird, als bei Personennamen. 
+Es muss unbedingt beachtet werden, dass die Prozessierung der Metadaten grundlegend anders durchgeführt wird, als bei Personennamen. 
 
-Die andere Möglichkeit ist die Anpassung der [ugh](https://github.com/goobi/goobi-ugh/tree/master/ugh). Die größte Hürde bei diesem Lösungsansatz ist die sehr lückenhafte bis nicht vorhandene Dokumentation der ugh. 
+Die andere Möglichkeit ist die Anpassung der [ugh](https://github.com/goobi/goobi-ugh/tree/master/ugh). Die größte Hürde bei diesem Lösungsansatz ist deren sehr lückenhafte bis nicht vorhandene Dokumentation. 
 
 
 
