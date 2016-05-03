@@ -22,7 +22,7 @@ _[Scanaufträge annehmen und ausführen (PDF)](SUBHH_Doku_goobi/Scanaufträge an
 
 In diesem Dokument wird beschrieben, wie die Scan-Aufgabe übernommen und abgeschlossen wird. Zudem enthält es Scanner-spezifische Hinweise. 
 
-Siehe auch: [Scannen oder Images einfügen](https://github.com/goobi/goobi-production/wiki/Scannen-oder-Images-einf%C3%BCgen), 
+Siehe auch: [Scannen oder Images einfügen](https://github.com/goobi/goobi-production/wiki/Scannen-oder-Images-einf%C3%BCgen) 
 
 ---
 
@@ -46,3 +46,4 @@ _[Hinweise für die Erfassung der Struktur- und Metadaten (PDF)](SUBHH_Doku_goob
 
 Dieses Dokument enthält Hinweise zur Erfassung der Meta- und Strukturdaten als auch Tipps und Tricks für deren Erfassung.  
 
+---
