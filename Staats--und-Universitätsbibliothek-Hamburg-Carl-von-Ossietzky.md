@@ -20,7 +20,17 @@ Siehe auch: [Neuen Vorgang anlegen](https://github.com/goobi/goobi-production/wi
 
 _[Scanaufträge annehmen und ausführen (PDF)](SUBHH_Doku_goobi/Scanaufträge annehmen und ausführen – Medienwerkstatt.pdf)_
 
+In diesem Dokument wird beschrieben, wie die Scan-Aufgabe übernommen und abgeschlossen wird. Zudem enthält es Scanner-spezifische Hinweise. 
+
+Siehe auch: [Scannen oder Images einfügen](https://github.com/goobi/goobi-production/wiki/Scannen-oder-Images-einf%C3%BCgen), 
+
+---
+
 _[Struktur- und Metadatenerfassung (PDF)](SUBHH_Doku_goobi/Struktur- und Metadatenerfassung – Medienwerkstatt.pdf)_
+
+In diesem Dokument werden die Arbeitsschritte Paginierung, sowie Struktur- und Metadatenvergabe beschrieben. Neben der Funktionsbeschreibung enthält das Dokument auch Hinweise zur praktischen Anwendung (zum Beispiel fingierte Zählung: ja oder nein). 
+
+Siehe auch: [Paginieren](https://github.com/goobi/goobi-production/wiki/Paginieren), [Strukturdaten bearbeiten](https://github.com/goobi/goobi-production/wiki/Strukturdaten-bearbeiten), [Metadaten bearbeiten](https://github.com/goobi/goobi-production/wiki/Metadaten-bearbeiten)
 
 _[Hinweise für die Erfassung der Struktur- und Metadaten (PDF)](SUBHH_Doku_goobi/Hinweise für die Erfassung der Struktur- und Metadaten – Medienwerkstatt.pdf)_
 
