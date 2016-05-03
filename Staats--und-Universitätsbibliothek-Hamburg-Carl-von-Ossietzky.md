@@ -10,7 +10,7 @@ Siehe: [Produktionsvorlage](https://github.com/goobi/goobi-production/wiki/Produ
 
 ---
 
-_[Anlegen von Vorgängen](SUBHH_Doku_goobi/Anlegen von Vorgängen – Medienwerkstatt.pdf)_
+_[Anlegen von Vorgängen (PDF)](SUBHH_Doku_goobi/Anlegen von Vorgängen – Medienwerkstatt.pdf)_
 
 In diesem Dokument wird beschrieben, wie Vorgänge (Monografien, mehrbändige Werke, Zeitschriften) in Goobi.Production angelegt werden und wie Vorgänge gelöscht werden. 
 
@@ -18,13 +18,12 @@ Siehe: [Neuen Vorgang anlegen](https://github.com/goobi/goobi-production/wiki/Ne
 
 ---
 
-_[Scanaufträge annehmen und ausführen](SUBHH_Doku_goobi/Scanaufträge annehmen und ausführen – Medienwerkstatt.pdf)_
+_[Scanaufträge annehmen und ausführen (PDF)](SUBHH_Doku_goobi/Scanaufträge annehmen und ausführen – Medienwerkstatt.pdf)_
 
-_[Struktur- und Metadatenerfassung](SUBHH_Doku_goobi/Struktur- und Metadatenerfassung – Medienwerkstatt.pdf)_
+_[Struktur- und Metadatenerfassung (PDF)](SUBHH_Doku_goobi/Struktur- und Metadatenerfassung – Medienwerkstatt.pdf)_
 
-_[Hinweise für die Erfassung der Struktur- und Metadaten](SUBHH_Doku_goobi/Hinweise für die Erfassung der Struktur- und Metadaten – Medienwerkstatt.pdf)_
+_[Hinweise für die Erfassung der Struktur- und Metadaten (PDF)](SUBHH_Doku_goobi/Hinweise für die Erfassung der Struktur- und Metadaten – Medienwerkstatt.pdf)_
 
-_[Suche nach Vorgängen über Filter](SUBHH_Doku_goobi/Suche nach Vorgängen über Filter – Medienwerkstatt.pdf)_
-
+_[Suche nach Vorgängen über Filter (PDF)](SUBHH_Doku_goobi/Suche nach Vorgängen über Filter – Medienwerkstatt.pdf)_
 
 
