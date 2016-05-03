@@ -6,7 +6,15 @@ Dies kann auf zwei Arten durchgeführt werden.
 
 1 Meine Aufgaben
 
-Ein Benutzer, der der Benutzergruppe Scanner zugewiesen ist, wird automatisch mit dem Homeverzeichnis verlinkt, wenn er einen Vorgang auf dem Schritt Scannen als Aufgabe übernimmt. Der Link wird wieder entfernt, sobald die Aufgabe abgegeben oder abgeschlossen wird.
+Ein Benutzer, der der [Benutzergruppe](https://github.com/goobi/goobi-production/wiki/Benutzergruppen) Scanner zugewiesen ist, sieht alle Vorgänge, die auf Scannen stehen unter meine Aufgaben. Über das Symbol in der Spalte Aktion kann die Aufgabe übernommen werden. 
+
+![](images/Scannen2.jpg)
+
+Dadurch wird der Benutzer automatisch mit dem [Homeverzeichnis](https://github.com/goobi/goobi-production/wiki/Homeverzeichnis) verlinkt. Der Link wird automatisch entfernt, sobald die Aufgabe abgegeben, abgeschlossen oder eine Problemlösung gesendet wird.
+
+![](images/Scannen3.jpg)
+
+
 
 2 Administrativ / Vorgang suchen
 
