@@ -2,7 +2,7 @@ In Goobi.Production kann in einer *Suchmaske* und in dem *Suchfeld* unter *Meine
 Die unterschiedlichen Möglichkeiten werden auf dieser Seite erläutert. Abgeschlossen wird die seite mit nützlichen Hinweisen zur Suche. 
 
 
-# Suche in Goobi.Production mit Suchmaske
+# Suche mit Suchmaske
 
 In Goobi.Production können Vorgänge über eine *Erweiterte Suche* gesucht werden. Die unterschiedlichen Suchfelder werden in diesem Abschnitt erläutert.
 
@@ -48,7 +48,7 @@ Wird das Häkchen gesetzt, werden auch Vorgänge von deaktivierten Projekten ang
 Wird das Häkchen gesetzt, werden auch Vorgänge angezeigt, die schon abschlossen ([alle Aufgaben = grün](https://github.com/goobi/goobi-production/wiki/Status-der-Aufgaben)) sind.
 
  
-# Suche in Goobi.Production mit Suchbefehlen (Filter)
+# Suche mit Suchbefehlen (Filter)
 
 Auch wenn in der Version 1.10 eine Erweiterte Suche verfügbar ist, die eine Suche über eine Suchmaske ermöglicht, kann weiterhin mit Filterbefehlen unter *Meine Aufgaben* oder *Vorgänge suchen* gesucht werden.  
 
