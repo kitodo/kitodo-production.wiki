@@ -1,7 +1,7 @@
 # Einleitung 
 Ein Thema, das die Anwender von Goobi schon länger beschäftigt und im Zuge der [RAK-RDA-Umstellung](https://github.com/goobi/goobi-production/wiki/RAK-RDA-Umstellung) noch dringlicher wurde, ist der Import von Personen- und Körperschafts-Metadaten. 
 
-In GitHub ist dieses Thema schon an mehreren Stellen beschrieben oder worden: 
+In GitHub ist dieses Thema schon an zwei Stellen teilweise beschrieben worden: 
 - [New features for METS Editor](https://github.com/goobi/goobi-production/wiki/New-features-for-METS-Editor)
 - [Import of personal and corporate names / missing identifier #195 ](https://github.com/goobi/goobi-production/issues/195)
 
