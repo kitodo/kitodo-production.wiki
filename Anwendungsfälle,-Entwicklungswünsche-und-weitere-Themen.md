@@ -7,3 +7,4 @@ Bisher wurden folgende Themen eröffnet:
 * [Goobi.Production und Langzeitarchivierung](https://github.com/goobi/goobi-production/wiki/Goobi.Production-und-Langzeitarchivierung)
 * [New features for METS Editor](https://github.com/goobi/goobi-production/wiki/New-features-for-METS-Editor)
 * [RAK RDA Umstellung](https://github.com/goobi/goobi-production/wiki/RAK-RDA-Umstellung)
+* [Personen und Körperschaftsimport in Goobi](https://github.com/goobi/goobi-production/wiki/Personen--und-K%C3%B6rperschaftsimport-in-Goobi)
