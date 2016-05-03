@@ -2,9 +2,19 @@ In der Anwenderdokumentation der _Staats- und Universitätsbibliothek Hamburg Ca
 
 _[Allgemeines zum Workflow](SUBHH_Doku_goobi/Allgemeines zum Workflow – Medienwerkstatt.pdf)_
 
+In diesem Dokument wird beschrieben, wie Workflows definiert werden und welche Benutzergruppen verwendet werden. 
+
 Siehe: [Produktionsvorlage](https://github.com/goobi/goobi-production/wiki/Produktionsvorlage),  [Benutzergruppen](https://github.com/goobi/goobi-production/wiki/Benutzergruppen), [Status der Aufgaben](https://github.com/goobi/goobi-production/wiki/Status-der-Aufgaben)
 
+---
+
 _[Anlegen von Vorgängen](SUBHH_Doku_goobi/Anlegen von Vorgängen – Medienwerkstatt.pdf)_
+
+In diesem Dokument wird beschrieben, wie Vorgänge (Monografien, mehrbändige Werke, Zeitschriften) in Goobi.Production angelegt werden und wie Vorgänge gelöscht werden. 
+
+Siehe: [Neuen Vorgang anlegen](https://github.com/goobi/goobi-production/wiki/Neuen-Vorgang-anlegen), [Löschen von Vorgängen](https://github.com/goobi/goobi-production/wiki/L%C3%B6schen-von-Vorg%C3%A4ngen)
+
+---
 
 _[Scanaufträge annehmen und ausführen](SUBHH_Doku_goobi/Scanaufträge annehmen und ausführen – Medienwerkstatt.pdf)_
 
