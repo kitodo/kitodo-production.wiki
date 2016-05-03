@@ -32,8 +32,17 @@ In diesem Dokument werden die Arbeitsschritte Paginierung, sowie Struktur- und M
 
 Siehe auch: [Paginieren](https://github.com/goobi/goobi-production/wiki/Paginieren), [Strukturdaten bearbeiten](https://github.com/goobi/goobi-production/wiki/Strukturdaten-bearbeiten), [Metadaten bearbeiten](https://github.com/goobi/goobi-production/wiki/Metadaten-bearbeiten)
 
-_[Hinweise für die Erfassung der Struktur- und Metadaten (PDF)](SUBHH_Doku_goobi/Hinweise für die Erfassung der Struktur- und Metadaten – Medienwerkstatt.pdf)_
+---
 
 _[Suche nach Vorgängen über Filter (PDF)](SUBHH_Doku_goobi/Suche nach Vorgängen über Filter – Medienwerkstatt.pdf)_
 
+In diesem Dokument wird die Suche über Filter beschrieben. 
+
+Siehe auch: [Suche und Filtern](https://github.com/goobi/goobi-production/wiki/Suche-und-Filtern)
+
+---
+
+_[Hinweise für die Erfassung der Struktur- und Metadaten (PDF)](SUBHH_Doku_goobi/Hinweise für die Erfassung der Struktur- und Metadaten – Medienwerkstatt.pdf)_
+
+Dieses Dokument enthält Hinweise zur Erfassung der Meta- und Strukturdaten als auch Tipps und Tricks für deren Erfassung.  
 
