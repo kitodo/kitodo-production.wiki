@@ -7,7 +7,7 @@ In GitHub ist dieses Thema schon an zwei Stellen teilweise beschrieben worden:
 
 In der Mailing-Liste wurde unter dem Thread „_[Goobi] RDA-Umstellung_“ ein [Dokument](images/Personenimport_GOOBI_Anforderungen_2016_ver4_FDHohmann.pdf) zur Diskussion gestellt, in dem die grundlegenden Wünsche beschrieben wurden. Auf dessen Grundlage sollten die Anforderungen der unterschiedlichen Anwender und der Entwickler zusammengebracht werden, um zu einer guten und transparenten Lösung zu gelangen. 
 
-Auf dieser Seite werden die wichtigsten Diskussionspunkte und Hinweise gesammelt. Diese Inhalte dient nur der Ideensammlung! Konkrete Ergebnisse für Entwickler müssen als [Issue](https://github.com/goobi/goobi-production/issues) formuliert werden. Es ist hilfreich, wenn dort die Anforderung knapp beschrieben wird und gegebenenfalls auf diese Stelle verwiesen wird. 
+Auf dieser Seite werden die wichtigsten Diskussionspunkte und Hinweise gesammelt. Diese Inhalte dienen nur der Ideensammlung! Konkrete Ergebnisse für Entwickler müssen als [Issue](https://github.com/goobi/goobi-production/issues) formuliert werden. Es ist hilfreich, wenn dort die Anforderung knapp beschrieben wird und gegebenenfalls auf diese Stelle verwiesen wird. 
 
 # Diskussionsthemen
 ## MODS / `termsOfAddress`
