@@ -14,4 +14,4 @@ Beispiele für Benutzergruppen:
 
 Weitere Beispiele für Benutzergruppen finden sich unter [Staats und Universitätsbibliothek Hamburg](https://github.com/goobi/goobi-production/wiki/Staats--und-Universit%C3%A4tsbibliothek-Hamburg-Carl-von-Ossietzky)
 
-Die  werden in einem eigenen Abschnitt erläutert. Weitere Informationen zur Bearbeitung, beziehungsweise zum Erstellen von [Benutzergruppen](https://github.com/goobi/goobi-production/wiki/Benutzergruppen) finden sich unter [Bearbeitung Benutzergruppen](https://github.com/goobi/goobi-production/wiki/Bearbeitung-Benutzergruppen).
+Weitere Informationen zur Bearbeitung, beziehungsweise zum Erstellen von [Benutzergruppen](https://github.com/goobi/goobi-production/wiki/Benutzergruppen) finden sich unter [Bearbeitung Benutzergruppen](https://github.com/goobi/goobi-production/wiki/Bearbeitung-Benutzergruppen).
