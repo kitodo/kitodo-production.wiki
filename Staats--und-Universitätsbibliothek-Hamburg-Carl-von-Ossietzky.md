@@ -1,5 +1,7 @@
 In der Anwenderdokumentation der _Staats- und Universitätsbibliothek Hamburg Carl von Ossietzky_ wird der Workflow von Digitalisierungsprojekten beschrieben. Sie wird für interne Schulungen von Mitarbeitern genutzt. 
 
+---
+
 _[Allgemeines zum Workflow](SUBHH_Doku_goobi/Allgemeines zum Workflow – Medienwerkstatt.pdf)_
 
 In diesem Dokument wird beschrieben, wie Workflows definiert werden und welche Benutzergruppen verwendet werden. 
