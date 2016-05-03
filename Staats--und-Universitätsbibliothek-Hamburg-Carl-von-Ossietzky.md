@@ -2,7 +2,7 @@ In der Anwenderdokumentation der _Staats- und Universitätsbibliothek Hamburg Ca
 
 ---
 
-_[Allgemeines zum Workflow](SUBHH_Doku_goobi/Allgemeines zum Workflow – Medienwerkstatt.pdf)_
+_[Allgemeines zum Workflow (PDF)](SUBHH_Doku_goobi/Allgemeines zum Workflow – Medienwerkstatt.pdf)_
 
 In diesem Dokument wird beschrieben, wie Workflows definiert werden und welche Benutzergruppen verwendet werden. 
 
