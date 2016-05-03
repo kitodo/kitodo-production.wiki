@@ -4,7 +4,7 @@
 
 [Installationsanleitung für Goobi.Production CE 1.10](https://github.com/goobi/goobi-production/wiki/Installationsanleitung-f%C3%BCr-Goobi.Production-CE-1.10)
 
-[Anwendungsfälle, Entwicklungswünsche und weitere Themen](https://github.com/goobi/goobi-production/wiki/Anwendungsf%C3%A4lle,-Entwicklungsw%C3%BCnsche-und-weitere-Themen)
+[Anwendungsfälle und weitere Themen](https://github.com/goobi/goobi-production/wiki/Anwendungsf%C3%A4lle-und-weitere-Themen)
 
 [Dokumentationen der Anwenderbibliotheken](https://github.com/goobi/goobi-production/wiki/Dokumentationen-der-Anwenderbibliotheken)
 
