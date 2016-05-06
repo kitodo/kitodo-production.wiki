@@ -33,4 +33,4 @@ In der SLUB werden hauptsächlich folgende Aufgaben verwendet:
 * OCR
 * Export / Import in das DMS
 
-
+OCR wird nur bei bei bestimmten Projekten verwendet. Wenn eine OCR nicht geplant ist (zum Beispiel bei Handschriften), wird die Aufgabe natürlich nicht vergeben. 
