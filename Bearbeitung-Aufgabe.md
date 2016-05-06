@@ -1,6 +1,6 @@
 # Einleitung
 
-Unter den [Vorgangsdetails](https://github.com/goobi/goobi-production/wiki/Vorgangsdetails) einer [Produktionsvorlage](https://github.com/goobi/goobi-production/wiki/Vorgangsdetails) ist als zweiter Schritt die Abfolge der [Aufgaben](https://github.com/goobi/goobi-production/wiki/Aufgaben)n (Workflow) festzulegen. Das Beispiel zeigt unter _Abfolge der Aufgaben_ einen bereits definierten Workflow mit folgenden Angaben:
+Unter den [Vorgangsdetails](https://github.com/goobi/goobi-production/wiki/Vorgangsdetails) einer [Produktionsvorlage](https://github.com/goobi/goobi-production/wiki/Vorgangsdetails) ist als zweiter Schritt die Abfolge der [Aufgaben](https://github.com/goobi/goobi-production/wiki/Aufgaben) (Workflow) festzulegen. Das Beispiel zeigt unter _Abfolge der Aufgaben_ einen bereits definierten Workflow mit folgenden Angaben:
 
 * Nummer, die die Reihenfolge des Arbeitsschrittes ausweist;
 * Titel (Benennung) des Arbeitsschrittes - verbale Formulierung frei wählbar, sollte jedoch innerhalb eines Anwendersystems für ein und denselben Sachverhalt konstant verwendet werden;
