@@ -26,3 +26,8 @@ Auf dieser Seite werden die OCR-Einstellungen in der SLUB beschrieben.
 
 ---
 
+_[Zeitungsdigitaliierung in der SLUB](https://github.com/goobi/goobi-production/wiki/Zeitungsdigitaliierung-in-der-SLUB)_
+
+Auf dieser Seite wird skizziert, wie Zeitungen in der SLUB bearbeitet werden. 
+
+---
