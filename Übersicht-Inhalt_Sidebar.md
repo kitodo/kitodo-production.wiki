@@ -1,7 +1,5 @@
 [Home](https://github.com/goobi/goobi-production/wiki)
-
----
-
+***
 [Anwenderdokumentation Goobi.Production CE 1.11](https://github.com/goobi/goobi-production/wiki/Anwenderdokumentation-Goobi.Production-CE-1.11)
 
 ---
