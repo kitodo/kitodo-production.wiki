@@ -20,6 +20,13 @@ Siehe auch: [Bearbeitung Benutzergruppen](https://github.com/goobi/goobi-product
 
 ---
 
+_[Checkliste](https://github.com/goobi/goobi-production/wiki/Projektorganisation#checkliste)_
+
+Auf dieser Seite wird eine Checkliste angeboten, die Eigenschaften und Aufgaben enthält, die vor Beginn eines Projekts geklärt/definiert werden sollten. Dies soll aufwändige Nacharbeiten vermeiden. 
+Nicht alle Schritte müssen beachtet werden! Es bietet eine gute Übersicht, was bedacht werden muss/kann/soll. Die Varietät der Projekte erschwert es, ein allgemeingültiges und übersichtliches Dokument zu erstellen. 
+
+---
+
 _[OCR in Goobi](https://github.com/goobi/goobi-production/wiki/OCR)_
 
 Auf dieser Seite werden die OCR-Einstellungen in der SLUB beschrieben. 
