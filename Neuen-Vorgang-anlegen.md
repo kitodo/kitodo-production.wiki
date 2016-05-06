@@ -1,3 +1,7 @@
+# Einleitung 
+
+Auf dieser Seite ist der Ablauf beschrieben, der in der der SLUB durchgeführt wird. Unter [Staats und Universitätsbibliothek Hamburg Carl von Ossietzky](https://github.com/goobi/goobi-production/wiki/Staats--und-Universit%C3%A4tsbibliothek-Hamburg-Carl-von-Ossietzky) wird unter [Anlegen von Vorgängen (PDF)](SUBHH_Doku_goobi/Anlegen von Vorgängen – Medienwerkstatt.pdf) der Ablauf an der SUB Hamburg beschrieben. 
+
 # Neuen Vorgang anlegen
 
 Um einen neuen Vorgang anlegen zu können, wird auf der Startseite der Menüpunkt _Neuen Vorgang anlegen_ ausgewählt:
