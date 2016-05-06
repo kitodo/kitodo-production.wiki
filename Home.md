@@ -29,11 +29,6 @@ _Bountysource_:
 * https://www.bountysource.com/teams/goobi 
 * Auf dieser Seite kann für Goobi-Entwicklungen gespendet werden.
 
-_Goobi-Wiki_
-
-* http://wiki.goobi.org/index.php/Hauptseite 
-* Auf dieser Seite findet sich das Vorgänger-Wiki. 
-
 _Mailingliste_:
 
 Zur Kommunikation innerhalb der Community wurde eine Mailingliste eingerichtet, die jedem Interessierten offensteht. Darüber können alle Goobi betreffenden Themen diskutiert werden, angefangen bei technischen Fragen zur Installation, über den Erfahrungsaustausch zu Aspekten des Arbeitsalltags bis hin zu strategischen Überlegungen zur Zukunft von Goobi.
