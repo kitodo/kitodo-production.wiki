@@ -26,6 +26,20 @@ Nachteile:
 ###Tages-, Wochen-, Monats-, Quartals-,  Jahres-Granularität
 Theoretisch müssen die Ausgaben in den Vorgängen strukturiert werden, wenn man die einzelnen Ausgaben identifizieren will. Es muss unbedingt sichergestellt werden, dass diese Strukturelemente auch von der jeweiligen Präsentation (Kalenderansicht) erkannt und verarbeitet werden können. 
 
+## Beilagen 
+
+Eine Frage, die vor dem Beginn der Digitalisierung geklärt sein sollte, ist der Umgang mit Beilagen. Diese können in den Vorlagen unterschiedlich  eingebunden sein: jeweils einzeln an der Ausgabe oder gebündelt am Ende eines Bandes. 
+
+Folgende Fragen sollten beantwortet werden: 
+
+* Erhalten Beilagen eine eigene Titelaufnahme und werden sie als eigenständige Publikation bearbeitet (eigene PURL, ...)? 
+* Werden die Beilagen auf Ausgabenebene angelegt? 
+* Werden die Beilagen zu den zugehörigen Zeitungs-Ausgaben hinzugefügt? 
+* Wie wird mit Beilagen umgegangen, die am Ende eines Bandes eingebunden sind? 
+
+Je nach Vorlage der Beilagen und deren geplante Bearbeitung treten umfangreiche zusätzliche Aufgaben auf. 
+
+
 ##Skizze des geplanten Ablaufs in der SBB
 Vorbemerkung: der Ablauf bezieht sich auf Ausgaben-Granularität
 * Anlegen eines (temporären) _goobi_-Vorgangs zwecks Scannen das vorliegenden Originals (z.B. gebundener Jahrgang)
@@ -37,7 +51,7 @@ Vorbemerkung: der Ablauf bezieht sich auf Ausgaben-Granularität
 * temporärer Vorgang kann (nach Prüfung, ggf. automatisch) gelöscht werden
 
 ###Programm CreateMetadata
-In Java geschriebenes Programm zur Metadaten-Erfassung mit grafischer Unterstützung. Damit zügiges Arbeiten ermöglicht wird, werden Derivate der Master-Images abgelegt (
+In Java geschriebenes Programm zur Metadaten-Erfassung mit grafischer Unterstützung. Damit zügiges Arbeiten ermöglicht wird, werden Derivate der Master-Images abgelegt 
 * Vorteile
  * die oben aufgeführten Nachteile der Ausgaben-Granularität treten nicht auf
  * intuitives, zügiges Arbeiten (1 Jahrgang mit knapp 1000 Images in 20 Minuten)
