@@ -11,7 +11,7 @@ _Zeutschel-Dokumentation des Zeitungsmoduls_:
 
 http://www.goobi.org/fileadmin/groups/goobi/pdf/TS-1090_TechnInfo_Zeitungsdigital.pdf
 
-##Auswahl Granularität
+##Granularität
 Es muss entschieden werden, in welcher Granularität die Zeitungen in Goobi.Production bearbeitet werden sollen. 
 ###Ausgaben-Granularität
 
