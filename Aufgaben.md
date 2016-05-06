@@ -20,3 +20,17 @@ Jede Aufgabe kann einen von vier [Status](https://github.com/goobi/goobi-product
 Zum Beispiel:  
 
 ![Aufgaben](images/Aufgaben3.jpg)
+
+### Anwendungsfälle
+#### SLUB
+
+In der SLUB werden hauptsächlich folgende Aufgaben verwendet: 
+
+* Anlegen eines Vorganges
+* Scannen
+* LZA Validierung
+* Erfassen der Meta- und Strukturdaten 
+* OCR
+* Export / Import in das DMS
+
+
