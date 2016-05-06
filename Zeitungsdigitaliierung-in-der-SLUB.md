@@ -1,4 +1,9 @@
-Im Folgenden wird die Zeitungsdigitalisierung in der SLUB  skizziert: 
+Im Folgenden wird die Zeitungsdigitalisierung in der SLUB skizziert: 
+
+_Vorbedingungen_ 
+
+* [Ausgabengranularität](https://github.com/goobi/goobi-production/wiki/Diskussionen-Anwendung--Zeitungsmodul#granularit%C3%A4t) 
+* [Beilagen](https://github.com/goobi/goobi-production/wiki/Diskussionen-Anwendung--Zeitungsmodul#beilagen) werden eigenständig bearbeitet, wenn eine ZDB-Aufnahme vorliegt. Ansonsten wird eine Beilage an die jeweilige Zeitungsausgabe angefügt, in der sie erschienen ist. 
 
 *Scannen und Aufteilung der Images*
 
@@ -15,7 +20,7 @@ Im Folgenden wird die Zeitungsdigitalisierung in der SLUB  skizziert:
 Folgende Vorgaben haben diesen Workflow beeinflusst: 
 
 * Es sollen so wenig Goobi-Vorgänge wie möglich gelöscht werden müssen 
-* Aufteilung der Arbeitsschritte im Digitalisierungszentrum und in der  Erschließung.
+* Aufteilung der Arbeitsschritte im Digitalisierungszentrum und in der Erschließung.
 * Beilagen mit eigener ZDB-Nummer erhalten eigene Titelaufnahme und müssen extrahiert werden. 
 
 Es ist jedoch auch möglich, Software für die Bearbeitung einzusetzen. Die SBB zum Beispiel nutzt das [Programm CreateMetadata](https://github.com/goobi/goobi-production/wiki/Diskussionen-Anwendung-%20Zeitungsmodul#skizze-des-geplanten-ablaufs-in-der-sbb). 
