@@ -20,10 +20,12 @@ Siehe auch: [Bearbeitung Benutzergruppen](https://github.com/goobi/goobi-product
 
 ---
 
-_[Checkliste](https://github.com/goobi/goobi-production/wiki/Projektorganisation#checkliste)_
+_[Beispiel Checkliste (XLS)](https://github.com/goobi/goobi-production/wiki/images/Checkliste_leer-neu.xls)_
 
 Auf dieser Seite wird eine Checkliste angeboten, die Eigenschaften und Aufgaben enthält, die vor Beginn eines Projekts geklärt/definiert werden sollten. Dies soll aufwändige Nacharbeiten vermeiden. 
 Nicht alle Schritte müssen beachtet werden! Es bietet eine gute Übersicht, was bedacht werden muss/kann/soll. Die Varietät der Projekte erschwert es, ein allgemeingültiges und übersichtliches Dokument zu erstellen. 
+
+Siehe auch: [Projektorganisation](https://github.com/goobi/goobi-production/wiki/Projektorganisation#checkliste) 
 
 ---
 
@@ -36,5 +38,7 @@ Auf dieser Seite werden die OCR-Einstellungen in der SLUB beschrieben.
 _[Zeitungsdigitaliierung in der SLUB](https://github.com/goobi/goobi-production/wiki/Zeitungsdigitaliierung-in-der-SLUB)_
 
 Auf dieser Seite wird skizziert, wie Zeitungen in der SLUB bearbeitet werden. 
+
+Siehe auch: [Neuen Vorgang anlegen I Zeitungen](https://github.com/goobi/goobi-production/wiki/Neuen-Vorgang-anlegen-I-Zeitungen), [Diskussionen Anwendung Zeitungsmodul](https://github.com/goobi/goobi-production/wiki/Diskussionen-Anwendung-%20Zeitungsmodul)
 
 ---
