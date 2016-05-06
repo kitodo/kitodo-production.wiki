@@ -2,7 +2,7 @@ Im Folgenden wird die Zeitungsdigitalisierung in der SLUB skizziert:
 
 _Vorbedingungen_ 
 
-* [Ausgabengranularität](https://github.com/goobi/goobi-production/wiki/Diskussionen-Anwendung--Zeitungsmodul#granularit%C3%A4t) 
+* [Ausgabengranularität](https://github.com/goobi/goobi-production/wiki/Diskussionen-Anwendung--Zeitungsmodul#granularit%C3%A4t), das bedeutat für jede Ausgabe wird ein Vorgang angelegt. 
 * [Beilagen](https://github.com/goobi/goobi-production/wiki/Diskussionen-Anwendung--Zeitungsmodul#beilagen) werden eigenständig bearbeitet, wenn eine ZDB-Aufnahme vorliegt. Ansonsten wird eine Beilage an die jeweilige Zeitungsausgabe angefügt, in der sie erschienen ist. 
 
 *Scannen und Aufteilung der Images*
