@@ -1,0 +1,29 @@
+Im Folgenden wird die Zeitungsdigitalisierung in der SLUB  skizziert: 
+
+*Scannen und Aufteilung der Images*
+
+1. Scannen der Mikrofilme, beziehungsweise der Originale 
+2. Ableitung der Erscheinungsweise der Zeitung (täglich, Mo bis Fr, ...) aus der ZDB oder anderen Quellen 
+3. Abbildung der Erscheinungsweise in einer Excel-Tabelle 
+4. Erstellen von Ordnern im Windows-Explorer mittels Batch-Funktion
+5. Aufteilen der Images in Ordner (Ausgaben) [wenn die Images als Vorschaubilder angezeigt werden, können Ausgaben auf Grund der Titelseite  gut erkannt werden]. Dabei können [Beilagen](https://github.com/goobi/goobi-production/wiki/Diskussionen-Anwendung-%20Zeitungsmodul#beilagen) gesondert aufgeteilt werden, wenn es gefordert ist. 
+6. Während des Aufteilens werden fehlende Ausgaben identifiziert und in der Excel-Liste markiert [Diese werden nicht in Goobi angelegt] 
+7. Während des Aufteilens werden Beilagen erkannt und in der Excel-Liste markiert [Diese können den Anforderungen entsprechend verarbeitet werden] 
+8. Auf Basis der Tabelle werden für die vorhandenen Ausgaben die Vorgänge in Goobi mit dem [Zeitungsmodul](https://github.com/goobi/goobi-production/wiki/Neuen-Vorgang-anlegen-I-Zeitungen) angelegt 
+9. Auf Basis der ähnlichen Benennung der "Goobi-Ordner" und der "Ausgabeordner" lassen sich die Images unkompliziert in den vorgesehen "Goobi-Ordner" verschieben. 
+
+Folgende Vorgaben haben diesen Workflow beeinflusst: 
+
+* Es sollen so wenig Goobi-Vorgänge wie möglich gelöscht werden müssen 
+* Aufteilung der Arbeitsschritte im Digitalisierungszentrum und in der  Erschließung.
+* Beilagen mit eigener ZDB-Nummer erhalten eigene Titelaufnahme und müssen extrahiert werden. 
+
+Es ist jedoch auch möglich, Software für die Bearbeitung einzusetzen. Die SBB zum Beispiel nutzt das [Programm CreateMetadata](https://github.com/goobi/goobi-production/wiki/Diskussionen-Anwendung-%20Zeitungsmodul#skizze-des-geplanten-ablaufs-in-der-sbb). 
+
+*Erschließung* 
+
+Die Erschließung hängt von den jeweiligen Anforderungen ab. In der Regel wird nur eine Paginierung durchgeführt. 
+
+
+
+
