@@ -1,7 +1,7 @@
 Die auf dieser Seite aufgelisteten Bibliotheken haben ihre Anwenderdokumentation bereitgestellt, um die Flexibilität und den Gestaltungsfreiraum von Goobi.Production zu vermitteln. 
 Die Anwenderdokumentationen bieten zudem Einblicke in die jeweilige Nutzung von Goobi.Production in den Bibliotheken. 
 
-Sächsische Landesbibliothek - Staats- und Universitätsbibliothek Dresden
+[Sächsische Landesbibliothek - Staats- und Universitätsbibliothek Dresden](https://github.com/goobi/goobi-production/wiki/S%C3%A4chsische-Landesbibliothek-%E2%80%93-Staats--und-Universit%C3%A4tsbibliothek-Dresden)
 
 [Staats- und Universitätsbibliothek Hamburg Carl von Ossietzky](https://github.com/goobi/goobi-production/wiki/Staats--und-Universit%C3%A4tsbibliothek-Hamburg-Carl-von-Ossietzky) 
 
