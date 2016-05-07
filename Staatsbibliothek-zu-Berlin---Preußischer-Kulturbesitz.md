@@ -14,7 +14,7 @@ Siehe auch: [Strukturdaten bearbeiten](https://github.com/goobi/goobi-production
 
 In diesem Dokument wird beschrieben, wie anhängende Werke über den Befehl _Strukturelemente aus Opac hinzufügen_ die Struktur- und Metadaten einer anderen Publikation in einen Vorgang eingefügt werden können. 
 
-Siehe auch: [Installationsanleitung für Goobi.Production CE 1.10](https://github.com/goobi/goobi-production/wiki/Installationsanleitung-f%C3%BCr-Goobi.Production-CE-1.10),  [Regelsatz](https://github.com/goobi/goobi-production/wiki/Regelsatz), [goobi_opac.xml](https://github.com/goobi/goobi-production/blob/master/Goobi/config/goobi_opac.xml), [goobi_projects.xml](https://github.com/goobi/goobi-production/blob/master/Goobi/config/goobi_projects.xml)
+Siehe auch: [Installationsanleitung für Goobi.Production CE 1.10](https://github.com/goobi/goobi-production/wiki/Installationsanleitung-f%C3%BCr-Goobi.Production-CE-1.10),  [Regelsatz](https://github.com/goobi/goobi-production/wiki/Regelsatz), [goobi_opac.xml](https://github.com/goobi/goobi-production/blob/master/Goobi/config/goobi_opac.xml), [goobi_projects.xml](https://github.com/goobi/goobi-production/blob/master/Goobi/config/goobi_projects.xml), [goobi_webapi.xml](https://github.com/goobi/goobi-production/blob/master/Goobi/config/goobi_webapi.xml), [goobi_metadataDisplayRules.xml](https://github.com/goobi/goobi-production/blob/master/Goobi/config/goobi_metadataDisplayRules.xml)
 
 ---
 
