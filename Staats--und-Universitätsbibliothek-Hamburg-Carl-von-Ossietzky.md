@@ -2,7 +2,7 @@ In der Anwenderdokumentation der _Staats- und Universitätsbibliothek Hamburg Ca
 
 ---
 
-_[Allgemeines zum Workflow (PDF)](SUBHH_Doku_goobi/Allgemeines zum Workflow – Medienwerkstatt.pdf)_
+#####_[Allgemeines zum Workflow (PDF)](SUBHH_Doku_goobi/Allgemeines zum Workflow – Medienwerkstatt.pdf)_
 
 In diesem Dokument wird beschrieben, wie Workflows definiert werden und welche Benutzergruppen verwendet werden. 
 
@@ -10,7 +10,7 @@ Siehe auch: [Produktionsvorlage](https://github.com/goobi/goobi-production/wiki/
 
 ---
 
-_[Anlegen von Vorgängen (PDF)](SUBHH_Doku_goobi/Anlegen von Vorgängen – Medienwerkstatt.pdf)_
+#####_[Anlegen von Vorgängen (PDF)](SUBHH_Doku_goobi/Anlegen von Vorgängen – Medienwerkstatt.pdf)_
 
 In diesem Dokument wird beschrieben, wie Vorgänge (Monografien, mehrbändige Werke, Zeitschriften) in Goobi.Production angelegt werden und wie Vorgänge gelöscht werden. 
 
@@ -18,7 +18,7 @@ Siehe auch: [Neuen Vorgang anlegen](https://github.com/goobi/goobi-production/wi
 
 ---
 
-_[Scanaufträge annehmen und ausführen (PDF)](SUBHH_Doku_goobi/Scanaufträge annehmen und ausführen – Medienwerkstatt.pdf)_
+#####_[Scanaufträge annehmen und ausführen (PDF)](SUBHH_Doku_goobi/Scanaufträge annehmen und ausführen – Medienwerkstatt.pdf)_
 
 In diesem Dokument wird beschrieben, wie die Scan-Aufgabe übernommen und abgeschlossen wird. Zudem enthält es Scanner-spezifische Hinweise. 
 
@@ -26,7 +26,7 @@ Siehe auch: [Scannen oder Images einfügen](https://github.com/goobi/goobi-produ
 
 ---
 
-_[Struktur- und Metadatenerfassung (PDF)](SUBHH_Doku_goobi/Struktur- und Metadatenerfassung – Medienwerkstatt.pdf)_
+#####_[Struktur- und Metadatenerfassung (PDF)](SUBHH_Doku_goobi/Struktur- und Metadatenerfassung – Medienwerkstatt.pdf)_
 
 In diesem Dokument werden die Arbeitsschritte Paginierung, sowie Struktur- und Metadatenvergabe beschrieben. Neben der Funktionsbeschreibung enthält das Dokument auch Hinweise zur praktischen Anwendung (zum Beispiel fingierte Zählung: ja oder nein). 
 
@@ -34,7 +34,7 @@ Siehe auch: [Paginieren](https://github.com/goobi/goobi-production/wiki/Paginier
 
 ---
 
-_[Suche nach Vorgängen über Filter (PDF)](SUBHH_Doku_goobi/Suche nach Vorgängen über Filter – Medienwerkstatt.pdf)_
+#####_[Suche nach Vorgängen über Filter (PDF)](SUBHH_Doku_goobi/Suche nach Vorgängen über Filter – Medienwerkstatt.pdf)_
 
 In diesem Dokument wird die Suche über Filter beschrieben. 
 
@@ -42,7 +42,7 @@ Siehe auch: [Suche und Filtern](https://github.com/goobi/goobi-production/wiki/S
 
 ---
 
-_[Hinweise für die Erfassung der Struktur- und Metadaten (PDF)](SUBHH_Doku_goobi/Hinweise für die Erfassung der Struktur- und Metadaten – Medienwerkstatt.pdf)_
+#####_[Hinweise für die Erfassung der Struktur- und Metadaten (PDF)](SUBHH_Doku_goobi/Hinweise für die Erfassung der Struktur- und Metadaten – Medienwerkstatt.pdf)_
 
 Dieses Dokument enthält Hinweise zur Erfassung der Meta- und Strukturdaten als auch Tipps und Tricks für deren Erfassung.  
 
