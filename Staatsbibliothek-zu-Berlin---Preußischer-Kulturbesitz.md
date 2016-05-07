@@ -1,4 +1,4 @@
-In der Anwenderdokumentation der _Staatsbibliothek zu Berlin - Preußischer Kulturbesitz_ wird der Workflow von Digitalisierungsprojekten beschrieben. Sie wird für interne Schulungen von Mitarbeitern genutzt. 
+In der Anwenderdokumentation der _Staatsbibliothek zu Berlin - Preußischer Kulturbesitz_ wird die Anwendung von Projekten, Produktionsvorlagen und Regelsätzen beschrieben. Zusätzlich werden einzelne Funktionen des Metadateneditors erläutert und Konfigurationsdateien annotiert. 
 
 ---
 
