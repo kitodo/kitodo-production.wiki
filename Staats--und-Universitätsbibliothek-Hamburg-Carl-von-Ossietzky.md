@@ -44,6 +44,6 @@ Siehe auch: [Suche und Filtern](https://github.com/goobi/goobi-production/wiki/S
 
 #####_[Hinweise für die Erfassung der Struktur- und Metadaten (PDF)](SUBHH_Doku_goobi/Hinweise für die Erfassung der Struktur- und Metadaten – Medienwerkstatt.pdf)_
 
-Dieses Dokument enthält Hinweise zur Erfassung der Meta- und Strukturdaten als auch Tipps und Tricks für deren Erfassung.  
+Dieses Dokument beschreibt die Erfassung der Meta- und Strukturdaten und enthält Tipps und Tricks für die praktische Anwendung.
 
 ---
