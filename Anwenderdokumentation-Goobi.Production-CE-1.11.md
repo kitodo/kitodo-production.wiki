@@ -12,7 +12,7 @@ Die Hauptfunktion von Goobi.Production ist die Bearbeitung der Digitalisate, so 
 Für bibliothekarische Anwender ist somit der Abschnitt _Anleitung Goobi.Production_, in der alle Abläufe zur Metadatenanreicherung beschrieben sind das Kernstück dieser Anleitung. Für Personen, deren Aufgabe auch die administrative Betreuung von Goobi.Production beinhaltet, ist der Abschnitt _Administrative Aufgaben_ zusätzlich von hoher Bedeutung.
 Beiden Gruppen dürften die beiden ersten Abschnitte dabei helfen, den grundsätzlichen Aufbau von Goobi.Production und dessen grundsätzlichen Funktionalitäten zu verstehen.
 
-# 1. Grundlegende Eigenschaften von Goobi.Production
+# 1. Grundlegende Eigenschaften
 Goobi.Production dient der Workflowgestaltung und -steuerung von Digitalisierungsprozessen und der Nutzeradministration aller beteiligten registrierten Anwender. Bevor in späteren Abschnitten die Arbeitsabläufe und administrative Aufgaben erläutert werden, sollen in diesem Abschnitt einige grundlegende Bestandteile und Benennungen erläutert werden.
 
 [Aktionen](https://github.com/goobi/goobi-production/wiki/Aktionen)
@@ -51,12 +51,12 @@ Goobi.Production dient der Workflowgestaltung und -steuerung von Digitalisierung
 
 [Vorgangsdetails Werkstückeigenschaft](https://github.com/goobi/goobi-production/wiki/Vorgangsdetails---Werkst%C3%BCckeigenschaft)
 
-# 2. Projektorganisation mit Goobi.Production
+# 2. Projektorganisation
 Bevor die produktive Arbeit in Goobi.Production beginnt, müssen einige grundsätzliche Entscheidungen getroffen werden, um die Aufgaben und Benutzer zu organisieren. Dies sollte gut überlegt werden, da nachträgliche Änderungen in Goobi.Production in der Regel nur unter hohem Aufwand möglich sind. Im Folgenden werden die wichtigsten Bestandteile erläutert, die hier bedacht werden müssen. 
 
 [Projektorganisation](https://github.com/goobi/goobi-production/wiki/Projektorganisation)
 
-# 3. Anleitung für Goobi.Production
+# 3. Anleitung
 Diese Anleitung beschreibt die Abläufe in Goobi.Production, die durchgeführt werden müssen, um ein Digitalisat zu erstellen. Die einzelnen Bestandteile werden hier in der Reihenfolge ihrer Bearbeitung benannt. Durch die flexible Gestaltung von Arbeitsabläufen können nicht alle möglichen Schritte benannt und erläutert werden. Es werden hier nur die grundlegenden Schritte beschrieben. Administrative Aufgaben werden im nächsten Abschnitt beschrieben. 
 
 [Neuen Vorgang anlegen](Neuen-Vorgang-anlegen)
@@ -78,7 +78,7 @@ Diese Anleitung beschreibt die Abläufe in Goobi.Production, die durchgeführt w
 [Export](https://github.com/goobi/goobi-production/wiki/Export)
 
 
-# 4. Administrative Aufgaben in Goobi.Production
+# 4. Administrative Aufgaben
 In diesem Abschnitt werden Informationen zu administrativen Aufgaben verzeichnet. Dies betrifft Funktionen, die über die reinen Anwenderfunktionen wie das Anlegen der Vorgänge und das Bearbeiten der Metadaten hinausgehen, jedoch nicht unbedingt von der IT betreut werden müssen. Es kann sogar von Vorteil sein, wenn eine Person aus dem Anwenderbereich einige dieser Aufgaben übernimmt. Dazu zählen zum Beispiel die Nutzeradministration und das Ausführen einiger Scripte. Die Aufgabenzuweisung obliegt natürlich jeder Einrichtung. Hier werden auch Hinweise aufgeführt, die durch die praktische Arbeit mit Goobi.Production entstanden sind.
 
 [Bearbeitung Aufgabe](https://github.com/goobi/goobi-production/wiki/Bearbeitung-Aufgabe)
