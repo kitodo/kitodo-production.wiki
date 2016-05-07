@@ -9,3 +9,21 @@ In diesem Dokument wird beschrieben, wie anhängende Werke über den Befehl _Str
 Siehe auch: [Strukturdaten bearbeiten](https://github.com/goobi/goobi-production/wiki/_new),  [Metadaten bearbeiten](https://github.com/goobi/goobi-production/wiki/Metadaten-bearbeiten)
 
 ---
+
+_Projekte_
+
+In der SBB sollen keine unnötigen Projekte eingerichtet werden. Daher werden neue Projekte in Goobi.Production vor allem aus folgenden Gründen definiert:
+
+* Projektspezifische Eigenschaften, die über Goobi-Projekteigenschaften besetzt werden (z.B. abweichender Eigentümer der digitalisierten Vorlagen, abweichende digitalisierende Einrichtung)
+* Notwendigkeit einer separaten projektspezifischen Statistik (Drittmittelprojekt)
+* Vergabe gezielter Berechtigungen für Projektmitarbeiter
+
+In der projects.xml-Konfigurationsdatei werden nur im begründeten Fall abweichende Projektfestlegungen definiert. 
+
+Siehe auch: [Projekt](https://github.com/goobi/goobi-production/wiki/Projekt), [goobi_digitalCollections.xml
+](https://github.com/goobi/goobi-production/blob/master/Goobi/config/goobi_digitalCollections.xml)
+
+---
+
+
+
