@@ -4,7 +4,9 @@ Durch Projekte in Goobi.Production lassen sich die Zugriffsrechte der Benutzer s
 
 Durch Projekte in Goobi.Production lässt sich die Statistik einfacher erstellen, da die Vorgänge eines Projekts gefiltert werden können. Dies ist eine wichtige Voraussetzung, um zum Beispiel den Bearbeitungsstand der Vorhänge eines Projekts, bzw. um die Anzahl der Images, oder der Strukturdaten zu ermitteln.
 
-Es sollte jedoch auch bedacht werden, dass viele Projekte den Verwaltungsaufwand erhöhen. Deshalb sollte man hier gut überlegen, wie viele Projekte verwendet werden.
+Es sollte jedoch auch bedacht werden, dass viele Projekte den Verwaltungsaufwand erhöhen. Deshalb sollte man hier gut überlegen, wie viele Projekte verwendet werden. 
+
+Die Staatsbibliothek zu Berlin hat einige ihrer [Leitlinien](https://github.com/goobi/goobi-production/wiki/Staatsbibliothek-zu-Berlin---Preu%C3%9Fischer-Kulturbesitz#projekte) dem Wiki bereitgestellt. 
  
 
 Hinweise:
