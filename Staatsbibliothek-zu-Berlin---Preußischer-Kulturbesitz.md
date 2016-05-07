@@ -4,7 +4,7 @@ In der Anwenderdokumentation der _Staatsbibliothek zu Berlin - Preußischer Kult
 
 #####_[Anhängende Werke (PDF)](STABI_Doku_goobi/goobi-anhaengende-werke.pdf)_
 
-In diesem Dokument wird beschrieben, wie anhängende Werke über den Befehl _Strukturelemente aus Opac hinzufügen_ die Struktur- und Metadaten einer anderen Publikation in einen Vorgang eingefügt werden können. 
+In diesem Dokument werden die Konfigurationsdateien von Goobi.Production skizziert. Dieses Dokument eignet sich hervorragend, um Artikel für die Dateien im Wiki zu erstellen und um diese mit der Installationsanleitung, beziehungsweise den Beispiel-Dateien zu verknüpfen.   
 
 Siehe auch: [Strukturdaten bearbeiten](https://github.com/goobi/goobi-production/wiki/_new),  [Metadaten bearbeiten](https://github.com/goobi/goobi-production/wiki/Metadaten-bearbeiten)
 
@@ -14,7 +14,7 @@ Siehe auch: [Strukturdaten bearbeiten](https://github.com/goobi/goobi-production
 
 In diesem Dokument wird beschrieben, wie anhängende Werke über den Befehl _Strukturelemente aus Opac hinzufügen_ die Struktur- und Metadaten einer anderen Publikation in einen Vorgang eingefügt werden können. 
 
-Siehe auch: [Strukturdaten bearbeiten](https://github.com/goobi/goobi-production/wiki/_new),  [Metadaten bearbeiten](https://github.com/goobi/goobi-production/wiki/Metadaten-bearbeiten)
+Siehe auch: [Installationsanleitung für Goobi.Production CE 1.10](https://github.com/goobi/goobi-production/wiki/Installationsanleitung-f%C3%BCr-Goobi.Production-CE-1.10),  [Regelsatz](https://github.com/goobi/goobi-production/wiki/Regelsatz), [goobi_opac.xml](https://github.com/goobi/goobi-production/blob/master/Goobi/config/goobi_opac.xml), [goobi_projects.xml](https://github.com/goobi/goobi-production/blob/master/Goobi/config/goobi_projects.xml)
 
 ---
 
