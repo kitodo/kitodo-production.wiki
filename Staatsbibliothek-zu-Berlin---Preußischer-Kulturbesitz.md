@@ -10,6 +10,18 @@ Siehe auch: [Strukturdaten bearbeiten](https://github.com/goobi/goobi-production
 
 ---
 
+_Produktionsvorlagen_
+
+Produktionsvorlagen werden modulartig aus bekannten Schritten zusammengesetzt und benannt. Zum Beispiel: 
+* _V_Drucke_P17_DIGI_MAX_ (Workflow mit Strukturdatenerfassung für Projekt P17) 
+* _V_Drucke_P17_WUENSCHE_MAX_ (Workflow mit Strukturdatenerfassung und Nutzerwunsch für Projekt P17) 
+
+Somit kann aus dem Namen bereits auf grundsätzliche Abläufe im Digitalisierungsworkflow geschlossen werden.
+
+Siehe auch: [Produktionsvorlage](https://github.com/goobi/goobi-production/wiki/Produktionsvorlage), [Projektorganisation](https://github.com/goobi/goobi-production/wiki/Projektorganisation)
+
+---
+
 _Projekte_
 
 In der SBB sollen keine unnötigen Projekte eingerichtet werden. Daher werden neue Projekte in Goobi.Production vor allem aus folgenden Gründen definiert:
@@ -21,19 +33,25 @@ In der SBB sollen keine unnötigen Projekte eingerichtet werden. Daher werden ne
 In der projects.xml-Konfigurationsdatei werden nur im begründeten Fall abweichende Projektfestlegungen definiert. 
 
 Siehe auch: [Projekt](https://github.com/goobi/goobi-production/wiki/Projekt), [goobi_digitalCollections.xml
-](https://github.com/goobi/goobi-production/blob/master/Goobi/config/goobi_digitalCollections.xml)
+](https://github.com/goobi/goobi-production/blob/master/Goobi/config/goobi_digitalCollections.xml), [Projektorganisation](https://github.com/goobi/goobi-production/wiki/Projektorganisation)
 
 ---
 
-_Produktionsvorlagen_
+_Regelsätze_ 
 
-Produktionsvorlagen werden modulartig aus bekannten Schritten zusammengesetzt und benannt. Zum Beispiel: 
-* _V_Drucke_P17_DIGI_MAX_ (Workflow mit Strukturdatenerfassung für Projekt P17) 
-* _V_Drucke_P17_WUENSCHE_MAX_ (Workflow mit Strukturdatenerfassung und Nutzerwunsch für Projekt P17) 
+In der SBB werden grundsätzlich vier Regelsätze für unterschiedliche Medientypen verwendet:
 
-Somit kann aus dem Namen bereits auf grundsätzliche Abläufe im Digitalisierungsworkflow geschlossen werden.
+* Druckschriften
+* Musikdrucke
+* Handschriften
+* Nachlässe
+
+Sie unterscheiden sich vor allem in der Kombination definierter Metadaten bzw. einem materialspezifischen Export. Außerdem werden veränderte Regelsätze mit einem Datum gekennzeichnet, um Änderungen nachzuvollziehen zu können. Bei einem erneuten Export von Vorgängen ganzer Projekte müssen daher vorab alle Vorgänge auf den gewünschten Regelsatz mit Hilfe eines Skripts umgehängt werden.
+
+Um die Abwärtskompatibilität der Regelsätze zu gewährleisten, werden alle einmal definierten Metadaten mitgeführt. Das gilt auch für Projektspezifika (zum Beispiel spezielle Metadaten für das Projekt _P_Drucke_Europeana1914-1918_).
+
+Siehe auch: [Regelsatz](https://github.com/goobi/goobi-production/wiki/Regelsatz), [Regelsatz XML Datei](https://github.com/goobi/goobi-production/wiki/Regelsatz-XML-Datei)
 
 ---
-
 
 
