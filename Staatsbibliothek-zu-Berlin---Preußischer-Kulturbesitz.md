@@ -10,7 +10,7 @@ Siehe auch: [Strukturdaten bearbeiten](https://github.com/goobi/goobi-production
 
 ---
 
-_Produktionsvorlagen_
+#####_Produktionsvorlagen_
 
 Produktionsvorlagen werden modulartig aus bekannten Schritten zusammengesetzt und benannt. Zum Beispiel: 
 * _V_Drucke_P17_DIGI_MAX_ (Workflow mit Strukturdatenerfassung für Projekt P17) 
@@ -22,7 +22,7 @@ Siehe auch: [Produktionsvorlage](https://github.com/goobi/goobi-production/wiki/
 
 ---
 
-_Projekte_
+#####_Projekte_
 
 In der SBB sollen keine unnötigen Projekte eingerichtet werden. Daher werden neue Projekte in Goobi.Production vor allem aus folgenden Gründen definiert:
 
@@ -37,7 +37,7 @@ Siehe auch: [Projekt](https://github.com/goobi/goobi-production/wiki/Projekt), [
 
 ---
 
-_Regelsätze_ 
+#####_Regelsätze_ 
 
 In der SBB werden grundsätzlich vier Regelsätze für unterschiedliche Medientypen verwendet:
 
