@@ -2,7 +2,7 @@ In der Anwenderdokumentation der _Staatsbibliothek zu Berlin - Preußischer Kult
 
 ---
 
-_[Anhängende Werke (PDF)](SUBHH_Doku_goobi/Allgemeines zum Workflow – Medienwerkstatt.pdf)_
+_[Anhängende Werke (PDF)](STABI_Doku_goobi/goobi-anhaengende-werke.pdf)_
 
 In diesem Dokument wird beschrieben, wie anhängende Werke über den Befehl _Strukturelemente aus Opac hinzufügen_ die Struktur- und Metadaten einer anderen Publikation in einen Vorgang eingefügt werden können. 
 
