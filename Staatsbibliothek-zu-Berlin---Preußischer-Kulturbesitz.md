@@ -10,6 +10,14 @@ Siehe auch: [Strukturdaten bearbeiten](https://github.com/goobi/goobi-production
 
 ---
 
+#####_[Konfigurations-Dateien (PPT)](STABI_Doku_goobi/goobi_Konfigdateien.ppt)_
+
+In diesem Dokument wird beschrieben, wie anhängende Werke über den Befehl _Strukturelemente aus Opac hinzufügen_ die Struktur- und Metadaten einer anderen Publikation in einen Vorgang eingefügt werden können. 
+
+Siehe auch: [Strukturdaten bearbeiten](https://github.com/goobi/goobi-production/wiki/_new),  [Metadaten bearbeiten](https://github.com/goobi/goobi-production/wiki/Metadaten-bearbeiten)
+
+---
+
 #####_Produktionsvorlagen_
 
 Produktionsvorlagen werden modulartig aus bekannten Schritten zusammengesetzt und benannt. Zum Beispiel: 
