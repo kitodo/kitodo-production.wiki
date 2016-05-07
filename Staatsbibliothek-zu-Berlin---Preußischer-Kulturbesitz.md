@@ -58,6 +58,8 @@ Sie unterscheiden sich vor allem in der Kombination definierter Metadaten bzw. e
 
 Um die Abwärtskompatibilität der Regelsätze zu gewährleisten, werden alle einmal definierten Metadaten mitgeführt. Das gilt auch für Projektspezifika (zum Beispiel spezielle Metadaten für das Projekt _P_Drucke_Europeana1914-1918_).
 
+Zur Veranschaulichung wird eine [Regelsatz-Datei](STABI_Doku_goobi/SBB_Regelsatz_Drucke_Kommentiert_20160423.xml) bereitgestellt. **Achtung**: Dieser Regelsatz wird nicht zur praktischen Anwendung bereitgestellt! Ohne die ursprüngliche Goobi.Production-Umgebung kann eine erfolgreiche Implementierung nicht garantiert werden. 
+
 Siehe auch: [Regelsatz](https://github.com/goobi/goobi-production/wiki/Regelsatz), [Regelsatz XML Datei](https://github.com/goobi/goobi-production/wiki/Regelsatz-XML-Datei)
 
 ---
