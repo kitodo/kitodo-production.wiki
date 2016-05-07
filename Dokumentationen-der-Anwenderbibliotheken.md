@@ -5,3 +5,4 @@ Die Anwenderdokumentationen bieten zudem Einblicke in die jeweilige Nutzung von 
 
 [Staats- und Universitätsbibliothek Hamburg Carl von Ossietzky](https://github.com/goobi/goobi-production/wiki/Staats--und-Universit%C3%A4tsbibliothek-Hamburg-Carl-von-Ossietzky) 
 
+Staatsbibliothek zu Berlin – Preußischer Kulturbesitz 
