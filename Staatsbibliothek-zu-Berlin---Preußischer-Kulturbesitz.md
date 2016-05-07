@@ -25,5 +25,11 @@ Siehe auch: [Projekt](https://github.com/goobi/goobi-production/wiki/Projekt), [
 
 ---
 
+_Produktionsvorlagen_
+
+Produktionsvorlagen werden modulartig aus bekannten Schritten zusammengesetzt und benannt. Zum Beispiel _V_Drucke_P17_DIGI_MAX_ (Workflow mit Strukturdatenerfassung für Projekt P17),  _V_Drucke_P17_WUENSCHE_MAX_ (Workflow mit Strukturdatenerfassung und Nutzerwunsch für Projekt P17). Somit kann aus dem Namen bereits auf grundsätzliche Abläufe im Digitalisierungsworkflow geschlossen werden.
+
+---
+
 
 
