@@ -1,6 +1,6 @@
 # Einleitung
 
-Zuerst muss festgestellt werden, dass Goobi.Production über keine eigene OCR-Software verfügt. Die Aufgabe wird aber in der Produktionsvorlage angelegt, um den Status der Aufgabe anzuzeigen. Es können über Skripte unterschiedliche OCR-Dienste eingebunden werden. In der Goobi Mailing-Liste wurden einige Möglichkeiten erläutert, welche hier im zweiten Abschnitt wiedergegeben werden. Die Bearbeitung der OCR in Goobi am beispiel der SLUB wird zuerst erläutert.
+Zuerst muss festgestellt werden, dass Goobi.Production über keine eigene OCR-Software verfügt. Die Aufgabe wird aber in der Produktionsvorlage angelegt, um den Status der Aufgabe anzuzeigen. Es können über Skripte unterschiedliche OCR-Dienste eingebunden werden. In der Goobi Mailing-Liste wurden einige Möglichkeiten erläutert, welche hier im zweiten Abschnitt wiedergegeben werden. Die Bearbeitung der OCR in Goobi am Beispiel der SLUB wird zuerst erläutert.
 
 # OCR in Goobi
 
@@ -11,7 +11,7 @@ Diese Beschreibung bezieht sich auf die Einbindung der OCR in der SLUB, die folg
 
 Unter diesen Voraussetzungen kann die OCR auf zwei Wegen ausgelöst werden: 
 
-## Automatisches auslösen der OCR
+## Automatisches Auslösen der OCR
 
 In Goobi ist es möglich, dass der OCR-Schritt automatisch ausgeführt wird, sobald der vorige Schritt abgeschlossen ist. Wenn zum Beispiel die Aufgabe *Erfassen der Metadaten* abgeschlossen wird, wird automatisch der Vorgang an den Zeutschel OCR-Manager gesendet. Zudem wird der Status der Aufgabe *OCR durchführen* automatisch nach der erfolgreichen OCR auf abgeschlossen und die folgende Aufgabe auf offen gesetzt.
 
@@ -47,14 +47,14 @@ Als Kommunikationsschnittstellen sind bisher folgende bekannt:
 
 * OCR-Webservice des GBV ⇒ OCR-Service der VZG
 * Intranda TaskManager ⇒ OCR-Service der VZG oder andere OCR-Dienstleister
-* Intranda TaskManager ⇒ Intranda Abbyy OCR Server
+* Intranda TaskManager ⇒ Intranda ABBYY OCR Server
 * zedOCR ⇒ OCR-Dienstleister
 
 ## OCR-Service der VZG
 
 * http://www.gbv.de/Verbundzentrale/serviceangebote/ocr-service-der-vzg
 
-Dort ist zu lesen: Der OCR-Service wird über eine WebDav-Schnittstelle zur Verfügung gestellt und lässt sich somit online z.B. in die Digitalisierungssoftware Goobi einbinden.
+Dort ist zu lesen: Der OCR-Service wird über eine WebDav-Schnittstelle zur Verfügung gestellt und lässt sich somit online z. B. in die Digitalisierungssoftware Goobi einbinden.
 
 * Göttinger Digitalisierungszentrum (GDZ)
 * HSU Hamburg
@@ -82,16 +82,16 @@ Taskmanager: Das Werk geht in eine Warteschlange. Nach Fertigstellung wird der V
 
 Man kann den Arbeitsschritt OCR später jederzeit nochmal bzw. erstmalig pro Trefferset über GoobiScript starten.
 
-## Intranda Abbyy OCR Server
+## Intranda ABBYY OCR Server
 
 Wird angesteuert durch den Intranda TaskManager.
 
-Wird genutzt u.a. von
+Wird genutzt u. a. von
 
 * Oberösterreichische Landesbibliothek
 * Georg-Eckert-Institut
 
-Einige Einrichtungen setzen statt des Abbyy Servers von der Intranda GmbH deren Tesseract Server ein, allerdings zunehmend weniger, seitdem die Preise für Abbyy-OCR durch die direkte Zusammenarbeit von Intranda mit Abbyy deutlich sinken konnten. (20131105)
+Einige Einrichtungen setzen statt des ABBYY Servers von der Intranda GmbH deren Tesseract Server ein, allerdings zunehmend weniger, seitdem die Preise für ABBYY-OCR durch die direkte Zusammenarbeit von Intranda mit ABBYY deutlich sinken konnten. (20131105)
 
 ## ZedOCR
 
