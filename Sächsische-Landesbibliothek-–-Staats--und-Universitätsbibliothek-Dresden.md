@@ -4,7 +4,7 @@ Der Workflow entspricht zum Großteil der [Anleitung für Goobi.Production](http
 
 ---
 
-_[Aufgaben](https://github.com/goobi/goobi-production/wiki/Aufgaben#slub)_
+#####_[Aufgaben](https://github.com/goobi/goobi-production/wiki/Aufgaben#slub)_
 
 Auf dieser Seite werden die Aufgaben aufgelistet, die in der SLUB angewendet werden. 
 
@@ -12,7 +12,7 @@ Siehe auch: [Bearbeitung Aufgabe](https://github.com/goobi/goobi-production/wiki
 
 ---
 
-_[Aufgaben Einstellungen](https://github.com/goobi/goobi-production/wiki/Aufgaben-Einstellungen)_
+#####_[Aufgaben Einstellungen](https://github.com/goobi/goobi-production/wiki/Aufgaben-Einstellungen)_
 
 Auf dieser Seite werden die konkreten Einstellungen der Aufgaben in einer Tabelle aufgelistet, wie sie in der SLUB angewendet werden. 
 
@@ -20,7 +20,7 @@ Siehe auch: [Aufgaben](https://github.com/goobi/goobi-production/wiki/Aufgaben),
 
 ---
 
-_[Benutzergruppen](https://github.com/goobi/goobi-production/wiki/Benutzergruppen)_
+#####_[Benutzergruppen](https://github.com/goobi/goobi-production/wiki/Benutzergruppen)_
 
 Auf dieser Seite werden die in der SLUB genutzten Benutzergruppen aufgelistet. 
 
@@ -28,7 +28,7 @@ Siehe auch: [Bearbeitung Benutzergruppen](https://github.com/goobi/goobi-product
 
 ---
 
-_[Beispiel Checkliste (XLS)](https://github.com/goobi/goobi-production/wiki/images/Checkliste_leer-neu.xls)_
+#####_[Beispiel Checkliste (XLS)](https://github.com/goobi/goobi-production/wiki/images/Checkliste_leer-neu.xls)_
 
 Auf dieser Seite wird eine Checkliste angeboten, die Eigenschaften und Aufgaben enthält, die vor Beginn eines Projekts geklärt/definiert werden sollten. Dies soll aufwändige Nacharbeiten vermeiden. 
 Nicht alle Schritte müssen beachtet werden! Es bietet eine gute Übersicht, was bedacht werden muss/kann/soll. Die Varietät der Projekte erschwert es, ein allgemeingültiges und übersichtliches Dokument zu erstellen. 
@@ -37,13 +37,13 @@ Siehe auch: [Projektorganisation](https://github.com/goobi/goobi-production/wiki
 
 ---
 
-_[OCR in Goobi](https://github.com/goobi/goobi-production/wiki/OCR)_
+#####_[OCR in Goobi](https://github.com/goobi/goobi-production/wiki/OCR)_
 
 Auf dieser Seite werden die OCR-Einstellungen in der SLUB beschrieben. 
 
 ---
 
-_[Zeitungsdigitalisierung in der SLUB](https://github.com/goobi/goobi-production/wiki/Zeitungsdigitalisierung-in-der-SLUB)_
+#####_[Zeitungsdigitalisierung in der SLUB](https://github.com/goobi/goobi-production/wiki/Zeitungsdigitalisierung-in-der-SLUB)_
 
 Auf dieser Seite wird skizziert, wie Zeitungen in der SLUB bearbeitet werden. 
 
