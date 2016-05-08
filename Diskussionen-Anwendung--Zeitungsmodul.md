@@ -56,7 +56,7 @@ In Java geschriebenes Programm zur Metadaten-Erfassung mit grafischer Unterstüt
  * die oben aufgeführten Nachteile der Ausgaben-Granularität treten nicht auf
  * intuitives, zügiges Arbeiten (1 Jahrgang mit knapp 1000 Images in 20 Minuten)
  * Unterstützung der Fehlererkennung
- * funktionell getestet (Eropean Newspaper Projekt)
+ * funktionell getestet (European Newspaper Project)
  * nur relativ geringe Anpassungen der vorhandenen Software nötig
  * jederzeit an veränderte Anforderungen anpassbar (Java-Kompetenz ist im Haus vorhanden)
 * Nachteile
