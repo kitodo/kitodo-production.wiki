@@ -56,7 +56,7 @@ Im Wiki finden sich an Informationen an mehreren Stellen:
 
 [3] https://github.com/goobi/goobi-production/wiki/Bearbeitung-Produktionsvorlage#1-festlegen-der-details-f%C3%BCr-einen-vorgang-produktionsvorlage
 
-[4] https://github.com/goobi/goobi-production/wiki/Staatsbibliothek-zu-Berlin---Preu%C3%9Fischer-Kulturbesitz
+[4] https://github.com/goobi/goobi-production/wiki/Staatsbibliothek-zu-Berlin---Preu%C3%9Fischer-Kulturbesitz#regels%C3%A4tze
 
 ---
 
