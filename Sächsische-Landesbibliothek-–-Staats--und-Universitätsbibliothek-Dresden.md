@@ -20,14 +20,6 @@ Siehe auch: [Aufgaben](https://github.com/goobi/goobi-production/wiki/Aufgaben),
 
 ---
 
-#####_[Benutzergruppen](https://github.com/goobi/goobi-production/wiki/Benutzergruppen)_
-
-Auf dieser Seite werden die in der SLUB genutzten Benutzergruppen aufgelistet. 
-
-Siehe auch: [Bearbeitung Benutzergruppen](https://github.com/goobi/goobi-production/wiki/Bearbeitung-Benutzergruppen) 
-
----
-
 #####_[Beispiel Checkliste (XLS)](https://github.com/goobi/goobi-production/wiki/images/Checkliste_leer-neu.xls)_
 
 Auf dieser Seite wird eine Checkliste angeboten, die Eigenschaften und Aufgaben enthält, die vor Beginn eines Projekts geklärt/definiert werden sollten. Dies soll aufwändige Nacharbeiten vermeiden. 
@@ -36,14 +28,21 @@ Nicht alle Schritte müssen beachtet werden! Es bietet eine gute Übersicht, was
 Siehe auch: [Projektorganisation](https://github.com/goobi/goobi-production/wiki/Projektorganisation#checkliste) 
 
 ---
+#####_[Benutzergruppen](https://github.com/goobi/goobi-production/wiki/Benutzergruppen)_
 
-#####_[Struktur- und Metadatenvergabe in der SLUB (PDF)](images/SLUB_Erfassung.pdf)_
+Auf dieser Seite werden die in der SLUB genutzten Benutzergruppen aufgelistet. 
+
+Siehe auch: [Bearbeitung Benutzergruppen](https://github.com/goobi/goobi-production/wiki/Bearbeitung-Benutzergruppen) 
+
+---
+
+#####_[OCR in Goobi](https://github.com/goobi/goobi-production/wiki/OCR)_
 
 Auf dieser Seite werden die OCR-Einstellungen in der SLUB beschrieben. 
 
 ---
 
-#####_[OCR in Goobi](https://github.com/goobi/goobi-production/wiki/OCR)_
+#####_[Struktur- und Metadatenvergabe in der SLUB (PDF)](images/SLUB_Erfassung.pdf)_
 
 Auf dieser Seite werden die OCR-Einstellungen in der SLUB beschrieben. 
 
