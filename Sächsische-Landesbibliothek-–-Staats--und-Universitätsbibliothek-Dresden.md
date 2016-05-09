@@ -37,6 +37,12 @@ Siehe auch: [Projektorganisation](https://github.com/goobi/goobi-production/wiki
 
 ---
 
+#####_[Struktur- und Metadatenvergabe in der SLUB (PDF)](images/SLUB_Erfassung.pdf)_
+
+Auf dieser Seite werden die OCR-Einstellungen in der SLUB beschrieben. 
+
+---
+
 #####_[OCR in Goobi](https://github.com/goobi/goobi-production/wiki/OCR)_
 
 Auf dieser Seite werden die OCR-Einstellungen in der SLUB beschrieben. 
