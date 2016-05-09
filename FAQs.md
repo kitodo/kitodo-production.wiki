@@ -46,7 +46,8 @@ Im Wiki finden sich an Informationen an mehreren Stellen:
 
 * Pfad zu dem Verzeichnis, an dem die Regelsatz-Dateien gespeichert werden [1] 
 * Erläuterungen zur Regelsatz-Datei [2]
-* Auswahl des Regelsatzes für eine Produktionsvorlage [3]
+* Auswahl des Regelsatzes für eine Produktionsvorlage [3] 
+* Beispiel SBB-PK [4]
 
 
 [1] https://github.com/goobi/goobi-production/wiki/Installationsanleitung-f%C3%BCr-Goobi.Production-CE-1.10#1-verzeichnisse-anlegen-pfade-nach-bedarf-anpassen
@@ -55,6 +56,7 @@ Im Wiki finden sich an Informationen an mehreren Stellen:
 
 [3] https://github.com/goobi/goobi-production/wiki/Bearbeitung-Produktionsvorlage#1-festlegen-der-details-f%C3%BCr-einen-vorgang-produktionsvorlage
 
+[4] https://github.com/goobi/goobi-production/wiki/Staatsbibliothek-zu-Berlin---Preu%C3%9Fischer-Kulturbesitz
 
 ---
 
