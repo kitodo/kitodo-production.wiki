@@ -4,6 +4,10 @@
 
 Diese Seite enthält Informationen für Benutzer, die in Goobi.Production Digitalisate erstellen und bearbeiten wollen. 
 
+[Dokumentationen der Anwenderbibliotheken](https://github.com/goobi/goobi-production/wiki/Dokumentationen-der-Anwenderbibliotheken): 
+
+Diese Seite enthält Links zu den Anwenderdokumentationen einzelner Bibliotheken. 
+
 [Installationsanleitung für Goobi.Production CE 1.10](https://github.com/goobi/goobi-production/wiki/Installationsanleitung-f%C3%BCr-Goobi.Production-CE-1.10): 
 
 Diese Seite enthält Informationen für Benutzer, die Goobi.Production installieren wollen. 
@@ -11,10 +15,6 @@ Diese Seite enthält Informationen für Benutzer, die Goobi.Production installie
 [Anwendungsfälle und weitere Themen](https://github.com/goobi/goobi-production/wiki/Anwendungsfaelle-und-weitere-Themen): 
 
 Diese Seite enthält Links zu Anwenderthemen. 
-
-[Dokumentationen der Anwenderbibliotheken](https://github.com/goobi/goobi-production/wiki/Dokumentationen-der-Anwenderbibliotheken): 
-
-Diese Seite enthält Links zu den Anwenderdokumentationen einzelner Bibliotheken. 
 
 [Entwicklungswünsche](https://github.com/goobi/goobi-production/wiki/Entwicklungswuensche): 
 
