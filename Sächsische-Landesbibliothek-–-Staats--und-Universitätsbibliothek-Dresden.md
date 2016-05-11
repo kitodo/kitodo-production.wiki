@@ -2,6 +2,15 @@ In der Anwenderdokumentation der _Sächsischen Landesbibliothek – Staats- und 
 
 Der Workflow entspricht zum Großteil der [Anleitung für Goobi.Production](https://github.com/goobi/goobi-production/wiki/Anwenderdokumentation-Goobi.Production-CE-1.11#3-anleitung-f%C3%BCr-goobiproduction) und wird nicht gesondert erläutert. 
 
+#####_Steckbrief_ 
+
+- Goobi.Production 1.11.2 seit März 2016 im Einsatz
+- Digitalisierung von Druckschriften (Monographien, Mehrbändige Werke, Zeitschriften, Zeitungen), Handschriften und Autographen 
+- Anzahl Vorgänge (Mai 2016): 157.178
+- Präsentation: Goobi.Presentation Community Edition [https://github.com/goobi/goobi-presentation](https://github.com/goobi/goobi-presentation)
+- URL der Digitalisierten Sammlungen: [http://digital.slub-dresden.de](http://digital.slub-dresden.de)
+- OAI-Schnittstelle: [http://digital.slub-dresden.de/oai](http://digital.slub-dresden.de/oai)
+
 ---
 
 #####_[Aufgaben](https://github.com/goobi/goobi-production/wiki/Aufgaben#slub)_
