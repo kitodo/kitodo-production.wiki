@@ -9,7 +9,7 @@ Der Workflow entspricht zum Großteil der [Anleitung für Goobi.Production](http
 - Goobi.Production 1.11.2 seit März 2016 im Einsatz
 - Digitalisierung von Druckschriften (Monographien, Mehrbändige Werke, Zeitschriften, Zeitungen), Handschriften und Autographen 
 - Anzahl Vorgänge (Mai 2016): 157.178
-- Präsentation: Goobi.Presentation Community Edition [https://github.com/goobi/goobi-presentation](https://github.com/goobi/goobi-presentation)
+- Präsentation: Goobi.Presentation Community Edition ([https://github.com/goobi/goobi-presentation](https://github.com/goobi/goobi-presentation))
 - URL der Digitalisierten Sammlungen: [http://digital.slub-dresden.de](http://digital.slub-dresden.de)
 - OAI-Schnittstelle: [http://digital.slub-dresden.de/oai](http://digital.slub-dresden.de/oai)
 
