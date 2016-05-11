@@ -1,5 +1,16 @@
 In der Anwenderdokumentation der _Staatsbibliothek zu Berlin - Preußischer Kulturbesitz_ wird die Anwendung von Projekten, Produktionsvorlagen und Regelsätzen beschrieben. Zusätzlich werden einzelne Funktionen des Metadateneditors erläutert und Konfigurationsdateien annotiert. 
 
+
+---
+#####_Steckbrief_ 
+
+- Goobi.Production seit März 2008 im Einsatz; zunächst mit Version 1.4.9; ab 2010 mit Version 1.5.1; Goobi.Production-CE-Version 1.11.2 als Testversion
+- Digitalisierung von Druckschriften (Monographien, Mehrbändige Werke, Zeitschriften), Handschriften und Autographen (Musikhandschriften, Orientalische Handschriften, Abendländische Handschriften u.a.m.)
+- Anzahl Vorgänge (Mai 2016): 98.000
+- Präsentation: ursprünglich entspr. Göttinger Präsentation; aktuell Eigenentwicklung
+- URL der Digitalisierten Sammlungen: [http://digital.staatsbibliothek-berlin.de](http://digital.staatsbibliothek-berlin.de)
+- OAI-Schnittstelle: [http://digital.staatsbibliothek-berlin.de/oai](http://digital.staatsbibliothek-berlin.de/oai)
+
 ---
 
 #####_[Anhängende Werke (PDF)](STABI_Doku_goobi/goobi-anhaengende-werke.pdf)_
