@@ -8,10 +8,13 @@ Diese Seite enthält Informationen für Benutzer, die in Goobi.Production Digita
 
 Diese Seite enthält Informationen für Benutzer, die Goobi.Production installieren wollen. 
 
-[Anwendungsfälle und weitere Themen](https://github.com/goobi/goobi-production/wiki/Anwendungsf%C3%A4lle-und-weitere-Themen): 
+[Anwendungsfaelle und weitere Themen](https://github.com/goobi/goobi-production/wiki/Anwendungsaelle-und-weitere-Themen): 
 
-Diese Seite enhält Links zu Anwenderthemen. 
+Diese Seite enthält Links zu Anwenderthemen. 
 
+[Dokumentationen der Anwenderbibliotheken](https://github.com/goobi/goobi-production/wiki/Dokumentationen-der-Anwenderbibliotheken): 
+
+Diese Seite enthält Links zu den Anwenderdokumentationen einzelner Bibliotheken. 
 
 Sie finden die Links zu diesen und weiteren Bereichen auch in der Siderbar, die sich immer auf der linken Seite befindet. Unter "Pages", das sich darüber befindet, können alle vorhandenen Artikel des Wikis alphabetisch aufgelistet werden. 
  
