@@ -21,4 +21,4 @@ Kurzum, kann aus folgender Tabelle eine Einstellung übernommen werden, die die 
 | Schritt Plugin | - | - | - | - | - | - |
 | Validierungs Plugin | - | - | - | - | - | - |
 |   |   |   |   |   |   |   |
-| **Benutzergruppen** | Prozessverwaltung | Scanner | LZA Validierung | Metadaten | OCR | Import DMS |
+| **[Benutzergruppen](https://github.com/goobi/goobi-production/wiki/Benutzergruppen)** | Prozessverwaltung | Scanner | LZA Validierung | Metadaten | OCR | Import DMS |
