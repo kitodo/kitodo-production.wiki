@@ -2,6 +2,8 @@ In der Anwenderdokumentation der _Sächsischen Landesbibliothek – Staats- und 
 
 Der Workflow entspricht zum Großteil der [Anleitung für Goobi.Production](https://github.com/goobi/goobi-production/wiki/Anwenderdokumentation-Goobi.Production-CE-1.11#3-anleitung-f%C3%BCr-goobiproduction) und wird nicht gesondert erläutert. 
 
+---
+
 #####_Steckbrief_ 
 
 - Goobi.Production 1.11.2 seit März 2016 im Einsatz
