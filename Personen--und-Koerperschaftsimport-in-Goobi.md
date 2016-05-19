@@ -48,14 +48,26 @@ Es wurde eine Übersichtstabelle erstellt, die die Werte von SWB, MARC und GBV e
 Quellen: 
 
 _MARC Code List for Relators_: 
+
 [http://www.loc.gov/marc/relators/relacode.html](http://www.loc.gov/marc/relators/relacode.html)
+
 _SWB - Beziehungskennzeichnungen für die Felder 3010 und 3110_: 
+
 [http://swbtools.bsz-bw.de/winibwhelp/Liste_3010_3110_AnhangI.htm](http://swbtools.bsz-bw.de/winibwhelp/Liste_3010_3110_AnhangI.htm)
+
 _SWB - Beziehungskennzeichnungen für die Felder 3000 (Unterfeld $B)_: 
+
 [http://swbtools.bsz-bw.de/cgi-bin/help.pl?cmd=kat&val=3000&regelwerk=RDA&verbund=SWB](http://swbtools.bsz-bw.de/cgi-bin/help.pl?cmd=kat&val=3000&regelwerk=RDA&verbund=SWB) 
+
 _SWB - Beziehungskennzeichnungen für die Felder 3100 (Unterfeld $B)_: 
+
 [http://swbtools.bsz-bw.de/cgi-bin/help.pl?cmd=kat&val=3100&regelwerk=RDA&verbund=SWB](http://swbtools.bsz-bw.de/cgi-bin/help.pl?cmd=kat&val=3100&regelwerk=RDA&verbund=SWB) 
+
 _GBV - Beziehungskennzeichnungen für die Felder 3010 und 3110_: 
+
 [https://www.gbv.de/bibliotheken/verbundbibliotheken/02Verbund/01Erschliessung/02Richtlinien/02KatRichtRDA/anhaenge/anhang-beziehungskennzeichen](https://www.gbv.de/bibliotheken/verbundbibliotheken/02Verbund/01Erschliessung/02Richtlinien/02KatRichtRDA/anhaenge/anhang-beziehungskennzeichen) 
+
 _MODS – RoleTerm_: 
+
 [http://www.loc.gov/standards/mods/mods-outline-3-6.html#name](http://www.loc.gov/standards/mods/mods-outline-3-6.html#name) 
+
