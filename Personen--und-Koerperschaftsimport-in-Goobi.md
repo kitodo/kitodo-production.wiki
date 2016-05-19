@@ -43,7 +43,7 @@ Wichtig ist eine Entscheidung darüber, ob diese Information  im Regelsatz defin
 Letzteres würde eine umfangreiche Regelsatzerweiterung vermeiden. Andererseits wäre keine individuelle Zuordnung zu bestimmten Strukturelementen möglich. 
 
 Es gibt unterschiedliche Quellen für diese Beziehungskennzeichnungen, aber alle nutzen den dreistelligen MARC-Code. Es sollte diskutiert werden, welche Beziehungskennzeichnungen genutzt werden sollen.  
-Es wurde eine Übersichtstabelle erstellt, die die Werte von SWB, MARC und GBV enthält. Bis auf SoftwareentwicklerIn (oth) sind im SWB und GBV alle Werte gleich. MARC bietet jedoch noch weitere Werte. SWB und GBV bieten Beziehungskennzeichnungen an, die den gleichen MARC-Code (oth) verwenden. Hier muss geprüft werden, ob dies Probleme beim Export verursacht.  
+Es wurde eine [Übersichtstabelle](images/RDA_Beziehungskennzeichen.xlsx) erstellt, die die Werte von SWB, MARC und GBV enthält. Bis auf SoftwareentwicklerIn (oth) sind im SWB und GBV alle Werte gleich. MARC bietet jedoch noch weitere Werte. SWB und GBV bieten Beziehungskennzeichnungen an, die den gleichen MARC-Code (oth) verwenden. Hier muss geprüft werden, ob dies Probleme beim Export verursacht.  
 
 Quellen: 
 
