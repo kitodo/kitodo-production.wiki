@@ -33,3 +33,29 @@ Da der Import von Körperschafts-Metadaten bisher nicht implementiert ist, kann 
 Es muss unbedingt beachtet werden, dass die Prozessierung der Metadaten grundlegend anders durchgeführt wird, als bei Personennamen. Zudem muss untersucht werden, ob es möglich ist, gruppierte Metadaten zu gruppieren. Dies wäre notwendig, wenn die Metadaten der Körperschaft mit anderen Metadaten gruppiert werden sollen. 
 
 Die andere Möglichkeit ist die Anpassung der [ugh](https://github.com/goobi/goobi-ugh/tree/master/ugh). Die größte Hürde bei diesem Lösungsansatz ist deren sehr lückenhafte bis nicht vorhandene Dokumentation. 
+
+## Beziehungskennzeichnungen 
+
+Die Rolle einer Person oder einer Körperschaft wird in RDA durch Beziehungskennzeichnungen definiert. Diese sollte nach Goobi.Production übernommen werden, um ein manuelles Ausfüllen des Metadatums zu vermeiden. 
+
+Wichtig ist eine Entscheidung darüber, ob diese Information  im Regelsatz definiert wird, oder ob diese Information auch ohne Mapping zum Export gebracht werden kann. 
+
+Letzteres würde eine umfangreiche Regelsatzerweiterung vermeiden. Andererseits wäre keine individuelle Zuordnung zu bestimmten Strukturelementen möglich. 
+
+Es gibt unterschiedliche Quellen für diese Beziehungskennzeichnungen, aber alle nutzen den dreistelligen MARC-Code. Es sollte diskutiert werden, welche Beziehungskennzeichnungen genutzt werden sollen.  
+Es wurde eine Übersichtstabelle erstellt, die die Werte von SWB, MARC und GBV enthält. Bis auf SoftwareentwicklerIn (oth) sind im SWB und GBV alle Werte gleich. MARC bietet jedoch noch weitere Werte. SWB und GBV bieten Beziehungskennzeichnungen an, die den gleichen MARC-Code (oth) verwenden. Hier muss geprüft werden, ob dies Probleme beim Export verursacht.  
+
+Quellen: 
+
+_MARC Code List for Relators_: 
+[http://www.loc.gov/marc/relators/relacode.html](http://www.loc.gov/marc/relators/relacode.html)
+_SWB - Beziehungskennzeichnungen für die Felder 3010 und 3110_: 
+[http://swbtools.bsz-bw.de/winibwhelp/Liste_3010_3110_AnhangI.htm](http://swbtools.bsz-bw.de/winibwhelp/Liste_3010_3110_AnhangI.htm)
+_SWB - Beziehungskennzeichnungen für die Felder 3000 (Unterfeld $B)_: 
+[http://swbtools.bsz-bw.de/cgi-bin/help.pl?cmd=kat&val=3000&regelwerk=RDA&verbund=SWB](http://swbtools.bsz-bw.de/cgi-bin/help.pl?cmd=kat&val=3000&regelwerk=RDA&verbund=SWB) 
+_SWB - Beziehungskennzeichnungen für die Felder 3100 (Unterfeld $B)_: 
+[http://swbtools.bsz-bw.de/cgi-bin/help.pl?cmd=kat&val=3100&regelwerk=RDA&verbund=SWB](http://swbtools.bsz-bw.de/cgi-bin/help.pl?cmd=kat&val=3100&regelwerk=RDA&verbund=SWB) 
+_GBV - Beziehungskennzeichnungen für die Felder 3010 und 3110_: 
+[https://www.gbv.de/bibliotheken/verbundbibliotheken/02Verbund/01Erschliessung/02Richtlinien/02KatRichtRDA/anhaenge/anhang-beziehungskennzeichen](https://www.gbv.de/bibliotheken/verbundbibliotheken/02Verbund/01Erschliessung/02Richtlinien/02KatRichtRDA/anhaenge/anhang-beziehungskennzeichen) 
+_MODS – RoleTerm_: 
+[http://www.loc.gov/standards/mods/mods-outline-3-6.html#name](http://www.loc.gov/standards/mods/mods-outline-3-6.html#name) 
