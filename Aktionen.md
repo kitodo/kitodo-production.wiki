@@ -75,7 +75,7 @@ Wenn das Symbol ausgegraut ist, bedeutet es, dass noch keine Images in dem Vorga
 # Benutzeraktionen
 In diesem Abschnitt werden die Aktionen beschrieben die unter *Mögliche Aktionen* angeboten werden und je nach Berechtigungsstufe variieren. Hier werden alle  Aktionen beschrieben, die dem Administrator zur Verfügung stehen. 
 
-![](images/Aktionen1.jpg)
+![](images/Aktionen1.jpg =550)
 
 ![](images/Icon_Export_in_das_DMS.png) Metadaten für DMS exportieren
 
