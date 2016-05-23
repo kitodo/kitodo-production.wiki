@@ -77,6 +77,7 @@ Diese Anleitung beschreibt die Abläufe in Goobi.Production, die durchgeführt w
 
 [Export](https://github.com/goobi/goobi-production/wiki/Export)
 
+[Korrekturmeldungen](https://github.com/goobi/goobi-production/wiki/Korrekturmeldungen)
 
 # 4. Administrative Aufgaben
 In diesem Abschnitt werden Informationen zu administrativen Aufgaben verzeichnet. Dies betrifft Funktionen, die über die reinen Anwenderfunktionen wie das Anlegen der Vorgänge und das Bearbeiten der Metadaten hinausgehen, jedoch nicht unbedingt von der IT betreut werden müssen. Es kann sogar von Vorteil sein, wenn eine Person aus dem Anwenderbereich einige dieser Aufgaben übernimmt. Dazu zählen zum Beispiel die Nutzeradministration und das Ausführen einiger Scripte. Die Aufgabenzuweisung obliegt natürlich jeder Einrichtung. Hier werden auch Hinweise aufgeführt, die durch die praktische Arbeit mit Goobi.Production entstanden sind.
