@@ -22,7 +22,7 @@ Der Bereich *Batches* besteht aus zwei Feldern:
 - Feld zum Filtern von Batches
 - Feld zur Anzeige der Batches
 
-Der Bereich *Batches* enthält vorhandenen Batches, darunter sowohl
+Der Bereich *Batches* enthält vorhandene Batches, darunter sowohl
 
 - manuell zusammengestellte Batches aus bestimmten Vorgängen
 - automatisch zusammengestellte Batches (zum Beispiel beim Anlegen der Zeitungsvorgänge)
@@ -45,10 +45,16 @@ Im Bereich *Vorgänge* werden
 
 angezeigt. Vorgänge können nach allen Bestandteilen des Vorgangstitels gefiltert werden. Zum Beispiel "417009437-1932", um alle 1932er Vorgänge eines Titels zu filtern.
 
+**ACHTUNG**: Unter Vorgänge werden höchstens 500 Vorgänge angezeigt. Wenn eine PPN gesucht wird, die in mehr als 500 Vorgängen enthalten ist (zum Beispiel Zeitungsausgaben), kann KEIN vollständiger Batch erzeugt werden! Es gibt zwei Lösungen: 
+
+- Erstellen von Batches jahrgangs- oder monatsweise 
+- Erstellen von Batches über [Batches](https://github.com/goobi/goobi-production/wiki/Batches#batches): Filtern nach TSL oder ATS - alle Batches markieren und [Vorgänge des/der ausgewählten Batches laden](https://github.com/goobi/goobi-production/wiki/Batches#vorg%C3%A4nge-desder-ausgew%C3%A4hlten-batches-laden) ausführen.  
+
+
 
 ## Funktionen
 
-Folgende Funktionen werden anbeboten: 
+Folgende Funktionen werden angeboten: 
 
 - Gesamten Batch ins DMS exportieren
 - Typ setzen: Logistik, Zeitung, fortlaufendes Sammelwerk
