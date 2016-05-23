@@ -48,9 +48,7 @@ angezeigt. Vorgänge können nach allen Bestandteilen des Vorgangstitels gefilte
 **ACHTUNG**: Unter Vorgänge werden höchstens 500 Vorgänge angezeigt. Wenn eine PPN gesucht wird, die in mehr als 500 Vorgängen enthalten ist (zum Beispiel Zeitungsausgaben), kann KEIN vollständiger Batch erzeugt werden! Es gibt zwei Lösungen: 
 
 - Erstellen von Batches jahrgangs- oder monatsweise 
-- Erstellen von Batches über [Batches](https://github.com/goobi/goobi-production/wiki/Batches#batches): Filtern nach TSL oder ATS - alle Batches markieren und [Vorgänge des/der ausgewählten Batches laden](https://github.com/goobi/goobi-production/wiki/Batches#vorg%C3%A4nge-desder-ausgew%C3%A4hlten-batches-laden) ausführen.  
-
-
+- Erstellen von Batches über [Batches](https://github.com/goobi/goobi-production/wiki/Batches#batches): Filtern nach TSL oder ATS - alle Batches markieren - [Vorgänge des/der ausgewählten Batches laden](https://github.com/goobi/goobi-production/wiki/Batches#vorg%C3%A4nge-desder-ausgew%C3%A4hlten-batches-laden) ausführen.  
 
 ## Funktionen
 
