@@ -63,6 +63,12 @@ Siehe auch: [Metadaten bearbeiten](https://github.com/goobi/goobi-production/wik
 
 ---
 
+###_[Umbenennung von Images in der SLUB](https://github.com/goobi/goobi-production/wiki/Umbenennung-von-Images-in-der-SLUB)_
+
+Siehe auch: [Korrekturmeldungen](https://github.com/goobi/goobi-production/wiki/Korrekturmeldungen)
+
+---
+
 #####_[Zeitungsdigitalisierung in der SLUB](https://github.com/goobi/goobi-production/wiki/Zeitungsdigitalisierung-in-der-SLUB)_
 
 Auf dieser Seite wird skizziert, wie Zeitungen in der SLUB bearbeitet werden. 
