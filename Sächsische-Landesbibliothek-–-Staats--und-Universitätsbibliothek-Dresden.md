@@ -51,11 +51,15 @@ Siehe auch: [Bearbeitung Benutzergruppen](https://github.com/goobi/goobi-product
 
 Auf dieser Seite werden die OCR-Einstellungen in der SLUB beschrieben. 
 
+Siehe auch: [OCR](https://github.com/goobi/goobi-production/wiki/OCR)
+
 ---
 
 #####_[Struktur- und Metadatenvergabe in der SLUB (PDF)](images/SLUB_Erfassung.pdf)_
 
 In diesem Dokument werden Leitlinien zur Struktur- und Metadatenvergabe in der SLUB erläutert. 
+
+Siehe auch: [Metadaten bearbeiten](https://github.com/goobi/goobi-production/wiki/Metadaten-bearbeiten), [Strukturdaten bearbeiten](https://github.com/goobi/goobi-production/wiki/Strukturdaten-bearbeiten)
 
 ---
 
