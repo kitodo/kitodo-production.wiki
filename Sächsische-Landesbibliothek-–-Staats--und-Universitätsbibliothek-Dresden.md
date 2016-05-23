@@ -63,7 +63,7 @@ Siehe auch: [Metadaten bearbeiten](https://github.com/goobi/goobi-production/wik
 
 ---
 
-###_[Umbenennung von Images in der SLUB](https://github.com/goobi/goobi-production/wiki/Umbenennung-von-Images-in-der-SLUB)_
+####_[Umbenennung von Images in der SLUB](https://github.com/goobi/goobi-production/wiki/Umbenennung-von-Images-in-der-SLUB)_
 
 Siehe auch: [Korrekturmeldungen](https://github.com/goobi/goobi-production/wiki/Korrekturmeldungen)
 
