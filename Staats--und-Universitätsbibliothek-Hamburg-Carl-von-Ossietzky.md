@@ -5,7 +5,7 @@ In der Anwenderdokumentation der _Staats- und Universitätsbibliothek Hamburg Ca
 #####_Steckbrief_ 
 
 - Goobi.Production 1.11.2 seit April 2016 im Einsatz
-- Digitalisierung von Druckschriften (Monographien, Mehrbändige Werke, Zeitschriften, Zeitungen), Handschriften und Autographen, Graphik 
+- Digitalisierung von Druckschriften (Monographien, Mehrbändige Werke, Zeitschriften, Zeitungen), Handschriften, Nachlassmaterial und Graphik 
 - Anzahl Vorgänge (Mai 2016): 221.190 (davon 199.530 Zeitungsvorgänge)
 - Präsentation: Goobi.Presentation Community Edition ([https://github.com/goobi/goobi-presentation](https://github.com/goobi/goobi-presentation))
 - URL der Digitalisierten Sammlungen: [http://digitalisate.sub.uni-hamburg.de](http://digitalisate.sub.uni-hamburg.de)
