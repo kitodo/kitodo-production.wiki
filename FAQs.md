@@ -1,12 +1,12 @@
-[Was macht man mit Goobi.Production?](https://github.com/goobi/goobi-production/wiki/FAQs#was-macht-man-mit-goobiproduction)
+[Was macht man mit Goobi.Production?](https://github.com/kitodo/kitodo-production/wiki/FAQs#was-macht-man-mit-goobiproduction)
 
-[Wie können die Scan Verzeichnisse hinzugefügt, entfernt oder umbenannt werden?](https://github.com/goobi/goobi-production/wiki/FAQs#wie-k%C3%B6nnen-die-scan-verzeichnisse-hinzugef%C3%BCgt-entfernt-oder-umbenannt-werden)
+[Wie können die Scan Verzeichnisse hinzugefügt, entfernt oder umbenannt werden?](https://github.com/kitodo/kitodo-production/wiki/FAQs#wie-k%C3%B6nnen-die-scan-verzeichnisse-hinzugef%C3%BCgt-entfernt-oder-umbenannt-werden)
 
-[Ist es möglich, mehrere Regelsätze in Goobi zu nutzen?](https://github.com/goobi/goobi-production/wiki/FAQs#ist-es-m%C3%B6glich-mehrere-regels%C3%A4tze-in-goobi-zu-nutzen)
+[Ist es möglich, mehrere Regelsätze in Goobi zu nutzen?](https://github.com/kitodo/kitodo-production/wiki/FAQs#ist-es-m%C3%B6glich-mehrere-regels%C3%A4tze-in-goobi-zu-nutzen)
 
-[Wie werden die Metadaten aus Datenquellen importiert?](https://github.com/goobi/goobi-production/wiki/FAQs#wie-werden-die-metadaten-aus-datenquellen-importiert) 
+[Wie werden die Metadaten aus Datenquellen importiert?](https://github.com/kitodo/kitodo-production/wiki/FAQs#wie-werden-die-metadaten-aus-datenquellen-importiert) 
 
-[Was kann mit dem OPAC Beautifier geändert werden?](https://github.com/goobi/goobi-production/wiki/FAQs#was-kann-mit-dem-opac-beautifier-ge%C3%A4ndert-werden)
+[Was kann mit dem OPAC Beautifier geändert werden?](https://github.com/kitodo/kitodo-production/wiki/FAQs#was-kann-mit-dem-opac-beautifier-ge%C3%A4ndert-werden)
 
 ---
 
@@ -30,9 +30,9 @@ In der Installationsanleitung finden sich Informationen zu diesem Thema an zwei 
 
 
 
-[1] https://github.com/goobi/goobi-production/wiki/Installationsanleitung-f%C3%BCr-Goobi.Production-CE-1.10#3-web-infclassesgoobi_configproperties-anpassen
+[1] https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung-f%C3%BCr-Goobi.Production-CE-1.10#3-web-infclassesgoobi_configproperties-anpassen
 
-[2] https://github.com/goobi/goobi-production/tree/master/Goobi/scripts
+[2] https://github.com/kitodo/kitodo-production/tree/master/Goobi/scripts
 
 ---
 
@@ -50,13 +50,13 @@ Im Wiki finden sich an Informationen an mehreren Stellen:
 * Beispiel SBB-PK [4]
 
 
-[1] https://github.com/goobi/goobi-production/wiki/Installationsanleitung-f%C3%BCr-Goobi.Production-CE-1.10#1-verzeichnisse-anlegen-pfade-nach-bedarf-anpassen
+[1] https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung-f%C3%BCr-Goobi.Production-CE-1.10#1-verzeichnisse-anlegen-pfade-nach-bedarf-anpassen
 
-[2] https://github.com/goobi/goobi-production/wiki/Regelsatz-XML-Datei
+[2] https://github.com/kitodo/kitodo-production/wiki/Regelsatz-XML-Datei
 
-[3] https://github.com/goobi/goobi-production/wiki/Bearbeitung-Produktionsvorlage#1-festlegen-der-details-f%C3%BCr-einen-vorgang-produktionsvorlage
+[3] https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Produktionsvorlage#1-festlegen-der-details-f%C3%BCr-einen-vorgang-produktionsvorlage
 
-[4] https://github.com/goobi/goobi-production/wiki/Staatsbibliothek-zu-Berlin---Preu%C3%9Fischer-Kulturbesitz#regels%C3%A4tze
+[4] https://github.com/kitodo/kitodo-production/wiki/Staatsbibliothek-zu-Berlin---Preu%C3%9Fischer-Kulturbesitz#regels%C3%A4tze
 
 ---
 
@@ -87,9 +87,9 @@ Zum Beispiel:
 Über einen Identifier werden die Metadaten abgerufen. Je nach Dokumenttyp müssen noch zusätzliche Felder belegt werden [2]. 
 
 
-[1] https://github.com/goobi/goobi-production/blob/master/Goobi/config/goobi_opac.xml
+[1] https://github.com/kitodo/kitodo-production/blob/master/Goobi/config/goobi_opac.xml
 
-[2] https://github.com/goobi/goobi-production/wiki/Neuen-Vorgang-anlegen
+[2] https://github.com/kitodo/kitodo-production/wiki/Neuen-Vorgang-anlegen
 
 ---
 
@@ -127,7 +127,7 @@ Zum Beispiel kann das Digitalisat einer Handschrift durch die Inhalte der beiden
 
 [1] http://www.goobi.org/fileadmin/groups/goobi/dokumentation/TS-1105_Weiterentwicklungen-GOOBI-WLB.pdf
 
-[2] https://github.com/goobi/goobi-production/blob/master/Goobi/config/goobi_opac.xml
+[2] https://github.com/kitodo/kitodo-production/blob/master/Goobi/config/goobi_opac.xml
 
 ---
 
@@ -142,8 +142,8 @@ Dazu muss in den folgenden Feldern der Pfad angepasst werden:
 
  
 
-[1] https://github.com/goobi/goobi-production/wiki/Bearbeitung-Projekte
+[1] https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Projekte
 
-[2] https://github.com/goobi/goobi-production/wiki/Bearbeitung-Projekte#technische-daten
+[2] https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Projekte#technische-daten
 
 ---

@@ -41,7 +41,7 @@ Stand: Februar 2014. Kontakt und Rückfragen: Sebastian.Meyer@slub-dresden.de
 
 ##6. Administrator-Nutzer (admin/goobi) für Goobi anlegen
 
-- Vorlage [default.sql von Github](https://github.com/goobi/goobi-production/blob/1.10.x/Goobi/setup/) herunterladen
+- Vorlage [default.sql von Github](https://github.com/kitodo/kitodo-production/blob/1.10.x/Goobi/setup/) herunterladen
 - Dateikodierung beachten (muss UTF-8 sein)!
 - `mysql -ugoobi -Dgoobi --password=goobi < default.sql`
 
@@ -267,7 +267,7 @@ Stand: Februar 2014. Kontakt und Rückfragen: Sebastian.Meyer@slub-dresden.de
 # Plugins installieren
 
 ##1. OPAC-Import-Plugin
-  - Datei `picaOpacImportClass.jar` aus Verzeichnis [Goobi/plugins/opac/ von Github](https://github.com/goobi/goobi-production/blob/1.10.x/Goobi/plugins/opac/) herunterladen
+  - Datei `picaOpacImportClass.jar` aus Verzeichnis [Goobi/plugins/opac/ von Github](https://github.com/kitodo/kitodo-production/blob/1.10.x/Goobi/plugins/opac/) herunterladen
   - Datei `picaOpacImportClass.jar` in das Unterverzeichnis `opac` des in `goobi_config.properties` angegebenen `pluginFolder` kopieren
   - `goobi_opac.xml` im KonfigurationVerzeichnis anpassen
     - Überprüfen, ob eigener Verbundkatalog in `<catalogue>` definiert ist

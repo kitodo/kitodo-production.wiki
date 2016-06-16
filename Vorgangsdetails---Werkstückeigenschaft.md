@@ -1,4 +1,4 @@
-Die Metadaten, die in die *xml.meta*-Datei eines Vorgangs gespeichert werden, sind in Goobi.Production nicht suchbar! Um dennoch Vorgänge suchen zu können, müssen bestimmte Angaben in der Datenbank von Goobi.Production gespeichert werden. Diese Daten können unter [Vorgangsdetails](https://github.com/goobi/goobi-production/wiki/Vorgangsdetails) abgerufen werden.
+Die Metadaten, die in die *xml.meta*-Datei eines Vorgangs gespeichert werden, sind in Goobi.Production nicht suchbar! Um dennoch Vorgänge suchen zu können, müssen bestimmte Angaben in der Datenbank von Goobi.Production gespeichert werden. Diese Daten können unter [Vorgangsdetails](https://github.com/kitodo/kitodo-production/wiki/Vorgangsdetails) abgerufen werden.
 
 In Goobi.Production werden Angaben zu dem digitalen Objekt unter Werkstücke gespeichert und dienen der Suche in Goobi Production. Mit dem Befehl "*werk:*", (vor Goobi Version 1.10) bzw. "*werkstück*" (ab Goobi Version 1.10) lassen sie sich abrufen. 
 

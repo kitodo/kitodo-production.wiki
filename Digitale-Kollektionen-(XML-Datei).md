@@ -1,6 +1,6 @@
-Um [Digitale Kollektionen](https://github.com/goobi/goobi-production/wiki/Digitale-Kollektionen) vergeben zu können, müssen diese in einer Datei *goobi_digitalCollections.xml* (https://github.com/goobi/goobi-production/tree/1.11.x/Goobi/config) verzeichnet werden. Die Datei befindet sich laut [Installationsanleitung](https://github.com/goobi/goobi-production/wiki/Installationsanleitung-f%C3%BCr-Goobi.Production-CE-1.10) im Konfigurations-Verzeichnis.
+Um [Digitale Kollektionen](https://github.com/kitodo/kitodo-production/wiki/Digitale-Kollektionen) vergeben zu können, müssen diese in einer Datei *goobi_digitalCollections.xml* (https://github.com/kitodo/kitodo-production/tree/1.11.x/Goobi/config) verzeichnet werden. Die Datei befindet sich laut [Installationsanleitung](https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung-f%C3%BCr-Goobi.Production-CE-1.10) im Konfigurations-Verzeichnis.
 
-Es ist möglich, die Digitalen Kollektionen projektspezifisch zu vergeben (in jedem [Projekt](https://github.com/goobi/goobi-production/wiki/Projekt) werden spezifische Kollektionen angeboten), jedoch ist dies nur sinnvoll, wenn viele Kollektionen verwendet werden. Außerdem sollten nachträgliche Änderungen der Kollektionsnamen in der Datei vermieden werden, da diese Änderungen KEINE Auswirkung auf den Kollektionsnamen in bestehenden Vorgängen hat. 
+Es ist möglich, die Digitalen Kollektionen projektspezifisch zu vergeben (in jedem [Projekt](https://github.com/kitodo/kitodo-production/wiki/Projekt) werden spezifische Kollektionen angeboten), jedoch ist dies nur sinnvoll, wenn viele Kollektionen verwendet werden. Außerdem sollten nachträgliche Änderungen der Kollektionsnamen in der Datei vermieden werden, da diese Änderungen KEINE Auswirkung auf den Kollektionsnamen in bestehenden Vorgängen hat. 
 
 Wenn beim Anlegen aller Vorgänge alle Digitalen Kollektionen auswählbar sein sollen, sieht es so aus:
 
@@ -84,4 +84,4 @@ Wenn die Digitalen Kollektionen projektspezifisch angezeigt werden sollen, sieht
     </DigitalCollections>
 
 
-Im [Metadateneditor](https://github.com/goobi/goobi-production/wiki/Metadateneditor---Allgemeines) können für jedes Projekt weiterhin alle Digitalen Kollektionen vergeben werden können. Das Ziel der projektabhängigen Kollektionsvergabe ist eine überschaubare Liste an Digitalen Kollektionen beim [Anlegen der Vorgänge](https://github.com/goobi/goobi-production/wiki/Neuen-Vorgang-anlegen).
+Im [Metadateneditor](https://github.com/kitodo/kitodo-production/wiki/Metadateneditor---Allgemeines) können für jedes Projekt weiterhin alle Digitalen Kollektionen vergeben werden können. Das Ziel der projektabhängigen Kollektionsvergabe ist eine überschaubare Liste an Digitalen Kollektionen beim [Anlegen der Vorgänge](https://github.com/kitodo/kitodo-production/wiki/Neuen-Vorgang-anlegen).

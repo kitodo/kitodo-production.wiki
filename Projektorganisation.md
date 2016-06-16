@@ -17,9 +17,9 @@ Dieses Dokument wurde in der SLUB entwickelt, um den Workflow eines Projekts zu 
 
 Es muss entschieden werden, ob in Goobi ein neues Projekt angelegt werden soll. Dies ist unter anderem sinnvoll, beziehungsweise notwendig, wenn Nutzerbeschränkungen eingeführt werden sollen und wenn projektbezogene, statistische Auswertungen geplant sind. 
 
-Es ist jedoch darauf zu achten, dass nicht zu viele Projekte angelegt werden, da dies den Verwaltungaufwand in Goobi.Production erhöht. Hier muss beachtet werden, dass ein Projekt in der *[goobi_digitalCollections.xml](https://github.com/goobi/goobi-production/blob/1.11.x/Goobi/config/goobi_digitalCollections.xml)* eingetragen ist, da ansonsten keine digitalen Kollektionen vergeben werden können. 
+Es ist jedoch darauf zu achten, dass nicht zu viele Projekte angelegt werden, da dies den Verwaltungaufwand in Goobi.Production erhöht. Hier muss beachtet werden, dass ein Projekt in der *[goobi_digitalCollections.xml](https://github.com/kitodo/kitodo-production/blob/1.11.x/Goobi/config/goobi_digitalCollections.xml)* eingetragen ist, da ansonsten keine digitalen Kollektionen vergeben werden können. 
 
-Wenn projektspezifische Einstellungen vorgenommen werden, muss dies zusätzlich in der _[goobi_projects.xml](https://github.com/goobi/goobi-production/blob/1.11.x/Goobi/config/goobi_projects.xml)_ eingetragen werden. 
+Wenn projektspezifische Einstellungen vorgenommen werden, muss dies zusätzlich in der _[goobi_projects.xml](https://github.com/kitodo/kitodo-production/blob/1.11.x/Goobi/config/goobi_projects.xml)_ eingetragen werden. 
 
 Projekte können zum Beispiel in Anlehnung von Drittmittelprojekten angelegt werden.
 
@@ -41,24 +41,24 @@ Wenn eine Produktionsvorlage erstellt wird, muss ein Projekt angegeben werden. D
 
 Angaben, die notwendig sind:
 
-* Titel der [Produktionsvorlage](https://github.com/goobi/goobi-production/wiki/Produktionsvorlage)
-* [Aufgaben](https://github.com/goobi/goobi-production/wiki/Aufgaben) und deren Reihenfolge 
-* [Projekt](https://github.com/goobi/goobi-production/wiki/Projekt)
-* [Regelsatz](https://github.com/goobi/goobi-production/wiki/Regelsatz)
-* [Laufzettel](https://github.com/goobi/goobi-production/wiki/Laufzettel)
+* Titel der [Produktionsvorlage](https://github.com/kitodo/kitodo-production/wiki/Produktionsvorlage)
+* [Aufgaben](https://github.com/kitodo/kitodo-production/wiki/Aufgaben) und deren Reihenfolge 
+* [Projekt](https://github.com/kitodo/kitodo-production/wiki/Projekt)
+* [Regelsatz](https://github.com/kitodo/kitodo-production/wiki/Regelsatz)
+* [Laufzettel](https://github.com/kitodo/kitodo-production/wiki/Laufzettel)
 
 
 # Digitale Kollektion
 
-Bevor ein neues Projekt erstellt wird, müssen die [Digitalen Kollektionen](https://github.com/goobi/goobi-production/wiki/Digitale-Kollektionen) benannt und gegebenenfalls erstellt werden, die den Vorgängen des Projekts zugewiesen werden sollen. Wenn eine neue Digitale Kollektion angelegt wird, sind auch Einstellungen außerhalb von Goobi.Production notwendig, weshalb hier je nach Einrichtung die IT-Administratoren tätig werden müssen.
+Bevor ein neues Projekt erstellt wird, müssen die [Digitalen Kollektionen](https://github.com/kitodo/kitodo-production/wiki/Digitale-Kollektionen) benannt und gegebenenfalls erstellt werden, die den Vorgängen des Projekts zugewiesen werden sollen. Wenn eine neue Digitale Kollektion angelegt wird, sind auch Einstellungen außerhalb von Goobi.Production notwendig, weshalb hier je nach Einrichtung die IT-Administratoren tätig werden müssen.
 
 Angaben, die notwendig sind:
 
 * Titel der Kollektion
-* Die Kollektion muss in der Datei *[goobi_digitalCollections.xml](https://github.com/goobi/goobi-production/blob/1.11.x/Goobi/config/goobi_digitalCollections.xml)* eingetragen werden 
+* Die Kollektion muss in der Datei *[goobi_digitalCollections.xml](https://github.com/kitodo/kitodo-production/blob/1.11.x/Goobi/config/goobi_digitalCollections.xml)* eingetragen werden 
 * Wenn Kollektionen projektabhängig vergeben werden, muss auch noch definiert werden, welche Kollektion in welchem Projekt angezeigt werden soll.
 
 
 # Benutzer
 
-Selbstverständlich müssen alle notwendigen [Benutzer](https://github.com/goobi/goobi-production/wiki/Benutzer) für das Projekt zugelassen werden. Hier müssen auch die [Berechtigungsstufen](https://github.com/goobi/goobi-production/wiki/Berechtigungsstufen) beachtet werden, die angeben, welcher Benutzer bestimmte Aufgaben übernehmen darf.
+Selbstverständlich müssen alle notwendigen [Benutzer](https://github.com/kitodo/kitodo-production/wiki/Benutzer) für das Projekt zugelassen werden. Hier müssen auch die [Berechtigungsstufen](https://github.com/kitodo/kitodo-production/wiki/Berechtigungsstufen) beachtet werden, die angeben, welcher Benutzer bestimmte Aufgaben übernehmen darf.

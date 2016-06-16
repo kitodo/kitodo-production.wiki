@@ -17,7 +17,7 @@ In der Anwenderdokumentation der _Staats- und Universitätsbibliothek Hamburg Ca
 
 In diesem Dokument wird beschrieben, wie Workflows definiert werden und welche Benutzergruppen verwendet werden. 
 
-Siehe auch: [Produktionsvorlage](https://github.com/goobi/goobi-production/wiki/Produktionsvorlage),  [Benutzergruppen](https://github.com/goobi/goobi-production/wiki/Benutzergruppen), [Status der Aufgaben](https://github.com/goobi/goobi-production/wiki/Status-der-Aufgaben)
+Siehe auch: [Produktionsvorlage](https://github.com/kitodo/kitodo-production/wiki/Produktionsvorlage),  [Benutzergruppen](https://github.com/kitodo/kitodo-production/wiki/Benutzergruppen), [Status der Aufgaben](https://github.com/kitodo/kitodo-production/wiki/Status-der-Aufgaben)
 
 ---
 
@@ -25,7 +25,7 @@ Siehe auch: [Produktionsvorlage](https://github.com/goobi/goobi-production/wiki/
 
 In diesem Dokument wird beschrieben, wie Vorgänge (Monografien, mehrbändige Werke, Zeitschriften) in Goobi.Production angelegt werden und wie Vorgänge gelöscht werden. 
 
-Siehe auch: [Neuen Vorgang anlegen](https://github.com/goobi/goobi-production/wiki/Neuen-Vorgang-anlegen), [Löschen von Vorgängen](https://github.com/goobi/goobi-production/wiki/L%C3%B6schen-von-Vorg%C3%A4ngen)
+Siehe auch: [Neuen Vorgang anlegen](https://github.com/kitodo/kitodo-production/wiki/Neuen-Vorgang-anlegen), [Löschen von Vorgängen](https://github.com/kitodo/kitodo-production/wiki/L%C3%B6schen-von-Vorg%C3%A4ngen)
 
 ---
 
@@ -33,7 +33,7 @@ Siehe auch: [Neuen Vorgang anlegen](https://github.com/goobi/goobi-production/wi
 
 In diesem Dokument wird beschrieben, wie die Scan-Aufgabe übernommen und abgeschlossen wird. Zudem enthält es Scanner-spezifische Hinweise. 
 
-Siehe auch: [Scannen oder Images einfügen](https://github.com/goobi/goobi-production/wiki/Scannen-oder-Images-einf%C3%BCgen) 
+Siehe auch: [Scannen oder Images einfügen](https://github.com/kitodo/kitodo-production/wiki/Scannen-oder-Images-einf%C3%BCgen) 
 
 ---
 
@@ -41,7 +41,7 @@ Siehe auch: [Scannen oder Images einfügen](https://github.com/goobi/goobi-produ
 
 In diesem Dokument werden die Arbeitsschritte Paginierung, sowie Struktur- und Metadatenvergabe beschrieben. Neben der Funktionsbeschreibung enthält das Dokument auch Hinweise zur praktischen Anwendung (zum Beispiel fingierte Zählung: ja oder nein). 
 
-Siehe auch: [Paginieren](https://github.com/goobi/goobi-production/wiki/Paginieren), [Strukturdaten bearbeiten](https://github.com/goobi/goobi-production/wiki/Strukturdaten-bearbeiten), [Metadaten bearbeiten](https://github.com/goobi/goobi-production/wiki/Metadaten-bearbeiten)
+Siehe auch: [Paginieren](https://github.com/kitodo/kitodo-production/wiki/Paginieren), [Strukturdaten bearbeiten](https://github.com/kitodo/kitodo-production/wiki/Strukturdaten-bearbeiten), [Metadaten bearbeiten](https://github.com/kitodo/kitodo-production/wiki/Metadaten-bearbeiten)
 
 ---
 
@@ -49,7 +49,7 @@ Siehe auch: [Paginieren](https://github.com/goobi/goobi-production/wiki/Paginier
 
 In diesem Dokument wird die Suche über Filter beschrieben. 
 
-Siehe auch: [Suche und Filtern](https://github.com/goobi/goobi-production/wiki/Suche-und-Filtern)
+Siehe auch: [Suche und Filtern](https://github.com/kitodo/kitodo-production/wiki/Suche-und-Filtern)
 
 ---
 

@@ -1,6 +1,6 @@
 In der Anwenderdokumentation der _Sächsischen Landesbibliothek – Staats- und Universitätsbibliothek Dresden_ wird auf Wiki-Seiten verlinkt, die institutionsspezifische Informationen zur Bearbeitung der Digitalisate enthalten.
 
-Der Workflow entspricht zum Großteil der [Anleitung für Goobi.Production](https://github.com/goobi/goobi-production/wiki/Anwenderdokumentation-Goobi.Production-CE-1.11#3-anleitung-f%C3%BCr-goobiproduction) und wird nicht gesondert erläutert. 
+Der Workflow entspricht zum Großteil der [Anleitung für Goobi.Production](https://github.com/kitodo/kitodo-production/wiki/Anwenderdokumentation-Goobi.Production-CE-1.11#3-anleitung-f%C3%BCr-goobiproduction) und wird nicht gesondert erläutert. 
 
 ---
 
@@ -15,43 +15,43 @@ Der Workflow entspricht zum Großteil der [Anleitung für Goobi.Production](http
 
 ---
 
-#####_[Aufgaben](https://github.com/goobi/goobi-production/wiki/Aufgaben#slub)_
+#####_[Aufgaben](https://github.com/kitodo/kitodo-production/wiki/Aufgaben#slub)_
 
 Auf dieser Seite werden die Aufgaben aufgelistet, die in der SLUB angewendet werden. 
 
-Siehe auch: [Bearbeitung Aufgabe](https://github.com/goobi/goobi-production/wiki/Bearbeitung-Aufgabe), [Aufgaben Einstellungen](https://github.com/goobi/goobi-production/wiki/Aufgaben-Einstellungen)
+Siehe auch: [Bearbeitung Aufgabe](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Aufgabe), [Aufgaben Einstellungen](https://github.com/kitodo/kitodo-production/wiki/Aufgaben-Einstellungen)
 
 ---
 
-#####_[Aufgaben Einstellungen](https://github.com/goobi/goobi-production/wiki/Aufgaben-Einstellungen)_
+#####_[Aufgaben Einstellungen](https://github.com/kitodo/kitodo-production/wiki/Aufgaben-Einstellungen)_
 
 Auf dieser Seite werden die konkreten Einstellungen der Aufgaben in einer Tabelle aufgelistet, wie sie in der SLUB angewendet werden. 
 
-Siehe auch: [Aufgaben](https://github.com/goobi/goobi-production/wiki/Aufgaben), [Bearbeitung Aufgabe](https://github.com/goobi/goobi-production/wiki/Bearbeitung-Aufgabe)
+Siehe auch: [Aufgaben](https://github.com/kitodo/kitodo-production/wiki/Aufgaben), [Bearbeitung Aufgabe](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Aufgabe)
 
 ---
 
-#####_[Beispiel Checkliste (XLS)](https://github.com/goobi/goobi-production/wiki/images/Checkliste_leer-neu.xls)_
+#####_[Beispiel Checkliste (XLS)](https://github.com/kitodo/kitodo-production/wiki/images/Checkliste_leer-neu.xls)_
 
 Auf dieser Seite wird eine Checkliste angeboten, die Eigenschaften und Aufgaben enthält, die vor Beginn eines Projekts geklärt/definiert werden sollten. Dies soll aufwändige Nacharbeiten vermeiden. 
 Nicht alle Schritte müssen beachtet werden! Es bietet eine gute Übersicht, was bedacht werden muss/kann/soll. Die Varietät der Projekte erschwert es, ein allgemeingültiges und übersichtliches Dokument zu erstellen. 
 
-Siehe auch: [Projektorganisation](https://github.com/goobi/goobi-production/wiki/Projektorganisation#checkliste) 
+Siehe auch: [Projektorganisation](https://github.com/kitodo/kitodo-production/wiki/Projektorganisation#checkliste) 
 
 ---
-#####_[Benutzergruppen](https://github.com/goobi/goobi-production/wiki/Benutzergruppen)_
+#####_[Benutzergruppen](https://github.com/kitodo/kitodo-production/wiki/Benutzergruppen)_
 
 Auf dieser Seite werden die in der SLUB genutzten Benutzergruppen aufgelistet. 
 
-Siehe auch: [Bearbeitung Benutzergruppen](https://github.com/goobi/goobi-production/wiki/Bearbeitung-Benutzergruppen) 
+Siehe auch: [Bearbeitung Benutzergruppen](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Benutzergruppen) 
 
 ---
 
-#####_[OCR in Goobi](https://github.com/goobi/goobi-production/wiki/OCR)_
+#####_[OCR in Goobi](https://github.com/kitodo/kitodo-production/wiki/OCR)_
 
 Auf dieser Seite werden die OCR-Einstellungen in der SLUB beschrieben. 
 
-Siehe auch: [OCR](https://github.com/goobi/goobi-production/wiki/OCR)
+Siehe auch: [OCR](https://github.com/kitodo/kitodo-production/wiki/OCR)
 
 ---
 
@@ -59,20 +59,20 @@ Siehe auch: [OCR](https://github.com/goobi/goobi-production/wiki/OCR)
 
 In diesem Dokument werden Leitlinien zur Struktur- und Metadatenvergabe in der SLUB erläutert. 
 
-Siehe auch: [Metadaten bearbeiten](https://github.com/goobi/goobi-production/wiki/Metadaten-bearbeiten), [Strukturdaten bearbeiten](https://github.com/goobi/goobi-production/wiki/Strukturdaten-bearbeiten)
+Siehe auch: [Metadaten bearbeiten](https://github.com/kitodo/kitodo-production/wiki/Metadaten-bearbeiten), [Strukturdaten bearbeiten](https://github.com/kitodo/kitodo-production/wiki/Strukturdaten-bearbeiten)
 
 ---
 
-#####_[Umbenennung von Images in der SLUB](https://github.com/goobi/goobi-production/wiki/Umbenennung-von-Images-in-der-SLUB)_
+#####_[Umbenennung von Images in der SLUB](https://github.com/kitodo/kitodo-production/wiki/Umbenennung-von-Images-in-der-SLUB)_
 
-Siehe auch: [Korrekturmeldungen](https://github.com/goobi/goobi-production/wiki/Korrekturmeldungen)
+Siehe auch: [Korrekturmeldungen](https://github.com/kitodo/kitodo-production/wiki/Korrekturmeldungen)
 
 ---
 
-#####_[Zeitungsdigitalisierung in der SLUB](https://github.com/goobi/goobi-production/wiki/Zeitungsdigitalisierung-in-der-SLUB)_
+#####_[Zeitungsdigitalisierung in der SLUB](https://github.com/kitodo/kitodo-production/wiki/Zeitungsdigitalisierung-in-der-SLUB)_
 
 Auf dieser Seite wird skizziert, wie Zeitungen in der SLUB bearbeitet werden. 
 
-Siehe auch: [Neuen Vorgang anlegen I Zeitungen](https://github.com/goobi/goobi-production/wiki/Neuen-Vorgang-anlegen-I-Zeitungen), [Diskussionen Anwendung Zeitungsmodul](https://github.com/goobi/goobi-production/wiki/Diskussionen-Anwendung-%20Zeitungsmodul)
+Siehe auch: [Neuen Vorgang anlegen I Zeitungen](https://github.com/kitodo/kitodo-production/wiki/Neuen-Vorgang-anlegen-I-Zeitungen), [Diskussionen Anwendung Zeitungsmodul](https://github.com/kitodo/kitodo-production/wiki/Diskussionen-Anwendung-%20Zeitungsmodul)
 
 ---

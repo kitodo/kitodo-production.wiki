@@ -35,7 +35,7 @@ Nach dieser Aktion findet der Empfänger den Vorgang wieder in seinen Aufgaben u
 ##SLUB
 
 Wenn in der SLUB Korrekturmeldungen an das Scannen gesendet werden, muss nach der Korrektur darauf geachtet werden, dass die Imagenumerierung den Anforderungen entspricht. 
-Unter [Umbenennung von Images in der SLUB](https://github.com/goobi/goobi-production/wiki/Umbenennung-von-Images-in-der-SLUB) wird der Ablauf skizziert. 
+Unter [Umbenennung von Images in der SLUB](https://github.com/kitodo/kitodo-production/wiki/Umbenennung-von-Images-in-der-SLUB) wird der Ablauf skizziert. 
 
 
 

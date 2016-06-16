@@ -2,8 +2,8 @@ Auf dieser Seite kann zu Artikeln verlinkt werden, die Anwendungsfälle oder Dis
 
 Bisher wurden folgende Themen eröffnet: 
 
-* [Bearbeitung von Titeln in nicht lateinischer Sprache](https://github.com/goobi/goobi-production/wiki/Bearbeitung-von-Titeln-in-nicht-lateinischer-Sprache)
-* [Diskussionen Anwendung Zeitungsmodul](https://github.com/goobi/goobi-production/wiki/Diskussionen-Anwendung-%20Zeitungsmodul)
-* [Goobi.Production und Langzeitarchivierung](https://github.com/goobi/goobi-production/wiki/Goobi.Production-und-Langzeitarchivierung)
+* [Bearbeitung von Titeln in nicht lateinischer Sprache](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-von-Titeln-in-nicht-lateinischer-Sprache)
+* [Diskussionen Anwendung Zeitungsmodul](https://github.com/kitodo/kitodo-production/wiki/Diskussionen-Anwendung-%20Zeitungsmodul)
+* [Goobi.Production und Langzeitarchivierung](https://github.com/kitodo/kitodo-production/wiki/Goobi.Production-und-Langzeitarchivierung)
 
 

@@ -8,10 +8,10 @@ Die Verlinkung mit dem Homeverzeichnis ermöglicht es, dass die Images eines Vor
 
 ### Meine Aufgaben:
 
-Bei bestimmten Arbeitschritten wie Scannen wird es durch Einstellungen in den [Aufgabendetails](https://github.com/goobi/goobi-production/wiki/Bearbeitung-Aufgabe) ermöglicht, dass mit der Übernahme einer Aufgabe die Verlinkung automatisch hergestellt und mit Abgabe der Aufgabe wieder getrennt wird.
+Bei bestimmten Arbeitschritten wie Scannen wird es durch Einstellungen in den [Aufgabendetails](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Aufgabe) ermöglicht, dass mit der Übernahme einer Aufgabe die Verlinkung automatisch hergestellt und mit Abgabe der Aufgabe wieder getrennt wird.
 
 ### Administrativ:
 
-In der Trefferliste unter "Vorgang suchen", können über die [Aktionen](https://github.com/goobi/goobi-production/wiki/Aktionen) des roten und grünen Pfeils die Verlinkung hergestellt, bzw. entfernt werden.
+In der Trefferliste unter "Vorgang suchen", können über die [Aktionen](https://github.com/kitodo/kitodo-production/wiki/Aktionen) des roten und grünen Pfeils die Verlinkung hergestellt, bzw. entfernt werden.
 
 ![](images/Homeverzeichnis.jpg)

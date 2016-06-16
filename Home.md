@@ -1,22 +1,22 @@
 **Willkommen auf dem Goobi.Production-Wiki. Dieses Wiki befindet sich zur Zeit im Aufbau.** Folgende Inhalte werden zur Zeit eingepflegt: 
 
-[Anwenderdokumentation Goobi.Production CE 1.11](https://github.com/goobi/goobi-production/wiki/Anwenderdokumentation-Goobi.Production-CE-1.11): 
+[Anwenderdokumentation Goobi.Production CE 1.11](https://github.com/kitodo/kitodo-production/wiki/Anwenderdokumentation-Goobi.Production-CE-1.11): 
 
 Diese Seite enthält Informationen für Benutzer, die in Goobi.Production Digitalisate erstellen und bearbeiten wollen. 
 
-[Dokumentationen der Anwenderbibliotheken](https://github.com/goobi/goobi-production/wiki/Dokumentationen-der-Anwenderbibliotheken): 
+[Dokumentationen der Anwenderbibliotheken](https://github.com/kitodo/kitodo-production/wiki/Dokumentationen-der-Anwenderbibliotheken): 
 
 Diese Seite enthält Links zu den Anwenderdokumentationen einzelner Bibliotheken. 
 
-[Installationsanleitung für Goobi.Production CE 1.10](https://github.com/goobi/goobi-production/wiki/Installationsanleitung-f%C3%BCr-Goobi.Production-CE-1.10): 
+[Installationsanleitung für Goobi.Production CE 1.10](https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung-f%C3%BCr-Goobi.Production-CE-1.10): 
 
 Diese Seite enthält Informationen für Benutzer, die Goobi.Production installieren wollen. 
 
-[Anwendungsfälle und weitere Themen](https://github.com/goobi/goobi-production/wiki/Anwendungsfaelle-und-weitere-Themen): 
+[Anwendungsfälle und weitere Themen](https://github.com/kitodo/kitodo-production/wiki/Anwendungsfaelle-und-weitere-Themen): 
 
 Diese Seite enthält Links zu Anwenderthemen. 
 
-[Entwicklungswünsche](https://github.com/goobi/goobi-production/wiki/Entwicklungswuensche): 
+[Entwicklungswünsche](https://github.com/kitodo/kitodo-production/wiki/Entwicklungswuensche): 
 
 Diese Seite enthält Links zu Seiten mit Entwicklungswünschen und Verbesserungsvorschlägen. 
 

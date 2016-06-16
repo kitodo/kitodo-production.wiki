@@ -15,89 +15,89 @@ Beiden Gruppen dürften die beiden ersten Abschnitte dabei helfen, den grundsät
 # 1. Grundlegende Eigenschaften
 Goobi.Production dient der Workflowgestaltung und -steuerung von Digitalisierungsprozessen und der Nutzeradministration aller beteiligten registrierten Anwender. Bevor in späteren Abschnitten die Arbeitsabläufe und administrative Aufgaben erläutert werden, sollen in diesem Abschnitt einige grundlegende Bestandteile und Benennungen erläutert werden.
 
-[Aktionen](https://github.com/goobi/goobi-production/wiki/Aktionen)
+[Aktionen](https://github.com/kitodo/kitodo-production/wiki/Aktionen)
 
-[Aufgaben](https://github.com/goobi/goobi-production/wiki/Aufgaben)
+[Aufgaben](https://github.com/kitodo/kitodo-production/wiki/Aufgaben)
 
-[Batches](https://github.com/goobi/goobi-production/wiki/Batches)
+[Batches](https://github.com/kitodo/kitodo-production/wiki/Batches)
 
-[Benutzergruppen](https://github.com/goobi/goobi-production/wiki/Benutzergruppen)
+[Benutzergruppen](https://github.com/kitodo/kitodo-production/wiki/Benutzergruppen)
 
-[Berechtigungsstufen](https://github.com/goobi/goobi-production/wiki/Berechtigungsstufen)
+[Berechtigungsstufen](https://github.com/kitodo/kitodo-production/wiki/Berechtigungsstufen)
 
-[Benutzer](https://github.com/goobi/goobi-production/wiki/Benutzer)
+[Benutzer](https://github.com/kitodo/kitodo-production/wiki/Benutzer)
 
-[Digitale Kollektionen](https://github.com/goobi/goobi-production/wiki/Digitale-Kollektionen)
+[Digitale Kollektionen](https://github.com/kitodo/kitodo-production/wiki/Digitale-Kollektionen)
 
-[Hauptmenueleiste](https://github.com/goobi/goobi-production/wiki/Hauptmenueleiste)
+[Hauptmenueleiste](https://github.com/kitodo/kitodo-production/wiki/Hauptmenueleiste)
 
-[Homeverzeichnis](https://github.com/goobi/goobi-production/wiki/Homeverzeichnis)
+[Homeverzeichnis](https://github.com/kitodo/kitodo-production/wiki/Homeverzeichnis)
 
-[Laufzettel](https://github.com/goobi/goobi-production/wiki/Laufzettel)
+[Laufzettel](https://github.com/kitodo/kitodo-production/wiki/Laufzettel)
 
-[Produktionsvorlage](https://github.com/goobi/goobi-production/wiki/Produktionsvorlage)
+[Produktionsvorlage](https://github.com/kitodo/kitodo-production/wiki/Produktionsvorlage)
 
-[Projekt](https://github.com/goobi/goobi-production/wiki/Projekt)
+[Projekt](https://github.com/kitodo/kitodo-production/wiki/Projekt)
 
-[Status der Aufgaben](https://github.com/goobi/goobi-production/wiki/Status-der-Aufgaben)
+[Status der Aufgaben](https://github.com/kitodo/kitodo-production/wiki/Status-der-Aufgaben)
 
-[Suche und Filtern](https://github.com/goobi/goobi-production/wiki/Suche-und-Filtern)
+[Suche und Filtern](https://github.com/kitodo/kitodo-production/wiki/Suche-und-Filtern)
 
-[Vorgang](https://github.com/goobi/goobi-production/wiki/Vorgang)
+[Vorgang](https://github.com/kitodo/kitodo-production/wiki/Vorgang)
 
-[Vorgangsdetails](https://github.com/goobi/goobi-production/wiki/Vorgangsdetails)
+[Vorgangsdetails](https://github.com/kitodo/kitodo-production/wiki/Vorgangsdetails)
 
-[Vorgangsdetails Physische Vorlagen](https://github.com/goobi/goobi-production/wiki/Vorgangsdetails---Physische-Vorlagen)
+[Vorgangsdetails Physische Vorlagen](https://github.com/kitodo/kitodo-production/wiki/Vorgangsdetails---Physische-Vorlagen)
 
-[Vorgangsdetails Werkstückeigenschaft](https://github.com/goobi/goobi-production/wiki/Vorgangsdetails---Werkst%C3%BCckeigenschaft)
+[Vorgangsdetails Werkstückeigenschaft](https://github.com/kitodo/kitodo-production/wiki/Vorgangsdetails---Werkst%C3%BCckeigenschaft)
 
 # 2. Projektorganisation
 Bevor die produktive Arbeit in Goobi.Production beginnt, müssen einige grundsätzliche Entscheidungen getroffen werden, um die Aufgaben und Benutzer zu organisieren. Dies sollte gut überlegt werden, da nachträgliche Änderungen in Goobi.Production in der Regel nur unter hohem Aufwand möglich sind. Im Folgenden werden die wichtigsten Bestandteile erläutert, die hier bedacht werden müssen. 
 
-[Projektorganisation](https://github.com/goobi/goobi-production/wiki/Projektorganisation)
+[Projektorganisation](https://github.com/kitodo/kitodo-production/wiki/Projektorganisation)
 
 # 3. Anleitung
 Diese Anleitung beschreibt die Abläufe in Goobi.Production, die durchgeführt werden müssen, um ein Digitalisat zu erstellen. Die einzelnen Bestandteile werden hier in der Reihenfolge ihrer Bearbeitung benannt. Durch die flexible Gestaltung von Arbeitsabläufen können nicht alle möglichen Schritte benannt und erläutert werden. Es werden hier nur die grundlegenden Schritte beschrieben. Administrative Aufgaben werden im nächsten Abschnitt beschrieben. 
 
 [Neuen Vorgang anlegen](Neuen-Vorgang-anlegen)
 
-[Scannen oder Images einfügen](https://github.com/goobi/goobi-production/wiki/Scannen-oder-Images-einf%C3%BCgen)
+[Scannen oder Images einfügen](https://github.com/kitodo/kitodo-production/wiki/Scannen-oder-Images-einf%C3%BCgen)
 
-[Erfassen der Meta und Strukturdaten](https://github.com/goobi/goobi-production/wiki/Erfassen-der-Meta--und-Strukturdaten)
+[Erfassen der Meta und Strukturdaten](https://github.com/kitodo/kitodo-production/wiki/Erfassen-der-Meta--und-Strukturdaten)
 
-* [Metadateneditor Allgemeines](https://github.com/goobi/goobi-production/wiki/Metadateneditor---Allgemeines)
+* [Metadateneditor Allgemeines](https://github.com/kitodo/kitodo-production/wiki/Metadateneditor---Allgemeines)
 
-* [Paginieren](https://github.com/goobi/goobi-production/wiki/Paginieren)
+* [Paginieren](https://github.com/kitodo/kitodo-production/wiki/Paginieren)
 
-* [Strukturdaten bearbeiten](https://github.com/goobi/goobi-production/wiki/Strukturdaten-bearbeiten)
+* [Strukturdaten bearbeiten](https://github.com/kitodo/kitodo-production/wiki/Strukturdaten-bearbeiten)
 
-* [Metadaten bearbeiten](https://github.com/goobi/goobi-production/wiki/Metadaten-bearbeiten)
+* [Metadaten bearbeiten](https://github.com/kitodo/kitodo-production/wiki/Metadaten-bearbeiten)
 
-[OCR](https://github.com/goobi/goobi-production/wiki/OCR)
+[OCR](https://github.com/kitodo/kitodo-production/wiki/OCR)
 
-[Export](https://github.com/goobi/goobi-production/wiki/Export)
+[Export](https://github.com/kitodo/kitodo-production/wiki/Export)
 
-[Korrekturmeldungen](https://github.com/goobi/goobi-production/wiki/Korrekturmeldungen)
+[Korrekturmeldungen](https://github.com/kitodo/kitodo-production/wiki/Korrekturmeldungen)
 
 # 4. Administrative Aufgaben
 In diesem Abschnitt werden Informationen zu administrativen Aufgaben verzeichnet. Dies betrifft Funktionen, die über die reinen Anwenderfunktionen wie das Anlegen der Vorgänge und das Bearbeiten der Metadaten hinausgehen, jedoch nicht unbedingt von der IT betreut werden müssen. Es kann sogar von Vorteil sein, wenn eine Person aus dem Anwenderbereich einige dieser Aufgaben übernimmt. Dazu zählen zum Beispiel die Nutzeradministration und das Ausführen einiger Scripte. Die Aufgabenzuweisung obliegt natürlich jeder Einrichtung. Hier werden auch Hinweise aufgeführt, die durch die praktische Arbeit mit Goobi.Production entstanden sind.
 
-[Bearbeitung Aufgabe](https://github.com/goobi/goobi-production/wiki/Bearbeitung-Aufgabe)
+[Bearbeitung Aufgabe](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Aufgabe)
 
-[Bearbeitung Benutzer](https://github.com/goobi/goobi-production/wiki/Bearbeitung-Benutzer)
+[Bearbeitung Benutzer](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Benutzer)
 
-[Bearbeitung Benutzergruppen](https://github.com/goobi/goobi-production/wiki/Bearbeitung-Benutzergruppen)
+[Bearbeitung Benutzergruppen](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Benutzergruppen)
 
-[Bearbeitung Produktionsvorlage](https://github.com/goobi/goobi-production/wiki/Bearbeitung-Produktionsvorlage)
+[Bearbeitung Produktionsvorlage](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Produktionsvorlage)
 
-[Bearbeitung Projekte](https://github.com/goobi/goobi-production/wiki/Bearbeitung-Projekte)
+[Bearbeitung Projekte](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Projekte)
 
-[Benutzerkonfiguration](https://github.com/goobi/goobi-production/wiki/Benutzerkonfiguration)
+[Benutzerkonfiguration](https://github.com/kitodo/kitodo-production/wiki/Benutzerkonfiguration)
 
-[GoobiScript](https://github.com/goobi/goobi-production/wiki/GoobiScript)
+[GoobiScript](https://github.com/kitodo/kitodo-production/wiki/GoobiScript)
 
-[Löschen von Vorgängen](https://github.com/goobi/goobi-production/wiki/L%C3%B6schen-von-Vorg%C3%A4ngen)
+[Löschen von Vorgängen](https://github.com/kitodo/kitodo-production/wiki/L%C3%B6schen-von-Vorg%C3%A4ngen)
 
-[Regelsatz](https://github.com/goobi/goobi-production/wiki/Regelsatz)
+[Regelsatz](https://github.com/kitodo/kitodo-production/wiki/Regelsatz)
 
-[Scriptschritte](https://github.com/goobi/goobi-production/wiki/Scriptschritte)
+[Scriptschritte](https://github.com/kitodo/kitodo-production/wiki/Scriptschritte)
