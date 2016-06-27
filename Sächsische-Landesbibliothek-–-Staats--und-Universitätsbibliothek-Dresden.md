@@ -1,15 +1,15 @@
 In der Anwenderdokumentation der _Sächsischen Landesbibliothek – Staats- und Universitätsbibliothek Dresden_ wird auf Wiki-Seiten verlinkt, die institutionsspezifische Informationen zur Bearbeitung der Digitalisate enthalten.
 
-Der Workflow entspricht zum Großteil der [Anleitung für Goobi.Production](https://github.com/kitodo/kitodo-production/wiki/Anwenderdokumentation-Goobi.Production-CE-1.11#3-anleitung-f%C3%BCr-goobiproduction) und wird nicht gesondert erläutert. 
+Der Workflow entspricht zum Großteil der [Anleitung für Kitodo.Production](https://github.com/kitodo/kitodo-production/wiki/Anwenderdokumentation-Goobi.Production-CE-1.11#3-anleitung-f%C3%BCr-goobiproduction) und wird nicht gesondert erläutert. 
 
 ---
 
 #####_Steckbrief_ 
 
-- Goobi.Production 1.11.2 seit März 2016 im Einsatz
+- Kitodo.Production 1.11.2 seit März 2016 im Einsatz
 - Digitalisierung von Druckschriften (Monographien, Mehrbändige Werke, Zeitschriften, Zeitungen), Handschriften und Autographen 
 - Anzahl Vorgänge (Mai 2016): 157.180
-- Präsentation: Goobi.Presentation Community Edition ([https://github.com/goobi/goobi-presentation](https://github.com/goobi/goobi-presentation))
+- Präsentation: Kitodo.Presentation Community Edition ([https://github.com/goobi/goobi-presentation](https://github.com/goobi/goobi-presentation))
 - URL der Digitalisierten Sammlungen: [http://digital.slub-dresden.de](http://digital.slub-dresden.de)
 - OAI-Schnittstelle: [http://digital.slub-dresden.de/oai](http://digital.slub-dresden.de/oai)
 
@@ -47,7 +47,7 @@ Siehe auch: [Bearbeitung Benutzergruppen](https://github.com/kitodo/kitodo-produ
 
 ---
 
-#####_[OCR in Goobi](https://github.com/kitodo/kitodo-production/wiki/OCR)_
+#####_[OCR in Kitodo](https://github.com/kitodo/kitodo-production/wiki/OCR)_
 
 Auf dieser Seite werden die OCR-Einstellungen in der SLUB beschrieben. 
 

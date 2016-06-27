@@ -1,6 +1,6 @@
 # RAK-RDA Umstellung (SLUB - SWB)
 ## Vorbemerkung 
-Für die RDA-Umstellung muss in Goobi.Production der Regelsatz angepasst werden, so dass weiterhin die Inhalte der benötigten Felder in den Verbünden in die dafür vorgesehenen Felder in Goobi.Production, beziehungsweise nach MODS gemappt werden können. 
+Für die RDA-Umstellung muss in Kitodo.Production der Regelsatz angepasst werden, so dass weiterhin die Inhalte der benötigten Felder in den Verbünden in die dafür vorgesehenen Felder in Kitodo.Production, beziehungsweise nach MODS gemappt werden können. 
 
 Dies ist einfach, wenn nur die Feldbezeichnungen geändert würden. Jedoch wurden zusätzlich Feldinhalte geändert, so dass nicht nur darauf geachtet werden muss, eine Feldnamenänderung zu übernehmen, sondern auch den korrekten Inhalt. 
 
@@ -36,7 +36,7 @@ Nun muss ein Weg gefunden werden, wie die Daten der Vorlage genutzt werden könn
 - 4060: Der Inhalt ändert sich durch die Angabe "1 Online-Ressource", jedoch wird in Klammern der Umfang der Vorlage angegeben. 
 - 4030: Die Angaben der Vorlage sind nicht hinterlegt. Es werden nur die Daten des Produzenten der Reproduktion angeboten. 
 
-Es ist offensichtlich, dass es hier grundlegende Änderungen der Feldinhalte gibt, die nur schwer in Goobi.Production umgesetzt werden können. Zumindest, wenn man weiterhin mit den Metadaten der Vorlage arbeiten will. Es scheint jedoch breite Übereinstimmung zu herrschen, mit den Metadaten der Vorlage arbeiten zu wollen. 
+Es ist offensichtlich, dass es hier grundlegende Änderungen der Feldinhalte gibt, die nur schwer in Kitodo.Production umgesetzt werden können. Zumindest, wenn man weiterhin mit den Metadaten der Vorlage arbeiten will. Es scheint jedoch breite Übereinstimmung zu herrschen, mit den Metadaten der Vorlage arbeiten zu wollen. 
 
 Eine weitere Lösungsmöglichkeit ist das Feld SWB-4256 (039I). In der PICA+-Ansicht werden die Inhalte der Vorlage angeboten, auch wenn es verknüpft ist. Die Expansion in PICA 3 zeigt diese Daten jedoch nicht an. Ein Beispiel könnte so aussehen: 
 
@@ -87,12 +87,12 @@ Im Zuge der RDA-Umstellung sollte unbedingt auch der generelle Wunsch nach einem
 
 Gesamttitel und ungezählte Schriftenreihen der Sekundärausgabe werden in RDA in den Feldern 4170, 4180 und 4190 angegeben. 
 
-Es sollte geprüft werden werden, ob die Inhalte dieser Felder in Goobi.Production verarbeitet werden sollen, wie die Inhalte der Felder der Vorlage. Da nur die Felder 4170 - 4174, beziehungsweise 4180 - 4184 zur Verfügung stehen, sollte überlegt werden, auf welche Angaben unter Umständen verzichtet werden kann. 
+Es sollte geprüft werden werden, ob die Inhalte dieser Felder in Kitodo.Production verarbeitet werden sollen, wie die Inhalte der Felder der Vorlage. Da nur die Felder 4170 - 4174, beziehungsweise 4180 - 4184 zur Verfügung stehen, sollte überlegt werden, auf welche Angaben unter Umständen verzichtet werden kann. 
 
 ## Feld 3210 
 Das Feld 3210 (022A) bleibt zwar erhalten. Jedoch werden die Inhalte in Unterfelder aufgeteilt. Je nachdem, welche Inhalte man benötigt, muss dies im Regelsatz berücksichtigt werden. 
 
-Erste Versuche haben ergebn, dass die Inhalte mehrerer Unterfelder in PICA in ein Metadatumfeld in Goobi.Production gemappt werden können. Problematisch sind wiederholbare Unterfelder wie im SWB zum Beispiel $m (Besetzungsangaben) oder $n (Zählung eines Musikwerks). Diese werden überschrieben, so dass letztendlich nur der letzte Wert übernommen wird. 
+Erste Versuche haben ergebn, dass die Inhalte mehrerer Unterfelder in PICA in ein Metadatumfeld in Kitodo.Production gemappt werden können. Problematisch sind wiederholbare Unterfelder wie im SWB zum Beispiel $m (Besetzungsangaben) oder $n (Zählung eines Musikwerks). Diese werden überschrieben, so dass letztendlich nur der letzte Wert übernommen wird. 
 
 Auf der Seite [Zeutschel Dokumentation](https://github.com/kitodo/kitodo-production/wiki/Zeutschel-Dokumentation) finden Sie einen Link auf das Dokument [Goobi.Production 1.11 : Beauftragte Weiterentwicklungen](http://www.goobi.org/fileadmin/groups/goobi/dokumentation/TS-1105_Weiterentwicklungen-GOOBI-WLB.pdf). Dieses enthält mehrere Beschreibungen zum Import und Mappen von Datenfeldern. 
 

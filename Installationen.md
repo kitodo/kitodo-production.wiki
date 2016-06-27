@@ -1,4 +1,4 @@
-Diese Auflistung von Goobi-CE-Installationen soll Anwendern und Entwicklern bei der Entscheidung, welche Softwareversionen relevant sind, helfen. Für Entwickler ist wichtig zu wissen, ob noch ältere Softwareversionen abgekündigt werden können. Anwender interessiert vielleicht, ob die Kombination Goobi.Production CE Version x mit Tomcat Version y funktioniert.
+Diese Auflistung von Kitodo-Installationen soll Anwendern und Entwicklern bei der Entscheidung, welche Softwareversionen relevant sind, helfen. Für Entwickler ist wichtig zu wissen, ob noch ältere Softwareversionen abgekündigt werden können. Anwender interessiert vielleicht, ob die Kombination Kitodo.Production Version x mit Tomcat Version y funktioniert.
 
 | Institution | OS   | Goobi.Production | Webserver   | JSP Engine  | Java JRE | Database | Viewer | Notes |
 | :---        | :--- | :---             | :---        | :---        | :---     | :---   | :---  | :---  |

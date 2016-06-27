@@ -1,6 +1,6 @@
 # Einleitung
 
-Ein Kernstück von Goobi.Production ist der Metadateneditor, da im Gegenteil zu vielen anderen Aufgaben (wie zum Beispiel das Scannen oder der OCR) die Daten direkt eingegeben werden können und keine Daten wie die Images aus anderen Quellen importiert werden. In diesem Editor lassen sich die Images mit Informationen anreichern, so dass die Benutzung vereinfacht wird. Dies beinhaltet:
+Ein Kernstück von Kitodo.Production ist der Metadateneditor, da im Gegenteil zu vielen anderen Aufgaben (wie zum Beispiel das Scannen oder der OCR) die Daten direkt eingegeben werden können und keine Daten wie die Images aus anderen Quellen importiert werden. In diesem Editor lassen sich die Images mit Informationen anreichern, so dass die Benutzung vereinfacht wird. Dies beinhaltet:
 
 * Paginieren
 * Strukturerfassung

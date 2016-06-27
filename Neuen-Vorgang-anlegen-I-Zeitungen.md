@@ -1,4 +1,4 @@
-Zum Anlegen von Zeitungen wurde in Goobi.Production ein neues Modul implementiert, das automatisch [Vorgänge](https://github.com/kitodo/kitodo-production/wiki/Vorgang) auf Ausgabeebene anlegt. Auf dieser Seite wird beschrieben, wie die Vorgänge angelegt werden. Am Ende der Seiten werden Besonderheiten erläutert. 
+Zum Anlegen von Zeitungen wurde in Kitodo.Production ein neues Modul implementiert, das automatisch [Vorgänge](https://github.com/kitodo/kitodo-production/wiki/Vorgang) auf Ausgabeebene anlegt. Auf dieser Seite wird beschrieben, wie die Vorgänge angelegt werden. Am Ende der Seiten werden Besonderheiten erläutert. 
 
 ![](images/Anlegen_Vorgang_Zeitung_01.jpg)
 
@@ -31,7 +31,7 @@ Mit *Weiter* wird der Schritt abgeschlossen und es öffnet sich ein neues Fenste
 
 ![](images/Anlegen_Vorgang_Zeitung_07.jpg)
 
-In diesem Modul lassen sich die Ausgaben von Zeitungen eintragen, die danach automatisch als Vorgänge in Goobi.Production angelegt werden sollen.
+In diesem Modul lassen sich die Ausgaben von Zeitungen eintragen, die danach automatisch als Vorgänge in Kitodo.Production angelegt werden sollen.
 
 Hierzu wird zuerst der Zeitraum definiert, in dem die Zeitung erschienen ist (zum Beispiel 01.01.1815 bis 31.12.1815). Mit ![](images/Anlegen_Vorgang_Zeitung_000.jpg) (*Block erstellen*) wird der Block erstellt und der Kalender wird "heller"
 
@@ -41,7 +41,7 @@ Jetzt kann der korrekte Block ausgewählt werden und über das linke Symbol ![](
 
 ![](images/Anlegen_Vorgang_Zeitung_09.jpg)
 
-Jetzt können die Tage ausgewählt werden, an denen eine Ausgabe der Zeitung erschienen ist und die auch in Goobi angelegt werden sollen. Unregelmäßigkeiten können durch An- und Abwählen der roten Punkte, bzw. roten Kreise ausgeglichen werden. Mit *Weiter* wird das nächste Fenster geöffnet.
+Jetzt können die Tage ausgewählt werden, an denen eine Ausgabe der Zeitung erschienen ist und die auch in Kitodo.Production angelegt werden sollen. Unregelmäßigkeiten können durch An- und Abwählen der roten Punkte, bzw. roten Kreise ausgeglichen werden. Mit *Weiter* wird das nächste Fenster geöffnet.
 
 
  
@@ -58,7 +58,7 @@ Durch *Vorgänge anlegen* wird der Taskmanager gestartet, der die Vorgänge auto
 
 ![](images/Anlegen_Vorgang_Zeitung_12.jpg)
 
-Der Taskmanager läuft auch, wenn man in Goobi weiterarbeitet. es muss also nicht gewartet werden, bis alle Vorgänge angelegt sind.
+Der Taskmanager läuft auch, wenn man in Kit weiterarbeitet. es muss also nicht gewartet werden, bis alle Vorgänge angelegt sind.
 
  **Anlegen weiterer Blöcke**
 

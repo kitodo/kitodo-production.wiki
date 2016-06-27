@@ -12,14 +12,14 @@ _Vorbedingungen_
 3. Abbildung der Erscheinungsweise in einer Excel-Tabelle 
 4. Erstellen von Ordnern im Windows-Explorer mittels Batch-Funktion
 5. Aufteilen der Images in Ordner (Ausgaben) [wenn die Images als Vorschaubilder angezeigt werden, können Ausgaben auf Grund der Titelseite  gut erkannt werden]. Dabei können [Beilagen](https://github.com/kitodo/kitodo-production/wiki/Diskussionen-Anwendung-%20Zeitungsmodul#beilagen) gesondert aufgeteilt werden, wenn es gefordert ist. 
-6. Während des Aufteilens werden fehlende Ausgaben identifiziert und in der Excel-Liste markiert [Diese werden nicht in Goobi angelegt] 
+6. Während des Aufteilens werden fehlende Ausgaben identifiziert und in der Excel-Liste markiert [Diese werden nicht in Kitodo.Production angelegt] 
 7. Während des Aufteilens werden Beilagen erkannt und in der Excel-Liste markiert [Diese können den Anforderungen entsprechend verarbeitet werden] 
-8. Auf Basis der Tabelle werden für die vorhandenen Ausgaben die Vorgänge in Goobi mit dem [Zeitungsmodul](https://github.com/kitodo/kitodo-production/wiki/Neuen-Vorgang-anlegen-I-Zeitungen) angelegt 
-9. Auf Basis der ähnlichen Benennung der "Goobi-Ordner" und der "Ausgabeordner" lassen sich die Images unkompliziert in den vorgesehen "Goobi-Ordner" verschieben. 
+8. Auf Basis der Tabelle werden für die vorhandenen Ausgaben die Vorgänge in Kitodo.Production mit dem [Zeitungsmodul](https://github.com/kitodo/kitodo-production/wiki/Neuen-Vorgang-anlegen-I-Zeitungen) angelegt 
+9. Auf Basis der ähnlichen Benennung der "Kitodo-Ordner" und der "Ausgabeordner" lassen sich die Images unkompliziert in den vorgesehen "Kitodo-Ordner" verschieben. 
 
 Folgende Vorgaben haben diesen Workflow beeinflusst: 
 
-* Es sollen so wenig Goobi-Vorgänge wie möglich gelöscht werden müssen 
+* Es sollen so wenig Kitodo.Production-Vorgänge wie möglich gelöscht werden müssen 
 * Aufteilung der Arbeitsschritte im Digitalisierungszentrum und in der Erschließung.
 * Beilagen mit eigener ZDB-Nummer erhalten eigene Titelaufnahme und müssen extrahiert werden. 
 

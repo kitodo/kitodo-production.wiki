@@ -10,7 +10,7 @@ In der SLUB werden die Images eines Vorgangs nach einem bestimmten Muster benann
 
 Auch nach Korrekturen muss diese Regel eingehalten werden. In der SLUB wird für das Batch-Umbenennen die Software IrfanView genutzt. Auf dieser Seite wird beschriben, wie sie angewendet wird und welche Voreinstellungen vorgenommen werden müssen. 
 
-**HINWEIS**: Wenn Dateien in mehreren Ordnern gleichzeitig umbenannt werden sollen, empfiehlt sich der [Advanced Renamer](https://advancedrenamer.com/). Mit diesem Programm können über den Befehl `<Inc NrDir:00000001>.<Ext>` Dateien in mehreren Unterordnern Goobi-konform umbenannt werden. 
+**HINWEIS**: Wenn Dateien in mehreren Ordnern gleichzeitig umbenannt werden sollen, empfiehlt sich der [Advanced Renamer](https://advancedrenamer.com/). Mit diesem Programm können über den Befehl `<Inc NrDir:00000001>.<Ext>` Dateien in mehreren Unterordnern Kitodo-konform umbenannt werden. 
 
 ## Voreinstellungen
 

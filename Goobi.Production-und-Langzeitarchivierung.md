@@ -1,5 +1,5 @@
-# Goobi.Production und Langzeitarchivierung 
-Goobi.Production bietet keine Möglichkeit der Langzeitarchivierung (LZA). Dennoch stellt sich die Frage, wie die Digitalisate nach der erfolgreichen Bearbeitung in Goobi.Production  archiviert werden können. Es gibt keine allgemeingültige Lösung, jedoch gibt es Entscheidungen, die getroffen werden müssen hinsichtlich folgender Fragen: 
+# Kitodo.Production und Langzeitarchivierung 
+Kitodo.Production bietet keine Möglichkeit der Langzeitarchivierung (LZA). Dennoch stellt sich die Frage, wie die Digitalisate nach der erfolgreichen Bearbeitung in Kitodo.Production  archiviert werden können. Es gibt keine allgemeingültige Lösung, jedoch gibt es Entscheidungen, die getroffen werden müssen hinsichtlich folgender Fragen: 
 
 - Welche Bilddaten werden archiviert? 
 - Welche Metadaten werden archiviert? 
@@ -31,13 +31,13 @@ Welche zusätzlichen Daten werden archiviert?
 Welche Informationen werden NICHT archiviert? 
 
 - Alle Derivate der TIFF-Dateien (JPG, PDF, …), weil diese auf Basis der Masterdaten wieder erzeugt werden können und eine Aufbereitung aller Dateien nach den Ansprüchen der Content Preservation sehr aufwändig ist 
-- Prozess-Metadaten zu den Vorgängen (Workflow, Bearbeitungsstand, etc.)  in Goobi.Production 
+- Prozess-Metadaten zu den Vorgängen (Workflow, Bearbeitungsstand, etc.)  in Kitodo.Production 
 
 ## Workflow (Skizze) 
-- Bearbeitung der der Digitalisate in Goobi.Production 
+- Bearbeitung der der Digitalisate in Kitodo.Production 
 - Wenn alle Arbeitsschritte erfolgreich abgeschlossen sind, werden die TIFF-Masterdaten, die METS/MODS-Dateien sowie die ALTO-Dateien an die LZA gegeben 
-- Die Images werden in Goobi.Production gelöscht und können bei Bedarf aus dem Langzeitarchiv wiederhergestellt werden 
-- Nur wenn Korrekturen an den Images durchgeführt werden müssen, werden die Images wieder nach Goobi.Production kopiert 
+- Die Images werden in Kitodo.Production gelöscht und können bei Bedarf aus dem Langzeitarchiv wiederhergestellt werden 
+- Nur wenn Korrekturen an den Images durchgeführt werden müssen, werden die Images wieder nach Kitodo.Production kopiert 
 - Änderungen an Bild- und Metadaten-Dateien werden als neue Revision des Vorgangs angelegt 
 
 

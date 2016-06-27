@@ -23,7 +23,7 @@ Siehe auch: [Strukturdaten bearbeiten](https://github.com/kitodo/kitodo-producti
 
 #####_[Konfigurations-Dateien (PPT)](STABI_Doku_goobi/goobi_Konfigdateien.ppt)_
 
-In diesem Dokument werden die Konfigurationsdateien von Goobi.Production skizziert. Dieses Dokument eignet sich hervorragend, um Artikel für die Dateien im Wiki zu erstellen und um diese mit der Installationsanleitung, beziehungsweise den Beispiel-Dateien zu verknüpfen.   
+In diesem Dokument werden die Konfigurationsdateien von Kitodo.Production skizziert. Dieses Dokument eignet sich hervorragend, um Artikel für die Dateien im Wiki zu erstellen und um diese mit der Installationsanleitung, beziehungsweise den Beispiel-Dateien zu verknüpfen.   
 
 Siehe auch: [Installationsanleitung für Goobi.Production CE 1.10](https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung-f%C3%BCr-Goobi.Production-CE-1.10),  [Regelsatz](https://github.com/kitodo/kitodo-production/wiki/Regelsatz), [goobi_opac.xml](https://github.com/kitodo/kitodo-production/blob/master/Goobi/config/goobi_opac.xml), [goobi_projects.xml](https://github.com/kitodo/kitodo-production/blob/master/Goobi/config/goobi_projects.xml), [goobi_webapi.xml](https://github.com/kitodo/kitodo-production/blob/master/Goobi/config/goobi_webapi.xml), [goobi_metadataDisplayRules.xml](https://github.com/kitodo/kitodo-production/blob/master/Goobi/config/goobi_metadataDisplayRules.xml)
 
@@ -43,9 +43,9 @@ Siehe auch: [Produktionsvorlage](https://github.com/kitodo/kitodo-production/wik
 
 #####_Projekte_
 
-In der SBB sollen keine unnötigen Projekte eingerichtet werden. Daher werden neue Projekte in Goobi.Production vor allem aus folgenden Gründen definiert:
+In der SBB sollen keine unnötigen Projekte eingerichtet werden. Daher werden neue Projekte in Kitodo.Production vor allem aus folgenden Gründen definiert:
 
-* Projektspezifische Eigenschaften, die über Goobi-Projekteigenschaften besetzt werden (z.B. abweichender Eigentümer der digitalisierten Vorlagen, abweichende digitalisierende Einrichtung)
+* Projektspezifische Eigenschaften, die über Kitodo-Projekteigenschaften besetzt werden (z.B. abweichender Eigentümer der digitalisierten Vorlagen, abweichende digitalisierende Einrichtung)
 * Notwendigkeit einer separaten projektspezifischen Statistik (Drittmittelprojekt)
 * Vergabe gezielter Berechtigungen für Projektmitarbeiter
 
@@ -69,7 +69,7 @@ Sie unterscheiden sich vor allem in der Kombination definierter Metadaten bzw. e
 
 Um die Abwärtskompatibilität der Regelsätze zu gewährleisten, werden alle einmal definierten Metadaten mitgeführt. Das gilt auch für Projektspezifika (zum Beispiel spezielle Metadaten für das Projekt _P_Drucke_Europeana1914-1918_).
 
-Zur Veranschaulichung wird eine [Regelsatz-Datei](STABI_Doku_goobi/SBB_Regelsatz_Drucke_Kommentiert_20160423.xml) bereitgestellt. **Achtung**: Dieser Regelsatz wird nicht zur praktischen Anwendung bereitgestellt! Ohne die ursprüngliche Goobi.Production-Umgebung kann eine erfolgreiche Implementierung nicht garantiert werden. 
+Zur Veranschaulichung wird eine [Regelsatz-Datei](STABI_Doku_goobi/SBB_Regelsatz_Drucke_Kommentiert_20160423.xml) bereitgestellt. **Achtung**: Dieser Regelsatz wird nicht zur praktischen Anwendung bereitgestellt! Ohne die ursprüngliche Kitodo.Production-Umgebung kann eine erfolgreiche Implementierung nicht garantiert werden. 
 
 Siehe auch: [Regelsatz](https://github.com/kitodo/kitodo-production/wiki/Regelsatz), [Regelsatz XML Datei](https://github.com/kitodo/kitodo-production/wiki/Regelsatz-XML-Datei)
 

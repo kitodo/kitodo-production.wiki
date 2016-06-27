@@ -1,10 +1,10 @@
-In Goobi.Production kann in einer *Suchmaske* und in dem *Suchfeld* unter *Meine Aufgaben* und *Vorgang Suchen* nach Eigenschaften der Vorgänge gesucht werden. 
+In Kitodo.Production kann in einer *Suchmaske* und in dem *Suchfeld* unter *Meine Aufgaben* und *Vorgang Suchen* nach Eigenschaften der Vorgänge gesucht werden. 
 Die unterschiedlichen Möglichkeiten werden auf dieser Seite erläutert. Abgeschlossen wird die seite mit nützlichen Hinweisen zur Suche. 
 
 
 # Suche mit Suchmaske
 
-In Goobi.Production können Vorgänge über eine *Erweiterte Suche* gesucht werden. Die unterschiedlichen Suchfelder werden in diesem Abschnitt erläutert.
+In Kitodo.Production können Vorgänge über eine *Erweiterte Suche* gesucht werden. Die unterschiedlichen Suchfelder werden in diesem Abschnitt erläutert.
 
 ![](images/Suche1.jpg)
 
@@ -111,7 +111,7 @@ NAME steht für den Projektnamen oder ein Bestandteil des Projektnamens.
 ## Filtern nach Eigenschaften
 ### Filtern nach Angaben des Werkstücks
 
-Für jeden Vorgang in Goobi werden Angaben des [Werkstücks](https://github.com/kitodo/kitodo-production/wiki/Vorgangsdetails---Werkst%C3%BCckeigenschaft) (Digitalisat) in der Datenbank (nicht in der Metadaten-XML-Datei) gespeichert, welche gefiltert werden können.
+Für jeden Vorgang in Kitodo.Production werden Angaben des [Werkstücks](https://github.com/kitodo/kitodo-production/wiki/Vorgangsdetails---Werkst%C3%BCckeigenschaft) (Digitalisat) in der Datenbank (nicht in der Metadaten-XML-Datei) gespeichert, welche gefiltert werden können.
 
 Angaben die gefiltert werden können, sind:
 
@@ -134,7 +134,7 @@ WERT steht hier für den zugewiesen Wert (zum Beispiel Fraktur).
 
 ### Filtern nach Angaben der Vorlage
 
-Für jeden Vorgang in Goobi werden Angaben der [Vorlage](https://github.com/kitodo/kitodo-production/wiki/Vorgangsdetails---Physische-Vorlagen) in der Datenbank (nicht in der Metadaten-XML-Datei) gespeichert, welche gefiltert werden können.
+Für jeden Vorgang in Kitodo.Production werden Angaben der [Vorlage](https://github.com/kitodo/kitodo-production/wiki/Vorgangsdetails---Physische-Vorlagen) in der Datenbank (nicht in der Metadaten-XML-Datei) gespeichert, welche gefiltert werden können.
 
 Angaben die gefiltert werden können, sind:
 

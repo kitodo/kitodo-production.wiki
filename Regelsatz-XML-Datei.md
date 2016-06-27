@@ -12,14 +12,14 @@ Die Datei besteht aus den drei Bereichen:
 
 
 # Metadaten-Bereich
-In diesem Bereich sind die Metadaten aufgelistet, die in Goobi.Production verwendet werden können, um im Metadateneditor Strukturelemente zu beschreiben. Dieser Bereich untergliedert sich in folgende Bereiche:
+In diesem Bereich sind die Metadaten aufgelistet, die in Kitodo.Production verwendet werden können, um im Metadateneditor Strukturelemente zu beschreiben. Dieser Bereich untergliedert sich in folgende Bereiche:
 
 * Metadaten für die physische Dokumentstruktur
 * Metadaten für die logische Dokumentstruktur
 
 Jedes Element besteht aus den Feldern:
 
-`<Name>`: Diese Zeile definiert die Benennung des Elements im Dateisystem von Goobi.Production.
+`<Name>`: Diese Zeile definiert die Benennung des Elements im Dateisystem von Kitodo.Production.
 
 `<language name="de">`: Diese Zeile definiert die deutsche Benennung des Metadatums, wie es dem Anwender im Metadateneditor angezeigt wird. 
 
@@ -35,7 +35,7 @@ Die Inhalte in den zwei Bereichen folgen dem gleichen Schema, zum Beispiel:
 	</MetadataType>
 ---
 
-Einen Sonderfall stellen dabei Personenmetadaten dar. Diese werden durch ein zusätzliches Attribut gekennzeichnet. Das führt dazu, dass Goobi dieses Metadatum automatisch in Form mehrerer gruppierter Unterfelder behandelt. Statt eines einzigen Eingabefeldes erscheinen separate Felder für Vor- und Nachname, Rolle der Person und GND-Identifier:
+Einen Sonderfall stellen dabei Personenmetadaten dar. Diese werden durch ein zusätzliches Attribut gekennzeichnet. Das führt dazu, dass Kitodo.Production dieses Metadatum automatisch in Form mehrerer gruppierter Unterfelder behandelt. Statt eines einzigen Eingabefeldes erscheinen separate Felder für Vor- und Nachname, Rolle der Person und GND-Identifier:
 
 ---
 	<MetadataType type="person">
@@ -47,9 +47,9 @@ Einen Sonderfall stellen dabei Personenmetadaten dar. Diese werden durch ein zus
 
 
 # Strukturelemente-Bereich
-In diesem Bereich sind die Strukturelemente aufgelistet, die in Goobi.Production verwendet werden können. Zudem wird hier definiert, welche Kind-Strukturelemente ein Strukturelement enthalten darf und welche Metadata dem Strukturelement zugewiesen werden dürfen. Dieser Bereich ist nicht weiter untergliedert. 
+In diesem Bereich sind die Strukturelemente aufgelistet, die in Kitodo.Production verwendet werden können. Zudem wird hier definiert, welche Kind-Strukturelemente ein Strukturelement enthalten darf und welche Metadata dem Strukturelement zugewiesen werden dürfen. Dieser Bereich ist nicht weiter untergliedert. 
 
-`<Name>`: Diese Zeile definiert die Benennung des Elements im Dateisystem von Goobi.Production. 
+`<Name>`: Diese Zeile definiert die Benennung des Elements im Dateisystem von Kitodo.Production. 
 
 `<language name="de">`: Diese Zeile definiert die deutsche Benennung des Metadatums, wie es dem Anwender im Metadateneditor angezeigt wird. 
 
@@ -122,7 +122,7 @@ Pica Plus wird genutzt, um die Titeldaten aus dem SWB zu importieren. Es gibt ei
 
 Die **Personenmetadaten** bestehen aus den Feldern:
 
-`<picaMainTag>`: Diese Zeile definiert die Benennung des Elements im Dateisystem von Goobi.Production.
+`<picaMainTag>`: Diese Zeile definiert die Benennung des Elements im Dateisystem von Kitodo.Production.
 
 `<Name>`: Benennung des Feldes
 
@@ -150,7 +150,7 @@ Die **Personenmetadaten** bestehen aus den Feldern:
 
 Die **Titelmetadaten** bestehen aus den Feldern:
 
-`<picaMainTag>`: Diese Zeile definiert die Benennung des Elements im Dateisystem von Goobi.Production.
+`<picaMainTag>`: Diese Zeile definiert die Benennung des Elements im Dateisystem von Kitodo.Production.
 
 `<Name>`: Benennung des Feldes
 
@@ -179,7 +179,7 @@ Das MODS Schema findet sich unter folgender URL: http://www.loc.gov/standards/mo
 
 Die **Personenmetadaten** bestehen aus den Feldern:
 
-`<InternalName>`: Dieses Feld beinhaltet die Goobi.Production-interne Bezeichnung des Feldes.
+`<InternalName>`: Dieses Feld beinhaltet die Kitodo.Production-interne Bezeichnung des Feldes.
 
 `<MODSName>`: Dieses Feld gibt an, dass es sich um Personenmetadatensatz handelt.
 
@@ -210,7 +210,7 @@ Die **Personenmetadaten** bestehen aus den Feldern:
 
 Die **Titelmetadaten** bestehen aus den Feldern:
 
-`<InternalName>`: Dieses Feld beinhaltet die Goobi.Production-interne Bezeichnung des Feldes.
+`<InternalName>`: Dieses Feld beinhaltet die Kitodo.Production-interne Bezeichnung des Feldes.
 
 `<WriteXPath>`: Dieses Feld gibt Art und Ort des MODS-Feld an, das zum Mapping genutzt wird. Achtung: Es dürfen keine doppelten Anführungszeichen verwendet werden! Das Rautensymbol "#" gibt an, ab welcher Ebene im XML ein neues Subelement angelegt werden soll.
 
@@ -268,7 +268,7 @@ Zu beachten ist, dass ein internes Feld im MODS-Mapping mehrfach vorkommen darf 
 
 Beim METS-Mapping handelt es sich nicht um METS im strengen Sinne. Eigentlich werden hier nur die internen Bezeichnungen für Strukturelemente in standardisierte Begriffe übertragen (z.B. entsprechend des DFG-Viewer-Strukturdatensets). Diese Begriffe werden dann innterhalb der METS-Struktur als "type" der Strukturelemente verwendet.
 
-`<InternalName>`: Dieses Feld beinhaltet die Goobi.Production-interne Bezeichnung des Feldes.
+`<InternalName>`: Dieses Feld beinhaltet die Kitodo.Production-interne Bezeichnung des Feldes.
 
 `<MetsType>`: Dieses Feld beinhaltet die METS-Bezeichnung des Feldes.
 

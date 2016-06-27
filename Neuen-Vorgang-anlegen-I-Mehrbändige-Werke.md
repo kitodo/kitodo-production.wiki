@@ -1,12 +1,12 @@
 # Einleitung
 
-In diesem Dokument werden die Besonderheiten beim Anlegen von mehrbändigen Werken in Goobi beschrieben und erläutert.
+In diesem Dokument werden die Besonderheiten beim Anlegen von mehrbändigen Werken in Kitodo beschrieben und erläutert.
 
 Es wird ein Anwendungsvorschlag vorgestellt, der für die meisten Fälle gültig sein sollte. Bei abweichenden Strukturen der mehrbändigen Werke  muss eine individuelle Lösung gesucht werden.
 
-# Mehrbändige Werke in Goobi
+# Mehrbändige Werke in Kitodo
 
-Bei der Bearbeitung mehrbändiger Werke in Goobi sind vor allem zwei Metadatenfelder wichtig:
+Bei der Bearbeitung mehrbändiger Werke in Kitodo.Production sind vor allem zwei Metadatenfelder wichtig:
 
 * Nummer (Sortierung)
 * Nummer (Benennung)

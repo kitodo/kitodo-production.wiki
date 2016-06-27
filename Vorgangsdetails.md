@@ -1,6 +1,6 @@
 # Vorgangsdetails
 
-Unter Vorgangsdetails werden in Goobi.Production administrative Angaben zu einem Vorgang zusammengefasst. Die Informationen werden in der Datenbank gespeichert; nicht in den Metadaten des Digitalisats.  
+Unter Vorgangsdetails werden in Kitodo.Production administrative Angaben zu einem Vorgang zusammengefasst. Die Informationen werden in der Datenbank gespeichert; nicht in den Metadaten des Digitalisats.  
 
 Dies beinhaltet folgende Bereiche, die zum besseren Verständnis in einer Grafik hervorgehoben sind: 
 

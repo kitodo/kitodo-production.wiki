@@ -1,6 +1,6 @@
 # Einleitung
 
-Um ein Digitalisierungsprojekt in Goobi.Production erfolgreich durchführen zu können, sind einige Vorüberlegungen, beziehungsweise Vorbereitungen notwendig. Je nach Institution unterscheiden sich diese. Trotzdem werden hier Beispiele und Hilfen bereitgestellt.  
+Um ein Digitalisierungsprojekt in Kitodo.Production erfolgreich durchführen zu können, sind einige Vorüberlegungen, beziehungsweise Vorbereitungen notwendig. Je nach Institution unterscheiden sich diese. Trotzdem werden hier Beispiele und Hilfen bereitgestellt.  
 
 # Allgemein
 ## DFG-Praxisregeln
@@ -12,12 +12,12 @@ Dieses Dokument wurde in der SLUB entwickelt, um den Workflow eines Projekts zu 
 * [Beispiel Checkliste](images/Checkliste_leer-neu.xls)
 
 
-# Goobi.Production
+# Kitodo.Production
 ## Projekt
 
-Es muss entschieden werden, ob in Goobi ein neues Projekt angelegt werden soll. Dies ist unter anderem sinnvoll, beziehungsweise notwendig, wenn Nutzerbeschränkungen eingeführt werden sollen und wenn projektbezogene, statistische Auswertungen geplant sind. 
+Es muss entschieden werden, ob in Kitodo.Production ein neues Projekt angelegt werden soll. Dies ist unter anderem sinnvoll, beziehungsweise notwendig, wenn Nutzerbeschränkungen eingeführt werden sollen und wenn projektbezogene, statistische Auswertungen geplant sind. 
 
-Es ist jedoch darauf zu achten, dass nicht zu viele Projekte angelegt werden, da dies den Verwaltungaufwand in Goobi.Production erhöht. Hier muss beachtet werden, dass ein Projekt in der *[goobi_digitalCollections.xml](https://github.com/kitodo/kitodo-production/blob/1.11.x/Goobi/config/goobi_digitalCollections.xml)* eingetragen ist, da ansonsten keine digitalen Kollektionen vergeben werden können. 
+Es ist jedoch darauf zu achten, dass nicht zu viele Projekte angelegt werden, da dies den Verwaltungaufwand in Kitodo.Production erhöht. Hier muss beachtet werden, dass ein Projekt in der *[goobi_digitalCollections.xml](https://github.com/kitodo/kitodo-production/blob/1.11.x/Goobi/config/goobi_digitalCollections.xml)* eingetragen ist, da ansonsten keine digitalen Kollektionen vergeben werden können. 
 
 Wenn projektspezifische Einstellungen vorgenommen werden, muss dies zusätzlich in der _[goobi_projects.xml](https://github.com/kitodo/kitodo-production/blob/1.11.x/Goobi/config/goobi_projects.xml)_ eingetragen werden. 
 
@@ -50,7 +50,7 @@ Angaben, die notwendig sind:
 
 # Digitale Kollektion
 
-Bevor ein neues Projekt erstellt wird, müssen die [Digitalen Kollektionen](https://github.com/kitodo/kitodo-production/wiki/Digitale-Kollektionen) benannt und gegebenenfalls erstellt werden, die den Vorgängen des Projekts zugewiesen werden sollen. Wenn eine neue Digitale Kollektion angelegt wird, sind auch Einstellungen außerhalb von Goobi.Production notwendig, weshalb hier je nach Einrichtung die IT-Administratoren tätig werden müssen.
+Bevor ein neues Projekt erstellt wird, müssen die [Digitalen Kollektionen](https://github.com/kitodo/kitodo-production/wiki/Digitale-Kollektionen) benannt und gegebenenfalls erstellt werden, die den Vorgängen des Projekts zugewiesen werden sollen. Wenn eine neue Digitale Kollektion angelegt wird, sind auch Einstellungen außerhalb von Kitodo.Production notwendig, weshalb hier je nach Einrichtung die IT-Administratoren tätig werden müssen.
 
 Angaben, die notwendig sind:
 

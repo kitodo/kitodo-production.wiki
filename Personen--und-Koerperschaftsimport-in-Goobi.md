@@ -1,5 +1,5 @@
 # Einleitung 
-Ein Thema, das die Anwender von Goobi schon länger beschäftigt und im Zuge der [RAK-RDA-Umstellung](https://github.com/kitodo/kitodo-production/wiki/RAK-RDA-Umstellung) noch dringlicher wurde, ist der Import von Personen- und Körperschafts-Metadaten. 
+Ein Thema, das die Anwender von Kitodo schon länger beschäftigt und im Zuge der [RAK-RDA-Umstellung](https://github.com/kitodo/kitodo-production/wiki/RAK-RDA-Umstellung) noch dringlicher wurde, ist der Import von Personen- und Körperschafts-Metadaten. 
 
 In GitHub ist dieses Thema schon an zwei Stellen teilweise beschrieben worden: 
 - [New features for METS Editor](https://github.com/kitodo/kitodo-production/wiki/New-features-for-METS-Editor)
@@ -36,7 +36,7 @@ Die andere Möglichkeit ist die Anpassung der [ugh](https://github.com/goobi/goo
 
 ## Beziehungskennzeichnungen 
 
-Die Rolle einer Person oder einer Körperschaft wird in RDA durch Beziehungskennzeichnungen definiert. Diese sollte nach Goobi.Production übernommen werden, um ein manuelles Ausfüllen des Metadatums zu vermeiden. 
+Die Rolle einer Person oder einer Körperschaft wird in RDA durch Beziehungskennzeichnungen definiert. Diese sollte nach Kitodo.Production übernommen werden, um ein manuelles Ausfüllen des Metadatums zu vermeiden. 
 
 Wichtig ist eine Entscheidung darüber, ob diese Information  im Regelsatz definiert wird, oder ob diese Information auch ohne Mapping zum Export gebracht werden kann. 
 
