@@ -1,4 +1,4 @@
-Eine wichtige Grundlage ist die Definition der Aktion, die innerhalb eines Workflows ausgeführt werden sollen. Dies wird in Goobi.Production Aufgabe genannt und benennt zum einen die Aktion die erfüllt werden soll. Zum anderen kann über die Aufgaben auch geregelt werden, welche Benutzer bestimmte Aktionen durchführen dürfen/können. Zum Beispiel sollen bestimmte Benutzer nur für die Aufgaben Scannen zugelassen sein. 
+Eine wichtige Grundlage ist die Definition der Aktion, die innerhalb eines Workflows ausgeführt werden sollen. Dies wird in Kitodo.Production Aufgabe genannt und benennt zum einen die Aktion die erfüllt werden soll. Zum anderen kann über die Aufgaben auch geregelt werden, welche Benutzer bestimmte Aktionen durchführen dürfen/können. Zum Beispiel sollen bestimmte Benutzer nur für die Aufgaben Scannen zugelassen sein. 
 
 Es können viele Aufgaben erstellt und zusammengestellt werden. Die wichtigsten sind:
 

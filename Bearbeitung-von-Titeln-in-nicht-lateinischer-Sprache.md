@@ -1,28 +1,28 @@
-Ob in Goobi.Production auch nicht-lateinische Schriften wie Arabisch oder Hebräisch bearbeitet werden können, hängt von mehreren Faktoren ab (Datenquelle, Präsentation, Goobi.Production-Version, Datenbank- Format ...). Auf dieser Seite werden die bisherigen Erkenntnisse gesammelt. 
+Ob in Kitodo.Production auch nicht-lateinische Schriften wie Arabisch oder Hebräisch bearbeitet werden können, hängt von mehreren Faktoren ab (Datenquelle, Präsentation, Kitodo.Production-Version, Datenbank- Format ...). Auf dieser Seite werden die bisherigen Erkenntnisse gesammelt. 
 
 Diese wurden unter folgenden Bedingungen gewonnen: 
 
 - Datenquelle: SWB 
-- Goobi.Production Version: CE 1.11
-- Präsentation: Goobi.Presentation 
+- Kitodo.Production Version: CE 1.11
+- Präsentation: Kitodo.Presentation 
 
 
 **Fragen** 
 
 1. Können nicht-lateinische Schriftzeichen aus dem SWB importiert werden (Originalschrift, Transliteration)?
-2. Werden diese Schriftzeichen in Goobi.Production korrekt dargestellt?
-3. Gibt es Probleme mit der Goobi.Production Datenbank?
+2. Werden diese Schriftzeichen in Kitodo.Production korrekt dargestellt?
+3. Gibt es Probleme mit der Kitodo.Production Datenbank?
 4. Werden die Inhalte auch in der METS/MODS-Datei korrekt dargestellt?
 5. Werden die Inhalte korrekt von den Exportscripten prozessiert?
 6. Werden die Inhalte korrekt von der Präsentationssoftware interpretiert und dargestellt?
-7. Können im Metadateneitor von Goobi.Production auch hebräische oder arabische Schriftzeichen eingegeben werden?
+7. Können im Metadateneitor von Kitodo.Production auch hebräische oder arabische Schriftzeichen eingegeben werden?
 
 
 **Antworten**
 
 1. Erste Tests mit den unten aufgeführten Beispielen ergaben, dass hebräische und arabische Schriftzeichen sowohl in Originalschrift als auch in transliterierter Form aus dem SWB importiert werden können.
-Wenn die 4000 wiederholt wurde, muss gegebenenfalls der transliterierte Text mit der Originalschrift ersetzt werden. Goobi importiert nur das zuerst aufgeführte Feld 4000. 
-2. Diese Schriftzeichen werden auch korrekt in den Metadatenfeldern von Goobi.Production  dargestellt.
+Wenn die 4000 wiederholt wurde, muss gegebenenfalls der transliterierte Text mit der Originalschrift ersetzt werden. Kitodo importiert nur das zuerst aufgeführte Feld 4000. 
+2. Diese Schriftzeichen werden auch korrekt in den Metadatenfeldern von Kitodo.Production  dargestellt.
 3. Mit der Datenbank gibt es Probleme, wenn der ATS mit nicht-lateinischen Schriftzeichen gebildet werden soll. Diese werden als "." übernommen, was ungültig ist. Es ist jedoch möglich, dass das Metadatum ATS manuell korrigiert wird, wodurch ein gültiger Vorgangstitel erstellt werden kann.
 Zudem muss bedacht werden, dass die Datenbank je nach Zeichenkodierung nicht alle Sonderzeichen darstellen kann - unabhängig davon, dass die Zeichen in den Metadaten der METS/MODS-Datei korrekt angezeigt werden!
 4. Mit den Beispielen konnte eine korrekte METS/MODS-Datei erzeugt werden (siehe Beispiel unten).

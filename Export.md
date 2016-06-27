@@ -46,7 +46,7 @@ Ein Vorgang, der exportiert werden soll, kann über die Liste *Meine Aufgaben* �
 
 ![](images/export.jpg)
 
-Der Befehl *Import in das DMS* löst den Export aus. Dieser wird jedoch nicht, wie beim automatischen Export im Hintergrund ausgeführt, so dass während des Exports **keine anderen Aufgaben** in Goobi bearbeitet werden können. Je nach Umfang des Vorgangs, kann dies  längere Zeit dauern. Nach erfolgetem Export muss die Aufgabe abgeschlossen werden, so dass der Status der Aufgabe auf grün gesetzt wird und die darauf folgende Aufgabe bearbeitet werden kann.
+Der Befehl *Import in das DMS* löst den Export aus. Dieser wird jedoch nicht, wie beim automatischen Export im Hintergrund ausgeführt, so dass während des Exports **keine anderen Aufgaben** in Kitodo.Production bearbeitet werden können. Je nach Umfang des Vorgangs, kann dies  längere Zeit dauern. Nach erfolgetem Export muss die Aufgabe abgeschlossen werden, so dass der Status der Aufgabe auf grün gesetzt wird und die darauf folgende Aufgabe bearbeitet werden kann.
 
 Zudem kann der Export bei Trefferlisten in der Verwaltung (Nach einem Vorgang suchen) ausgelöst werden:
 
@@ -67,6 +67,6 @@ Wenn diese Funktion ausgewählt wird, wird in dem Eingabefeld der Befehl *action
 
 Die Funktion wird mit den Befehlen *Treffer dieser Seite*, beziehungsweise *Gesamtes Trefferset* ausgelöst. Hier ist zu beachten, dass die Ergebnisliste nur die Vorgänge enthält, die auch tatsächlich exportiert werden sollen.
 
-Wird in dem Eingabefeld der Befehl *action:exportDms exportImages:**false*** zu *action:exportDms exportImages:**true*** geändert, werden auch die Images exportiert. Wie beim manuellen Export wird dies nicht im Hintergrund durchgeführt, so dass während des Exports keine andere Aufgabe in Goobi durchgeführt werden können. Dieser Export sollte nur im "Notfall verwendet werden".
+Wird in dem Eingabefeld der Befehl *action:exportDms exportImages:**false*** zu *action:exportDms exportImages:**true*** geändert, werden auch die Images exportiert. Wie beim manuellen Export wird dies nicht im Hintergrund durchgeführt, so dass während des Exports keine andere Aufgabe in Kitodo.Production durchgeführt werden können. Dieser Export sollte nur im "Notfall verwendet werden".
 
  

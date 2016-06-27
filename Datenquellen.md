@@ -1,6 +1,6 @@
 # Übersicht Datenquellen,  Datenformate und Institutionen
 
-Für die Entwicklung Goobi.Productions ist es sehr wichtig, die unterschiedlichen genutzten Datenquellen und Datenformate zu dokumentieren, um Neuentwicklungen für alle Anwender nutzbar zu machen. 
+Für die Entwicklung Kitodo.Productions ist es sehr wichtig, die unterschiedlichen genutzten Datenquellen und Datenformate zu dokumentieren, um Neuentwicklungen für alle Anwender nutzbar zu machen. 
 
 Bisher konnten folgende Fälle identifiziert werden: 
 

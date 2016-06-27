@@ -34,11 +34,11 @@ Folgende Felder können belegt werden:
 
 _Internes Speicherformat_ 
 
-Dies gibt das Format an, welches zur internen Speicherung in Goobi.Production angewendet wird. Es ist möglich zwischen Mets und XStream zu wählen. Siehe Anhang unten zur Erläuterung der Formate. 
+Dies gibt das Format an, welches zur internen Speicherung in Kitodo.Production angewendet wird. Es ist möglich zwischen Mets und XStream zu wählen. Siehe Anhang unten zur Erläuterung der Formate. 
 
 _DMS Exportformat_ 
 
-Dies gibt das Format an, welches zum Export aus Goobi.Production angewendet wird. Siehe Anhang unten zur Erläuterung der Formate. 
+Dies gibt das Format an, welches zum Export aus Kitodo.Production angewendet wird. Siehe Anhang unten zur Erläuterung der Formate. 
 
 _Automatischer DMS-Export_
 

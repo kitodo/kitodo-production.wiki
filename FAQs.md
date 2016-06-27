@@ -1,8 +1,8 @@
-[Was macht man mit Goobi.Production?](https://github.com/kitodo/kitodo-production/wiki/FAQs#was-macht-man-mit-goobiproduction)
+[Was macht man mit Kitodo.Production?](https://github.com/kitodo/kitodo-production/wiki/FAQs#was-macht-man-mit-kitodoproduction)
 
 [Wie können die Scan Verzeichnisse hinzugefügt, entfernt oder umbenannt werden?](https://github.com/kitodo/kitodo-production/wiki/FAQs#wie-k%C3%B6nnen-die-scan-verzeichnisse-hinzugef%C3%BCgt-entfernt-oder-umbenannt-werden)
 
-[Ist es möglich, mehrere Regelsätze in Goobi zu nutzen?](https://github.com/kitodo/kitodo-production/wiki/FAQs#ist-es-m%C3%B6glich-mehrere-regels%C3%A4tze-in-goobi-zu-nutzen)
+[Ist es möglich, mehrere Regelsätze in Kitodo zu nutzen?](https://github.com/kitodo/kitodo-production/wiki/FAQs#ist-es-m%C3%B6glich-mehrere-regels%C3%A4tze-in-kitodo-zu-nutzen)
 
 [Wie werden die Metadaten aus Datenquellen importiert?](https://github.com/kitodo/kitodo-production/wiki/FAQs#wie-werden-die-metadaten-aus-datenquellen-importiert) 
 
@@ -11,17 +11,17 @@
 ---
 
 
-### Was macht man mit Goobi.Production?
+### Was macht man mit Kitodo.Production?
 
-Goobi.Production ist Teil von Goobi und ermöglicht die Steuerung von Digitalisierungsprozessen. Dies beinhaltet unter anderem das Management von Arbeitsschritten wie Scannen, Strukturdatenerfassung und somit das Erstellen und Verwalten von Workflows als auch die Benutzerverwaltung. 
+Kitodo.Production ist Teil von Kitodo und ermöglicht die Steuerung von Digitalisierungsprozessen. Dies beinhaltet unter anderem das Management von Arbeitsschritten wie Scannen, Strukturdatenerfassung und somit das Erstellen und Verwalten von Workflows als auch die Benutzerverwaltung. 
 
-Weitere allgemeine Informationen zu Goobi.Production finden sich unter http://www.goobi.org/software/goobiproduction/. 
+Weitere allgemeine Informationen zu Kitodo.Production finden sich unter http://www.kitodo.org/software/kitodoproduction/. 
 
 ---
 
 ### Wie können die Scan Verzeichnisse hinzugefügt, entfernt oder umbenannt werden?
 
-Das Hinzufügen / Entfernen / Umbenennen von Scan-Verzeichnissen kann in Goobi.Production nicht einfach umgesetzt werden. Der Grund ist die Auswirkung der Ordnerstruktur auf die Verlinkung in das Homeverzeichnis. Wenn die Ordnerstruktur geändert wird, muss auch das Shell-Skript für die Verlinkung geändert werden.
+Das Hinzufügen / Entfernen / Umbenennen von Scan-Verzeichnissen kann in Kitodo.Production nicht einfach umgesetzt werden. Der Grund ist die Auswirkung der Ordnerstruktur auf die Verlinkung in das Homeverzeichnis. Wenn die Ordnerstruktur geändert wird, muss auch das Shell-Skript für die Verlinkung geändert werden.
 
 In der Installationsanleitung finden sich Informationen zu diesem Thema an zwei Stellen unter WEB-INF/classes/goobi_config.properties anpassen [1]:
 
@@ -36,11 +36,11 @@ In der Installationsanleitung finden sich Informationen zu diesem Thema an zwei 
 
 ---
 
-### Ist es möglich, mehrere Regelsätze in Goobi zu nutzen?
+### Ist es möglich, mehrere Regelsätze in Kitodo zu nutzen?
 
 Es ist möglich, mehrere Regelsätze für eine Institution zu erstellen. Die Regelsätze müssen in dem dafür vorgesehenen Ordner [1] vorliegen. In der Produktionsvorlage kann der Regelsatz ausgewählt werden [2].
 
-Mehrere Regelsätze bieten die Möglichkeit, Quelldaten für bestimmte Vorgänge unterschiedlich zu importieren, beziehungsweise zu exportieren. Dies kann genutzt werden, um zum Beispiel Metadaten von RAK- und RDA-Aufnahmen in Goobi verarbeiten zu können. Es kann jedoch nicht ausgeschlossen werden, dass Konfigurationen an anderer Stelle in Goobi.Production eine parallele Verarbeitung von RAK und RDA verhindern. Zusätzlich bedeuten mehrere Regelsätze einen höheren Pflegeaufwand.
+Mehrere Regelsätze bieten die Möglichkeit, Quelldaten für bestimmte Vorgänge unterschiedlich zu importieren, beziehungsweise zu exportieren. Dies kann genutzt werden, um zum Beispiel Metadaten von RAK- und RDA-Aufnahmen in Kitodo.Production verarbeiten zu können. Es kann jedoch nicht ausgeschlossen werden, dass Konfigurationen an anderer Stelle in Kitodo.Production eine parallele Verarbeitung von RAK und RDA verhindern. Zusätzlich bedeuten mehrere Regelsätze einen höheren Pflegeaufwand.
 
 Im Wiki finden sich an Informationen an mehreren Stellen: 
 
@@ -62,7 +62,7 @@ Im Wiki finden sich an Informationen an mehreren Stellen:
 
 ### Wie werden die Metadaten aus Datenquellen importiert?
 
-Goobi.Production CE kann standardmäßig nur PICA OPACs nutzen. Die Verbindungsdaten werden in der goobi_opac.xml [1] angegeben. Nur wenn diese korrekt angegeben sind, ist es möglich, Metadaten automatisch beim Anlegen der Vorgänge zu importieren.
+Kitodo.Production kann standardmäßig nur PICA OPACs nutzen. Die Verbindungsdaten werden in der goobi_opac.xml [1] angegeben. Nur wenn diese korrekt angegeben sind, ist es möglich, Metadaten automatisch beim Anlegen der Vorgänge zu importieren.
 
 In der goobi_opac.xml können mehrere PICA-OPACs als Quelle angegeben werden. Beim Anlegen von Vorgängen kann über ein Drop-Down-Menü der jeweilige Katalog ausgewählt werden.
 

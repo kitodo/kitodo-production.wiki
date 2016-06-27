@@ -74,7 +74,7 @@ In diesem Abschnitt werden die Funktionen erläutert, die in dem Bereich Batches
 
 ## Gesamten Batch ins DMS exportieren
 
-Mit dem Auswählen des Schalters *Gesamten Batch ins DMS exportieren* kann der DMS-Export für einen Zeitungsbatch angestoßen werden. Durch Auswahl des Schalters wird eine lang laufende Aufgabe zum Exportieren von Vorgängen ins DMS erzeugt und die Bildschirmanzeige wechselt in die Übersicht Taskmanager - Lang laufende Aufgaben. Während des DMS-Exports inspiziert Goobi.Production alle zur Gesamtausgabe der Zeitung gehörenden Vorgänge und aggregiert die Informationen über die in diesen enthaltenen tatsächlich erschienen Ausgaben. Vor dem Export werden die Querbezüge zu anderen Jahren und anderen Ausgaben innerhalb desselben Jahres, die Bestandteil eines anderen Vorgangs sind, in den Metadaten verlinkt und hernach mit diesen exportiert.
+Mit dem Auswählen des Schalters *Gesamten Batch ins DMS exportieren* kann der DMS-Export für einen Zeitungsbatch angestoßen werden. Durch Auswahl des Schalters wird eine lang laufende Aufgabe zum Exportieren von Vorgängen ins DMS erzeugt und die Bildschirmanzeige wechselt in die Übersicht Taskmanager - Lang laufende Aufgaben. Während des DMS-Exports inspiziert Kitodo.Production alle zur Gesamtausgabe der Zeitung gehörenden Vorgänge und aggregiert die Informationen über die in diesen enthaltenen tatsächlich erschienen Ausgaben. Vor dem Export werden die Querbezüge zu anderen Jahren und anderen Ausgaben innerhalb desselben Jahres, die Bestandteil eines anderen Vorgangs sind, in den Metadaten verlinkt und hernach mit diesen exportiert.
 
 
 ## Typ setzen: Logistik, Zeitung, fortlaufendes Sammelwerk
