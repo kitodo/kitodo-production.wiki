@@ -8,6 +8,8 @@
 
 [Was kann mit dem OPAC Beautifier geändert werden?](https://github.com/kitodo/kitodo-production/wiki/FAQs#was-kann-mit-dem-opac-beautifier-ge%C3%A4ndert-werden)
 
+[Wie können mehrere gleiche Metadatenfelder mit unterschiedlichen Inhalten nach Kitodo.Production geladen werden?]
+
 ---
 
 
@@ -31,7 +33,6 @@ In der Installationsanleitung finden sich Informationen zu diesem Thema an zwei 
 
 
 [1] https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung-f%C3%BCr-Goobi.Production-CE-1.10#3-web-infclassesgoobi_configproperties-anpassen
-
 [2] https://github.com/kitodo/kitodo-production/tree/master/Goobi/scripts
 
 ---
@@ -51,11 +52,8 @@ Im Wiki finden sich an Informationen an mehreren Stellen:
 
 
 [1] https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung-f%C3%BCr-Goobi.Production-CE-1.10#1-verzeichnisse-anlegen-pfade-nach-bedarf-anpassen
-
 [2] https://github.com/kitodo/kitodo-production/wiki/Regelsatz-XML-Datei
-
 [3] https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Produktionsvorlage#1-festlegen-der-details-f%C3%BCr-einen-vorgang-produktionsvorlage
-
 [4] https://github.com/kitodo/kitodo-production/wiki/Staatsbibliothek-zu-Berlin---Preu%C3%9Fischer-Kulturbesitz#regels%C3%A4tze
 
 ---
@@ -88,7 +86,6 @@ Zum Beispiel:
 
 
 [1] https://github.com/kitodo/kitodo-production/blob/master/Goobi/config/goobi_opac.xml
-
 [2] https://github.com/kitodo/kitodo-production/wiki/Neuen-Vorgang-anlegen
 
 ---
@@ -126,7 +123,6 @@ Zum Beispiel kann das Digitalisat einer Handschrift durch die Inhalte der beiden
 
 
 [1] http://www.goobi.org/fileadmin/groups/goobi/dokumentation/TS-1105_Weiterentwicklungen-GOOBI-WLB.pdf
-
 [2] https://github.com/kitodo/kitodo-production/blob/master/Goobi/config/goobi_opac.xml
 
 ---
@@ -143,7 +139,16 @@ Dazu muss in den folgenden Feldern der Pfad angepasst werden:
  
 
 [1] https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Projekte
-
 [2] https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Projekte#technische-daten
 
 ---
+
+### Wie können mehrere gleiche Metadatenfelder mit unterschiedlichen Inhalten nach Kitodo.Production geladen werden? 
+
+Wenn in einer Titelaufnahme wiederholbare Metadatenfelder, wie zum Beispiel die Fußnote 4201 (037A) enthalten sind, muss im Regelsatz [1, 2] dieses Feld als _num="*"_ definiert sein. Ansonsten kann das Feld nicht mehrfach nach Kitodo übernommen werden. 
+
+[1] https://github.com/kitodo/kitodo-production/wiki/Regelsatz
+[2] https://github.com/kitodo/kitodo-production/wiki/Regelsatz-XML-Datei
+
+--- 
+
