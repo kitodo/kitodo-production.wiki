@@ -4,7 +4,7 @@ Zusätzlich kann dieses Metadatum dazu genutzt werden, um in der Präsentation a
 Wenn die Definition von Kollektionen für die Präsentation auf einem anderen Weg realisiert wird, kann auf die Belegung dieses Metadatums verzichtet werden. 
 
 
-Digitale Kollektion beim Anlegen eines Vorgangs in Goobi.Production:
+Digitale Kollektion beim Anlegen eines Vorgangs in Kitodo.Production:
 
 ![](images/digitalekollektion1.jpg)
 
