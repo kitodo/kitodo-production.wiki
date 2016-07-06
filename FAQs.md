@@ -53,8 +53,11 @@ Im Wiki finden sich an Informationen an mehreren Stellen:
 
 
 [1] https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung-f%C3%BCr-Goobi.Production-CE-1.10#1-verzeichnisse-anlegen-pfade-nach-bedarf-anpassen
+
 [2] https://github.com/kitodo/kitodo-production/wiki/Regelsatz-XML-Datei
+
 [3] https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Produktionsvorlage#1-festlegen-der-details-f%C3%BCr-einen-vorgang-produktionsvorlage
+
 [4] https://github.com/kitodo/kitodo-production/wiki/Staatsbibliothek-zu-Berlin---Preu%C3%9Fischer-Kulturbesitz#regels%C3%A4tze
 
 ---
@@ -87,6 +90,7 @@ Zum Beispiel:
 
 
 [1] https://github.com/kitodo/kitodo-production/blob/master/Goobi/config/goobi_opac.xml
+
 [2] https://github.com/kitodo/kitodo-production/wiki/Neuen-Vorgang-anlegen
 
 ---
@@ -140,6 +144,7 @@ Dazu muss in den folgenden Feldern der Pfad angepasst werden:
  
 
 [1] https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Projekte
+
 [2] https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Projekte#technische-daten
 
 ---
@@ -149,7 +154,7 @@ Dazu muss in den folgenden Feldern der Pfad angepasst werden:
 Wenn in einer Titelaufnahme wiederholbare Metadatenfelder, wie zum Beispiel die Fußnote 4201 (037A) enthalten sind, muss im Regelsatz [1, 2] dieses Feld als _num="*"_ definiert sein. Ansonsten kann das Feld nicht mehrfach nach Kitodo übernommen werden. 
 
 [1] https://github.com/kitodo/kitodo-production/wiki/Regelsatz
+
 [2] https://github.com/kitodo/kitodo-production/wiki/Regelsatz-XML-Datei
 
 --- 
-
