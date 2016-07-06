@@ -17,7 +17,7 @@ Diese Dokumentation enthält unter anderem:
 
 ### Goobi.Production 1.11 - TS-1090
 
-[http://www.goobi.org/fileadmin/groups/goobi/pdf/TS-1090_TechnInfo_Zeitungsdigital.pdf](http://www.goobi.org/fileadmin/groups/goobi/pdf/TS-1090_TechnInfo_Zeitungsdigital.pdf)
+[https://github.com/kitodo/kitodo-production/wiki/images/Zeutschel_Doku/TS-1090_TechnInfo_Zeitungsdigital.pdf](https://github.com/kitodo/kitodo-production/wiki/images/Zeutschel_Doku/TS-1090_TechnInfo_Zeitungsdigital.pdf)
 
 Diese Dokumentation enthält unter anderem: 
 * Konfigurationseinstellungen
