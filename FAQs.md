@@ -128,6 +128,7 @@ Zum Beispiel kann das Digitalisat einer Handschrift durch die Inhalte der beiden
 
 
 [1] http://www.goobi.org/fileadmin/groups/goobi/dokumentation/TS-1105_Weiterentwicklungen-GOOBI-WLB.pdf
+
 [2] https://github.com/kitodo/kitodo-production/blob/master/Goobi/config/goobi_opac.xml
 
 ---
