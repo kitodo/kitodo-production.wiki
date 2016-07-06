@@ -1,4 +1,4 @@
-**Willkommen auf dem Kitodo.Production-Wiki. Es besteht unter anderem aus folgenden Inhalten** 
+**Willkommen auf dem Kitodo.Production-Wiki. Es beinhaltet unter anderem:** 
 
 [Anwenderdokumentation Kitodo.Production CE 1.11](https://github.com/kitodo/kitodo-production/wiki/Anwenderdokumentation-Goobi.Production-CE-1.11): 
 
