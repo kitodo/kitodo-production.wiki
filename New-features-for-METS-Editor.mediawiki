@@ -1,5 +1,5 @@
 Proposal for an enhancement of the METS-Editor and all relating modules (MODS-Export, UGH-Library...)
-* to deal with corporate names in Goobi
+* to deal with corporate names in Kitodo
 * to extend the dataset for personal names according to the [http://www.zvdd.de/fileadmin/AGSDD-Redaktion/zvdd_MODS_Application_Profile_2.1.pdf "MODS-Anwendungsprofil für digitalisierte Drucke"]
 * to collect the GND-Reference
 
