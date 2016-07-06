@@ -55,7 +55,7 @@ Siehe auch: [OCR](https://github.com/kitodo/kitodo-production/wiki/OCR)
 
 ---
 
-#####_[Struktur- und Metadatenvergabe in der SLUB (PDF)](images/SLUB_Erfassung.pdf)_
+#####_[Struktur- und Metadatenvergabe in der SLUB (PDF)](SLUB_Doku/SLUB_Erfassung.pdf)_
 
 In diesem Dokument werden Leitlinien zur Struktur- und Metadatenvergabe in der SLUB erläutert. 
 
