@@ -2,7 +2,7 @@ Auf dieser Seite werden die Links zu den Zeutschel-Dokumentationen bereitgestell
 
 ### Goobi.Production 1.11 : Beauftragte Weiterentwicklungen
 
-[http://www.goobi.org/fileadmin/groups/goobi/dokumentation/TS-1105_Weiterentwicklungen-GOOBI-WLB.pdf](http://www.goobi.org/fileadmin/groups/goobi/dokumentation/TS-1105_Weiterentwicklungen-GOOBI-WLB.pdf) 
+[TS-1105_Weiterentwicklungen-GOOBI-WLB.pdf](images/Zeutschel_Doku/TS-1105_Weiterentwicklungen-GOOBI-WLB.pdf) 
 
 Diese Dokumentation enthält unter anderem: 
 * Änderungen und Erweiterungen
@@ -17,7 +17,7 @@ Diese Dokumentation enthält unter anderem:
 
 ### Goobi.Production 1.11 - TS-1090
 
-[https://github.com/kitodo/kitodo-production/wiki/images/Zeutschel_Doku/TS-1090_TechnInfo_Zeitungsdigital.pdf](https://github.com/kitodo/kitodo-production/wiki/images/Zeutschel_Doku/TS-1090_TechnInfo_Zeitungsdigital.pdf)
+[TS-1090_TechnInfo_Zeitungsdigital.pdf](images/Zeutschel_Doku/TS-1090_TechnInfo_Zeitungsdigital.pdf)
 
 Diese Dokumentation enthält unter anderem: 
 * Konfigurationseinstellungen
