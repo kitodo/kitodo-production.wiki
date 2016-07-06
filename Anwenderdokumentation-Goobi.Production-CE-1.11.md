@@ -2,7 +2,7 @@
 In dieser Dokumentation werden alle relevanten Informationen für die Anwender von Kitodo.Production verzeichnet. Neben den Informationen über die Bestandteile und Funktionen von Kitodo.Production werden auch die Zusammenhänge und Abläufe, insbesondere die Arbeitsabläufe im Metadateneditor dargestellt. Hierzu wurden vier Bereiche erstellt:
 
 1. **Grundlegende Eigenschaften von Kitodo.Production**: In diesem Abschnitt werden grundlegende Elemente erläutert, deren Kenntnis nötig ist, um mit Kitodo.Production arbeiten zu können.
-1. **Projektorganisation mit Kitodo.Production**: In diesem Abschnitt werden Informationen verzeichnet, die nötig sind, um ein Projekt in Goobi.Production zu erstellen.
+1. **Projektorganisation mit Kitodo.Production**: In diesem Abschnitt werden Informationen verzeichnet, die nötig sind, um ein Projekt in Kitodo.Production zu erstellen.
 1. **Anleitung für Kitodo.Production**: In diesem Abschnitt werden die Arbeitsschritte beschrieben, die nötig sind, um ein Digitalisat zu erstellen.
 1. **Administrative Aufgaben in Kitodo.Production**: In diesem Abschnitt werden die wichtigsten administrativen Aufgaben beschrieben.
 
