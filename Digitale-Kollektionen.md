@@ -8,7 +8,7 @@ Digitale Kollektion beim Anlegen eines Vorgangs in Goobi.Production:
 
 ![](images/digitalekollektion1.jpg)
 
-Digitale Kollektion (=Digitale Sammlung) als Metadatum im Metadateneditor in Goobi.Production:
+Digitale Kollektion (=Digitale Sammlung) als Metadatum im Metadateneditor in Kitodo.Production:
 
 ![](images/digitalekollektion2.jpg)
 
