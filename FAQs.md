@@ -33,6 +33,7 @@ In der Installationsanleitung finden sich Informationen zu diesem Thema an zwei 
 
 
 [1] https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung-f%C3%BCr-Goobi.Production-CE-1.10#3-web-infclassesgoobi_configproperties-anpassen
+
 [2] https://github.com/kitodo/kitodo-production/tree/master/Goobi/scripts
 
 ---
