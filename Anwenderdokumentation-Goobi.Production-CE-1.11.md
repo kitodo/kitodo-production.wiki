@@ -10,7 +10,7 @@ In dieser Dokumentation werden alle relevanten Informationen für die Anwender v
 Die Hauptfunktion von Kitodo.Production ist die Bearbeitung der Digitalisate, so dass Images und Metadaten zusammengeführt werden, um eine sinnvolle Präsentation zu ermöglichen. Um diese Bearbeitung effektiv zu gestalten, sind administrative Funktionen wie zum Beispiel Nutzerverwaltung notwendig.
 
 Für bibliothekarische Anwender ist somit der Abschnitt _Anleitung Kitodo.Production_, in der alle Abläufe zur Metadatenanreicherung beschrieben sind das Kernstück dieser Anleitung. Für Personen, deren Aufgabe auch die administrative Betreuung von Kitodo.Production beinhaltet, ist der Abschnitt _Administrative Aufgaben_ zusätzlich von hoher Bedeutung.
-Beiden Gruppen dürften die beiden ersten Abschnitte dabei helfen, den grundsätzlichen Aufbau von Goobi.Production und dessen grundsätzlichen Funktionalitäten zu verstehen.
+Beiden Gruppen dürften die beiden ersten Abschnitte dabei helfen, den grundsätzlichen Aufbau von Kitodo.Production und dessen grundsätzlichen Funktionalitäten zu verstehen.
 
 # 1. Grundlegende Eigenschaften
 Kitodo.Production dient der Workflowgestaltung und -steuerung von Digitalisierungsprozessen und der Nutzeradministration aller beteiligten registrierten Anwender. Bevor in späteren Abschnitten die Arbeitsabläufe und administrative Aufgaben erläutert werden, sollen in diesem Abschnitt einige grundlegende Bestandteile und Benennungen erläutert werden.
