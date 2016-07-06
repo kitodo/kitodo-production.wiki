@@ -23,7 +23,7 @@ Siehe auch: [Produktionsvorlage](https://github.com/kitodo/kitodo-production/wik
 
 #####_[Anlegen von Vorgängen (PDF)](SUBHH_Doku_goobi/Anlegen von Vorgängen – Medienwerkstatt.pdf)_
 
-In diesem Dokument wird beschrieben, wie Vorgänge (Monografien, mehrbändige Werke, Zeitschriften) in Goobi.Production angelegt werden und wie Vorgänge gelöscht werden. 
+In diesem Dokument wird beschrieben, wie Vorgänge (Monografien, mehrbändige Werke, Zeitschriften) in Kitodo.Production angelegt werden und wie Vorgänge gelöscht werden. 
 
 Siehe auch: [Neuen Vorgang anlegen](https://github.com/kitodo/kitodo-production/wiki/Neuen-Vorgang-anlegen), [Löschen von Vorgängen](https://github.com/kitodo/kitodo-production/wiki/L%C3%B6schen-von-Vorg%C3%A4ngen)
 
