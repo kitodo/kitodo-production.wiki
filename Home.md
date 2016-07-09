@@ -1,6 +1,6 @@
 **Willkommen auf dem Kitodo.Production-Wiki. Es beinhaltet unter anderem:** 
 
-[Anwenderdokumentation Kitodo.Production 1.11](https://github.com/kitodo/kitodo-production/wiki/Anwenderdokumentation-Goobi.Production-1.11): 
+[Anwenderdokumentation Kitodo.Production 1.11](https://github.com/kitodo/kitodo-production/wiki/Anwenderdokumentation-Kitodo.Production-1.11): 
 
 Diese Seite enthält Informationen für Benutzer, die in Kitodo.Production Digitalisate erstellen und bearbeiten wollen. 
 
