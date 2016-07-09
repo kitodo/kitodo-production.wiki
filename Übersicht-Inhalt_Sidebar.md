@@ -1,6 +1,6 @@
 [Home](https://github.com/kitodo/kitodo-production/wiki)
 
-[Anwenderdokumentation Goobi.Production CE 1.11](https://github.com/kitodo/kitodo-production/wiki/Anwenderdokumentation-Goobi.Production-CE-1.11)
+[Anwenderdokumentation Kitodo.Production CE 1.11](https://github.com/kitodo/kitodo-production/wiki/Anwenderdokumentation-Kitodo.Production-CE-1.11)
 
 [Dokumentationen der Anwenderbibliotheken](https://github.com/kitodo/kitodo-production/wiki/Dokumentationen-der-Anwenderbibliotheken)
 
