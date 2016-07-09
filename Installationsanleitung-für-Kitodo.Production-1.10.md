@@ -17,7 +17,7 @@ Stand: Februar 2014. Kontakt und Rückfragen: Sebastian.Meyer@slub-dresden.de
 - `[mysqld] innodb_file_per_table`
 - MySQL-Dienst neustarten
 
-##3. MySQL-Datenbank und -Nutzer für Goobi anlegen
+##3. MySQL-Datenbank und -Nutzer für Kitodo anlegen
 
 - `mysql -uroot -p`
 - `create database goobi;`
@@ -39,7 +39,7 @@ Stand: Februar 2014. Kontakt und Rückfragen: Sebastian.Meyer@slub-dresden.de
   - `hibernate.connection.password`
 - Goobi initialisiert die Datenbank beim ersten Zugriff
 
-##6. Administrator-Nutzer (admin/goobi) für Goobi anlegen
+##6. Administrator-Nutzer (admin/goobi) für Kitodo anlegen
 
 - Vorlage [default.sql von Github](https://github.com/kitodo/kitodo-production/blob/1.10.x/Goobi/setup/) herunterladen
 - Dateikodierung beachten (muss UTF-8 sein)!
