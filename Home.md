@@ -8,7 +8,7 @@ Diese Seite enthält Informationen für Benutzer, die in Kitodo.Production Digit
 
 Diese Seite enthält Links zu den Anwenderdokumentationen einzelner Bibliotheken. 
 
-[Installationsanleitung für Goobi.Production CE 1.10](https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung-f%C3%BCr-Goobi.Production-CE-1.10): 
+[Installationsanleitung für Kitodo.Production 1.10](https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung-f%C3%BCr-Kitodo.Production-1.10): 
 
 Diese Seite enthält Informationen für Benutzer, die Kitodo.Production installieren wollen. 
 
