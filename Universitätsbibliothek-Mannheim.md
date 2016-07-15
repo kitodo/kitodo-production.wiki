@@ -8,7 +8,7 @@ auf ein kommerzielles Produkt, die Software Visual Library von semantics Kommuni
 - Kitodo.Production 1.11.0 CE seit April 2015 im Einsatz
 - Digitalisierung von Druckschriften (Monographien, Mehrbändige Werke, Zeitschriften, Zeitungen)
 - Anzahl Vorgänge (Mai 2016): 
-- Präsentation: Kitodo.Presentation Community Edition ([https://github.com/goobi/goobi-presentation](https://github.com/goobi/goobi-presentation))
+- Präsentation: Kitodo.Presentation Community Edition ([https://github.com/kitodo/kitodo-presentation](https://github.com/kitodo/kitodo-presentation))
 - URL der Digitalisierten Sammlungen: [https://digi.bib.uni-mannheim.de](https://digi.bib.uni-mannheim.de)
 - OAI-Schnittstelle: [http://digi.bib.uni-mannheim.de/oai/](http://digi.bib.uni-mannheim.de/oai/)
 
