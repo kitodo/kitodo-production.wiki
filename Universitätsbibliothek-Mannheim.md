@@ -20,4 +20,4 @@ Dies ist die intern erstellte und genutzte Dokumentation unserer Medienbearbeitu
 
 #####_Entwicklungsaktivitäten_
 
-Von Anfang an unterstützten wir den Community-Ansatz von Kitodo, indem wir uns aktiv an der Weiterentwicklung beteiligen. Aktuell pflegen wir beispielsweise die [Docker-Installation von Kitodo.Production](https://hub.docker.com/r/kitodo/production/).
+Wir unterstützen den Community-Ansatz von Kitodo, indem wir uns aktiv an der Weiterentwicklung beteiligen. Aktuell pflegen wir beispielsweise die [Docker-Installation von Kitodo.Production](https://hub.docker.com/r/kitodo/production/).
