@@ -20,7 +20,7 @@ Diese Seite enthält Links zu Anwenderthemen.
 
 Diese Seite enthält Links zu Seiten mit Entwicklungswünschen und Verbesserungsvorschlägen. 
 
-Sie finden die Links zu diesen und weiteren Bereichen auch in der Siderbar, die sich immer auf der linken Seite befindet. Unter "Pages", das sich darüber befindet, können alle vorhandenen Artikel des Wikis alphabetisch aufgelistet werden. 
+Sie finden die Links zu diesen und weiteren Bereichen auch in der Siderbar, die sich immer auf der rechten Seite befindet. Unter "Pages", das sich darüber befindet, können alle vorhandenen Artikel des Wikis alphabetisch aufgelistet werden. 
  
 --- 
  
