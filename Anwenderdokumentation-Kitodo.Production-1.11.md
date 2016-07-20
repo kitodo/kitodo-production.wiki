@@ -63,6 +63,8 @@ Diese Anleitung beschreibt die Abläufe in Kitodo.Production, die durchgeführt 
 
 [Scannen oder Images einfügen](https://github.com/kitodo/kitodo-production/wiki/Scannen-oder-Images-einf%C3%BCgen)
 
+[LZA Validierung](https://github.com/kitodo/kitodo-production/wiki/LZA-Validierung)
+
 [Erfassen der Meta und Strukturdaten](https://github.com/kitodo/kitodo-production/wiki/Erfassen-der-Meta--und-Strukturdaten)
 
 * [Metadateneditor Allgemeines](https://github.com/kitodo/kitodo-production/wiki/Metadateneditor---Allgemeines)
