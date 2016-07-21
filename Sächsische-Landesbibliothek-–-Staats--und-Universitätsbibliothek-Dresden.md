@@ -47,6 +47,14 @@ Siehe auch: [Bearbeitung Benutzergruppen](https://github.com/kitodo/kitodo-produ
 
 ---
 
+#####_[LZA Validierung](https://github.com/kitodo/kitodo-production/wiki/LZA-Validierung)_
+
+Auf dieser Seite wird beschrieben, wie die LZA Validierung in der SLUB durchgeführt wird. 
+
+Siehe auch: [Kitodo.Production und Langzeitarchivierung](https://github.com/kitodo/kitodo-production/wiki/Kitodo.Production-und-Langzeitarchivierung)
+
+---
+
 #####_[OCR in Kitodo](https://github.com/kitodo/kitodo-production/wiki/OCR)_
 
 Auf dieser Seite werden die OCR-Einstellungen in der SLUB beschrieben. 
