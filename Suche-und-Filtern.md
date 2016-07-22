@@ -1,5 +1,5 @@
 In Kitodo.Production kann in einer *Suchmaske* und in dem *Suchfeld* unter *Meine Aufgaben* und *Vorgang Suchen* nach Eigenschaften der Vorgänge gesucht werden. 
-Die unterschiedlichen Möglichkeiten werden auf dieser Seite erläutert. Abgeschlossen wird die seite mit nützlichen Hinweisen zur Suche. 
+Die unterschiedlichen Möglichkeiten werden auf dieser Seite erläutert. Abgeschlossen wird die Seite mit nützlichen Hinweisen zur Suche. 
 
 
 # Suche mit Suchmaske
@@ -45,7 +45,7 @@ Wird das Häkchen gesetzt, werden auch Vorgänge von deaktivierten Projekten ang
 
 *Abgeschlossene Vorgänge zeigen*:
 
-Wird das Häkchen gesetzt, werden auch Vorgänge angezeigt, die schon abschlossen ([alle Aufgaben = grün](https://github.com/kitodo/kitodo-production/wiki/Status-der-Aufgaben)) sind.
+Wird das Häkchen gesetzt, werden auch Vorgänge angezeigt, die schon abgeschlossen ([alle Aufgaben = grün](https://github.com/kitodo/kitodo-production/wiki/Status-der-Aufgaben)) sind.
 
  
 # Suche mit Suchbefehlen (Filter)
@@ -113,14 +113,14 @@ NAME steht für den Projektnamen oder ein Bestandteil des Projektnamens.
 
 Für jeden Vorgang in Kitodo.Production werden Angaben des [Werkstücks](https://github.com/kitodo/kitodo-production/wiki/Vorgangsdetails---Werkst%C3%BCckeigenschaft) (Digitalisat) in der Datenbank (nicht in der Metadaten-XML-Datei) gespeichert, welche gefiltert werden können.
 
-Angaben die gefiltert werden können, sind:
+Angaben, die gefiltert werden können, sind:
 
 * PPN digital
 * Schrifttyp
 
 Eine umfassende Angabe der suchbaren Daten erhält man unter "Physische Vorlagen", wenn man die [Vorgangsdetails](https://github.com/kitodo/kitodo-production/wiki/Vorgangsdetails) eines beliebigen [Vorgangs](https://github.com/kitodo/kitodo-production/wiki/Vorgang) öffnet.
 
-Wichtig ist der Befehl, um alle Bände der zu einer Zeitschrift oder eines mehrbändigen Werks aufzulisten. Wenn mit dem Befehl die PPN digital der betreffenden Gesamtheit gesucht wird, werden alle Vorgänge, die diesen Wert in den Werkstückeigensschaften gespeichert haben, angezeigt.
+Wichtig ist der Befehl, um alle Bände der zu einer Zeitschrift oder eines mehrbändigen Werks aufzulisten. Wenn mit dem Befehl die PPN digital der betreffenden Gesamtheit gesucht wird, werden alle Vorgänge, die diesen Wert in den Werkstückeigenschaften gespeichert haben, angezeigt.
 
 Suche nach einer Werkstückeigenschaft:
 
@@ -136,7 +136,7 @@ WERT steht hier für den zugewiesen Wert (zum Beispiel Fraktur).
 
 Für jeden Vorgang in Kitodo.Production werden Angaben der [Vorlage](https://github.com/kitodo/kitodo-production/wiki/Vorgangsdetails---Physische-Vorlagen) in der Datenbank (nicht in der Metadaten-XML-Datei) gespeichert, welche gefiltert werden können.
 
-Angaben die gefiltert werden können, sind:
+Angaben, die gefiltert werden können, sind:
 
 * PPN analog
 * Signatur
@@ -144,7 +144,7 @@ Angaben die gefiltert werden können, sind:
 
 Eine umfassende Angabe der suchbaren Daten erhält man unter "Physische Vorlagen", wenn man die [Vorgangsdetails](https://github.com/kitodo/kitodo-production/wiki/Vorgangsdetails) eines beliebigen [Vorgangs](https://github.com/kitodo/kitodo-production/wiki/Vorgang) öffnet.
 
-Sind zum Beispiel in der Signatur Leerzeichen enthalten, muss der Suchterm (inklusive Befehl) in Anführungszeichengesetzt werden.
+Sind zum Beispiel in der Signatur Leerzeichen enthalten, muss der Suchterm (inklusive Befehl) in Anführungszeichen gesetzt werden.
 
 "vorlage:Z. 4. 2219-1940"
 
@@ -162,9 +162,9 @@ WERT steht hier für den zugewiesen Wert (zum Beispiel Hist.Sax.H.1390-1900).
 
 Dies bezieht sich auf eine neue Kategorie in den Vorgangsdetails "Eigenschaften", neben den bestehenden Kategorien "Physische Vorlagen" und "Werkstücke".
 
-In der Suchmaske kann diese Kategorie unter dem Feld "Vorgangseigenschaft" dursucht werden.
+In der Suchmaske kann diese Kategorie unter dem Feld "Vorgangseigenschaft" durchsucht werden.
 
-Angaben die gefiltert werden können, sind:
+Angaben, die gefiltert werden können, sind:
 
 * digitalCollection
 * Template
@@ -185,9 +185,9 @@ WERT steht hier für den zugewiesen Wert (zum Beispiel DigislubM_OCR).
 
 Dies bezieht sich auf die Inhalte in der "Nachrichtenbox" unter Vorgangsdetails.
 
-In der Suchmaske kann diese Kategorie unter dem Feld "Schritteigenschaft" dursucht werden.
+In der Suchmaske kann diese Kategorie unter dem Feld "Schritteigenschaft" durchsucht werden.
 
-Angaben die gefiltert werden können, sind:
+Angaben, die gefiltert werden können, sind:
 
 * Korrektur durchgeführt
 * Korrektur notwendig
@@ -219,7 +219,7 @@ Suche nach einem Prozess:
 # Nützliche Hinweise
 ## Suche nach mehreren IDs
 
-Wenn mehrere vorgänge gleichzeitig bearbeitet werden sollen (zum Beispiel hochsetzen,...) können mehrere IDs gleichzeitig gesucht werden.
+Wenn mehrere Vorgänge gleichzeitig bearbeitet werden sollen (zum Beispiel Hochsetzen,...), können mehrere IDs gleichzeitig gesucht werden.
 
 *Suchmaske*:
 
