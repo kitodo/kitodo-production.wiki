@@ -8,7 +8,7 @@
 
 [Was kann mit dem OPAC Beautifier geändert werden?](https://github.com/kitodo/kitodo-production/wiki/FAQs#was-kann-mit-dem-opac-beautifier-ge%C3%A4ndert-werden)
 
-[Wie können mehrere gleiche Metadatenfelder mit unterschiedlichen Inhalten nach Kitodo.Production geladen werden?]
+[Wie können mehrere gleiche Metadatenfelder mit unterschiedlichen Inhalten nach Kitodo.Production geladen werden?](https://github.com/kitodo/kitodo-production/wiki/FAQs#wie-k%C3%B6nnen-mehrere-gleiche-metadatenfelder-mit-unterschiedlichen-inhalten-nach-kitodoproduction-geladen-werden)
 
 ---
 
