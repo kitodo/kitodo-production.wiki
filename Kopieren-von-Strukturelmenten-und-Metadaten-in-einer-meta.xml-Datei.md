@@ -218,9 +218,9 @@ Beispiel:
 #Zulässige Änderungen 
 Wenn Strukturelemente und deren Metadaten kopiert werden sollen, werden Änderungen an zwei Stellen vorgenommen: 
 
-- Metadaten der Strukturelemente `DMDLOG_0002`, `DMDLOG_0003`, `DMDLOG_0004`, ... 
-- Strukturelemente `<structMap> / LOGICAL` (https://github.com/kitodo/kitodo-production/wiki/Kopieren-von-Strukturelmenten-und-Metadaten-in-einer-meta.xml-Datei#strukturelemente-structmap--typelogical)
-
+- [Metadaten der Strukturelemente](https://github.com/kitodo/kitodo-production/wiki/Kopieren-von-Strukturelmenten-und-Metadaten-in-einer-meta.xml-Datei#metadaten-der-strukturelemente) `DMDLOG_0002`, `DMDLOG_0003`, `DMDLOG_0004`, ... 
+- [Strukturelemente](https://github.com/kitodo/kitodo-production/wiki/Kopieren-von-Strukturelmenten-und-Metadaten-in-einer-meta.xml-Datei#strukturelemente-structmap--typelogical)
+ `<structMap> / LOGICAL` 
 Alle anderen Elemente (Paginierung, ...) sollten **nicht** verändert werden, da diese in der Regel in jedem Band voneinader abweichen. 
 
 Beim Kopieren und Einfügen muss zudem darauf geachtet werden, dass bestehende Elemente korrekt überschrieben werden. 
