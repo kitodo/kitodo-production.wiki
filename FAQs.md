@@ -164,8 +164,15 @@ Wenn in einer Titelaufnahme wiederholbare Metadatenfelder, wie zum Beispiel die 
 
 ### Wozu dient die tiffwriter.conf-Datei? 
 
-Mit Hilfe dieser Datei kann ein Perl-Skript die, einem Image seitens der Scan-Software im Tiff-Header hinterlegten Daten überschreiben, beziehungsweise erst erzeugen. 
+Mit Hilfe dieser Datei kann ein Perl-Skript die, einem Image seitens der Scan-Software im Tiff-Header hinterlegten Daten überschreiben, beziehungsweise erst erzeugen. [1]
 
 [1] https://github.com/kitodo/kitodo-production/wiki/Verwendung-der-tiffwriterconf-Datei
 
 --- 
+
+### Können Strukturelemente und deren Metadaten in der XML-Datei kopiert werden? 
+
+Wenn die Strukturelemente und deren Metadaten gleicher oder ähnlicher Vorgänge nicht jeweils im Metadateneditor manuell eingegeben werden sollen, ist es möglich, die Daten direkt in der meta.xml-Datei zu kopieren [1]. Dies muss sehr sorgfältig durchgeführt werden! 
+
+[1] https://github.com/kitodo/kitodo-production/wiki/Kopieren-von-Strukturelmenten-und-deren-Metadaten-in-einer-meta.xml-Datei
+
