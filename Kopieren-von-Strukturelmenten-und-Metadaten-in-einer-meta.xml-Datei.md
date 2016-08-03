@@ -11,9 +11,9 @@ Die Datei entspricht dem METS-Standard, jedoch handelt sich um ein Kitodo-intern
 Bevor die meta.xml-Datei manipuliert wird, muss deren Struktur klar worden sein. Sie besteht aus folgenden Teilen: 
 
 - „Titel“-Metadaten 
-- "Inhalt"-Metadaten
-- Path Image Files 
-- Links zu den tif-Dateien 
+  - "Inhalt"-Metadaten
+  - Path Image Files 
+  - Links zu den tif-Dateien 
 - Strukturelemente
 - Paginierung
 - Links 
