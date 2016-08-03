@@ -219,7 +219,7 @@ Beispiel:
 Wenn Strukturelemente und deren Metadaten kopiert werden sollen, werden Änderungen an zwei Stellen vorgenommen: 
 
 - Metadaten der Strukturelemente `DMDLOG_0002`, `DMDLOG_0003`, `DMDLOG_0004`, ... 
-- Strukturelemente `<structMap> / LOGICAL`
+- Strukturelemente `<structMap> / LOGICAL` (https://github.com/kitodo/kitodo-production/wiki/Kopieren-von-Strukturelmenten-und-Metadaten-in-einer-meta.xml-Datei#strukturelemente-structmap--typelogical)
 
 Alle anderen Elemente (Paginierung, ...) sollten **nicht** verändert werden, da diese in der Regel in jedem Band voneinader abweichen. 
 
