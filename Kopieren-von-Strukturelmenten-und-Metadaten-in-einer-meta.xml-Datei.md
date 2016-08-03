@@ -10,10 +10,11 @@ Die Datei entspricht dem METS-Standard, jedoch handelt sich um ein Kitodo-intern
 
 Bevor die meta.xml-Datei manipuliert wird, muss deren Struktur klar worden sein. Sie besteht aus folgenden Teilen: 
 
-- „Titel“-Metadaten 
-  - "Inhalt"-Metadaten
+- Deskriptive Metadaten 
+  - Titel-Metadaten
+  - Metadaten der Strukturelemente
   - Path Image Files 
-  - Links zu den tif-Dateien 
+- Links zu den tif-Dateien 
 - Strukturelemente
 - Paginierung
 - Links 
@@ -21,7 +22,7 @@ Bevor die meta.xml-Datei manipuliert wird, muss deren Struktur klar worden sein.
 ##Deskriptive Metadaten `<dmdSec>`
 Weitere Informationen zur `<dmdSec>` finden sich unter http://www.loc.gov/standards/mets/METSOverview.v2.html#filegrp
 
-###Metadaten der Monografie, Zeitschriften-Band
+###Titel-Metadaten
 
 In diesem Bereich werden die deskriptiven Titelmetadaten der Vorlage (Monografie, Zeitschriften-Band, ...) gespeichert. Das Element ist als `DMDLOG_0001` bezeichnet. 
 
@@ -140,7 +141,7 @@ Beispiel:
 
 
 
-##Strukturelemente `<structMap> / LOGICAL`
+##Strukturelemente `<structMap> / TYPE=LOGICAL`
 Dieser Bereich enthält die erstellten Strukturelemente des Vorgangs. Sie werden in einer Baumstruktur dargestellt, so dass Kindelemente "geschachtelt" werden.  
 
 Weitere Informationen zur `<structMap>` finden sich unter http://www.loc.gov/standards/mets/METSOverview.v2.html#structmap
@@ -165,7 +166,7 @@ Beispiel:
 </mets:structMap>
 ```
 
-##Paginierung `<structMap> / PHYSICAL`
+##Paginierung `<structMap> / TYPE=PHYSICAL`
 Dieser Bereich enthält die Informationen zur Paginierung der einzelnen Images. 
 
 Weitere Informationen zur `<structMap>` finden sich unter http://www.loc.gov/standards/mets/METSOverview.v2.html#structmap
@@ -215,9 +216,11 @@ Beispiel:
 ```
 
 #Zulässige Änderungen 
-Wenn Strukturelemente kopiert werden sollen, werden Änderungen an zwei Stellen vorgenommen: 
+Wenn Strukturelemente und deren Metadaten kopiert werden sollen, werden Änderungen an zwei Stellen vorgenommen: 
 
 - Metadaten der Strukturelemente `DMDLOG_0002`, `DMDLOG_0003`, `DMDLOG_0004`, ... 
 - Strukturelemente `<structMap> / LOGICAL`
 
 Alle anderen Elemente (Paginierung, ...) sollten **nicht** verändert werden, da diese in der Regel in jedem Band voneinader abweichen. 
+
+Beim Kopieren und Einfügen muss zudem darauf geachtet werden, dass bestehende Elemente korrekt überschrieben werden. 
