@@ -159,3 +159,9 @@ Wenn in einer Titelaufnahme wiederholbare Metadatenfelder, wie zum Beispiel die 
 [2] https://github.com/kitodo/kitodo-production/wiki/Regelsatz-XML-Datei
 
 --- 
+
+### Wozu dient die tiffwriter.conf-Datei? 
+
+Mit Hilfe dieser Datei kann ein Perl-Skript die, einem Image seitens der Scan-Software hinterlegten Daten im Tiff-Header überschreiben. 
+
+[1] https://github.com/kitodo/kitodo-production/wiki/Verwendung-der-tiffwriterconf-Datei
