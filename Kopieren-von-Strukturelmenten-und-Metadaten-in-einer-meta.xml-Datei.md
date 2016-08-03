@@ -1,12 +1,10 @@
 #Einleitung 
-Es ist in Kitodo.Production Meta- und Strukturdaten direkt in der XML-Datei zu bearbeiten. Ein Anwendungsfall ist das Kopieren der Struktur-und Metadaten von Vorgängen gleichen oder ähnlichen Inhalts. 
+Es ist in Kitodo.Production möglich, Meta- und Strukturdaten direkt in der XML-Datei zu bearbeiten. Ein Anwendungsfall ist das Kopieren der Struktur-und Metadaten von Vorgängen gleichen oder ähnlichen Inhalts. Wenn Digitalisate eine ähnliche und umfangreiche Struktur aufweisen, ist es sehr zeitintensiv, die Strukturen anzulegen und diese mit Metadaten auszuzeichnen. Eine Möglichkeit, das manuelle Anlegen zu umgehen, ist das Kopieren der Inhalte direkt in der meta.xml-Datei. 
 
-Wenn Digitalisate eine ähnliche und umfangreiche Struktur aufweisen, ist es sehr zeitintensiv, die Strukturen anzulegen und diese mit Metadaten auszuzeichnen. Eine Möglichkeit, das manuelle Anlegen zu umgehen, ist das Kopieren der Inhalte direkt in der meta.xml-Datei. 
-
-Diese Manipulation muss äußerst sorgfältig durchgeführt werden, da die Gefahr besteht, dass die Datei bei fehlerhaftem Kopieren invalide und somit unbrauchbar wird. 
+Diese Manipulation muss äußerst sorgfältig durchgeführt werden, da die Datei bei fehlerhaftem Kopieren invalide und somit unbrauchbar wird. Um Fehler zu vermeiden, wird zunächst die Struktur der Datei erläutert, danach werden die Bereiche benannt, die kopiert werden. 
 
 #Struktur der meta.xml-Datei
-Die Datei entspricht dem METS-Standard, jedoch handelt sich um ein Kitodo-internes Format und nicht um die datei, die nach dem Export erstellt und archiviert wird. 
+Die Datei entspricht dem METS-Standard, jedoch handelt sich um ein Kitodo-internes Format und nicht um die Datei, die nach dem Export erstellt und archiviert wird. 
 
 Bevor die meta.xml-Datei manipuliert wird, muss deren Struktur klar worden sein. Sie besteht aus folgenden Teilen: 
 
@@ -20,7 +18,7 @@ Bevor die meta.xml-Datei manipuliert wird, muss deren Struktur klar worden sein.
 - Links 
 
 ##Deskriptive Metadaten `<dmdSec>`
-Weitere Informationen zur `<dmdSec>` finden sich unter http://www.loc.gov/standards/mets/METSOverview.v2.html#filegrp
+Weitere Informationen zur `<dmdSec>` finden sich unter: http://www.loc.gov/standards/mets/METSOverview.v2.html#filegrp
 
 ###Titel-Metadaten
 
@@ -116,12 +114,10 @@ Beispiel:
 </mets:dmdSec>
 ```
 
-
-
 ##Links zu den tif-Dateien `<fileSec>`
 Dieser Bereich enthält die Pfade zu den einzelnen Images. 
 
-Weitere Informationen zur `<fileSec>` finden sich unter http://www.loc.gov/standards/mets/METSOverview.v2.html#filegrp
+Weitere Informationen zur `<fileSec>` finden sich unter: http://www.loc.gov/standards/mets/METSOverview.v2.html#filegrp
 
 Beispiel: 
 
@@ -139,12 +135,10 @@ Beispiel:
 </mets:fileSec>
 ```
 
-
-
 ##Strukturelemente `<structMap> / TYPE=LOGICAL`
 Dieser Bereich enthält die erstellten Strukturelemente des Vorgangs. Sie werden in einer Baumstruktur dargestellt, so dass Kindelemente "geschachtelt" werden.  
 
-Weitere Informationen zur `<structMap>` finden sich unter http://www.loc.gov/standards/mets/METSOverview.v2.html#structmap
+Weitere Informationen zur `<structMap>` finden sich unter: http://www.loc.gov/standards/mets/METSOverview.v2.html#structmap
 
 Beispiel: 
 
@@ -169,7 +163,7 @@ Beispiel:
 ##Paginierung `<structMap> / TYPE=PHYSICAL`
 Dieser Bereich enthält die Informationen zur Paginierung der einzelnen Images. 
 
-Weitere Informationen zur `<structMap>` finden sich unter http://www.loc.gov/standards/mets/METSOverview.v2.html#structmap
+Weitere Informationen zur `<structMap>` finden sich unter: http://www.loc.gov/standards/mets/METSOverview.v2.html#structmap
 
 Beispiel: 
 
@@ -202,7 +196,7 @@ Beispiel:
 
 Dieser Bereich enthält die Informationen darüber, welche Images zu welchen Strukturelementen gehören. 
 
-Weitere Informationen zur `<structLink>` finden sich unter http://www.loc.gov/standards/mets/METSOverview.v2.html#structlink
+Weitere Informationen zur `<structLink>` finden sich unter: http://www.loc.gov/standards/mets/METSOverview.v2.html#structlink
 
 Beispiel: 
 
