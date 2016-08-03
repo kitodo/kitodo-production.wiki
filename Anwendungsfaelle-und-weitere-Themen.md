@@ -5,5 +5,6 @@ Bisher wurden folgende Themen eröffnet:
 * [Bearbeitung von Titeln in nicht lateinischer Sprache](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-von-Titeln-in-nicht-lateinischer-Sprache)
 * [Diskussionen Anwendung Zeitungsmodul](https://github.com/kitodo/kitodo-production/wiki/Diskussionen-Anwendung-%20Zeitungsmodul)
 * [Kitodo.Production und Langzeitarchivierung](https://github.com/kitodo/kitodo-production/wiki/Kitodo.Production-und-Langzeitarchivierung)
+* [Verwendung der tiffwriter.conf-Datei](https://github.com/kitodo/kitodo-production/wiki/Verwendung-der-tiffwriterconf-Datei)
 
 
