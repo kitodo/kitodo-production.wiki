@@ -164,6 +164,8 @@ Wenn in einer Titelaufnahme wiederholbare Metadatenfelder, wie zum Beispiel die 
 
 ### Wozu dient die tiffwriter.conf-Datei? 
 
-Mit Hilfe dieser Datei kann ein Perl-Skript die, einem Image seitens der Scan-Software hinterlegten Daten im Tiff-Header überschreiben. 
+Mit Hilfe dieser Datei kann ein Perl-Skript die, einem Image seitens der Scan-Software im Tiff-Header hinterlegten Daten überschreiben, beziehungsweise erst erzeugen. 
 
 [1] https://github.com/kitodo/kitodo-production/wiki/Verwendung-der-tiffwriterconf-Datei
+
+--- 
