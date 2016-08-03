@@ -12,6 +12,8 @@
 
 [Wozu dient die tiffwriter.conf-Datei?](https://github.com/kitodo/kitodo-production/wiki/FAQs#wozu-dient-die-tiffwriterconf-datei)
 
+[Können Strukturelemente und deren Metadaten in der XML-Datei kopiert werden?](https://github.com/kitodo/kitodo-production/wiki/FAQs#k%C3%B6nnen-strukturelemente-und-deren-metadaten-in-der-xml-datei-kopiert-werden)
+
 ---
 
 
