@@ -14,6 +14,8 @@
 
 [Können Strukturelemente und deren Metadaten in der XML-Datei kopiert werden?](https://github.com/kitodo/kitodo-production/wiki/FAQs#k%C3%B6nnen-strukturelemente-und-deren-metadaten-in-der-xml-datei-kopiert-werden)
 
+[Unterstützt Kitodo.Production UTF-8?](https://github.com/kitodo/kitodo-production/wiki/FAQs#unterst%C3%BCtzt-kitodoproduction-utf-8)
+
 ---
 
 
