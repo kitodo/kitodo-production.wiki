@@ -2,7 +2,7 @@
 
 [Wie können die Scan Verzeichnisse hinzugefügt, entfernt oder umbenannt werden?](https://github.com/kitodo/kitodo-production/wiki/FAQs#wie-k%C3%B6nnen-die-scan-verzeichnisse-hinzugef%C3%BCgt-entfernt-oder-umbenannt-werden)
 
-[Ist es möglich, mehrere Regelsätze in Kitodo zu nutzen?](https://github.com/kitodo/kitodo-production/wiki/FAQs#ist-es-m%C3%B6glich-mehrere-regels%C3%A4tze-in-kitodo-zu-nutzen)
+[Ist es möglich, mehrere Regelsätze in Kitodo.Production zu nutzen?](https://github.com/kitodo/kitodo-production/wiki/FAQs#ist-es-m%C3%B6glich-mehrere-regels%C3%A4tze-in-kitodo-zu-nutzen)
 
 [Wie werden die Metadaten aus Datenquellen importiert?](https://github.com/kitodo/kitodo-production/wiki/FAQs#wie-werden-die-metadaten-aus-datenquellen-importiert) 
 
