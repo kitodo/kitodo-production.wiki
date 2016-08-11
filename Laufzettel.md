@@ -3,6 +3,7 @@ In Kitodo.Production besteht die Möglichkeit, nach dem Anlegen eines [Vorgangs]
 
 # Laufzettel drucken 
 Es gibt zwei Möglichkeiten, den Druck von Laufzetteln in Kitodo.Production auszulösen. Zum einen nach dem Anlegen eines Vorgangs (siehe: [Weiteren Vorgang anlegen](https://github.com/kitodo/kitodo-production/wiki/Neuen-Vorgang-anlegen#weiteren-vorgang-anlegen)). Zum anderen kann in der Trefferliste von _Vorgang suchen_ ein Laufzettel jedes angezeigten Vorgangs aufgerufen werden. 
+
 ![](images/Laufzettel3.jpg)
 
 
