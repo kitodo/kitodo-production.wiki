@@ -1,5 +1,7 @@
+# Einleitung
 In Kitodo.Production besteht die Möglichkeit, nach dem Anlegen eines [Vorgangs](https://github.com/kitodo/kitodo-production/wiki/Vorgang) einen Laufzettel zu erstellen, der die wichtigsten Informationen eines Vorgangs (Vorgangstitel, Signatur, ...) beinhaltet.
 
+# Konfiguration
 Das Layout oder die Inhalte des Laufzettels kann in Kitodo.Production jedoch nicht bearbeitet werden. Die Laufzettelvorlagen werden im Hintergrund gespeichert und können in Kitodo.Production unter dem Menüpunkt Laufzettel angezeigt werden:
 
 ![](images/Laufzettel1.jpg)
@@ -12,3 +14,7 @@ Eine Beispiel-Datei findet sich unter: [https://github.com/kitodo/kitodo-product
 ![](images/Laufzettel2.jpg)
 
 In der Goobi-Mailing-Liste gibt es einen Thread zu diesem Thema: https://maillist.slub-dresden.de/pipermail/goobi-community/Week-of-Mon-20130923/000310.html. 
+
+# Laufzettel drucken 
+Es gibt zwei Möglichkeiten, den Druck von Laufzetteln in Kitodo.Production auszulösen. Zum einen nach dem Anlegen eines Vorgangs (siehe: [Weiteren Vorgang anlegen](https://github.com/kitodo/kitodo-production/wiki/Neuen-Vorgang-anlegen#weiteren-vorgang-anlegen)). Zum anderen kann in der Trefferliste von _Vorgang suchen_ ein Laufzettel jedes angezeigten Vorgangs aufgerufen werden. 
+![](images/Laufzettel3.jpg)
