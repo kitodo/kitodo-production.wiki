@@ -178,3 +178,10 @@ Wenn die Strukturelemente und deren Metadaten gleicher oder ähnlicher Vorgänge
 
 [1] https://github.com/kitodo/kitodo-production/wiki/Kopieren-von-Strukturelmenten-und-deren-Metadaten-in-einer-meta.xml-Datei
 
+--- 
+
+### Unterstützt Kitodo.Production UTF-8? 
+
+Kitodo.Production unterstützt UTF-8 und es können Sonderzeichen wie das sorbische Ṕ, ṕ, Ẃ, ẃ oder auch nicht-lateinische Schriftzeichen [1] verarbeitet werden. Die Eingabe im Metadateneditor wird jedoch nicht unterstützt. Daher müssen Sonderzeichen, die nicht auf der Tastatur vorhanden sind, aus anderen Systemen kopiert und eingefügt oder mit Tastenkombinationen eingegeben werden. 
+
+[1] https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-von-Titeln-in-nicht-lateinischer-Sprache
