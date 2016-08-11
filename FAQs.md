@@ -44,7 +44,7 @@ In der Installationsanleitung finden sich Informationen zu diesem Thema an zwei 
 
 ---
 
-### Ist es möglich, mehrere Regelsätze in Kitodo zu nutzen?
+### Ist es möglich, mehrere Regelsätze in Kitodo.Production zu nutzen?
 
 Es ist möglich, mehrere Regelsätze für eine Institution zu erstellen. Die Regelsätze müssen in dem dafür vorgesehenen Ordner [1] vorliegen. In der Produktionsvorlage kann der Regelsatz ausgewählt werden [2].
 
