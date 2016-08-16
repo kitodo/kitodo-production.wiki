@@ -76,6 +76,10 @@ Durch die Spalten _Dateiname_, _Neuer Dateiname_ und _Pfad_ lässt sich schon vo
 
 ![](images/Advanced_Renamer_01.jpg)
 
+Über _Hinzufügen_ / _Ordner_ kann der übergeordnete Ordner ausgewählt werden. Alle enthaltenen Unterordner werden bei der Anzeige der Dateien berücksichtigt. 
+
+![](images/Advanced_Renamer_05.jpg)
+
 Mit dem Button _Starte Batch-Vorgang_ wird die Umbenennung ausgelöst. 
 
 ![](images/Advanced_Renamer_04.jpg)
