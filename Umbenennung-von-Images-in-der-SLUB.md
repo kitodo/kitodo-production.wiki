@@ -1,4 +1,4 @@
-## Einleitung
+# Einleitung
 
 In der SLUB werden die Images eines Vorgangs nach einem bestimmten Muster benannt (acht Stellen, jeweils um eine Stelle erhöht und tif klein geschrieben): 
 
@@ -10,8 +10,9 @@ In der SLUB werden die Images eines Vorgangs nach einem bestimmten Muster benann
 
 Auch nach Korrekturen muss diese Regel eingehalten werden. In der SLUB wird für das Batch-Umbenennen die Software IrfanView genutzt. Auf dieser Seite wird beschriben, wie sie angewendet wird und welche Voreinstellungen vorgenommen werden müssen. 
 
-**HINWEIS**: Wenn Dateien in mehreren Ordnern gleichzeitig umbenannt werden sollen, empfiehlt sich der [Advanced Renamer](https://advancedrenamer.com/). Mit diesem Programm können über den Befehl `<Inc NrDir:00000001>.<Ext>` Dateien in mehreren Unterordnern Kitodo-konform umbenannt werden. 
 
+
+# Umbenennen von Images in einem Ordner mit IrfanView
 ## Voreinstellungen
 
 Zuerst wird die Batch-Funktion von IrfanView aufgerufen: 
@@ -65,3 +66,16 @@ Hier muss der Ordner ausgewählt werden, in dem sich die Images befinden, welche
 Die Dateien werden in dem großen Fenster angezeigt. Um sie umbenennen zu können, müssen diese jedoch in dem kleineren Fenster darunter angezeigt werden. Dies wird erreicht durch die Buttons *Hinzufügen* und *Alle hinzufgen*. Mit den Buttons *Entfernen*, *Alle entfernen* können Dateien wieder aus dem Fenster entfernt werden. 
 
 Wenn alle Dateien korrekt sortiert angezeigt werden und die Voreinstellungen korrekt sind, wird mit *Start* der Batch-Umbenennungsprozess gestartet.
+
+
+# Umbenennen von Images in mehreren Ordnern mit Advanced Renamer
+
+Wenn Images in mehreren Ordnern gleichzeitig jeweils ab 00000001.tif, 00000002.tif, ... benannt werden sollen, bietet sich der Advanced Renamer an. Der Befehl `<IncNrDir>` unter _Methode hinzufügen_ / _Neuer Name_ ermöglicht es, Nummern pro Ordner hochzuzählen. 
+
+Durch die Spalten _Dateiname_, _Neuer Dateiname_ und _Pfad_ lässt sich schon vor dem Auslösen des Batchs sehr gut erkennen, ob die gewählten Einstellungen korrekt sind. 
+
+![](images/Advanced_Renamer_01.jpg)
+
+Mit dem Button _Starte Batch-Vorgang_ wird die Umbenennung ausgelöst. 
+
+![](images/Advanced_Renamer_04.jpg)
