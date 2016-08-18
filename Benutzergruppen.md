@@ -9,10 +9,13 @@ Beispiele für Benutzergruppen in der SLUB:
 
 * Administration
 * Imagenachbearbeitung
-* Scanner
+* Import DMS
+* LZA Validierung
 * Metadaten
+* OCR
 * Prozessverwaltung
 * Qualitätskontrolle
-* Import DMS
+* Scanner
+
 
 Beispiele für Benutzergruppen in der Staats und Universitätsbibliothek Hamburg finden sich unter [Allgemeines zum Workflow (PDF)](https://github.com/kitodo/kitodo-production/wiki/Staats--und-Universit%C3%A4tsbibliothek-Hamburg-Carl-von-Ossietzky#allgemeines-zum-workflow-pdf). 
