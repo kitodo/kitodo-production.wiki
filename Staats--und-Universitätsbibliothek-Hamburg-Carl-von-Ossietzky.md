@@ -13,7 +13,7 @@ In der Anwenderdokumentation der _Staats- und Universitätsbibliothek Hamburg Ca
 
 ---
 
-#####_[Allgemeines zum Workflow (PDF)](SUBHH_Doku/Allgemeines zum Workflow_Medienwerkstatt.pdf)_
+#####_[Allgemeines zum Workflow (PDF)](SUBHH_Doku/Allgemeines_zum_Workflow_Medienwerkstatt.pdf)_
 
 In diesem Dokument wird beschrieben, wie Workflows definiert werden und welche Benutzergruppen verwendet werden. 
 
