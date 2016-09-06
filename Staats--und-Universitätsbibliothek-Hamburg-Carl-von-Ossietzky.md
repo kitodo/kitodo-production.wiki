@@ -29,7 +29,7 @@ Siehe auch: [Neuen Vorgang anlegen](https://github.com/kitodo/kitodo-production/
 
 ---
 
-#####_[Scanaufträge annehmen und ausführen (PDF)](SUBHH_Doku/Scanauftraege_annehmen_und_ausführen_Medienwerkstatt.pdf)_
+#####_[Scanauftraege annehmen und ausführen (PDF)](SUBHH_Doku/Scanauftraege_annehmen_und_ausfuehren_Medienwerkstatt.pdf)_
 
 In diesem Dokument wird beschrieben, wie die Scan-Aufgabe übernommen und abgeschlossen wird. Zudem enthält es Scanner-spezifische Hinweise. 
 
