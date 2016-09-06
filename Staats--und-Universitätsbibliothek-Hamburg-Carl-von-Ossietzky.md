@@ -45,7 +45,7 @@ Siehe auch: [Paginieren](https://github.com/kitodo/kitodo-production/wiki/Pagini
 
 ---
 
-#####_[Suche nach Vorgängen über Filter (PDF)](SUBHH_Doku/Suche_nach_Vorgängen_über_Filter_Medienwerkstatt.pdf)_
+#####_[Suche nach Vorgängen über Filter (PDF)](SUBHH_Doku/Suche_nach_Vorgaengen_ueber_Filter_Medienwerkstatt.pdf)_
 
 In diesem Dokument wird die Suche über Filter beschrieben. 
 
