@@ -1,5 +1,4 @@
-In der Anwenderdokumentation der Württembergischen Landesbibliothek Stuttgart (WLB) wird der Workflow von Digitalisierungsprojekten beschrieben. Sie wird für interne Schulungen von Mitarbeitern genutzt.
-
+In der Anwenderdokumentation der Württembergischen Landesbibliothek Stuttgart (WLB) wird der Workflow von Digitalisierungsprojekten beschrieben. Sie wird Mitarbeitern zur Verfügung gestellt, die zum ersten Mal mit Kitodo.Production arbeiten. 
 
 ---
 
@@ -18,6 +17,6 @@ In der Anwenderdokumentation der Württembergischen Landesbibliothek Stuttgart (
 
 In diesem Dokument wird die Bearbeitung von Digitalisaten in Kitodo.Production in der WLB beschrieben. 
 
-Siehe auch: [Bearbeitung Aufgabe](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Aufgabe), [Aufgaben Einstellungen](https://github.com/kitodo/kitodo-production/wiki/Aufgaben-Einstellungen)
+Siehe auch: [Neuen Vorgang anlegen](https://github.com/kitodo/kitodo-production/wiki/Neuen-Vorgang-anlegen), [Erfassen der Meta und Strukturdaten](https://github.com/kitodo/kitodo-production/wiki/Erfassen-der-Meta--und-Strukturdaten)
 
 ---
