@@ -53,7 +53,7 @@ Siehe auch: [Suche und Filtern](https://github.com/kitodo/kitodo-production/wiki
 
 ---
 
-#####_[Hinweise für die Erfassung der Struktur- und Metadaten (PDF)](SUBHH_Doku/Hinweise_für_die_Erfassung_der_Struktur_und_Metadaten_Medienwerkstatt.pdf)_
+#####_[Hinweise für die Erfassung der Struktur- und Metadaten (PDF)](SUBHH_Doku/Hinweise_fuer_die_Erfassung_der_Struktur_und_Metadaten_Medienwerkstatt.pdf)_
 
 Dieses Dokument beschreibt die Erfassung der Meta- und Strukturdaten und enthält Tipps und Tricks für die praktische Anwendung.
 
