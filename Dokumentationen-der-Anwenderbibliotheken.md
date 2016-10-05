@@ -8,3 +8,5 @@ Die Anwenderdokumentationen bieten zudem Einblicke in die jeweilige Nutzung von 
 [Staatsbibliothek zu Berlin - Preußischer Kulturbesitz](https://github.com/kitodo/kitodo-production/wiki/Staatsbibliothek-zu-Berlin---Preu%C3%9Fischer-Kulturbesitz)
 
 [Universitätsbibliothek Mannheim](https://github.com/kitodo/kitodo-production/wiki/Universit%C3%A4tsbibliothek-Mannheim)
+
+[Württembergische Landesbibliothek Stuttgart](https://github.com/kitodo/kitodo-production/wiki/W%C3%BCrttembergische-Landesbibliothek-Stuttgart)
