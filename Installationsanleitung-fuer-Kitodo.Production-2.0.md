@@ -30,22 +30,21 @@ Stand: Oktober 2016.
 - `JAVA_OPTS="-Djava.awt.headless=true -Xmx1920m -XX:MaxPermSize=128m -XX:+UseConcMarkSweepGC"`
 - Tomcat-Dienst neustarten
 
-##5. Datenbank für Kitodo anlegen
-
-- Schema [schema.sql von Github](https://github.com/kitodo/kitodo-production/tree/kitodo-2.0.0/Goobi/setup/) herunterladen
-- Vorlage [default.sql von Github](https://github.com/kitodo/kitodo-production/tree/kitodo-2.0.0/Goobi/setup/) herunterladen
-- Dateikodierung beachten (muss UTF-8 sein)!
-- `mysql -ukitodo -Dkitodo --password=kitodo < schema.sql`
-- `mysql -ukitodo -Dkitodo --password=kitodo < default.sql`
-
-##6. Kitodo.Production WAR-Datei von Github ins `webapps` Verzeichnis des Tomcat kopieren
+##5. Kitodo.Production WAR-Datei von Github ins `webapps` Verzeichnis des Tomcat kopieren
 
 - Deployment läuft automatisch
 - `WEB-INF/classes/hibernate.cfg.xml` anpassen
   - `hibernate.connection.url`
   - `hibernate.connection.username`
   - `hibernate.connection.password`
-- ggf. den Tomcat neu starten, damit die geänderten Werte übernommen werden
+
+##6. Datenbank für Kitodo anlegen
+
+- DatenbankSchema (schema.sql) und Beispieldaten (default.sql) aus Unterverzeichnis `database-setup` der entpackten Kitodo Anwendung einspielen:
+ - `mysql -ukitodo -Dkitodo --password=kitodo < schema.sql`
+ - `mysql -ukitodo -Dkitodo --password=kitodo < default.sql`
+- Tomcat neu starten, damit die erstellte Datenbank gefunden und genutzt werden kann
+
 
 # Grundkonfiguration
 
@@ -235,7 +234,7 @@ Stand: Oktober 2016.
 - `docket.xsl` aus `WEB-INF/classes/` in das in `goobi_config.properties` angegebene `xsltFolder` verschieben
 
 ##7. Schritt:
-- Shell-Skripte unter `Goobi/scripts/*.sh` von [Github](https://github.com/kitodo/kitodo-production/tree/kitodo-2.0.0/Goobi/scripts/) an die in `goobi_config.properties` angegebenen Stellen (`script_*`) legen, Ausführungsrechte geben und ggf. anpassen
+- Shell-Skripte (*.sh) aus dem Unterverzeichnis `scripts` der deployten Kitodo Anwendung in `goobi_config.properties` angegebenen Stellen (`script_*`) legen, Ausführungsrechte geben und ggf. anpassen
 
 ##8. _Optional_: 
 - Verzeichnis `pages/imagesTemp/` in der WebApp als symbolischen Link auf ein temporäres Verzeichnis anlegen
