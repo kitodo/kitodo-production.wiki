@@ -106,7 +106,7 @@ Stand: Oktober 2016.
 - Alle `goobi_*.xml` und `modules.xml` aus `WEB-INF/classes/` in das in `goobi_config.properties` angegebene `KonfigurationVerzeichnis` kopieren 
 
 ##6. Schritt
-- `docket.xsl` und docket_multipage.xsl aus `WEB-INF/classes/` in das in `goobi_config.properties` angegebene `xsltFolder` verschieben
+- `docket.xsl` und `docket_multipage.xsl` aus `WEB-INF/classes/` in das in `goobi_config.properties` angegebene `xsltFolder` verschieben
 
 ##7. Schritt:
 - Shell-Skripte (*.sh) aus dem Unterverzeichnis `scripts` der deployten Kitodo Anwendung in `goobi_config.properties` angegebenen Stellen (`script_*`) legen, Ausführungsrechte geben und ggf. anpassen
