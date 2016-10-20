@@ -66,7 +66,7 @@ Stand: Oktober 2016.
 - `/usr/local/kitodo/scripts/` (Shell-Skripte)
 - `/usr/local/kitodo/swap/` (*) (ausgelagerte Vorgänge)
 - `/usr/local/kitodo/temp/` (*) (Temporäre Dateien)
-- `/usr/local/kitodo/users/` (Benutzer-Verzeichnisse)
+- `/usr/local/kitodo/users/` (*) (Benutzer-Verzeichnisse)
 - `/usr/local/kitodo/xslt/` (XSL-Stylesheets)
 
 ##2. Zugriffsrechte für Tomcat-User (z.B. tomcat7) für die Verzeichnisse anpassen
