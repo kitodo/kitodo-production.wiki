@@ -156,12 +156,11 @@ Die WAR-Datei findet man auf https://github.com/kitodo/kitodo-production/release
 # Plugins installieren
 
 ##1. OPAC-Import-Plugin
-- Datei `PicaPlugin.jar` aus dem `plugin/opac` Unterverzeichnis der deployten Kitodo Anwendung im Tomcat in das Unterverzeichnis `opac` des in `goobi_config.properties` angegebenen `pluginFolder` kopieren
+- Datei `PicaPlugin.jar` aus dem `plugin/opac` Unterverzeichnis der deployten Kitodo Anwendung im Tomcat in das Unterverzeichnis `opac` des in `goobi_config.properties` angegebenen `pluginFolder` kopieren (_zu klären: warum kopieren statt direkt auf die installierte Datei zu verweisen?_)
 - `goobi_opac.xml` im KonfigurationVerzeichnis anpassen
  - Überprüfen, ob eigener Verbundkatalog in `<catalogue>` definiert ist
  - `<doctypes>` nach Bedarf um eigene Dokumenttypen aus PICA 0500/002@ ergänzen
  - `<beautify>` nach Bedarf um eigene Konditionen ergänzen
 
 ##2. Pica-Massimport-Plugin
-- Datei `PicaMassImport.jar` aus dem `plugin/import` Unterverzeichnis der deployten Kitodo Anwendung im Tomcat in das Unterverzeichnis `import` des in `goobi_config.properties` angegebenen `pluginFolder` kopieren
-
+- Datei `PicaMassImport.jar` aus dem `plugin/import` Unterverzeichnis der deployten Kitodo Anwendung im Tomcat in das Unterverzeichnis `import` des in `goobi_config.properties` angegebenen `pluginFolder` kopieren (_zu klären: warum kopieren statt direkt auf die installierte Datei zu verweisen?_)
