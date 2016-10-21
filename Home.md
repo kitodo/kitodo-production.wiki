@@ -12,7 +12,7 @@ Diese Seite enthält Links zu den Anwenderdokumentationen einzelner Bibliotheken
 
 Diese Seite enthält Informationen für Benutzer, die Kitodo.Production installieren wollen. 
 
-[Anwendungsfälle und weitere Themen](https://github.com/kitodo/kitodo-production/wiki/Anwendungsfaelle-und-weitere-Themen): 
+[Anwendungsfälle und weitere Themen](https://github.com/kitodo/kitodo-production/wiki/Anwendungsfälle-und-weitere-Themen): 
 
 Diese Seite enthält Links zu Anwenderthemen. 
 
