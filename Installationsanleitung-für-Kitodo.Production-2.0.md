@@ -73,7 +73,7 @@ Die WAR-Datei findet man auf https://github.com/kitodo/kitodo-production/release
 - `/usr/local/kitodo/users/` (*) (Benutzer-Verzeichnisse)
 - `/usr/local/kitodo/xslt/` (XSL-Stylesheets)
 
-##2. Zugriffsrechte für Tomcat-User (z.B. tomcat7) für die Verzeichnisse anpassen
+##2. Zugriffsrechte für Tomcat-User (z. B. tomcat7) für die Verzeichnisse anpassen
 
 - Lese-/Schreibzugriff als auch Ausführungsrecht für mit * markierte Verzeichnisse
 - Lesezugriff und Ausführungsrecht für alle anderen Verzeichnisse
@@ -128,7 +128,7 @@ Die WAR-Datei findet man auf https://github.com/kitodo/kitodo-production/release
   - `ughbinding` bestimmt, ob der Wert in der meta.xml gespeichert wird
   - `metadata` bestimmt, in welches Metadatenfeld der Wert gespeichert werden soll
   - `required` definiert Pflichtfelder
-  - `docstruct="topstruct"` speichert den Wert im obersten Strukturelement (z.B. mehrbändiges Werk), docstruct="firstchild" speichert den Wert im ersten Kind-Strukturelement (z.B. Band)
+  - `docstruct="topstruct"` speichert den Wert im obersten Strukturelement (z. B. mehrbändiges Werk), docstruct="firstchild" speichert den Wert im ersten Kind-Strukturelement (z. B. Band)
 - `<processtitle>` bestimmt die Bildungsvorschrift für Vorgangstitel
 - `<opac use="true">` definiert, ob ein Katalogimport möglich sein soll
 - `<catalogue>` gibt den Standard-Katalog aus goobi_opac.xml an
