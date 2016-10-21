@@ -16,7 +16,7 @@ Diese Seite enthält Informationen für Benutzer, die Kitodo.Production installi
 
 Diese Seite enthält Links zu Anwenderthemen. 
 
-[Entwicklungswünsche](https://github.com/kitodo/kitodo-production/wiki/Entwicklungswuensche): 
+[Entwicklungswünsche](https://github.com/kitodo/kitodo-production/wiki/Entwicklungswünsche): 
 
 Diese Seite enthält Links zu Seiten mit Entwicklungswünschen und Verbesserungsvorschlägen. 
 
