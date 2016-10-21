@@ -164,3 +164,8 @@ Die WAR-Datei findet man auf https://github.com/kitodo/kitodo-production/release
 
 ##2. Pica-Massimport-Plugin
 - Datei `PicaMassImport.jar` aus dem `plugin/import` Unterverzeichnis der deployten Kitodo Anwendung im Tomcat in das Unterverzeichnis `import` des in `goobi_config.properties` angegebenen `pluginFolder` kopieren (_zu klären: warum kopieren statt direkt auf die installierte Datei zu verweisen?_)
+
+# Upgrade auf Kitodo 2.0
+
+Bedingt durch die Namensänderung sind bei einem Upgrade einige Dinge zu beachten.
+_Ein paar davon sind Pflicht, andere wie beispielsweise die Umbenennung von existierenden Verzeichnissen sind Kür. Offen: genaue Beschreibung, empfohlene Vorgehensweise._
