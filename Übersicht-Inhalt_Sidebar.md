@@ -6,7 +6,7 @@
 
 [Installationsanleitung für Kitodo.Production 1.10](https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung-f%C3%BCr-Kitodo.Production-1.10)
 
-[Anwendungsfälle und weitere Themen](https://github.com/kitodo/kitodo-production/wiki/Anwendungsfaelle-und-weitere-Themen)
+[Anwendungsfälle und weitere Themen](https://github.com/kitodo/kitodo-production/wiki/Anwendungsfälle-und-weitere-Themen)
 
 [Entwicklungswünsche](https://github.com/kitodo/kitodo-production/wiki/Entwicklungswünsche)
 
