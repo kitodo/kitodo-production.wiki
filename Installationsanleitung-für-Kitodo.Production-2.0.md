@@ -10,7 +10,7 @@ Stand: Oktober 2016.
 
 - OpenJDK7
 - Tomcat7
-- MySQL-Server 5.5
+- MySQL-Server 5.5 (alternativ, empfohlen: MariaDB)
 
 ##2. MySQL-Konfiguration für InnoDB anpassen (in `/etc/mysql/my.cnf`)
 
