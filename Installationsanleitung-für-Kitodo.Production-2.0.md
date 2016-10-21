@@ -30,6 +30,8 @@ Stand: Oktober 2016.
 - `JAVA_OPTS="-Djava.awt.headless=true -Xmx1920m -XX:MaxPermSize=128m -XX:+UseConcMarkSweepGC"`
 - Tomcat-Dienst neustarten
 
+Hinweis: Wenn unter Tomcat neben Kitodo.Production noch weitere Applikationen (beispielsweise Solr für Kitodo.Presentation) laufen, dann reicht sollte ein größerer Wert für MaxPermSize konfiguriert werden, beispielsweise `-XX:MaxPermSize=256m`.
+
 ##5. Kitodo.Production WAR-Datei von Github ins `webapps` Verzeichnis des Tomcat kopieren
 
 - Deployment läuft automatisch
