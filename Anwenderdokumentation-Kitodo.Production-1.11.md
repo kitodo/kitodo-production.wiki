@@ -29,7 +29,7 @@ Kitodo.Production dient der Workflowgestaltung und -steuerung von Digitalisierun
 
 [Digitale Kollektionen](https://github.com/kitodo/kitodo-production/wiki/Digitale-Kollektionen)
 
-[Hauptmenueleiste](https://github.com/kitodo/kitodo-production/wiki/Hauptmenueleiste)
+[Hauptmenüleiste](https://github.com/kitodo/kitodo-production/wiki/Hauptmenüleiste)
 
 [Homeverzeichnis](https://github.com/kitodo/kitodo-production/wiki/Homeverzeichnis)
 
