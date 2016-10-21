@@ -6,7 +6,7 @@ Stand: Oktober 2016.
 
 # Grundinstallation
 
-##1. Debian 8 installieren
+##1. Debian 8 (Jessie) installieren
 
 - OpenJDK7
 - Tomcat7
@@ -32,7 +32,9 @@ Stand: Oktober 2016.
 
 Hinweis: Wenn unter Tomcat neben Kitodo.Production noch weitere Applikationen (beispielsweise Solr für Kitodo.Presentation) laufen, dann sollte ein größerer Wert für MaxPermSize konfiguriert werden, beispielsweise `-XX:MaxPermSize=256m`.
 
-##5. Kitodo.Production WAR-Datei von Github ins `webapps` Verzeichnis des Tomcat kopieren
+##5. Kitodo.Production WAR-Datei von GitHub ins `webapps` Verzeichnis des Tomcat kopieren
+
+Die WAR-Datei findet man auf https://github.com/kitodo/kitodo-production/releases, und man kopiert sie bei Debian nach `/var/lib/tomcat7/webapps/`.
 
 - Deployment läuft automatisch
 - `WEB-INF/classes/hibernate.cfg.xml` anpassen
