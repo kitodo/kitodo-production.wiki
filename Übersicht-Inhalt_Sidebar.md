@@ -8,7 +8,7 @@
 
 [Anwendungsfälle und weitere Themen](https://github.com/kitodo/kitodo-production/wiki/Anwendungsfaelle-und-weitere-Themen)
 
-[Entwicklungswuensche](https://github.com/kitodo/kitodo-production/wiki/Entwicklungswuensche)
+[Entwicklungswünsche](https://github.com/kitodo/kitodo-production/wiki/Entwicklungswünsche)
 
 [Zeutschel Dokumentation](https://github.com/kitodo/kitodo-production/wiki/Zeutschel-Dokumentation)
 
