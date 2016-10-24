@@ -10,7 +10,7 @@ Stand: Oktober 2016.
 
 - OpenJDK7
 - Tomcat7
-- MySQL-Server 5.5 (alternativ, empfohlen: MariaDB)
+- MySQL-Server 5.5 / MariaDB
 
 ##2. MySQL-Konfiguration für InnoDB anpassen (in `/etc/mysql/my.cnf`)
 
@@ -110,7 +110,7 @@ Die WAR-Datei findet man auf https://github.com/kitodo/kitodo-production/release
 - Alle `goobi_*.xml` und `modules.xml` aus `WEB-INF/classes/` in das in `goobi_config.properties` angegebene `KonfigurationVerzeichnis` kopieren 
 
 ##6. Schritt
-- `docket.xsl` und `docket_multipage.xsl` aus `WEB-INF/classes/` in das in `goobi_config.properties` angegebene `xsltFolder` verschieben
+- `docket.xsl` und `docket_multipage.xsl` aus `WEB-INF/classes/` in das in `goobi_config.properties` angegebene `xsltFolder` kopieren
 
 ##7. Schritt:
 - Shell-Skripte (*.sh) aus dem Unterverzeichnis `scripts` der deployten Kitodo Anwendung in `goobi_config.properties` angegebenen Stellen (`script_*`) legen, Ausführungsrechte geben und ggf. anpassen
@@ -156,16 +156,11 @@ Die WAR-Datei findet man auf https://github.com/kitodo/kitodo-production/release
 # Plugins installieren
 
 ##1. OPAC-Import-Plugin
-- Datei `PicaPlugin.jar` aus dem `plugin/opac` Unterverzeichnis der deployten Kitodo Anwendung im Tomcat in das Unterverzeichnis `opac` des in `goobi_config.properties` angegebenen `pluginFolder` kopieren (_zu klären: warum kopieren statt direkt auf die installierte Datei zu verweisen?_)
+- Datei `PicaPlugin.jar` aus dem `plugin/opac` Unterverzeichnis der deployten Kitodo Anwendung im Tomcat in das Unterverzeichnis `opac` des in `goobi_config.properties` angegebenen `pluginFolder` kopieren oder unter Beibehaltung des Namens zu verlinken
 - `goobi_opac.xml` im KonfigurationVerzeichnis anpassen
  - Überprüfen, ob eigener Verbundkatalog in `<catalogue>` definiert ist
  - `<doctypes>` nach Bedarf um eigene Dokumenttypen aus PICA 0500/002@ ergänzen
  - `<beautify>` nach Bedarf um eigene Konditionen ergänzen
 
 ##2. Pica-Massimport-Plugin
-- Datei `PicaMassImport.jar` aus dem `plugin/import` Unterverzeichnis der deployten Kitodo Anwendung im Tomcat in das Unterverzeichnis `import` des in `goobi_config.properties` angegebenen `pluginFolder` kopieren (_zu klären: warum kopieren statt direkt auf die installierte Datei zu verweisen?_)
-
-# Upgrade auf Kitodo 2.0
-
-Bedingt durch die Namensänderung sind bei einem Upgrade einige Dinge zu beachten.
-_Ein paar davon sind Pflicht, andere wie beispielsweise die Umbenennung von existierenden Verzeichnissen sind Kür. Offen: genaue Beschreibung, empfohlene Vorgehensweise._
+- Datei `PicaMassImport.jar` aus dem `plugin/import` Unterverzeichnis der deployten Kitodo Anwendung im Tomcat in das Unterverzeichnis `import` des in `goobi_config.properties` angegebenen `pluginFolder` kopieren oder unter Beibehaltung des Namens zu verlinken
