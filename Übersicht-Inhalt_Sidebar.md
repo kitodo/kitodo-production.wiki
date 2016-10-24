@@ -4,7 +4,7 @@
 
 [Dokumentationen der Anwenderbibliotheken](https://github.com/kitodo/kitodo-production/wiki/Dokumentationen-der-Anwenderbibliotheken)
 
-[Installationsanleitung für Kitodo.Production 1.10](https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung-f%C3%BCr-Kitodo.Production-1.10)
+[Installationsanleitung](https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung)
 
 [Anwendungsfälle und weitere Themen](https://github.com/kitodo/kitodo-production/wiki/Anwendungsfälle-und-weitere-Themen)
 
