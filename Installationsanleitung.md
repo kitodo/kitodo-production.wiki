@@ -4,4 +4,4 @@ Diese Seite enthält Informationen für Benutzer, die die aktuelle Version von K
 
 [Installationsanleitung für Kitodo.Production 2.0](https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung-f%C3%BCr-Kitodo.Production-2.0): 
 
-Diese Seite ist aktuell in Arbeit und beschreibt die Installation der zukünftigen Version von 'Kitodo.Production.
+Diese Seite ist aktuell in Arbeit und beschreibt die Installation der zukünftigen Version von Kitodo.Production.
