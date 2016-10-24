@@ -138,6 +138,12 @@ Zu diesem Befehl liegen keine gesicherten Informationen vor.
 
 Zu diesem Befehl liegen keine gesicherten Informationen vor.
 
+*export*
+
+	action:export [exportOcr:{false|true}]
+
+Mit diesem Befehl werden die Vorgänge eines Trefferset exportiert, wahlweise mit oder ohne OCR. _(TODO: Beschreibung überprüfen, bisher nicht verifiziert)_
+
 *exportDms*: 
 
 	action:exportDms exportImages:false
