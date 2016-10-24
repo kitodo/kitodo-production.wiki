@@ -140,9 +140,9 @@ Zu diesem Befehl liegen keine gesicherten Informationen vor.
 
 *export*
 
-	action:export [exportOcr:{false|true}]
+	action:export exportImages:{true|false} exportOcr:{false|true}
 
-Mit diesem Befehl werden die Vorgänge eines Trefferset exportiert, wahlweise mit oder ohne OCR. _(TODO: Beschreibung überprüfen, bisher nicht verifiziert)_
+Mit diesem Befehl werden die Vorgänge eines Trefferset exportiert, über die Parameter `exportImages` und `exportOcr` kann man bestimmen, ob die Bilddaten und / oder OCR Daten mit exportiert werden oder nicht.
 
 *exportDms*: 
 
