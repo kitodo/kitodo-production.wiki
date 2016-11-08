@@ -57,37 +57,40 @@ beinhaltet Informationen darüber, welche Felder (Titel, Autor, Signatur, ...) b
 		<project name="default">
 			<createNewProcess>
 				<itemlist>
-					<item from="werk" multiselect="true"> Artist
+					<item from="werk"> Artist
 						<select label="SLUB"> Sächsische Landesbibliothek - Staats- und Universitätsbibliothek Dresden, Germany </select>
 					</item>
-					<item from="werk" multiselect="false" isdoctype="monograph|manuscript|newspaper" required="true" ughbinding="true" docstruct="topstruct" metadata="slub_script">Schrifttyp
+
+					<!-- Schrifttyp -->
+					<item from="werk" isdoctype="monograph|manuscript|newspaper" required="true" ughbinding="true" docstruct="topstruct" metadata="slub_script">Schrifttyp
 						<select label="Antiqua">Antiqua</select>
 						<select label="Fraktur">Fraktur</select>
 						<select label="keine OCR">keine_OCR</select>
 					</item>
-					<item from="werk" multiselect="false" isdoctype="periodical|multivolume" required="true" ughbinding="true" docstruct="firstchild" metadata="slub_script">Schrifttyp
+					<item from="werk" isdoctype="periodical|multivolume" required="true" ughbinding="true" docstruct="firstchild" metadata="slub_script">Schrifttyp
 						<select label="Antiqua">Antiqua</select>
 						<select label="Fraktur">Fraktur</select>
 						<select label="keine OCR">keine_OCR</select>
-					</item>
-					<!-- bundle -->
+					 </item>
+
+					<!-- Konvolut -->
 					<item from="werk" isdoctype="bundle" required="true" ughbinding="true" docstruct="firstchild" metadata="slub_script">Schrifttyp
-						<select label="keine OCR">keine_OCR</select>
+                    <select label="keine OCR">keine_OCR</select>
 					</item>
-					<item from="werk" isdoctype="bundle" ughbinding="true" docstruct="firstchild" metadata="slub_footer">Fußleiste
-						<select label="slubdfgkozemar">slubdfgkozemar</select>
-					</item>
-					<item from="werk" isdoctype="bundle" ughbinding="true" docstruct="firstchild" metadata="slub_Finance">Förderer
-						<select label="Deutsche Forschungsgemeinschaft">Deutsche Forschungsgemeinschaft</select>
-					</item>
-					<!-- default title -->
+
+					<!-- Besitzer der Vorlage -->
+					<item from="werk" isdoctype="monograph|manuscript|newspaper" ughbinding="true" metadata="slub_ownerOrig" docstruct="topstruct">Besitzer der Vorlage</item>
+					<item from="werk" isdoctype="multivolume|periodical" ughbinding="true" metadata="slub_ownerOrig" docstruct="firstchild">Besitzer der Vorlage</item>
+
+					<!-- Titel -->
 					<item from="vorlage" isdoctype="monograph|multivolume|periodical|manuscript|newspaper" required="true" ughbinding="true" docstruct="topstruct" metadata="TitleDocMain"> Titel </item>
 					<item from="vorlage" isdoctype="monograph|multivolume|periodical|manuscript|newspaper" required="true" ughbinding="true" docstruct="topstruct" metadata="TitleDocMainShort"> Titel (Sortierung)</item>
-					<!-- title for bundle -->
+					<!-- Titel für Konvolut -->
 					<item from="vorlage" isdoctype="bundle" required="true" ughbinding="true" docstruct="topstruct" metadata="TitleDocMain">Titel Konvolut</item>
-					<!-- authors and creators-->
-					<item from="vorlage" isdoctype="monograph|multivolume|periodical|manuscript" ughbinding="true" docstruct="topstruct" metadata="ListOfCreators"> Autoren </item>
-					<!-- identifer -->
+
+					<!-- Urheber -->
+ 					<item from="vorlage" isdoctype="monograph|multivolume|periodical|manuscript" ughbinding="true" docstruct="topstruct" metadata="ListOfCreators"> Autoren </item>
+					<!-- Identifikator -->
 					<item from="werk" isnotdoctype="periodical|newspaper" ughbinding="true" metadata="TSL_ATS" docstruct="topstruct">ATS</item>
 					<item from="werk" isdoctype="periodical|newspaper" ughbinding="true" metadata="TSL_ATS" docstruct="topstruct">TSL</item>
 					<item from="vorlage" isdoctype="multivolume" ughbinding="true" docstruct="topstruct" metadata="CatalogIDSource"> PPN analog c-Satz </item>
@@ -99,10 +102,11 @@ beinhaltet Informationen darüber, welche Felder (Titel, Autor, Signatur, ...) b
 					<item from="werk" isdoctype="periodical|newspaper" ughbinding="true" docstruct="topstruct" metadata="ISSN"> ISSN </item>
 					<item from="vorlage" isdoctype="periodical" ughbinding="true" docstruct="firstchild" metadata="CatalogIDSource"> PPN analog Band </item>
 					<item from="werk" required="true" isdoctype="periodical" ughbinding="true" docstruct="firstchild" metadata="CatalogIDDigital"> PPN digital Band </item>
-					<item from="vorlage" isdoctype="bundle" required="true" ughbinding="true" docstruct="topstruct" metadata="CatalogIDDigital">Identifier Konvolut</item>
-					<item from="werk" isdoctype="bundle" required="true" ughbinding="true" docstruct="firstchild" metadata="CatalogIDDigital">Identifier Mappe</item>
+					<item from="vorlage" isdoctype="bundle" required="true" ughbinding="true" docstruct="topstruct" metadata="CatalogIDDigital">Identifikator Konvolut</item>
+					<item from="werk" isdoctype="bundle" required="true" ughbinding="true" docstruct="firstchild" metadata="CatalogIDDigital">Identifikator Mappe</item>
 					<item from="vorlage" isdoctype="newspaper" ughbinding="true" docstruct="topstruct" metadata="CatalogIDPeriodicalDB">ZDB-ID</item>
-					<!--title, number and authors for multivolumes and periodicals -->
+
+					<!--Informationen für Bände -->
 					<item from="vorlage" isdoctype="multivolume" ughbinding="true" docstruct="firstchild" metadata="TitleDocMain"> Titel (Band)</item>
 					<item from="vorlage" isdoctype="multivolume" ughbinding="true" docstruct="firstchild" metadata="TitleDocMainShort"> Titel (Band) (Sortierung)</item>
 					<item from="vorlage" isdoctype="periodical" ughbinding="true" docstruct="firstchild" metadata="TitleDocMain"> Titel (Band)</item>
@@ -115,29 +119,35 @@ beinhaltet Informationen darüber, welche Felder (Titel, Autor, Signatur, ...) b
 					<item from="vorlage" isdoctype="multivolume|periodical"> Nummer (Benennung) </item>
 					<item from="vorlage" isdoctype="multivolume" ughbinding="true" docstruct="firstchild" metadata="CatalogIDSource"> PPN analog f-Satz </item>
 					<item from="werk" required="true" isdoctype="multivolume" ughbinding="true" docstruct="firstchild" metadata="CatalogIDDigital"> PPN digital f-Satz </item>
-					<!-- document language needed for newspaper -->
-					<item from="werk" isdoctype="newspaper" ughbinding="false" docstruct="topstruct" metadata="DocLanguage">Sprache</item>
-					<!-- other metadata for all -->
+
+					<!-- Sprache für Zeitungen -->
+					<item from="werk" isdoctype="newspaper" ughbinding="true" docstruct="topstruct" metadata="DocLanguage">Sprache</item>
+
+					<!-- Erscheinungsjahr, Erscheinungsort und Verlag -->
 					<item from="vorlage" isdoctype="monograph|multivolume|periodical|newspaper|manuscript" ughbinding="true" docstruct="topstruct" metadata="PlaceOfPublication"> Erscheinungsort </item>
 					<item from="vorlage" isdoctype="monograph|manuscript" ughbinding="true" docstruct="topstruct" metadata="PublicationYear"> Erscheinungsjahr </item>
 					<item from="vorlage" isdoctype="periodical|newspaper|multivolume" ughbinding="true" docstruct="firstchild" metadata="PublicationYear"> Erscheinungsjahr </item>
 					<item from="vorlage" isdoctype="multivolume|periodical" ughbinding="true" docstruct="firstchild" metadata="PublisherName"> Verlag </item>
 					<item from="vorlage" isdoctype="monograph|manuscript|newspaper" ughbinding="true" docstruct="topstruct" metadata="PublisherName"> Verlag </item>
-					<!-- <item from="vorlage" ughbinding="true" docstruct="boundbook" metadata="shelfmarksource"> Signatur </item> -->
+
+					<!-- Signatur -->
 					<item from="vorlage" isdoctype="multivolume" ughbinding="true" docstruct="firstchild" metadata="shelfmarksource"> Signatur </item>
 					<item from="vorlage" isdoctype="monograph|manuscript" ughbinding="true" docstruct="topstruct" metadata="shelfmarksource"> Signatur </item>
 					<item from="vorlage" isdoctype="periodical" ughbinding="true" docstruct="firstchild" metadata="shelfmarksource"> Signatur </item>
+
+					<!-- Informationen für Konvolut -->
 					<item from="vorlage" isdoctype="bundle" ughbinding="true" docstruct="firstchild" metadata="shelfmarksource">Signatur</item>
 					<item from="vorlage" isdoctype="bundle" ughbinding="true" docstruct="topstruct" metadata="slub_ownerOrig">Besitzende Institution (Vorlage)</item>
 					<item from="vorlage" isdoctype="bundle" ughbinding="true" docstruct="topstruct" metadata="slub_ownerDigi">Besitzende Institution (Digitalisat)</item>
 					<item from="werk" isdoctype="bundle" ughbinding="true" docstruct="firstchild" metadata="slub_ownerOrig">Besitzende Institution (Vorlage)</item>
 					<item from="werk" isdoctype="bundle" ughbinding="true" docstruct="firstchild" metadata="slub_ownerDigi">Besitzende Institution (Digitalisat)</item>
+
+					<!-- Vorgangstitel -->
 					<processtitle isdoctype="multivolume">ATS+TSL+'_'+PPN digital f-Satz+'_'+Nummer (Benennung)</processtitle>
 					<processtitle isdoctype="monograph|manuscript">ATS+TSL+'_'+PPN digital a-Satz</processtitle>
 					<processtitle isdoctype="periodical">TSL+'_'+PPN digital Band+'_'+Nummer (Benennung)</processtitle>
-					<processtitle isdoctype="bundle">ATS+TSL+'_'+Identifier Mappe+'_'+Mappennummer</processtitle>
+					<processtitle isdoctype="bundle">ATS+TSL+'_'+Identifikator Mappe+'_'+Mappennummer</processtitle>
 					<processtitle isdoctype="newspaper">TSL+'_'+PPN digital b-Satz+'-'+#YEAR+#MONTH+#DAY+'_'+#issu</processtitle>
-					<!-- <processtitle isnotdoctype="multivolume">ATS+TSL+'_'+PPN digital c/a-Aufnahmel+'_'+Bandnummer</processtitle> -->
 					<hide/>
 				</itemlist>
 				<opac use="true">
@@ -151,7 +161,7 @@ beinhaltet Informationen darüber, welche Felder (Titel, Autor, Signatur, ...) b
 	</goobiProjects>
 
 
-**Dies sind alles BEISPIELE!**, um zu demonstrieren, wie diese Datei aussehen kann. Sie kann natürlich auch an die lokalen Bedürfnisse angepasst werden.
+**Dies sind BEISPIELE!**, um zu demonstrieren, wie diese Datei aussehen kann. Sie kann natürlich auch an die lokalen Bedürfnisse angepasst werden.
  
 ## Erklärung zu den item Tags
 
