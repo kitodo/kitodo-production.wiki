@@ -28,10 +28,10 @@ Die Zweite Ebene enthält in diesem Beispiel vier Bereiche:
 	<?xml version="1.0" encoding="UTF-8"?>
 	<goobiProjects>
 		<project name="default">
-		<createNewProcess>
-		<tifheader>
-		<dmsImport/>
-		<validate>
+			<createNewProcess>
+			<tifheader>
+			<dmsImport/>
+			<validate>
 		</project>
 	</goobiProjects>
 
