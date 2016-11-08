@@ -153,6 +153,9 @@ Die WAR-Datei findet man auf https://github.com/kitodo/kitodo-production/release
 ##12. Schritt:
 - Datei `goobi_digitalCollections.xml` im `KonfigurationVerzeichnis` anpassen
 
+##13. Schritt
+- die Regelsatzdateien aus dem `rulesets` Verzeichnis der deployten Kitodo Anwendung in das in `goobi_config.properties` angegebene `RegelsaetzeVerzeichnis` kopieren
+
 # Plugins installieren
 
 ##1. OPAC-Import-Plugin
