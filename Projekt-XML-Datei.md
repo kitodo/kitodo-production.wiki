@@ -1,15 +1,12 @@
-In Goobi.Production werden Projekteinstellungen in der Datei "goobi_projects.xml" Im KonfigurationVerzeichnis gespeichert. in der Installationsanleitung (http://www.goobi.org/fileadmin/groups/goobi/pdf/2014_GoobiProduction-Installation.pdf) gibt es Erläuterungen zu den einzelnen Feldern.
+In Kitodo.Production werden Projekteinstellungen in der Datei "goobi_projects.xml" Im KonfigurationVerzeichnis gespeichert. in der Installationsanleitung (http://www.goobi.org/fileadmin/groups/goobi/pdf/2014_GoobiProduction-Installation.pdf) gibt es Erläuterungen zu den einzelnen Feldern.
 
 Im Allgemeinen dient die Datei dazu:
-
 - die Metadatenfelder zu definieren, die beim Anlegen eines Vorgangs angezeigt werden sollen, beziehungsweise die ausgeblendet werden sollen
 - die Bildung des Vorgangstitels zu definieren
 - die Bildung des tifheader zu definieren
 - projektspezifische Felder, wie zum Beispiel einen Förderer einzutragen, so dass diese Daten nicht nachträglich eingegeben werden müssen.
 
 Eine Beispiel-Datei goobi_projects.xml befindet sich im Anhang.
-
- 
 
 Auf der obersten Ebene ist die Datei recht übersichtlich. Wenn keine projektspezifischen Angaben benötigt werden, ist der Abschnitt <project name="default"> ausreichend.
 
