@@ -25,7 +25,6 @@ Auf der obersten Ebene ist die Datei recht übersichtlich. Wenn keine projektspe
 # Zweite Ebene 
 Die Zweite Ebene enthält in diesem Beispiel vier Bereiche:
 
----
 	<?xml version="1.0" encoding="UTF-8"?>
 	<goobiProjects>
 		<project name="default">
@@ -35,7 +34,6 @@ Die Zweite Ebene enthält in diesem Beispiel vier Bereiche:
 		<validate>
 		</project>
 	</goobiProjects>
----
 
 
 - `<createNewProcess>`
@@ -54,7 +52,6 @@ beinhaltet Informationen darüber, welche Felder (Titel, Autor, Signatur, ...) b
 
 `<createNewProcess>` kann zum Beispiel so aussehen:
 
----
 	<?xml version="1.0" encoding="UTF-8"?>
 	<goobiProjects>
 		<project name="default">
@@ -153,19 +150,15 @@ beinhaltet Informationen darüber, welche Felder (Titel, Autor, Signatur, ...) b
 		</project>
 	</goobiProjects>
 
----
 
 **Dies sind alles BEISPIELE!**, um zu demonstrieren, wie diese Datei aussehen kann. Sie kann natürlich auch an die lokalen Bedürfnisse angepasst werden.
  
 ## Erklärung zu den item Tags
 
----
 	...
 	<item from="werk" isnotdoctype="periodical|newspaper" ughbinding="true" metadata="TSL_ATS" docstruct="topstruct">ATS</item>
 	...
 	<item from="vorlage" isdoctype="multivolume" ughbinding="true" docstruct="firstchild" metadata="shelfmarksource">Signatur</item> 
-
----
 
 
 - **from**: legt den Ursprung fest. Mögliche Werte sind *werk* für [Werkstückseigenschaften](https://github.com/kitodo/kitodo-production/wiki/Vorgangsdetails---Werkst%C3%BCckeigenschaft) oder *vorlage* als [Vorlageneigenschaft](https://github.com/kitodo/kitodo-production/wiki/Vorgangsdetails---Physische-Vorlagen). 
@@ -179,11 +172,9 @@ Weitere Hinweise:
 
 Soll aus mehreren Werten ausgewählt werden können, so müssen jeweils *select* Tags innerhalb des *item* Tags erstellt werden. Neben den Wert des *select* Tags, der als gespeicherte / genutzter Wert agiert, definiert das *label Attribut* den Anzeigewert:
 
----
 	<item from="werk" multiselect="false" isdoctype="monograph|manuscript|newspaper" required="true" ughbinding="true" docstruct="topstruct" metadata="slub_script">Schrifttyp
 		<select label="Antiqua">Antiqua</select>
 		<select label="Fraktur">Fraktur</select>
 		<select label="keine OCR">keine_OCR</select>
 	</item>
 
----
