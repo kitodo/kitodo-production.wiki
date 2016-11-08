@@ -7,7 +7,7 @@ Im Allgemeinen dient die Datei dazu:
 - die Bildung des tifheader zu definieren
 - projektspezifische Felder, wie zum Beispiel einen Förderer einzutragen, so dass diese Daten nicht nachträglich eingegeben werden müssen.
 
-Zur Verdeutlichung wird eine Beispiel-Datei [goobi_projects.xml](SLUB_Doku/goobi_projects_example.xml)goobi_projects.xml bereit gestellt.
+Zur Verdeutlichung wird eine Beispiel-Datei [goobi_projects.xml](SLUB_Doku/goobi_projects_example.xml) bereit gestellt.
 
 # Erste Ebene
 Auf der obersten Ebene ist die Datei recht übersichtlich. Wenn keine projektspezifischen Angaben benötigt werden, ist der Abschnitt <project name="default"> ausreichend.
