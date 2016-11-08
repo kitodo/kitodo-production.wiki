@@ -12,7 +12,6 @@ Eine Beispiel-Datei goobi_projects.xml befindet sich im Anhang.
 # Erste Ebene
 Auf der obersten Ebene ist die Datei recht übersichtlich. Wenn keine projektspezifischen Angaben benötigt werden, ist der Abschnitt <project name="default"> ausreichend.
 
----
 	<?xml version="1.0" encoding="UTF-8"?>
 	<goobiProjects>
 		<project name="default">
@@ -22,7 +21,6 @@ Auf der obersten Ebene ist die Datei recht übersichtlich. Wenn keine projektspe
 		<project name="Zeitungen_DFG">
 		<project name="Hofkirche">
 	</goobiProjects>
----
 
 # Zweite Ebene 
 Die Zweite Ebene enthält in diesem Beispiel vier Bereiche:
