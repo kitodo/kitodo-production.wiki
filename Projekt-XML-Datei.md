@@ -1,5 +1,5 @@
 # Einleitung 
-In Kitodo.Production werden Projekteinstellungen in der Datei "goobi_projects.xml" Im KonfigurationVerzeichnis gespeichert. in der [Installationsanleitung](https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung-f%C3%BCr-Kitodo.Production-1.10) gibt es Erläuterungen zu den einzelnen Feldern.
+In Kitodo.Production werden Projekteinstellungen in der Datei "goobi_projects.xml" Im KonfigurationVerzeichnis gespeichert. in der [Installationsanleitung](https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung) gibt es Erläuterungen zu den einzelnen Feldern.
 
 Im Allgemeinen dient die Datei dazu:
 - die Metadatenfelder zu definieren, die beim Anlegen eines Vorgangs angezeigt werden sollen, beziehungsweise die ausgeblendet werden sollen
