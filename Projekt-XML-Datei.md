@@ -1,3 +1,4 @@
+# Einleitung 
 In Kitodo.Production werden Projekteinstellungen in der Datei "goobi_projects.xml" Im KonfigurationVerzeichnis gespeichert. in der Installationsanleitung (http://www.goobi.org/fileadmin/groups/goobi/pdf/2014_GoobiProduction-Installation.pdf) gibt es Erläuterungen zu den einzelnen Feldern.
 
 Im Allgemeinen dient die Datei dazu:
@@ -8,6 +9,7 @@ Im Allgemeinen dient die Datei dazu:
 
 Eine Beispiel-Datei goobi_projects.xml befindet sich im Anhang.
 
+# Erste Ebene
 Auf der obersten Ebene ist die Datei recht übersichtlich. Wenn keine projektspezifischen Angaben benötigt werden, ist der Abschnitt <project name="default"> ausreichend.
 
 ---
@@ -22,6 +24,7 @@ Auf der obersten Ebene ist die Datei recht übersichtlich. Wenn keine projektspe
 	</goobiProjects>
 ---
 
+# Zweite Ebene 
 Die Zweite Ebene enthält in diesem Beispiel vier Bereiche:
 
 ---
@@ -48,6 +51,8 @@ beinhaltet Informationen darüber, welche Felder (Titel, Autor, Signatur, ...) b
     definiert, dass alle Personen in den Titelmetadaten angelegt werden.
 
 *Hinweis*: Fast alle Angaben sind medientypabhängig, so dass das Attribut isdoctype korrekt ausgefüllt werden muss.
+
+## Beispiel `<createNewProcess>`
 
 `<createNewProcess>` kann zum Beispiel so aussehen:
 
@@ -132,12 +137,12 @@ beinhaltet Informationen darüber, welche Felder (Titel, Autor, Signatur, ...) b
 					<item from="vorlage" isdoctype="bundle" ughbinding="true" docstruct="topstruct" metadata="slub_ownerDigi">Besitzende Institution (Digitalisat)</item>
 					<item from="werk" isdoctype="bundle" ughbinding="true" docstruct="firstchild" metadata="slub_ownerOrig">Besitzende Institution (Vorlage)</item>
 					<item from="werk" isdoctype="bundle" ughbinding="true" docstruct="firstchild" metadata="slub_ownerDigi">Besitzende Institution (Digitalisat)</item>
-                <processtitle isdoctype="multivolume">ATS+TSL+'_'+PPN digital f-Satz+'_'+Nummer (Benennung)</processtitle>
-                <processtitle isdoctype="monograph|manuscript">ATS+TSL+'_'+PPN digital a-Satz</processtitle>
-                <processtitle isdoctype="periodical">TSL+'_'+PPN digital Band+'_'+Nummer (Benennung)</processtitle>
-                <processtitle isdoctype="bundle">ATS+TSL+'_'+Identifier Mappe+'_'+Mappennummer</processtitle>
-                <processtitle isdoctype="newspaper">TSL+'_'+PPN digital b-Satz+'-'+#YEAR+#MONTH+#DAY+'_'+#issu</processtitle>
-                <!-- <processtitle isnotdoctype="multivolume">ATS+TSL+'_'+PPN digital c/a-Aufnahmel+'_'+Bandnummer</processtitle> -->
+					<processtitle isdoctype="multivolume">ATS+TSL+'_'+PPN digital f-Satz+'_'+Nummer (Benennung)</processtitle>
+					<processtitle isdoctype="monograph|manuscript">ATS+TSL+'_'+PPN digital a-Satz</processtitle>
+					<processtitle isdoctype="periodical">TSL+'_'+PPN digital Band+'_'+Nummer (Benennung)</processtitle>
+					<processtitle isdoctype="bundle">ATS+TSL+'_'+Identifier Mappe+'_'+Mappennummer</processtitle>
+					<processtitle isdoctype="newspaper">TSL+'_'+PPN digital b-Satz+'-'+#YEAR+#MONTH+#DAY+'_'+#issu</processtitle>
+					<!-- <processtitle isnotdoctype="multivolume">ATS+TSL+'_'+PPN digital c/a-Aufnahmel+'_'+Bandnummer</processtitle> -->
 					<hide/>
 				</itemlist>
 				<opac use="true">
@@ -154,8 +159,8 @@ beinhaltet Informationen darüber, welche Felder (Titel, Autor, Signatur, ...) b
 
 **Dies sind alles BEISPIELE!**, um zu demonstrieren, wie diese Datei aussehen kann. Sie kann natürlich auch an die lokalen Bedürfnisse angepasst werden.
  
+## Erklärung zu den item Tags
 
-Erklärung zu den item Tags:
 ---
 	...
 	<item from="werk" isnotdoctype="periodical|newspaper" ughbinding="true" metadata="TSL_ATS" docstruct="topstruct">ATS</item>
@@ -164,14 +169,15 @@ Erklärung zu den item Tags:
 
 ---
 
-- **from**: legt den Ursprung fest. Mögliche Werte sind "werk" für [Werkstückseigenschaften](https://github.com/kitodo/kitodo-production/wiki/Vorgangsdetails---Werkst%C3%BCckeigenschaft) oder "vorlage" als [Vorlageneigenschaft](https://github.com/kitodo/kitodo-production/wiki/Vorgangsdetails---Physische-Vorlagen). 
+
+- **from**: legt den Ursprung fest. Mögliche Werte sind *werk* für [Werkstückseigenschaften](https://github.com/kitodo/kitodo-production/wiki/Vorgangsdetails---Werkst%C3%BCckeigenschaft) oder *vorlage* als [Vorlageneigenschaft](https://github.com/kitodo/kitodo-production/wiki/Vorgangsdetails---Physische-Vorlagen). 
 - **isdoctype / isnotdocptype**: damit kann die Anzeige eines Metadatum für bestimmte Dokumenttypen konfiguriert werden. Zum Beispiel: isdoctype="multivolume" → gilt nur für mehrbändige Werke.
 - **ughbindung**: legt fest, ob der Wert in der Datenbank als Werkstück- oder Vorlageneigenschaft gespeichert wird.
 - **metadata**: bestimmt das Metadatum aus den [Regelsatz](https://github.com/kitodo/kitodo-production/wiki/Regelsatz-XML-Datei).
-- **docstruct**: über die möglichen Werte "topstruct" und "firstchild", wird bestimmt, ob der Wert in das Topelement (Zum Beispiel Zeitschrift) oder erste Kindelement (Zum Beispiel Zeitschriften-Band) der Struktur gespeichert wird
+- **docstruct**: über die möglichen Werte *topstruct* und *firstchild*, wird bestimmt, ob der Wert in das Topelement (Zum Beispiel *Zeitschrift*) oder erste Kindelement (Zum Beispiel *Zeitschriften-Band*) der Struktur gespeichert wird
 - **Wert des item Tags**: dient als Anzeigename in der Eingabemaske beim [Anlegen der Vorgänge](https://github.com/kitodo/kitodo-production/wiki/Neuen-Vorgang-anlegen). In diesem Beispiel: Signatur.
 
-weitere Hinweise:
+Weitere Hinweise:
 
 Soll aus mehreren Werten ausgewählt werden können, so müssen jeweils *select* Tags innerhalb des *item* Tags erstellt werden. Neben den Wert des *select* Tags, der als gespeicherte / genutzter Wert agiert, definiert das *label Attribut* den Anzeigewert:
 
@@ -183,6 +189,3 @@ Soll aus mehreren Werten ausgewählt werden können, so müssen jeweils *select*
 	</item>
 
 ---
-
-
-
