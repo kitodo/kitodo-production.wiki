@@ -40,13 +40,10 @@ Die Zweite Ebene enthält in diesem Beispiel vier Bereiche:
 - `<createNewProcess>`
 beinhaltet Informationen darüber, welche Felder (Titel, Autor, Signatur, ...) beim Anlegen neuer Vorgänge angezeigt werden.
     beinhaltet zumeist Informationen, die in der zuvor erwähnten Anleitung erläutert sind.
-
 - `<tifheader>`
     beinhaltet Informationen darüber, welche Inhalte in den TIf-Header geschrieben werden.
-
 - `<dmsImport/>`
     wird in der SLUB nicht genutzt.
-
 - `<validate>`
     definiert, dass alle Personen in den Titelmetadaten angelegt werden.
 
@@ -155,13 +152,10 @@ beinhaltet Informationen darüber, welche Felder (Titel, Autor, Signatur, ...) b
 
 ---
 
-
 **Dies sind alles BEISPIELE!**, um zu demonstrieren, wie diese Datei aussehen kann. Sie kann natürlich auch an die lokalen Bedürfnisse angepasst werden.
-
  
 
 Erklärung zu den item Tags:
-
 ---
 	...
 	<item from="werk" isnotdoctype="periodical|newspaper" ughbinding="true" metadata="TSL_ATS" docstruct="topstruct">ATS</item>
