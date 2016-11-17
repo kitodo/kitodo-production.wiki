@@ -9,7 +9,9 @@ Zusammengefasst lässt sich feststellen, dass es nicht möglich ist, Kitodo.Pres
 * statt Kitodo.Presentation eine proprietäre (kommerzielle) Alternative: genannt wurden hier Produkte von Zeutschel und Intranda
 
 [1] https://maillist.slub-dresden.de/pipermail/kitodo-community/2016-October/000012.html
+
 [2] https://maillist.slub-dresden.de/pipermail/kitodo-community/2016-November/000014.html
+
 [3] http://dfg-viewer.de/ueber-das-projekt/
 
 Siehe auch: 
