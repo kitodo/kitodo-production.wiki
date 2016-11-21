@@ -4,10 +4,10 @@ In der Anwenderdokumentation der Württembergischen Landesbibliothek Stuttgart (
 
 #####_Steckbrief_ 
 
-- Kitodo.Production 1.11.0 seit Juni 2015 (zuvor Kitodo.Production seit Mai 2009)
+- Kitodo.Production 1.11.2 seit November 2016 (zuvor Kitodo.Production seit Mai 2009)
 - Digitalisierung von Druckschriften (Monographien, Mehrbändige Werke, Zeitungen), Handschriften und Grafiken 
 - Anzahl Vorgänge (August 2016): 8123
-- Präsentation: Kitodo.Presentation 1.3 seit September 2015 (zuvor Göttinger Präsentation mit DFG-Viewer bzw. Kitodo.Presentation seit April 2012)
+- Präsentation: Kitodo.Presentation 2.0.0 seit September 2016 (zuvor Göttinger Präsentation mit DFG-Viewer bzw. Kitodo.Presentation seit April 2012)
 - URL der Digitalisierten Sammlungen: [http://digital.wlb-stuttgart.de](http://digital.wlb-stuttgart.de)
 - OAI-Schnittstelle: [http://digital.wlb-stuttgart.de/oai2](http://digital.wlb-stuttgart.de/oai2)
 
