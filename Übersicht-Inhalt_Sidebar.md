@@ -10,6 +10,8 @@
 
 [Entwicklungswünsche](https://github.com/kitodo/kitodo-production/wiki/Entwicklungswünsche)
 
+[Hinweise für Entwickler](https://github.com/kitodo/kitodo-production/wiki/Hinweise-f%C3%BCr-Entwickler)
+
 [Zeutschel Dokumentation](https://github.com/kitodo/kitodo-production/wiki/Zeutschel-Dokumentation)
 
 [FAQs](https://github.com/kitodo/kitodo-production/wiki/FAQs)
