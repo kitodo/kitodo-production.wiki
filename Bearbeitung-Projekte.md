@@ -81,7 +81,7 @@ Wenn die Vorgänge dieses Projekts automatisch exportiert werden sollen, muss
 
 Siehe auch: [Export](https://github.com/kitodo/kitodo-production/wiki/Export).
 
-## Mets Parameter
+## METS Parameter
 
 ![](images/Projekt7_fulltext.jpg) 
 
