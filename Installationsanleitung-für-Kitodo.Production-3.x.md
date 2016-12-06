@@ -8,4 +8,5 @@
 - `flush privileges;`
 - `exit;`
 
-([https://github.com/kitodo/kitodo-production/wiki/Flyway-migration](Flyway migration)
+Migration machen:
+[https://github.com/kitodo/kitodo-production/wiki/Flyway-migration](Flyway migration)
