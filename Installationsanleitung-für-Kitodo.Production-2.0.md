@@ -25,8 +25,6 @@ Stand: Oktober 2016.
 - `flush privileges;`
 - `exit;`
 
-[https://github.com/kitodo/kitodo-production/wiki/Flyway-migration](Flyway migration)
-
 ##4. Tomcat-Konfiguration für Speichermanagement anpassen (in /`etc/default/tomcat7`)
 
 - `JAVA_OPTS="-Djava.awt.headless=true -Xmx1920m -XX:MaxPermSize=128m -XX:+UseConcMarkSweepGC"`
