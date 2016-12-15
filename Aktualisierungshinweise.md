@@ -1,6 +1,6 @@
 # Aktualisierungshinweise auf Kitodo.Production 2.0.0
 
-Im Release von Kitodo.Production 2.0.0 wurden die dynamisch erzeugten Datenbank-Indexes durch fest vordefinierte Namen ersetzt.
+Im Release von Kitodo.Production 2.0.0 wurden die dynamisch erzeugten Datenbank-Indizes durch fest vordefinierte Namen ersetzt.
 
 Wird auf Kitodo.Production 2.0.0 von einer länger laufenden Goobi.Production Instanz (vor und inklusive Version 1.11.2) aktualisiert, benötigt man die folgenden SQL Migrationsdateien:
 
