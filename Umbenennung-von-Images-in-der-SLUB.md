@@ -65,6 +65,8 @@ Die Dateien werden in dem oberen Fenster angezeigt. Um sie umbenennen zu können
 
 Wenn alle Dateien korrekt sortiert angezeigt werden und die Voreinstellungen korrekt sind, wird mit *Start* der Batch-Umbenennungsprozess gestartet. Es öffnet sich ein neues Fenster in dem am Ende alles Umbenennungen, und gegebenenfalls Fehler und Warnungen angezeigt werden. Das Fenster kann mit *Zurück zu Batch* oder *Batch Beenden* geschlossen werden. 
 
+![](images/Batch_Umbenennen06.jpg)
+
 
 # Umbenennen von Images in mehreren Ordnern mit Advanced Renamer
 
