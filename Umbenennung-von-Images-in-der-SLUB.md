@@ -8,8 +8,7 @@ In der SLUB werden die Images eines Vorgangs nach einem bestimmten Muster benann
 
 - 00000003.tif
 
-Auch nach Korrekturen muss diese Regel eingehalten werden. In der SLUB wird für das Batch-Umbenennen die Software IrfanView genutzt. Auf dieser Seite wird beschriben, wie sie angewendet wird und welche Voreinstellungen vorgenommen werden müssen. 
-
+Auch nach Korrekturen muss diese Regel eingehalten werden. In der SLUB wird für das Batch-Umbenennen die Software IrfanView genutzt. Auf dieser Seite wird beschrieben, wie sie angewendet wird und welche Voreinstellungen vorgenommen werden müssen. 
 
 
 # Umbenennen von Images in einem Ordner mit IrfanView
@@ -19,7 +18,7 @@ Zuerst wird die Batch-Funktion von IrfanView aufgerufen:
 
 ![](images/Batch_Umbenennen01.jpg)
 
-Es öffnet sich ein neues Fenster, in dem einige Voreinstellungen vorgenommen werden müssen. 
+Es öffnet sich ein neues Fenster, in dem Voreinstellungen vorgenommen werden müssen. 
 
 - *Batch-Umbenennen* 
 - *Optionen*
@@ -50,10 +49,9 @@ Hier wird definiert, wie die Dateien benannt werden.
 
 ![](images/Batch_Umbenennen04.jpg) 
 
-Hier wird definiert, wie die Dateien sortiert werden. Es muss darauf geachtet werden, dass sie immer so sortiert sind, dass eine Umbennung keine Umsortierung verursacht. 
-In der SLUB werden die Dateien in aller Regel *nach Name (aufsteigend)* sortiert. 
+Hier wird definiert, wie die Dateien sortiert werden. Es muss darauf geachtet werden, dass sie immer so sortiert sind, dass eine Umbenennung keine Umsortierung verursacht. In der SLUB werden die Dateien in der Regel *nach Name (aufsteigend)* sortiert. 
 
-Zudem wird der Haken bei *Automatisch sortieren nach Einfügen* gesetzt, um ein ständiges Einstellen der Sortierung zu vermeiden. 
+Zudem wird der Haken bei *Automatisch sortieren nach Einfügen* gesetzt, um ein manuelles Einstellen der Sortierung zu vermeiden. 
 
 ## Ablauf
 
@@ -61,9 +59,9 @@ Zunächst wird die Batch-Funktion von IrfanView aufgerufen. Es wird das zuvor be
 
 ![](images/Batch_Umbenennen05.jpg)
 
-Hier muss der Ordner ausgewählt werden, in dem sich die Images befinden, welche umbenannt werden sollen. 
+Hier muss der Ordner ausgewählt werden, in dem sich die Images befinden, die umbenannt werden sollen. 
 
-Die Dateien werden in dem großen Fenster angezeigt. Um sie umbenennen zu können, müssen diese jedoch in dem kleineren Fenster darunter angezeigt werden. Dies wird erreicht durch die Buttons *Hinzufügen* und *Alle hinzufgen*. Mit den Buttons *Entfernen*, *Alle entfernen* können Dateien wieder aus dem Fenster entfernt werden. 
+Die Dateien werden in dem oberen Fenster angezeigt. Um sie umbenennen zu können, müssen sie in dem unteren Fenster angezeigt werden. Dies wird durch die Buttons *Hinzufügen* und *Alle hinzufügen* erreicht. Mit den Buttons *Entfernen*, *Alle entfernen* können Dateien wieder aus dem Fenster entfernt werden. 
 
 Wenn alle Dateien korrekt sortiert angezeigt werden und die Voreinstellungen korrekt sind, wird mit *Start* der Batch-Umbenennungsprozess gestartet.
 
