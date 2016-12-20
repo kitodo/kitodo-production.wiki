@@ -59,11 +59,11 @@ Zunächst wird die Batch-Funktion von IrfanView aufgerufen. Es wird das zuvor be
 
 ![](images/Batch_Umbenennen05.jpg)
 
-Hier muss der Ordner ausgewählt werden, in dem sich die Images befinden, die umbenannt werden sollen. 
+In dem Menü rechts neben *Suchen in:* wird das Laufwerk ausgewählt auf dem sich die Images befinden, die umbenannt werden sollen. In dem Fenster darunter kann man sich bis zum Ordner durchklicken, der die Images enthält. In der SLUB ist dies *scans_tif*. 
 
-Die Dateien werden in dem oberen Fenster angezeigt. Um sie umbenennen zu können, müssen sie in dem unteren Fenster angezeigt werden. Dies wird durch die Buttons *Hinzufügen* und *Alle hinzufügen* erreicht. Mit den Buttons *Entfernen*, *Alle entfernen* können Dateien wieder aus dem Fenster entfernt werden. 
+Die Dateien werden in dem oberen Fenster angezeigt. Um sie umbenennen zu können, müssen sie in dem unteren Fenster angezeigt werden. Dies wird durch die Buttons *Hinzufügen* (nur bestimmte im oberen Fenster markierte Images) und *Alle hinzufügen* (alle im oberen Fenster aufgelisteten Images) erreicht. Mit den Buttons *Entfernen*, *Alle entfernen* können Dateien wieder aus dem Fenster entfernt werden. 
 
-Wenn alle Dateien korrekt sortiert angezeigt werden und die Voreinstellungen korrekt sind, wird mit *Start* der Batch-Umbenennungsprozess gestartet.
+Wenn alle Dateien korrekt sortiert angezeigt werden und die Voreinstellungen korrekt sind, wird mit *Start* der Batch-Umbenennungsprozess gestartet. Es öffnet sich ein neues Fenster in dem am Ende alles Umbenennungen, und gegebenenfalls Fehler und Warnungen angezeigt werden. Das Fenster kann mit *Zurück zu Batch* oder *Batch Beenden* geschlossen werden. 
 
 
 # Umbenennen von Images in mehreren Ordnern mit Advanced Renamer
