@@ -6,7 +6,6 @@
 * names must begin with a letter and may not end with an underscore
 * only use letters, numbers and underscores in names
 * avoid the use of multiple consecutive underscores
-* use underscores where you would naturally include a space in the name e.g. _first_name_
 * avoid abbreviations and if you have to use them make sure they are commonly understood
 
 ## Tabelle
@@ -27,5 +26,5 @@
 
 * foreign key FK_table_field e.g. _FK_User_address_id_
 
-## Example
-![Example](https://intranet.slub-dresden.de/download/attachments/74515963/dbs1.png?version=1&modificationDate=1477396196748&api=v2)
+## Beispiel
+![Example](http://i.imgur.com/34YMtIO.png)
