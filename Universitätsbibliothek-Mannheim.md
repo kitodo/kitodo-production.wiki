@@ -21,3 +21,8 @@ Dies ist die intern erstellte und genutzte Dokumentation unserer Medienbearbeitu
 #####_Entwicklungsaktivitäten_
 
 Wir unterstützen den Community-Ansatz von Kitodo, indem wir uns aktiv an der Weiterentwicklung beteiligen. Aktuell pflegen wir beispielsweise die [Docker-Installation von Kitodo.Production](https://hub.docker.com/r/kitodo/production/).
+
+#####_Laufzettel_
+
+Institutionsspezifische Angaben zum Laufzettel finden sich unter [Laufzettel / UB Mannheim](https://github.com/kitodo/kitodo-production/wiki/Laufzettel#ub-mannheim). 
+
