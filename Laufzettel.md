@@ -21,3 +21,81 @@ Eine Beispiel-Datei findet sich unter: [https://github.com/kitodo/kitodo-product
 
 In der Goobi-Mailing-Liste gibt es einen Thread zu diesem Thema: https://maillist.slub-dresden.de/pipermail/goobi-community/Week-of-Mon-20130923/000310.html. 
 
+# Anwendungsbeispiele
+
+Die folgenden Informationen wurden dem folgenden Listen-Thread entnommen: 
+https://maillist.slub-dresden.de/pipermail/kitodo-community/2017-January/subject.html#23 
+
+##SLUB 
+In der SLUB werden folgende Felder aus den [Vorlageneigenschaften](https://github.com/kitodo/kitodo-production/wiki/Vorgangsdetails---Physische-Vorlagen) genutzt: 
+
+* Projekt 
+* PPN digital 
+* Goobi Identifier 
+* Anlegedatum 
+* Regelsatz 
+* Signatur 
+* Barcode mit Vorgangstitel 
+
+Siehe: https://maillist.slub-dresden.de/pipermail/kitodo-community/2017-January/000023.html
+
+##Zeutschel 
+Für Zeutschel sind folgende Angaben zwingend notwendig: 
+
+* Vorgangstitel
+* Goobi ID
+* ID des Dokuments (PPN oder anderer Identifier)
+
+Zudem sind folgende Aspekte zu beachten: 
+
+* Die Angaben auf dem Laufzettel müssten sich wie bisher konfigurieren lassen.
+* Die Angaben müssen sich auch als Barcode ausgeben lassen.
+Beim Barcode wäre die Möglichkeit auch QR-Codes generieren
+zu können einen nützliche Erweiterung.
+* Der Durchgriff auf die Metadaten wäre eine nützliche,
+aber keine zwingende Erweiterung."
+
+Siehe: https://maillist.slub-dresden.de/pipermail/kitodo-community/2017-January/000026.html
+
+##UB Mannheim
+Genutzt wird bereits: 
+
+* Name des Projekts 
+* Vorgangstitel 
+* Goobi Id
+* Anlegedatum
+* Titel
+* Autor
+* Erscheinungsjahr
+* Signatur
+* PPN (SWB Id) digital als Nummer und als Barcode, 
+* Vorgangstitel als Barcode
+
+
+Gewünscht ist: 
+
+* Angaben über den Öffnungswinkel beim Scannen 
+* Allgemeine Vermerke zum Scannen
+
+Siehe: https://maillist.slub-dresden.de/pipermail/kitodo-community/2017-January/000029.html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
