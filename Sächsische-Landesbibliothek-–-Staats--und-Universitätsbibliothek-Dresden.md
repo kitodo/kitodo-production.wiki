@@ -47,6 +47,12 @@ Siehe auch: [Bearbeitung Benutzergruppen](https://github.com/kitodo/kitodo-produ
 
 ---
 
+#####_Laufzettel_ 
+
+Institutionsspezifische Angaben zum Laufzettel finden sich unter [Laufzettel / SLUB](https://github.com/kitodo/kitodo-production/wiki/Laufzettel#slub). 
+
+---
+
 #####_[LZA Validierung](https://github.com/kitodo/kitodo-production/wiki/LZA-Validierung)_
 
 Auf dieser Seite wird beschrieben, wie die LZA Validierung in der SLUB durchgeführt wird. 
