@@ -80,22 +80,13 @@ Gewünscht ist:
 Siehe: https://maillist.slub-dresden.de/pipermail/kitodo-community/2017-January/000029.html
 
 
+##UB Leipzig
+In der UB Leipzig werden folgende Felder aus den [Vorlageneigenschaften](https://github.com/kitodo/kitodo-production/wiki/Vorgangsdetails---Physische-Vorlagen) genutzt: 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+* Projekt
+* PPN analog
+* Goobi Identifier
+* Anlegedatum
+* Regelsatz
+* Signatur
+* Barcode mit Vorgangstitel
