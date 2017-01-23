@@ -1,14 +1,16 @@
 Die Generierung des Laufzettels erfolgt mittels einer .xsl Datei. In unserem Beispiel nennen wir diese docket.xsl. Die docket.xsl beschreibt, wie der generierte Laufzettel aussieht.
 ## Kerninformationen
 Dies sind alle Eigenschaften des Vorgangs, die unter Vorgangsdetails-Vorgang im Frontend zu finden sind. Hier die vollständige Liste:
-- **Information        Schlüsselwort**
-- Projektname          kitodo:project
-- Vorgangstitel/PPN    kitodo:title
-- VorgangsId           @processID
-- Anlegedatum          kitodo:time
-- Name des Regelsatzes kitodo:ruleset
-- Kommentar            kitodo:comment
-- zugehörige Batches   kitodo:batch
+
+| Information        | Schlüsselwort
+| ------               | -------
+| Projektname          | kitodo:project
+| Vorgangstitel/PPN    |  kitodo:title
+| VorgangsId           |  @processID
+| Anlegedatum          |  kitodo:time
+| Name des Regelsatzes |  kitodo:ruleset
+| Kommentar            |  kitodo:comment
+| zugehörige Batches   |  kitodo:batch
 
 Ein einfaches Besipiel, wie der Name des Projektes hinzugefügt wird:
 
@@ -35,11 +37,12 @@ Zusätzlich zu diesen Informationen, werden vier Datenbanktabellen ausgelesen:
 
 Auf diese kann mit dem passenden Schlüsselwort zugegriffen werden, der Mechanismus ist immer gleich. Hier die Liste der Tabellen und die zugehörigen Schlüsselwörter:
 
-- **Tabelle                 Schlüsselwort**
-- Vorlageneigenschaften     kitodo:originals/kitodo:original
-- Vorgangseigenschaften     ---
-- Schritte                  kitodo:steps/kitodo:step
-- Werkstückeigenschaften    kitodo:digitalDocuments/kitodo:digitalDocument
+| Tabelle                 | Schlüsselwort
+| -----| -------
+| Vorlageneigenschaften    |  kitodo:originals/kitodo:original
+| Vorgangseigenschaften    |  ---
+| Schritte                 |  kitodo:steps/kitodo:step
+| Werkstückeigenschaften   |  kitodo:digitalDocuments/kitodo:digitalDocument
 
 Das Einbinden einer Information aus der Tabelle “Vorlageneigenschaften” geschieht wie folgt:
 
@@ -80,14 +83,16 @@ Die Tabelle „Vorgangseigenschaften“ benötigt kein spezielles Schlüsselwort
 
 **Eine Ausnahme bildet die Tabelle Schritte.**
 Hier heißen die Attribute nicht „propertyIdentifier“ und „value“. Es gibt hier folgende Elemente:
-- **Wert                   Schlüsselwort**
-- Titel                      titel
-- SchrittID                  @stepID
-- Bearbeitungsstatus         processingstatus
-- Bearbeitungsbeginn         time (@start time)
-- Bearbeitungsende           time (@end time)
-- Bearbeitungsbenutzer       user
-- Editierungstyp             edittype
+
+| Wert                  |  Schlüsselwort
+| ------| ------
+| Titel                  |     titel
+| SchrittID               |    @stepID
+| Bearbeitungsstatus      |    processingstatus
+| Bearbeitungsbeginn      |    time (@start time)
+| Bearbeitungsende       |     time (@end time)
+| Bearbeitungsbenutzer    |    user
+| Editierungstyp          |    edittype
 
 Ein Beispiel für die Verwendung einer Information aus der Schritttabelle:
 
