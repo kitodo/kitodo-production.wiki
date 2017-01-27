@@ -16,7 +16,7 @@
 
 [Unterstützt Kitodo.Production UTF-8?](https://github.com/kitodo/kitodo-production/wiki/FAQs#unterst%C3%BCtzt-kitodoproduction-utf-8)
 
-[Wie kann der Laufzettel in Kitodo angepasst werden?](https://github.com/kitodo/kitodo-production/wiki/FAQs#wie-kann-der-laufzettel-in-kitodo-angepasst-werden)
+[Wie kann der Laufzettel in Kitodo.Production angepasst werden?](https://github.com/kitodo/kitodo-production/wiki/FAQs#wie-kann-der-laufzettel-in-kitodo-angepasst-werden)
 
 ---
 
@@ -192,14 +192,12 @@ Kitodo.Production unterstützt UTF-8 und es können Sonderzeichen wie das sorbis
 
 --- 
 
-### Wie kann der Laufzettel in Kitodo angepasst werden? 
+### Wie kann der Laufzettel in Kitodo.Production angepasst werden? 
 
 In Kitodo.Production kann ein Laufzettel [1] erstellt werden, der Angaben wie Signatur, Projektname, Identifier oder andere Angaben aus Werkstück- und Vorlageneigenschaften enthält. Die Angaben können in einer Konfigurationsdatei angepasst werden. Eine Anleitung dazu findet sich unter [2]. 
 
 [1] https://github.com/kitodo/kitodo-production/wiki/Laufzettel
 
 [2] https://github.com/kitodo/kitodo-production/wiki/Anpassungen-in-der-docket.xsl 
-
-
 
 --- 
