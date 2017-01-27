@@ -187,3 +187,17 @@ Wenn die Strukturelemente und deren Metadaten gleicher oder ähnlicher Vorgänge
 Kitodo.Production unterstützt UTF-8 und es können Sonderzeichen wie das sorbische Ṕ, ṕ, Ẃ, ẃ oder auch nicht-lateinische Schriftzeichen [1] verarbeitet werden. Die Eingabe im Metadateneditor wird jedoch nicht unterstützt. Daher müssen Sonderzeichen, die nicht auf der Tastatur vorhanden sind, aus anderen Systemen kopiert und eingefügt oder mit Tastenkombinationen eingegeben werden. 
 
 [1] https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-von-Titeln-in-nicht-lateinischer-Sprache
+
+--- 
+
+### Wie kann der Laufzettel in Kitodo angepasst werden? 
+
+In Kitodo.Production kann ein Laufzettel [1] erstellt werden, der Angaben wie Signatur, Projektname, Identifier oder andere Angaben aus Werkstück- und Vorlageneigenschaften enthält. Die Angaben können in einer Konfigurationsdatei angepasst werden. Eine Anleitung dazu findet sich unter [2]. 
+
+[1] https://github.com/kitodo/kitodo-production/wiki/Laufzettel
+
+[2] https://github.com/kitodo/kitodo-production/wiki/Anpassungen-in-der-docket.xsl 
+
+
+
+--- 
