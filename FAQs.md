@@ -16,6 +16,8 @@
 
 [Unterstützt Kitodo.Production UTF-8?](https://github.com/kitodo/kitodo-production/wiki/FAQs#unterst%C3%BCtzt-kitodoproduction-utf-8)
 
+[Wie kann der Laufzettel in Kitodo angepasst werden?](https://github.com/kitodo/kitodo-production/wiki/FAQs#wie-kann-der-laufzettel-in-kitodo-angepasst-werden)
+
 ---
 
 
