@@ -33,7 +33,7 @@ _Webseite Kitodo_:
 
 _Bountysource_:
 
-* https://www.bountysource.com/teams/goobi 
+* https://www.bountysource.com/teams/kitodo
 * Auf dieser Seite kann für Kitodo-Entwicklungen gespendet werden.
 
 _Mailingliste_:
