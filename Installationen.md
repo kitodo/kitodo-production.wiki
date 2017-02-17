@@ -1,6 +1,6 @@
 Diese Auflistung von Kitodo-Installationen soll Anwendern und Entwicklern bei der Entscheidung, welche Softwareversionen relevant sind, helfen. Für Entwickler ist wichtig zu wissen, ob noch ältere Softwareversionen abgekündigt werden können. Anwender interessiert vielleicht, ob die Kombination Kitodo.Production Version x mit Tomcat Version y funktioniert.
 
-| Institution | OS   | Goobi.Production | Webserver   | JSP Engine  | Java JRE | Database | Viewer | Notes |
+| Institution | OS   | Kitodo.Production | Webserver   | JSP Engine  | Java JRE | Database | Viewer | Notes |
 | :---        | :--- | :---             | :---        | :---        | :---     | :---   | :---  | :---  |
 | [SLUB Dresden](https://www.slub-dresden.de/) | Debian Wheezy | 1.11.2 | Apache2 2.2 | Tomcat 7.0 | OpenJDK 7  | MySQL 5.5 | [Goobi.Presentation](http://digital.slub-dresden.de/) | MySQL mit MyISAM Engine und latin1_swedish_ci als Collation / Charset |
 | [UB Mannheim](https://www.bib.uni-mannheim.de/) | Debian Jessie | 1.11.0 | Apache2 2.4 | Tomcat 7.0 | OpenJDK 7 | MariaDB 10.0.23 | [Goobi.Presentation 1.3.0](http://digi.bib.uni-mannheim.de/) | |
@@ -10,10 +10,10 @@ Diese Auflistung von Kitodo-Installationen soll Anwendern und Entwicklern bei de
 
 * **Institution** Name der Institution (optional mit Link auf Website). Bitte Liste alphabetisch nach diesem Namen sortieren.
 * **OS** Betriebsystem (typischerweise Name und Version der Linux-Distribution)
-* **Goobi.Production CE** Version der CE Software
+* **Kitodo.Production** Version der Kitodo.Production Software
 * **Webserver** Name und Version des Webservers (typischerweise Apache2, Version 2.2 oder 2.4)
 * **JSP Engine** Name und Version der Software für Java Server Pages (JSP) (typischerweise Tomcat)
 * **Java JRE** Name und Version der genutzten Java Runtime Environment (JRE) 
 * **Database** Name und Version der Datenbank (typischerweise MySQL oder MariaDB)
-* **Viewer** Name (und optional Version, optional mit Link auf Website) der Viewer Software (beispielsweise Goobi.Presentation oder Intranda Viewer)
+* **Viewer** Name (und optional Version, optional mit Link auf Website) der Viewer Software (beispielsweise Kitodo.Presentation oder Intranda Viewer)
 * **Notes** Anmerkungen (optional)
