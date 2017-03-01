@@ -6,6 +6,8 @@
 
 [Installationsanleitung](https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung)
 
+[Hinweise für Aktualisierungen](https://github.com/kitodo/kitodo-production/wiki/Aktualisierungshinweise)
+
 [Anwendungsfälle und weitere Themen](https://github.com/kitodo/kitodo-production/wiki/Anwendungsfälle-und-weitere-Themen)
 
 [Entwicklungswünsche](https://github.com/kitodo/kitodo-production/wiki/Entwicklungswünsche)
