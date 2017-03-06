@@ -3,7 +3,7 @@
 
 Kitodo.Production benötigt mindestens 1 leistungsstarke CPU und 2 GB RAM sowie ca. 10 GB Festplattenspeicher. Darin ist der Speicherplatzbedarf der Digitalisierungsdaten nicht enthalten!
 
-Stand: Oktober 2016.
+Stand: März 2017.
 
 # Grundinstallation
 
