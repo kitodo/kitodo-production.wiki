@@ -2,9 +2,9 @@ In der Anwenderdokumentation der _Staatsbibliothek zu Berlin - Preußischer Kult
 
 
 ---
-#####_Steckbrief_ 
+##### _Steckbrief_ 
 
-- Goobi.Production seit März 2008 im Einsatz; zunächst mit Version 1.4.9; ab 2010 mit Version 1.5.1; Goobi.Production-CE-Version 1.11.2 als Testversion
+- Goobi.Production seit März 2008 im Einsatz; zunächst mit Version 1.4.9; ab 2010 mit Version 1.5.1; ab 2017 Goobi.Production-CE-Version 1.11.2
 - Digitalisierung von Druckschriften (Monographien, Mehrbändige Werke, Zeitschriften), Handschriften und Autographen (Musikhandschriften, Orientalische Handschriften, Abendländische Handschriften u.a.m.)
 - Anzahl Vorgänge (Mai 2016): 98.000
 - Präsentation: ursprünglich entspr. Göttinger Präsentation; aktuell Eigenentwicklung
@@ -13,7 +13,7 @@ In der Anwenderdokumentation der _Staatsbibliothek zu Berlin - Preußischer Kult
 
 ---
 
-#####_[Anhängende Werke (PDF)](STABI_Doku/goobi-anhaengende-werke.pdf)_
+##### _[Anhängende Werke (PDF)](STABI_Doku/goobi-anhaengende-werke.pdf)_
 
 In diesem Dokument wird beschrieben, wie anhängende Werke über den Befehl _Strukturelemente aus Opac hinzufügen_ die Struktur- und Metadaten einer anderen Publikation in einen Vorgang eingefügt werden können. 
 
@@ -21,7 +21,7 @@ Siehe auch: [Strukturdaten bearbeiten](https://github.com/kitodo/kitodo-producti
 
 ---
 
-#####_[Konfigurations-Dateien (PPT)](STABI_Doku/goobi_Konfigdateien.ppt)_
+##### _[Konfigurations-Dateien (PPT)](STABI_Doku/goobi_Konfigdateien.ppt)_
 
 In diesem Dokument werden die Konfigurationsdateien von Kitodo.Production skizziert. Dieses Dokument eignet sich hervorragend, um Artikel für die Dateien im Wiki zu erstellen und um diese mit der Installationsanleitung, beziehungsweise den Beispiel-Dateien zu verknüpfen.   
 
@@ -29,7 +29,7 @@ Siehe auch: [Installationsanleitung für Goobi.Production CE 1.10](https://githu
 
 ---
 
-#####_Produktionsvorlagen_
+##### _Produktionsvorlagen_
 
 Produktionsvorlagen werden modulartig aus bekannten Schritten zusammengesetzt und benannt. Zum Beispiel: 
 * _V_Drucke_P17_DIGI_MAX_ (Workflow mit Strukturdatenerfassung für Projekt P17) 
@@ -41,7 +41,7 @@ Siehe auch: [Produktionsvorlage](https://github.com/kitodo/kitodo-production/wik
 
 ---
 
-#####_Projekte_
+##### _Projekte_
 
 In der SBB sollen keine unnötigen Projekte eingerichtet werden. Daher werden neue Projekte in Kitodo.Production vor allem aus folgenden Gründen definiert:
 
@@ -56,7 +56,7 @@ Siehe auch: [Projekt](https://github.com/kitodo/kitodo-production/wiki/Projekt),
 
 ---
 
-#####_Regelsätze_ 
+##### _Regelsätze_ 
 
 In der SBB werden grundsätzlich vier Regelsätze für unterschiedliche Medientypen verwendet:
 
