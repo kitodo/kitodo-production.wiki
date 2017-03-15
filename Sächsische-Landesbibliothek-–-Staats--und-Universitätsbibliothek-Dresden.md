@@ -4,7 +4,7 @@ Der Workflow entspricht zum Großteil der [Anleitung für Kitodo.Production](htt
 
 ---
 
-#####_Steckbrief_ 
+##### _Steckbrief_
 
 - Kitodo.Production 1.11.2 seit März 2016 im Einsatz
 - Digitalisierung von Druckschriften (Monographien, Mehrbändige Werke, Zeitschriften, Zeitungen), Handschriften und Autographen 
@@ -15,7 +15,7 @@ Der Workflow entspricht zum Großteil der [Anleitung für Kitodo.Production](htt
 
 ---
 
-#####_[Aufgaben](https://github.com/kitodo/kitodo-production/wiki/Aufgaben#slub)_
+##### _[Aufgaben](https://github.com/kitodo/kitodo-production/wiki/Aufgaben#slub)_
 
 Auf dieser Seite werden die Aufgaben aufgelistet, die in der SLUB angewendet werden. 
 
@@ -23,7 +23,7 @@ Siehe auch: [Bearbeitung Aufgabe](https://github.com/kitodo/kitodo-production/wi
 
 ---
 
-#####_[Aufgaben Einstellungen](https://github.com/kitodo/kitodo-production/wiki/Aufgaben-Einstellungen)_
+##### _[Aufgaben Einstellungen](https://github.com/kitodo/kitodo-production/wiki/Aufgaben-Einstellungen)_
 
 Auf dieser Seite werden die konkreten Einstellungen der Aufgaben in einer Tabelle aufgelistet, wie sie in der SLUB angewendet werden. 
 
@@ -31,7 +31,7 @@ Siehe auch: [Aufgaben](https://github.com/kitodo/kitodo-production/wiki/Aufgaben
 
 ---
 
-#####_[Beispiel Checkliste (XLS)](https://github.com/kitodo/kitodo-production/wiki/images/Checkliste_leer-neu.xls)_
+##### _[Beispiel Checkliste (XLS)](https://github.com/kitodo/kitodo-production/wiki/images/Checkliste_leer-neu.xls)_
 
 Auf dieser Seite wird eine Checkliste angeboten, die Eigenschaften und Aufgaben enthält, die vor Beginn eines Projekts geklärt/definiert werden sollten. Dies soll aufwändige Nacharbeiten vermeiden. 
 Nicht alle Schritte müssen beachtet werden! Es bietet eine gute Übersicht, was bedacht werden muss/kann/soll. Die Varietät der Projekte erschwert es, ein allgemeingültiges und übersichtliches Dokument zu erstellen. 
@@ -39,7 +39,7 @@ Nicht alle Schritte müssen beachtet werden! Es bietet eine gute Übersicht, was
 Siehe auch: [Projektorganisation](https://github.com/kitodo/kitodo-production/wiki/Projektorganisation#checkliste) 
 
 ---
-#####_[Benutzergruppen](https://github.com/kitodo/kitodo-production/wiki/Benutzergruppen)_
+##### _[Benutzergruppen](https://github.com/kitodo/kitodo-production/wiki/Benutzergruppen)_
 
 Auf dieser Seite werden die in der SLUB genutzten Benutzergruppen aufgelistet. 
 
@@ -47,13 +47,13 @@ Siehe auch: [Bearbeitung Benutzergruppen](https://github.com/kitodo/kitodo-produ
 
 ---
 
-#####_Laufzettel_ 
+##### _Laufzettel_ 
 
 Institutionsspezifische Angaben zum Laufzettel finden sich unter [Laufzettel / SLUB](https://github.com/kitodo/kitodo-production/wiki/Laufzettel#slub). 
 
 ---
 
-#####_[LZA Validierung](https://github.com/kitodo/kitodo-production/wiki/LZA-Validierung)_
+##### _[LZA Validierung](https://github.com/kitodo/kitodo-production/wiki/LZA-Validierung)_
 
 Auf dieser Seite wird beschrieben, wie die LZA Validierung in der SLUB durchgeführt wird. 
 
@@ -61,7 +61,7 @@ Siehe auch: [Kitodo.Production und Langzeitarchivierung](https://github.com/kito
 
 ---
 
-#####_[OCR in Kitodo](https://github.com/kitodo/kitodo-production/wiki/OCR)_
+##### _[OCR in Kitodo](https://github.com/kitodo/kitodo-production/wiki/OCR)_
 
 Auf dieser Seite werden die OCR-Einstellungen in der SLUB beschrieben. 
 
@@ -69,7 +69,7 @@ Siehe auch: [OCR](https://github.com/kitodo/kitodo-production/wiki/OCR)
 
 ---
 
-#####_[Struktur- und Metadatenvergabe in der SLUB (PDF)](SLUB_Doku/SLUB_Erfassung.pdf)_
+##### _[Struktur- und Metadatenvergabe in der SLUB (PDF)](SLUB_Doku/SLUB_Erfassung.pdf)_
 
 In diesem Dokument werden Leitlinien zur Struktur- und Metadatenvergabe in der SLUB erläutert. 
 
@@ -77,13 +77,13 @@ Siehe auch: [Metadaten bearbeiten](https://github.com/kitodo/kitodo-production/w
 
 ---
 
-#####_[Umbenennung von Images in der SLUB](https://github.com/kitodo/kitodo-production/wiki/Umbenennung-von-Images-in-der-SLUB)_
+##### _[Umbenennung von Images in der SLUB](https://github.com/kitodo/kitodo-production/wiki/Umbenennung-von-Images-in-der-SLUB)_
 
 Siehe auch: [Korrekturmeldungen](https://github.com/kitodo/kitodo-production/wiki/Korrekturmeldungen)
 
 ---
 
-#####_[Zeitungsdigitalisierung in der SLUB](https://github.com/kitodo/kitodo-production/wiki/Zeitungsdigitalisierung-in-der-SLUB)_
+##### _[Zeitungsdigitalisierung in der SLUB](https://github.com/kitodo/kitodo-production/wiki/Zeitungsdigitalisierung-in-der-SLUB)_
 
 Auf dieser Seite wird skizziert, wie Zeitungen in der SLUB bearbeitet werden. 
 
