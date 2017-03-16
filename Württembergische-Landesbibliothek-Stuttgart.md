@@ -2,7 +2,7 @@ In der Anwenderdokumentation der Württembergischen Landesbibliothek Stuttgart (
 
 ---
 
-#####_Steckbrief_ 
+##### _Steckbrief_ 
 
 - Kitodo.Production 1.11.2 seit November 2016 (vorige Versionen von Kitodo.Production seit Mai 2009)
 - Digitalisierung von Druckschriften (Monographien, Mehrbändige Werke, Zeitungen), Handschriften und Grafiken 
@@ -13,7 +13,7 @@ In der Anwenderdokumentation der Württembergischen Landesbibliothek Stuttgart (
 
 ---
 
-#####_[Bearbeitung von Digitalisaten in Kitodo (PDF)](WLB_Doku/goobi_bearbeitung_2016_08.pdf)_
+##### _[Bearbeitung von Digitalisaten in Kitodo (PDF)](WLB_Doku/goobi_bearbeitung_2016_08.pdf)_
 
 In diesem Dokument wird die Bearbeitung von Digitalisaten in Kitodo.Production in der WLB beschrieben. 
 
