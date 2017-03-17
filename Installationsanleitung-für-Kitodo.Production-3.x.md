@@ -46,6 +46,12 @@ Die WAR-Datei findet man auf https://github.com/kitodo/kitodo-production/release
   - `hibernate.connection.username`
   - `hibernate.connection.password`
 
+##6. Elasticsearch starten
+ - Einen elasticsearch-server starten.
+ - Die Konfiguration des Servers in der Datei elasticsearch.config 
+   - elasticsearch.host
+   - elasticsearch.protocol
+   - elasticsearch-port
 
 # Grundkonfiguration
 
@@ -156,6 +162,8 @@ Die WAR-Datei findet man auf https://github.com/kitodo/kitodo-production/release
 # Plugins anpassen
 
 ##1. OPAC-Import-Plugin
+
+- Datei PicaPlugin.jar aus dem WEB-INF/lib Unterverzeichnis der deployten Kitodo Anwendung im Tomcat in das Unterverzeichnis opac des in goobi_config.properties angegebenen pluginFolder kopieren oder unter Beibehaltung des Namens zu verlinken
  - `goobi_opac.xml` im KonfigurationVerzeichnis anpassen
  - Überprüfen, ob eigener Verbundkatalog in `<catalogue>` definiert ist
  - `<doctypes>` nach Bedarf um eigene Dokumenttypen aus PICA 0500/002@ ergänzen
