@@ -10,7 +10,7 @@ Stand: März 2017.
 ##1. Debian 8 (Jessie) installieren
 
 - OpenJDK8
-- Tomcat7
+- Tomcat8
 - MySQL-Server 5.6 / MariaDB
 
 ##2. MySQL-Konfiguration für InnoDB anpassen (in `/etc/mysql/my.cnf`)
