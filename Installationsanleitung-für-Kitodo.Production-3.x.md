@@ -9,9 +9,9 @@ Stand: März 2017.
 
 ##1. Debian 8 (Jessie) installieren
 
-- OpenJDK7
+- OpenJDK8
 - Tomcat7
-- MySQL-Server 5.5 / MariaDB
+- MySQL-Server 5.6 / MariaDB
 
 ##2. MySQL-Konfiguration für InnoDB anpassen (in `/etc/mysql/my.cnf`)
 
@@ -47,7 +47,7 @@ Die WAR-Datei findet man auf https://github.com/kitodo/kitodo-production/release
   - `hibernate.connection.password`
 
 ##6. Elasticsearch starten
- - Einen elasticsearch-server starten.
+ - Einen elasticsearch-server starten.(mind. Version 5.x)
  - Die Konfiguration des Servers in der Datei elasticsearch.config 
    - elasticsearch.host
    - elasticsearch.protocol
