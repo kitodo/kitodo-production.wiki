@@ -27,7 +27,7 @@ Stand: März 2017.
 - `exit;`
 
 Migration machen:
-[https://github.com/kitodo/kitodo-production/wiki/Flyway-migration](Flyway migration)
+[Flyway Migration](https://github.com/kitodo/kitodo-production/wiki/Flyway-migration)
 
 ##4. Tomcat-Konfiguration für Speichermanagement anpassen (in /`etc/default/tomcat7`)
 
