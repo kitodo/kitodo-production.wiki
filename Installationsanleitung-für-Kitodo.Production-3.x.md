@@ -48,10 +48,10 @@ Die WAR-Datei findet man auf https://github.com/kitodo/kitodo-production/release
 
 ##6. Elasticsearch starten
  - Einen elasticsearch-server starten.(mind. Version 5.x)
- - Die Konfiguration des Servers in der Datei elasticsearch.config 
+ - Die Konfiguration des Servers erfolgt in der Datei elasticsearch.properties
    - elasticsearch.host
    - elasticsearch.protocol
-   - elasticsearch-port
+   - elasticsearch.port
 
 # Grundkonfiguration
 
