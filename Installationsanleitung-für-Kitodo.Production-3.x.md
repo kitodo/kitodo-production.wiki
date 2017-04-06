@@ -81,7 +81,7 @@ Die WAR-Datei findet man auf https://github.com/kitodo/kitodo-production/release
 - Lese-/Schreibzugriff als auch Ausführungsrecht für mit * markierte Verzeichnisse
 - Lesezugriff und Ausführungsrecht für alle anderen Verzeichnisse
 
-##3. `Kitodo/src/main/resources/goobi_config.properties` anpassen
+##3. `Kitodo/src/main/resources/kitodo_config.properties` anpassen
 
 - Verzeichnisse konfigurieren
   - `MetadatenVerzeichnis=/usr/local/kitodo/metadata/`
@@ -110,19 +110,19 @@ Die WAR-Datei findet man auf https://github.com/kitodo/kitodo-production/release
 - `log4j.appender.rolling.File=/usr/local/kitodo/logs/kitodo.log`
 
 ##5. Schritt:
-- Alle `goobi_*.xml` und `modules.xml` aus `Kitodo/src/main/resources/` in das in `goobi_config.properties` angegebene `KonfigurationVerzeichnis` kopieren 
+- Alle `kitodo_*.xml` und `modules.xml` aus `Kitodo/src/main/resources/` in das in `kitodo_config.properties` angegebene `KonfigurationVerzeichnis` kopieren 
 
 ##6. Schritt
-- `docket.xsl` und `docket_multipage.xsl` aus `Kitodo/src/main/resources/` in das in `goobi_config.properties` angegebene `xsltFolder` kopieren
+- `docket.xsl` und `docket_multipage.xsl` aus `Kitodo/src/main/resources/` in das in `kitodo_config.properties` angegebene `xsltFolder` kopieren
 
 ##7. Schritt:
-- Shell-Skripte (*.sh) aus dem Unterverzeichnis `scripts` der deployten Kitodo Anwendung in `goobi_config.properties` angegebenen Stellen (`script_*`) legen, Ausführungsrechte geben und ggf. anpassen
+- Shell-Skripte (*.sh) aus dem Unterverzeichnis `scripts` der deployten Kitodo Anwendung in `kitodo_config.properties` angegebenen Stellen (`script_*`) legen, Ausführungsrechte geben und ggf. anpassen
 
 ##8. _Optional_: 
 - Verzeichnis `pages/imagesTemp/` in der WebApp als symbolischen Link auf ein temporäres Verzeichnis anlegen
   - Damit Tomcat symbolischen Links folgt, muss auch dessen Konfiguration angepasst werden!
 
-##9. Datei `goobi_projects.xml` im `KonfigurationVerzeichnis` anpassen:
+##9. Datei `kitodo_projects.xml` im `KonfigurationVerzeichnis` anpassen:
 
 - `<project name="default">` wird als Standard-Projekt verwendet, weitere Projekte können definiert werden
 - `<item>/<hide>` definiert das Mapping einzelner Metadatenfelder, wobei "hide"-Felder in der Oberfläche nicht angezeigt, aber dennoch prozessiert werden
@@ -134,8 +134,8 @@ Die WAR-Datei findet man auf https://github.com/kitodo/kitodo-production/release
   - `docstruct="topstruct"` speichert den Wert im obersten Strukturelement (z. B. mehrbändiges Werk), docstruct="firstchild" speichert den Wert im ersten Kind-Strukturelement (z. B. Band)
 - `<processtitle>` bestimmt die Bildungsvorschrift für Vorgangstitel
 - `<opac use="true">` definiert, ob ein Katalogimport möglich sein soll
-- `<catalogue>` gibt den Standard-Katalog aus goobi_opac.xml an
-- `<defaultdoctype>` gibt den voreingestellten Standard-Dokumenttyp aus goobi_opac.xml an
+- `<catalogue>` gibt den Standard-Katalog aus kitodo_opac.xml an
+- `<defaultdoctype>` gibt den voreingestellten Standard-Dokumenttyp aus kitodo_opac.xml an
 - `<templates use="true"/>`
 - `<metadatageneration use="true"/>`
 - `<tifheader>` bestimmt die Bildungsvorschrift der TIF-Header
@@ -148,23 +148,23 @@ Die WAR-Datei findet man auf https://github.com/kitodo/kitodo-production/release
   - `createelementfrom` (Namen der zusammenzuführenden Metadatenfelder)
 
 ##10. Schritt:
-- Datei `goobi_metadataDisplayRules.xml` im `KonfigurationVerzeichnis` anpassen
+- Datei `kitodo_metadataDisplayRules.xml` im `KonfigurationVerzeichnis` anpassen
 
 ##11. Schritt:
-- Datei `goobi_processProperties.xml` im `KonfigurationVerzeichnis` anpassen
+- Datei `kitodo_processProperties.xml` im `KonfigurationVerzeichnis` anpassen
 
 ##12. Schritt:
-- Datei `goobi_digitalCollections.xml` im `KonfigurationVerzeichnis` anpassen
+- Datei `kitodo_digitalCollections.xml` im `KonfigurationVerzeichnis` anpassen
 
 ##13. Schritt
-- die Regelsatzdateien aus dem `rulesets` Verzeichnis der deployten Kitodo Anwendung in das in `goobi_config.properties` angegebene `RegelsaetzeVerzeichnis` kopieren
+- die Regelsatzdateien aus dem `rulesets` Verzeichnis der deployten Kitodo Anwendung in das in `kitodo_config.properties` angegebene `RegelsaetzeVerzeichnis` kopieren
 
 # Plugins anpassen
 
 ##1. OPAC-Import-Plugin
 
-- Datei PicaPlugin.jar aus dem WEB-INF/lib Unterverzeichnis der deployten Kitodo Anwendung im Tomcat in das Unterverzeichnis opac des in goobi_config.properties angegebenen pluginFolder kopieren oder unter Beibehaltung des Namens zu verlinken
- - `goobi_opac.xml` im KonfigurationVerzeichnis anpassen
+- Datei PicaPlugin.jar aus dem WEB-INF/lib Unterverzeichnis der deployten Kitodo Anwendung im Tomcat in das Unterverzeichnis opac des in kitodo_config.properties angegebenen pluginFolder kopieren oder unter Beibehaltung des Namens zu verlinken
+ - `kitodo_opac.xml` im KonfigurationVerzeichnis anpassen
  - Überprüfen, ob eigener Verbundkatalog in `<catalogue>` definiert ist
  - `<doctypes>` nach Bedarf um eigene Dokumenttypen aus PICA 0500/002@ ergänzen
  - `<beautify>` nach Bedarf um eigene Konditionen ergänzen
