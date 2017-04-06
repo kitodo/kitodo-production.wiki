@@ -84,7 +84,33 @@ Abschließen der Paginierung:
 
 # Paginierung für Fortgeschrittene
 
-Kompliziertere Paginierungen lassen sich mit der Menüfunktion _Für Fortgeschrittene_ erstellen. Diese kann zum Beispiel eingesetzt werden, um die Unterseitenzählung enthaltener Werke zu generieren. Ein Beispiel: In einer Publikumszeitschrift ist auf Seite [26] ein elfseitiger Werbeträger eingeklebt (die Rückseite des Werbeträgers ist vollflächig verklebt). Erreicht werden soll folgende Paginierung:
+Kompliziertere Paginierungen lassen sich mit der Menüfunktion _Für Fortgeschrittene_ erstellen. In einfachen Fällen verhält sich die Paginierung intuitiv, erkennt Wörter, Ziffern, groß- und kleingeschriebene römische Zahlen sowie Doppelseitenpaginierung in beiden Richtungen automatisch.
+
+| Beispiel | Eingabe | Erwartbare Paginierung |
+| --- | --- | --- |
+| Ziffer in Klammern | `(4)` | (4), (5), (6), … |
+| Wort und Ziffer | `Seite 1` | Seite 1, Seite 2, Seite 3, … |
+| Fiktive kleine römische Zahlen | `[iii]` | [iii], [iv], [v], … |
+| Spaltenzählung, teils fikitiv | `[4] [5] 6` | [4] [5] 6, [7] [8] 9, [10] [11] 12, … |
+| Doppelseitenpaginierung rechts-nach-links | `3 2` | 3 2, 5 4, 7 6, … |
+| Zahlen überspringen | `3 6` | 3 6, 9 12, 15 18, … |
+| Gemischte Zahlentypen | `[ii] 3` | [ii] 3, [iv] 5, [vi] 6, … |
+
+Die Schrittweite des Zählers lässt sich auch explizit durch anhängen einer hochgestellten Ziffer bestimmen. Diese lassen sich durch Buttons oder, je nach Betriebssystem und Tastatureinstellungen durch Tastenkombinationen eingeben:
+
+| Zeichen | Schrittweite | Button | QWERTZ (Windows) | [Neo](https://neo-layout.org/) |
+| --- | --- | --- | --- | --- |
+| `°` | 0 | [+0] | <kbd>⇧</kbd>+<kbd>^</kbd> | <kbd>Shift</kbd>+<kbd>1</kbd> |
+| `½` | +½ | [+½] | <kbd>Alt</kbd>+(Nummernblock: <kbd>1</kbd>, <kbd>7</kbd>, <kbd>1</kbd>) | <kbd>Mod3</kbd>+<kbd>Tab</kbd>, <kbd>1</kbd>, <kbd>2</kbd> |
+| `¹` | +1 | [+0] | <kbd>Alt</kbd>+(Nummernblock: <kbd>0</kbd>, <kbd>1</kbd>, <kbd>8</kbd>, <kbd>5</kbd>) | <kbd>^</kbd>, <kbd>1</kbd> |
+| `²` | +2 | [+0] | <kbd>AltGr</kbd>+<kbd>2</kbd> | <kbd>^</kbd>, <kbd>2</kbd> |
+| `³` | +3 | [+0] | <kbd>AltGr</kbd>+<kbd>3</kbd> | <kbd>^</kbd>, <kbd>3</kbd> |
+
+Das Zeichen `½` führt zur halben Schrittweite, das heißt zur doppelten Zählung (für Blattzählung). Die Eingabe `3½` erzeugt die Zählung 3, 3, 4, 4, …. Mit dem umgekehrten Fragezeichen (`¿`) wird das jeweils nachfolgende Zeichen nur auf der zwischengeschobenen Seite ausgegeben, mit dem umgekehrten Rufzeichen (`¡`) nur auf der eigentlichen Seite. Die Eingabe `1°¡r¿v½` erzeugt die Paginierung 1r, 1v, 2r, 2v, …. (Nach der 1 wird der Zähler noch nicht hochgezählt (sonst bekämen wir 1r, 2v, 4r, 5v, …), am Ende der Sequenz um ½.) Um mit einem halben Zählerstand zu beginnen, kann das `½` auch an den Anfang gestellt werden. Die Eingabe `½2°¡r¿v½` erzeugt die Paginierung 2v, 3r, 3v, …. Auch folgendes wäre möglich: `1° (¡V¡o¡r¡d¡e¡r¿R¿ü¿c¿kseite)½` erzeugt 1 (Vorderseite), 1 (Rückseite), 2 (Vorderseite), 2 (Rückseite), …
+
+Von _Accent Graves_ umschlossener Text (`` `mil.` ``) wird als Text verstanden. Diese kann zum Beispiel eingesetzt werden, um die Unterseitenzählung enthaltener Werke zu generieren.
+
+Ein Beispiel: In einer Publikumszeitschrift ist auf Seite [26] ein elfseitiger Werbeträger eingeklebt (die Rückseite des Werbeträgers ist vollflächig verklebt). Erreicht werden soll folgende Paginierung:
 
 * …
 * 25
@@ -96,6 +122,6 @@ Kompliziertere Paginierungen lassen sich mit der Menüfunktion _Für Fortgeschri
 * ([26] - 10 11)
 * 27
 
-Während die Zeile `([26] - [1])` am einfachsten durch Freitexteingabe erstellt wird, wäre es schön, die folgenden Zeilen automatisch erzeugen zu lassen. Dies kann durch eingabe des folgenden Textes in das Feld erreicht werden: ``([`26` - 2 3)``. Der von _Accent Graves_ umschlossene Text wird dabei als Text verstanden, übrige Zahlen als Zahlen, die zu inkrementieren sind. Wird einer Zahl eine hochgestellte Ziffer nachgestellt, wird der Zähler um diesen Wert inkrementiert, so erzeugt `1²` die Zahlenfolge 1, 3, 5, …, `1³` die Zahlenfolge 1, 4, 7, …. Die hochgestellte Null (Grad-Zeichen, `°`) verhindert das hochzählen des Zählers nach einer Zahl, das Zeichen `½` führt zur doppelten Zählung (für Blattzählung). Die Eingabe `3½` erzeugt die Zählung 3, 3, 4, 4, …. Mit dem umgekehrten Fragezeichen (`¿`) wird das jeweils nachfolgende Zeichen nur auf der zwischengeschobenen Seite ausgegeben, mit dem umgekehrten Rufzeichen (`¡`) nur auf der eigentlichen Seite. Die Eingabe `1°¡r¿v½` erzeugt die Paginierung 1r, 1v, 2r, 2v, …. (Nach der 1 wird der Zähler noch nicht hochgezählt (sonst bekämen wir 1r, 2v, 4r, 5v, …), am Ende der Sequenz um ½.) Um mit einem halben Zählerstand zu beginnen, kann das `½` auch an den Anfang gestellt werden. Die Eingabe `½2°¡r¿v½` erzeugt die Paginierung 2v, 3r, 3v, …. Auch folgendes wäre möglich: `1° (¡V¡o¡r¡d¡e¡r¿R¿ü¿c¿kseite)½` erzeugt 1 (Vorderseite), 1 (Rückseite), 2 (Vorderseite), 2 (Rückseite), …
+Während die Zeile `([26] - [1])` am einfachsten durch Freitexteingabe erstellt wird, wäre es schön, die folgenden Zeilen automatisch erzeugen zu lassen. Dies kann durch eingabe des folgenden Textes in das Feld erreicht werden: ``([`26` - 2 3)``. 
 
-Die Paginierung für Fortgeschrittene unterstützt arabische und großgeschriebene sowie kleingeschriebene römische Zahlen. Zur Eingabe der Sonderzeichen werden Buttons angezeigt. Die Paginierung für Fortgeschrittene kann über den Konfigurationsparameter `advancedPaginationEnabled=false` ausgeschaltet werden, falls dieses erforderlich ist.
+Die Paginierung für Fortgeschrittene kann über den Konfigurationsparameter `advancedPaginationEnabled=false` ausgeschaltet werden, falls dieses erforderlich ist.
