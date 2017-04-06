@@ -40,16 +40,27 @@ Zudem werden unter *Alle Seiten* und *Zugehörige Seiten* alle Images des Vorgan
 
 In diesem Feld stehen drei Funktionen zur Auswahl:
 
-1 Zuerst werden Auswahlpunkte angeboten, mit denen bestimmt wird, an welcher Stelle (ausgehend von dem markierten Strukturelement im Strukturbaum) das neue Struturelement angelegt wird. Es stehen folgende Möglichkeiten zur Verfügung:
+1. Zuerst werden Auswahlpunkte angeboten, mit denen bestimmt wird, an welcher Stelle (ausgehend von dem markierten Strukturelement im Strukturbaum) das neue Struturelement angelegt wird. Es stehen folgende Möglichkeiten zur Verfügung:
 
-* Vor dem aktuellen Element
-* Hinter das aktuelle Element
-* Als erstes Subelement des aktuellen Elementes
-* Als letztes Subelement des aktuellen Elementes
+    * Vor dem aktuellen Element
+    * Hinter dem aktuellen Element
+    * Als erstes Subelement des aktuellen Elementes
+    * Als letztes Subelement des aktuellen Elementes
 
-2 In einem Dropdownmenü werden alle Strukturelemente aufgelistet, die laut Regelsatz an dem zuvor bestimmten Zielort verwendet werden dürfen. 
+2. In einem Dropdownmenü werden alle Strukturelemente aufgelistet, die laut Regelsatz an dem zuvor bestimmten Zielort verwendet werden dürfen. 
 
-3 In den letzten beiden Eingabefeldern können die erste und die letzte Seite des Strukturelements (zum Beispiel des Kapitels) eingegeben werden.
+3. In den letzten beiden Eingabefeldern können die erste und die letzte Seite des Strukturelements (zum Beispiel des Kapitels) eingegeben werden.
+
+### Mehrere
+
+Durch _Mehrere_ entfallen die beiden Eingabefelder, in die die erste und die letzte Seite des Strukturelements eingegeben werden können und werden durch folgenede Eingabefelder ersetzt:
+1. Anzahl
+1. ein Drop-Down-Menü zur Auswahl eines Metadatenfeldes
+1. den Wert des Metadatenfeldes
+
+In Abhängigkeit von der Metadatenfeldauswahl (2.) ändern sich die Auswahlmöglichkeiten der Drop-Down-Menü-Auswahl für das Metadatenfeld. Der Wert ist ein Zähler, für den die [Regeln zur Paginierung für Fortgeschrittene](Paginieren#paginierung-f%C3%BCr-fortgeschrittene) Anwendung finden.
+
+Durch _Einfach_ ist die Rückkehr zum einfachen Dialog möglich.
 
 ## Ausgewähltes Strukturelement
 
