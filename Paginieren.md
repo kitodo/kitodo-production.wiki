@@ -98,13 +98,15 @@ Kompliziertere Paginierungen lassen sich mit der Menüfunktion _Für Fortgeschri
 
 Die Schrittweite des Zählers lässt sich auch explizit durch anhängen einer hochgestellten Ziffer bestimmen. Diese lassen sich durch Buttons oder, je nach Betriebssystem und Tastatureinstellungen durch Tastenkombinationen eingeben:
 
-| Zeichen | Schrittweite | Button | QWERTZ (Windows) | [Neo](https://neo-layout.org/) |
+| Zeichen | Schrittweite | Button | QWERTZ, Windows | Neo |
 | --- | --- | --- | --- | --- |
-| `°` | 0 | [+0] | <kbd>⇧</kbd>+<kbd>^</kbd> | <kbd>Shift</kbd>+<kbd>1</kbd> |
-| `½` | +½ | [+½] | <kbd>Alt</kbd>+(Nummernblock: <kbd>1</kbd>, <kbd>7</kbd>, <kbd>1</kbd>) | <kbd>Mod3</kbd>+<kbd>Tab</kbd>, <kbd>1</kbd>, <kbd>2</kbd> |
-| `¹` | +1 | [+0] | <kbd>Alt</kbd>+(Nummernblock: <kbd>0</kbd>, <kbd>1</kbd>, <kbd>8</kbd>, <kbd>5</kbd>) | <kbd>^</kbd>, <kbd>1</kbd> |
-| `²` | +2 | [+0] | <kbd>AltGr</kbd>+<kbd>2</kbd> | <kbd>^</kbd>, <kbd>2</kbd> |
-| `³` | +3 | [+0] | <kbd>AltGr</kbd>+<kbd>3</kbd> | <kbd>^</kbd>, <kbd>3</kbd> |
+| `°` | 0 | [+0] | <kbd>⇧</kbd> + <kbd>^</kbd> | <kbd>⇧</kbd> + <kbd>1</kbd> |
+| `½` | +½ | [+½] | <kbd>Alt</kbd> + (<kbd>1</kbd>, <kbd>7</kbd>, <kbd>1</kbd>)* | <kbd>Mod3</kbd> + <kbd>Tab</kbd>, <kbd>1</kbd>, <kbd>2</kbd> |
+| `¹` | +1 | [+0] | <kbd>Alt</kbd> + (<kbd>0</kbd>, <kbd>1</kbd>, <kbd>8</kbd>, <kbd>5</kbd>)* | <kbd>^</kbd>, <kbd>1</kbd> |
+| `²` | +2 | [+0] | <kbd>AltGr</kbd> + <kbd>2</kbd> | <kbd>^</kbd>, <kbd>2</kbd> |
+| `³` | +3 | [+0] | <kbd>AltGr</kbd> + <kbd>3</kbd> | <kbd>^</kbd>, <kbd>3</kbd> |
+
+*) <kbd>Alt</kbd> gedrückt halten, die Ziffernfolge _auf dem Nummernblock_ eingeben, <kbd>Alt</kbd> loslassen
 
 Das Zeichen `½` führt zur halben Schrittweite, das heißt zur doppelten Zählung (für Blattzählung). Die Eingabe `3½` erzeugt die Zählung 3, 3, 4, 4, …. Mit dem umgekehrten Fragezeichen (`¿`) wird das jeweils nachfolgende Zeichen nur auf der zwischengeschobenen Seite ausgegeben, mit dem umgekehrten Rufzeichen (`¡`) nur auf der eigentlichen Seite. Die Eingabe `1°¡r¿v½` erzeugt die Paginierung 1r, 1v, 2r, 2v, …. (Nach der 1 wird der Zähler noch nicht hochgezählt (sonst bekämen wir 1r, 2v, 4r, 5v, …), am Ende der Sequenz um ½.) Um mit einem halben Zählerstand zu beginnen, kann das `½` auch an den Anfang gestellt werden. Die Eingabe `½2°¡r¿v½` erzeugt die Paginierung 2v, 3r, 3v, …. Auch folgendes wäre möglich: `1° (¡V¡o¡r¡d¡e¡r¿R¿ü¿c¿kseite)½` erzeugt 1 (Vorderseite), 1 (Rückseite), 2 (Vorderseite), 2 (Rückseite), …
 
