@@ -49,18 +49,22 @@ In diesem Feld stehen drei Funktionen zur Auswahl:
 
 2. In einem Dropdownmenü werden alle Strukturelemente aufgelistet, die laut Regelsatz an dem zuvor bestimmten Zielort verwendet werden dürfen. 
 
-3. In den letzten beiden Eingabefeldern können die erste und die letzte Seite des Strukturelements (zum Beispiel des Kapitels) eingegeben werden.
+3. In den letzten beiden Eingabefeldern können die erste und die letzte Seite des Strukturelements (zum Beispiel des Kapitels) eingegeben werden. Mit den Pfeilen kann die Seitenzahl der aktuell angezeigten Seite übernommen werden.
 
 ### Mehrere
 
-Durch _Mehrere_ entfallen die beiden Eingabefelder, in die die erste und die letzte Seite des Strukturelements eingegeben werden können und werden durch folgenede Eingabefelder ersetzt:
-1. Anzahl
-1. ein Drop-Down-Menü zur Auswahl eines Metadatenfeldes
-1. den Wert des Metadatenfeldes
+Durch Auswahl von _Mehrere_ ist es möglich, mehrere gleichartige Strukturelemente auf einmal hinzuzufügen. Die Eingabefelder für die erste und letzte Seite werden durch folgende Eingabefelder ersetzt:
 
-In Abhängigkeit von der Metadatenfeldauswahl (2.) ändern sich die Auswahlmöglichkeiten der Drop-Down-Menü-Auswahl für das Metadatenfeld. Der Wert ist ein Zähler, für den die [Regeln zur Paginierung für Fortgeschrittene](Paginieren#paginierung-f%C3%BCr-fortgeschrittene) Anwendung finden.
+1. die Anzahl der Strukturelemente
+1. eine Drop-Down-Auswahl für ein Metadatenfeld
+1. einen Wert, der dem ausgewählten Feld zugewiesen werden soll
 
-Durch _Einfach_ ist die Rückkehr zum einfachen Dialog möglich.
+* Beim Versuch, mehr als 28 Strukturelementen auf einmal anzulegen erfolgt eine Rückfrage.
+* Die verfügbaren Optionen im Metadaten-Drop-Down-Auswahlfeld variieren abhängig vom ausgewählten Typ des anzulegenden Strukturelements.
+* Ist _Keine Nutzung_ ausgewählt, ist die Funktion zum Hinzufügen eines Metadatenfeldes deaktiviert.
+* Der Wert wird gemäß den [Regeln zur Paginierung für Fortgeschrittene](Paginieren#paginierung-f%C3%BCr-fortgeschrittene) hochgezählt.
+
+Durch Klicken auf _Einfach_ ist eine Rückkehr zum Modus zum Einfügen genau eines Strukturelementes mit der Option der Seitenzuordnung möglich.
 
 ## Ausgewähltes Strukturelement
 
