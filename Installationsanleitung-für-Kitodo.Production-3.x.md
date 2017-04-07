@@ -47,11 +47,12 @@ Die WAR-Datei findet man auf https://github.com/kitodo/kitodo-production/release
   - `hibernate.connection.password`
 
 ## 6. Elasticsearch starten
- - Einen elasticsearch-server starten.(mind. Version 5.x)
+ - Einen ElasticSearch-server starten.(mind. Version 5.x, am besten [https://www.elastic.co/downloads/past-releases/elasticsearch-5-1-1](5.1.1))
  - Die Konfiguration des Servers erfolgt in der Datei kitodo_config.properties
    - elasticsearch.host
    - elasticsearch.protocol
    - elasticsearch.port
+   - elasticsearch.index
 
 # Grundkonfiguration
 
