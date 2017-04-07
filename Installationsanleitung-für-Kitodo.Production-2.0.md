@@ -6,18 +6,18 @@ Stand: Oktober 2016.
 
 # Grundinstallation
 
-##1. Debian 8 (Jessie) installieren
+## 1. Debian 8 (Jessie) installieren
 
 - OpenJDK7
 - Tomcat7
 - MySQL-Server 5.5 / MariaDB
 
-##2. MySQL-Konfiguration für InnoDB anpassen (in `/etc/mysql/my.cnf`)
+## 2. MySQL-Konfiguration für InnoDB anpassen (in `/etc/mysql/my.cnf`)
 
 - `[mysqld] innodb_file_per_table`
 - MySQL-Dienst neustarten
 
-##3. MySQL-Datenbank und -Nutzer für Kitodo anlegen
+## 3. MySQL-Datenbank und -Nutzer für Kitodo anlegen
 
 - `mysql -uroot -p`
 - `create database kitodo;`
@@ -25,14 +25,14 @@ Stand: Oktober 2016.
 - `flush privileges;`
 - `exit;`
 
-##4. Tomcat-Konfiguration für Speichermanagement anpassen (in /`etc/default/tomcat7`)
+## 4. Tomcat-Konfiguration für Speichermanagement anpassen (in /`etc/default/tomcat7`)
 
 - `JAVA_OPTS="-Djava.awt.headless=true -Xmx1920m -XX:MaxPermSize=128m -XX:+UseConcMarkSweepGC"`
 - Tomcat-Dienst neustarten
 
 Hinweis: Wenn unter Tomcat neben Kitodo.Production noch weitere Applikationen (beispielsweise Solr für Kitodo.Presentation) laufen, dann sollte ein größerer Wert für MaxPermSize konfiguriert werden, beispielsweise `-XX:MaxPermSize=256m`.
 
-##5. Kitodo.Production WAR-Datei von GitHub ins `webapps` Verzeichnis des Tomcat kopieren
+## 5. Kitodo.Production WAR-Datei von GitHub ins `webapps` Verzeichnis des Tomcat kopieren
 
 Die WAR-Datei findet man auf https://github.com/kitodo/kitodo-production/releases, und man kopiert sie bei Debian nach `/var/lib/tomcat7/webapps/`.
 
@@ -42,7 +42,7 @@ Die WAR-Datei findet man auf https://github.com/kitodo/kitodo-production/release
   - `hibernate.connection.username`
   - `hibernate.connection.password`
 
-##6. Datenbank für Kitodo anlegen
+## 6. Datenbank für Kitodo anlegen
 
 - DatenbankSchema (schema.sql) und Beispieldaten (default.sql) aus Unterverzeichnis `database-setup` der entpackten Kitodo Anwendung einspielen:
  - `mysql -ukitodo -Dkitodo --password=kitodo < schema.sql`
@@ -52,7 +52,7 @@ Die WAR-Datei findet man auf https://github.com/kitodo/kitodo-production/release
 
 # Grundkonfiguration
 
-##1. Verzeichnisse anlegen (Pfade nach Bedarf anpassen)
+## 1. Verzeichnisse anlegen (Pfade nach Bedarf anpassen)
 
 - `/usr/local/kitodo/config/` (Konfiguration)
 - `/usr/local/kitodo/debug/` (*) (Debug-Meldungen des OPAC-Beautifiers)
@@ -73,12 +73,12 @@ Die WAR-Datei findet man auf https://github.com/kitodo/kitodo-production/release
 - `/usr/local/kitodo/users/` (*) (Benutzer-Verzeichnisse)
 - `/usr/local/kitodo/xslt/` (XSL-Stylesheets)
 
-##2. Zugriffsrechte für Tomcat-User (z. B. tomcat7) für die Verzeichnisse anpassen
+## 2. Zugriffsrechte für Tomcat-User (z. B. tomcat7) für die Verzeichnisse anpassen
 
 - Lese-/Schreibzugriff als auch Ausführungsrecht für mit * markierte Verzeichnisse
 - Lesezugriff und Ausführungsrecht für alle anderen Verzeichnisse
 
-##3. `WEB-INF/classes/goobi_config.properties` anpassen
+## 3. `WEB-INF/classes/goobi_config.properties` anpassen
 
 - Verzeichnisse konfigurieren
   - `MetadatenVerzeichnis=/usr/local/kitodo/metadata/`
@@ -102,24 +102,24 @@ Die WAR-Datei findet man auf https://github.com/kitodo/kitodo-production/release
   - `ImagePrefix=\\d{8}` (Namenskonvention für Image-Dateien)
   - `ImageSorting=number` (Numerische oder alphanumerische Sortierung)
 
-##4. `WEB-INF/classes/log4j.properties` anpassen:
+## 4. `WEB-INF/classes/log4j.properties` anpassen:
 
 - `log4j.appender.rolling.File=/usr/local/kitodo/logs/kitodo.log`
 
-##5. Schritt:
+## 5. Schritt:
 - Alle `goobi_*.xml` und `modules.xml` aus `WEB-INF/classes/` in das in `goobi_config.properties` angegebene `KonfigurationVerzeichnis` kopieren 
 
-##6. Schritt
+## 6. Schritt
 - `docket.xsl` und `docket_multipage.xsl` aus `WEB-INF/classes/` in das in `goobi_config.properties` angegebene `xsltFolder` kopieren
 
-##7. Schritt:
+## 7. Schritt:
 - Shell-Skripte (*.sh) aus dem Unterverzeichnis `scripts` der deployten Kitodo Anwendung in `goobi_config.properties` angegebenen Stellen (`script_*`) legen, Ausführungsrechte geben und ggf. anpassen
 
-##8. _Optional_: 
+## 8. _Optional_: 
 - Verzeichnis `pages/imagesTemp/` in der WebApp als symbolischen Link auf ein temporäres Verzeichnis anlegen
   - Damit Tomcat symbolischen Links folgt, muss auch dessen Konfiguration angepasst werden!
 
-##9. Datei `goobi_projects.xml` im `KonfigurationVerzeichnis` anpassen:
+## 9. Datei `goobi_projects.xml` im `KonfigurationVerzeichnis` anpassen:
 
 - `<project name="default">` wird als Standard-Projekt verwendet, weitere Projekte können definiert werden
 - `<item>/<hide>` definiert das Mapping einzelner Metadatenfelder, wobei "hide"-Felder in der Oberfläche nicht angezeigt, aber dennoch prozessiert werden
@@ -144,26 +144,26 @@ Die WAR-Datei findet man auf https://github.com/kitodo/kitodo-production/release
   - `endswith` (Metadatenfeld endet mit dieser Zeichenfolge)
   - `createelementfrom` (Namen der zusammenzuführenden Metadatenfelder)
 
-##10. Schritt:
+## 10. Schritt:
 - Datei `goobi_metadataDisplayRules.xml` im `KonfigurationVerzeichnis` anpassen
 
-##11. Schritt:
+## 11. Schritt:
 - Datei `goobi_processProperties.xml` im `KonfigurationVerzeichnis` anpassen
 
-##12. Schritt:
+## 12. Schritt:
 - Datei `goobi_digitalCollections.xml` im `KonfigurationVerzeichnis` anpassen
 
-##13. Schritt
+## 13. Schritt
 - die Regelsatzdateien aus dem `rulesets` Verzeichnis der deployten Kitodo Anwendung in das in `goobi_config.properties` angegebene `RegelsaetzeVerzeichnis` kopieren
 
 # Plugins installieren
 
-##1. OPAC-Import-Plugin
+## 1. OPAC-Import-Plugin
 - Datei `PicaPlugin.jar` aus dem `plugin/opac` Unterverzeichnis der deployten Kitodo Anwendung im Tomcat in das Unterverzeichnis `opac` des in `goobi_config.properties` angegebenen `pluginFolder` kopieren oder unter Beibehaltung des Namens zu verlinken
 - `goobi_opac.xml` im KonfigurationVerzeichnis anpassen
  - Überprüfen, ob eigener Verbundkatalog in `<catalogue>` definiert ist
  - `<doctypes>` nach Bedarf um eigene Dokumenttypen aus PICA 0500/002@ ergänzen
  - `<beautify>` nach Bedarf um eigene Konditionen ergänzen
 
-##2. Pica-Massimport-Plugin
+## 2. Pica-Massimport-Plugin
 - Datei `PicaMassImport.jar` aus dem `plugin/import` Unterverzeichnis der deployten Kitodo Anwendung im Tomcat in das Unterverzeichnis `import` des in `goobi_config.properties` angegebenen `pluginFolder` kopieren oder unter Beibehaltung des Namens zu verlinken
