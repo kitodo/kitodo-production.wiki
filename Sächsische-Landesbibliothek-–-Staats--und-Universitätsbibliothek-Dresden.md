@@ -1,6 +1,6 @@
 In der Anwenderdokumentation der _Sächsischen Landesbibliothek – Staats- und Universitätsbibliothek Dresden_ wird auf Wiki-Seiten verlinkt, die institutionsspezifische Informationen zur Bearbeitung der Digitalisate enthalten.
 
-Der Workflow entspricht zum Großteil der [Anleitung für Kitodo.Production](https://github.com/kitodo/kitodo-production/wiki/Anwenderdokumentation-Goobi.Production-CE-1.11#3-anleitung-f%C3%BCr-goobiproduction) und wird nicht gesondert erläutert. 
+Der Workflow entspricht zum Großteil der [[Anwenderdokumentation Kitodo.Production 1.11]] und wird nicht gesondert erläutert. 
 
 ---
 
