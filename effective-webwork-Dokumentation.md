@@ -2,5 +2,5 @@ Auf dieser eite werden die Links zu den effective webworks Dokuementationen bere
 
 # Kalliope SRU / MODS Import
 
-- [deutsche Dokumentation](kalliope_sru_deutsch.md)
+- [deutsche Dokumentation](Kalliope-SRU-deutsch)
 - [englische Dokumentation](kalliope_sru_english.md)
