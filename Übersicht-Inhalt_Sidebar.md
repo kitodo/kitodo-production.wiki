@@ -14,6 +14,8 @@
 
 [Hinweise für Entwickler](https://github.com/kitodo/kitodo-production/wiki/Hinweise-f%C3%BCr-Entwickler)
 
+[effective webwork Dokumentation](effective-webwork-Dokumentation)
+
 [Zeutschel Dokumentation](https://github.com/kitodo/kitodo-production/wiki/Zeutschel-Dokumentation)
 
 [FAQs](https://github.com/kitodo/kitodo-production/wiki/FAQs)
