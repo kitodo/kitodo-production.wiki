@@ -11,6 +11,6 @@ Die folgenden Anleitungen sind für ältere Versionen von Kitodo.Production und 
 
 # Installationsanleitung für zukünftige Kitodo.Production Versionen
 
-Die folgende Version befindet sich in aktueller Entwicklung und sollte nicht in produktiven Versionen eingesetzt werden:
+Die folgende Version befindet sich in aktueller Entwicklung und sollte nicht in produktiven Bereich eingesetzt werden:
 
 - [Kitodo.Production 3.x](https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung-f%C3%BCr-Kitodo.Production-3.x)
