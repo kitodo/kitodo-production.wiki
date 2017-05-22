@@ -76,6 +76,7 @@ Im Zuge der Aufräumarbeiten für das 2.1.0 Release wurden die nicht genutzten `
 
 - Die Konfigurationsdatei `kalliope2kitodo.xsl` für die Konfiguration des Datenmappings aus MODS-SRU ins Kitodo interne Datenformat uss aus dem `WEB-INF/classes` Verzeichnis der deployten Kitodo Anwendung ins `xsltFolder` angegebene Verzeichnis aus der `goobi_config.properties` Datei kopiert und ggf. angepasst oder erweitert werden.
 
+------
 
 # Aktualisierungshinweise auf Kitodo.Production 2.0.0
 
