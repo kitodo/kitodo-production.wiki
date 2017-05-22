@@ -6,17 +6,17 @@ All Kalliope documents imported this way are classified as „Inventory“ (Germ
 
 The following examples aim to visualize which structural elements are included when importing Kalliope documents. The trees in the examples are abstract representations of "Inventories" in Kalliope.
 
-The orange node labeled with an "X" ![](orange_x.png) marks the document selected for import by the user.
+The orange node labeled with an "X" ![](images/orange_x.png) marks the document selected for import by the user.
 
-The green nodes ![](green_node.png) mark all structural elements that will be included in that specific import.
+The green nodes ![](images/green_node.png) mark all structural elements that will be included in that specific import.
 
 Example 1:
 
-![Example 1](Kalliope_Import_Example_1.png)
+![Example 1](images/Kalliope_Import_Example_1.png)
 
 Example 2:
 
-![Example 2](Kalliope_Import_Example_2.png)
+![Example 2](images/Kalliope_Import_Example_2.png)
 
 In addition, the MODS plugins allows the user to filter the search results by institution. For this purpose the form displays an extra pulldown menu, containing the names of all institutions available for filtering the search results, whenever the user selects „Kalliope“ from the OPAC pulldown menu. This list can be configured using the configuration file of the plugin.
 

@@ -6,18 +6,18 @@ Alle über Kalliope auf diese Weise importierten Dokumente werden mit dem Dokume
 
 Die folgenden Beispiele verdeutlichen die beim Import von Kalliope-Dokumenten berücksichtigten Strukturelemente. Die Bäume sind hierbei eine abstrahierte Darstellung für einen Bestand in Kalliope.
 
-Der orangene Knoten mit dem "X" ![](orange_x.png) kennzeichnet das Dokument, das der Benutzer zum Import ausgewählt hat.
+Der orangene Knoten mit dem "X" ![](images/orange_x.png) kennzeichnet das Dokument, das der Benutzer zum Import ausgewählt hat.
 
-Die grünen Knoten ![](green_node.png) markieren alle Strukturelemente, die bei anschließendem Import mitberücksichtigt werden.
+Die grünen Knoten ![](images/green_node.png) markieren alle Strukturelemente, die bei anschließendem Import mitberücksichtigt werden.
 
 Beispiel 1:
 
-![Beispiel 1](Kalliope_Import_Example_1.png)
+![Beispiel 1](images/Kalliope_Import_Example_1.png)
 
 
 Beispiel 2:
 
-![Beispiel 2](Kalliope_Import_Example_2.png)
+![Beispiel 2](images/Kalliope_Import_Example_2.png)
 
 Das MODS-Plugin erlaubt es weiterhin, den Import von Dokumenten auf einzelne bestandshaltende Einrichtungen in Kalliope einzuschränken. Zu diesem Zweck wird eine weitere Auswahlliste mit den Namen aller Einrichtungen eingeblendet, wenn der Benutzer in der OPAC-Auswahl die Option "Kalliope" auswählt. Diese Liste kann über die Konfigurationsdatei des Plugins angepasst werden.
 
