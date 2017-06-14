@@ -106,9 +106,9 @@ Die WAR-Datei findet man auf https://github.com/kitodo/kitodo-production/release
   - `ImagePrefix=\\d{8}` (Namenskonvention für Image-Dateien)
   - `ImageSorting=number` (Numerische oder alphanumerische Sortierung)
 
-## 4. `WEB-INF/classes/log4j.properties` anpassen:
+## 4. `WEB-INF/classes/log4j2.properties` anpassen:
 
-- `log4j.appender.rolling.File=/usr/local/kitodo/logs/kitodo.log`
+- `property.filename=/usr/local/kitodo/logs/kitodo.log`
 
 ## 5. Schritt:
 - Alle `kitodo_*.xml` und `modules.xml` aus `Kitodo/src/main/resources/` in das in `kitodo_config.properties` angegebene `KonfigurationVerzeichnis` kopieren 
