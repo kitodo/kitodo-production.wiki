@@ -175,8 +175,10 @@ beinhaltet Informationen darüber, welche Felder (Titel, Autor, Signatur, ...) b
 - **isdoctype / isnotdocptype**: damit kann die Anzeige eines Metadatum für bestimmte Dokumenttypen konfiguriert werden. Zum Beispiel: isdoctype="multivolume" → gilt nur für mehrbändige Werke.
 - **ughbindung**: legt fest, ob der Wert in der Datenbank als Werkstück- oder Vorlageneigenschaft gespeichert wird.
 - **metadata**: bestimmt das Metadatum aus den [Regelsatz](https://github.com/kitodo/kitodo-production/wiki/Regelsatz-XML-Datei).
+- **required**: definiert das Feld als Pflichtfeld, das ausgefüllt sein muss, um den Datensatz speichern zu können.
 - **docstruct**: über die möglichen Werte *topstruct* und *firstchild*, wird bestimmt, ob der Wert in das Topelement (Zum Beispiel *Zeitschrift*) oder erste Kindelement (Zum Beispiel *Zeitschriften-Band*) der Struktur gespeichert wird
 - **Wert des item Tags**: dient als Anzeigename in der Eingabemaske beim [Anlegen der Vorgänge](https://github.com/kitodo/kitodo-production/wiki/Neuen-Vorgang-anlegen). In diesem Beispiel: Signatur.
+
 
 Weitere Hinweise:
 
