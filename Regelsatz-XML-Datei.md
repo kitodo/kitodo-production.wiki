@@ -2,7 +2,7 @@
 
 Auf dieser Seite wird die Struktur der Regelsatz-Datei der SLUB erläutert. 
 
-Die Datei besteht aus den drei Bereichen: 
+Die Datei besteht aus den Bereichen: 
 
 * Metadaten-Bereich
 * Strukturelemente-Bereich
