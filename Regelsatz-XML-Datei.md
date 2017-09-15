@@ -266,7 +266,7 @@ Zu beachten ist, dass ein internes Feld im MODS-Mapping mehrfach vorkommen darf 
 
 ### METS
 
-Beim METS-Mapping handelt es sich nicht um METS im strengen Sinne. Eigentlich werden hier nur die internen Bezeichnungen für Strukturelemente in standardisierte Begriffe übertragen (z.B. entsprechend des DFG-Viewer-Strukturdatensets). Diese Begriffe werden dann innterhalb der METS-Struktur als "type" der Strukturelemente verwendet.
+Beim METS-Mapping handelt es sich nicht um METS im strengen Sinne. Eigentlich werden hier nur die internen Bezeichnungen für Strukturelemente in standardisierte Begriffe übertragen (z.B. entsprechend des DFG-Viewer-Strukturdatensets). Diese Begriffe werden dann innerhalb der METS-Struktur als "type" der Strukturelemente verwendet.
 
 `<InternalName>`: Dieses Feld beinhaltet die Kitodo.Production-interne Bezeichnung des Feldes.
 
