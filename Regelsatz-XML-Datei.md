@@ -280,3 +280,161 @@ Beim METS-Mapping handelt es sich nicht um METS im strengen Sinne. Eigentlich we
 		<MetsType>chapter</MetsType>
 	</DocStruct>
 ---
+
+# XML Schema
+
+Das folgende RelaxNG-Schema beschreibt die Struktur der Regelsatzdatei.
+
+```
+# -*- mode: rnc; -*-
+#
+# RelaxNG Schema für Kitido.Production Regelsatz
+#
+# Author: David Maus <maus@hab.de>
+#
+
+namespace s = "http://purl.oclc.org/dsdl/schematron"
+
+start = Preferences
+
+Preferences =
+   element Preferences {
+      element debug { "0" | "1" }?,
+      MetadataTypeDef*,
+      StructTypeDef*,
+      ImportExportDef
+   }
+
+MetadataTypeDef =
+   element Metadata {
+      attribute type { "person" | "identifier" }?,
+      (
+         Name
+       & NameTranslation*
+      )
+   }
+
+Name =
+   ## Interner Name des Metadaten- oder Strukturtyps. Der Name wird zur Referenzierung benutzt und muss daher dokumentweit eindeutig sein.
+   element Name { xsd:NMTOKEN }
+
+NameTranslation =
+   ## Übersetzung eines Namens in die über das Attribut @name spezifizierte Sprache.
+   element language {
+      attribute name { xsd:language },
+      text
+   }
+
+StructTypeDef =
+   element DocStrctType {
+      attribute anchor { "true" }?
+    & Name
+    & NameTranslation
+    & AllowedChildStruct*
+    & AllowedMetadata*
+   }
+
+AllowedChildStruct =
+   [
+      s:pattern [
+         s:rule [
+            context = "allowedchildtype" s:assert [
+               test = "/Preferences/DocStrctType/Name = ."
+               "Der Strukturtyp '" s:value-of [ select = "." ] "' muss definiert werden."
+            ]
+         ]
+      ]
+   ]
+   element allowedchildtype {
+      xsd:NMTOKEN
+   }
+
+AllowedMetadata =
+   [
+      s:pattern [
+         s:rule [
+            context = "metadata[parent::DocStrctType]" s:assert [
+               test = "/Preferences/MetadataType/Name = ."
+               "Das Metadatum '" s:value-of [ select = "." ] "' muss definiert werden."
+            ]
+         ]
+      ]
+   ]
+   element metadata {
+      attribute num { "*" | "+" | "1o" | "1m" }?,
+      attribute DefaultDisplay { text }?,
+      xsd:NMTOKEN
+   }
+
+ImportExportDef =
+   element Formats {
+      PicaImport?
+   }
+
+PicaImport =
+   element PicaPlus {
+      ( PicaPlusImportMetadata | PicaPlusImportDocStruct | PicaPlusImportPerson )*
+   }
+
+PicaPlusImportMetadata =
+   [
+      s:pattern [
+         s:rule [
+            context = "Metadata[parent::PicaPlus]" s:assert [
+               test = "/Preferences/MetadataType/Name = current()/Name"
+               "Das Metadatum '" s:value-of [ select = "Name" ] "' muss definiert werden."
+            ]
+         ]
+      ]
+   ]
+   element Metadata {
+      PicaPlusImportMappingElements
+   }
+
+PicaPlusImportPerson =
+   [
+      s:pattern [
+         s:rule [
+            context = "Person[parent::PicaPlus]" s:assert [
+               test = "/Preferences/MetadataType/Name = current()/Name"
+               "Das Metadatum '" s:value-of [ select = "Name" ] "' muss definiert werden."
+            ]
+         ]
+         s:rule [
+            context = "Person[parent::PicaPlus]" s:assert [
+               test = "/Preferences/MetadataType[Name = current()/Name]/@type = 'person'"
+               "Das Metadatum '" s:value-of [ select = "Name" ] "' muss als Person gekennzeichnet sein."
+            ]
+         ]
+      ]
+   ]
+   element Person {
+      PicaPlusImportMappingElements
+   }
+
+PicaPlusImportDocStruct =
+   [
+      s:pattern [
+         s:rule [
+            context = "DocStruct[parent::PicaPlus]" s:assert [
+               test = "/Preferences/DocStrctType/Name = current()/Name"
+               "Der Strukturtyp '" s:value-of [ select = "Name" ] "' muss definiert werden."
+            ]
+         ]
+      ]
+   ]
+   element DocStruct {
+      PicaPlusImportMappingElements
+    & element picaContent { text }
+   }
+
+PicaPlusImportMappingElements =
+   element picaMainTag { text }
+ & element picaSubTag {
+    attribute type { "firstname" | "lastname" | "identifier" | "expansion" }?
+  & text
+ }*
+ & element valueCondition { text }?
+ & element valueRegExp { text }?
+ & Name
+```
