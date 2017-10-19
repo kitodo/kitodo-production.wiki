@@ -1,7 +1,7 @@
 # Allgemein
 
 * Arbeit in GIT nach dem [Forking Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow)
-* Einhaltung der [Coding Guidelines](http://www.kitodo.org/fileadmin/groups/kitodo/Dokumente/Kitodo-EntwicklerLeitfaden2016.pdf)
+* Einhaltung der [Coding Guidelines](https://www.kitodo.org/fileadmin/groups/kitodo/Dokumente/Kitodo-EntwicklerLeitfaden_2017-06.pdf)
 * zu entwickelnde Features sollten als Issue vor dem Pull-Request bekannt gemacht werden
 * Fork Branch Hinweise:
  * Jeder Branch sollte in sich geschlossen sein und nur genau die Änderungen beinhalten, die nötig sind
