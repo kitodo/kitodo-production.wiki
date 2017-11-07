@@ -73,7 +73,7 @@ curl -XPOST -u elastic 'localhost:9200/_xpack/security/role/kitodo_cluster_monit
 ```
 curl -XPOST -u elastic 'localhost:9200/_xpack/security/user/kitodoAdmin' -H "Content-Type: application/json" -d '{  "password" : "kitodo",  "full_name" : "Kitodo Admin",  "email" : "kitodo@example.org",  "roles" : [ "kitodo_admin,kitodo_cluster_monitor" ]}'
 ```
- - der genutzte Benutzer `kitodoAdmin` und das dazu passende Passwort muss denen in der `kitodo_config.properties` übereinstimmen.
+ - der genutzte Benutzer `kitodoAdmin` und das dazu passende Passwort muss mit denen in der `kitodo_config.properties` übereinstimmen.
 
 # Grundkonfiguration
 
