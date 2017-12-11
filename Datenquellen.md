@@ -31,4 +31,4 @@ Dokumentation des Formats der Pica-Verbunddatenbank des SWB (RDA - Ansicht) - na
 
 Übersicht der PICA3-Felder
 
-- [www.gbv.de/du/katricht/pica3.pdf](www.gbv.de/du/katricht/pica3.pdf) 
+- [http://www.gbv.de/du/katricht/pica3.pdf](www.gbv.de/du/katricht/pica3.pdf) 
