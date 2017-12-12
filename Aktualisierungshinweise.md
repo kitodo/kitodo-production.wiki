@@ -85,7 +85,6 @@ Im Release von Kitodo.Production 2.0.0 wurden die dynamisch erzeugten Datenbank-
 Wird auf Kitodo.Production 2.0.0 von einer länger laufenden Goobi.Production Instanz (vor und inklusive Version 1.11.2) aktualisiert, benötigt man die folgenden SQL Migrationsdateien:
 
 - [remove_old_index_prior_1.11.2.sql](https://github.com/kitodo/kitodo-production/tree/kitodo-production-2.0.0/Goobi/setup/migrate_index/remove_old_index_prior_1.11.2.sql)
-- [remove_old_foreign_keys_1.11.2.sql](https://github.com/kitodo/kitodo-production/tree/kitodo-production-2.0.0/Goobi/setup/migrate_index/remove_old_foreign_keys_1.11.2.sql)
 - [remove_old_index_1.11.2.sql](https://github.com/kitodo/kitodo-production/tree/kitodo-production-2.0.0/Goobi/setup/migrate_index/remove_old_index_1.11.2.sql)
 - [add_new_index_2.0.0.sql](https://github.com/kitodo/kitodo-production/tree/kitodo-production-2.0.0/Goobi/setup/migrate_index/add_new_index_2.0.0.sql)
 
