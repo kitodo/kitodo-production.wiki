@@ -26,7 +26,7 @@ In der Goobi-Mailing-Liste gibt es einen Thread zu diesem Thema: https://maillis
 Die folgenden Informationen wurden dem folgenden Listen-Thread entnommen: 
 https://maillist.slub-dresden.de/pipermail/kitodo-community/2017-January/subject.html#23 
 
-##SLUB 
+## SLUB 
 In der SLUB werden folgende Felder aus den [Vorlageneigenschaften](https://github.com/kitodo/kitodo-production/wiki/Vorgangsdetails---Physische-Vorlagen) genutzt: 
 
 * Projekt 
@@ -39,7 +39,7 @@ In der SLUB werden folgende Felder aus den [Vorlageneigenschaften](https://githu
 
 Siehe: https://maillist.slub-dresden.de/pipermail/kitodo-community/2017-January/000023.html
 
-##Zeutschel 
+## Zeutschel 
 Für Zeutschel sind folgende Angaben zwingend notwendig: 
 
 * Vorgangstitel
@@ -57,7 +57,7 @@ aber keine zwingende Erweiterung."
 
 Siehe: https://maillist.slub-dresden.de/pipermail/kitodo-community/2017-January/000026.html
 
-##UB Mannheim
+## UB Mannheim
 Genutzt wird bereits: 
 
 * Name des Projekts 
@@ -80,7 +80,7 @@ Gewünscht ist:
 Siehe: https://maillist.slub-dresden.de/pipermail/kitodo-community/2017-January/000029.html
 
 
-##UB Leipzig
+## UB Leipzig
 In der UB Leipzig werden folgende Felder aus den [Vorlageneigenschaften](https://github.com/kitodo/kitodo-production/wiki/Vorgangsdetails---Physische-Vorlagen) genutzt: 
 
 * Projekt
