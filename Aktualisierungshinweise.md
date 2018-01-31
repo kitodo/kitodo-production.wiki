@@ -106,7 +106,7 @@ Diese sollten vor dem ersten Start der Anwendung in die Datenbank eingespielt we
 
 Bei einigen Installationen funktionieren die obigen SQL-Dateien aufgrund bestehender Fremdschlüsseleinschränkungen möglicherweise nicht. In diesem Fall müssen Sie vor dem Ausführen der obigen Zeilen, abhängig von Ihrer aktuellen Version, einen der folgenden Befehle ausführen:
 
-mysql -h `database host` -u `user` -p `database` < remove_old_foreign_keys_prior_1.11.2.sql
-mysql -h `database host` -u `user` -p `database` < remove_old_foreign_keys_1.11.2.sql
+- mysql -h `database host` -u `user` -p `database` < remove_old_foreign_keys_prior_1.11.2.sql
+- mysql -h `database host` -u `user` -p `database` < remove_old_foreign_keys_1.11.2.sql
 
 Sie müssen `database host`, `user` und `database` mit den genutzten Einstellungen ersetzen. Der Benutzer `user` muss die Berechtigung haben, die Datenbankstruktur der genutzten Datenbank zu ändern.
