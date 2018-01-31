@@ -104,4 +104,9 @@ Diese sollten vor dem ersten Start der Anwendung in die Datenbank eingespielt we
 - mysql -h `database host` -u `user` -p `database` < remove_old_index_1.11.2.sql
 - mysql -h `database host` -u `user` -p `database` < add_new_index_2.0.0.sql
 
-In beiden Fällen müssen `database host`, `user` und `database` mit den genutzten Einstellungen ersetzt werden. Der Benutzer `user` muss die Berechtigung haben, die Datenbankstruktur der genutzten Datenbank zu ändern.
+Bei einigen Installationen funktionieren die obigen SQL-Dateien aufgrund bestehender Fremdschlüsseleinschränkungen möglicherweise nicht. In diesem Fall müssen Sie vor dem Ausführen der obigen Zeilen, abhängig von Ihrer aktuellen Version, einen der folgenden Befehle ausführen:
+
+mysql -h `database host` -u `user` -p `database` < remove_old_foreign_keys_prior_1.11.2.sql
+mysql -h `database host` -u `user` -p `database` < remove_old_foreign_keys_1.11.2.sql
+
+Sie müssen `database host`, `user` und `database` mit den genutzten Einstellungen ersetzen. Der Benutzer `user` muss die Berechtigung haben, die Datenbankstruktur der genutzten Datenbank zu ändern.
