@@ -110,3 +110,6 @@ Bei einigen Installationen funktionieren die obigen SQL-Dateien aufgrund bestehe
 - mysql -h `database host` -u `user` -p `database` < remove_old_foreign_keys_1.11.2.sql
 
 Sie müssen `database host`, `user` und `database` mit den genutzten Einstellungen ersetzen. Der Benutzer `user` muss die Berechtigung haben, die Datenbankstruktur der genutzten Datenbank zu ändern.
+
+- [remove_old_foreign_keys_prior_1.11.2.sql](https://github.com/kitodo/kitodo-production/tree/2.x/Goobi/setup/migrate_index/remove_old_foreign_keys_prior_1.11.2.sql)
+- [remove_old_foreign_keys_1.11.2.sql](https://github.com/kitodo/kitodo-production/tree/2.x/Goobi/setup/migrate_index/remove_old_foreign_keys_1.11.2.sql)
