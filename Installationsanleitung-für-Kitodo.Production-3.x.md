@@ -100,7 +100,15 @@ sudo mv kitodo-production-3.0.0-alpha.2.war /var/lib/tomcat8/webapps/kitodo.war
 until curl -s GET "localhost:8080/kitodo/pages/login.jsf" | grep -q -o "KITODO.PRODUCTION" ; do sleep 1; done
 ```
 
-### A10. Login
+### A10. Install plugins
+
+Plugins need to be copied or linked into the plugin folder `/usr/local/kitodo/plugins/`
+
+```
+sudo ln -s /var/lib/tomcat8/webapps/kitodo/plugins/opac/OpacPica-Plugin-1.0-SNAPSHOT.jar /usr/local/kitodo/plugins/opac/
+```
+
+### A11. Login
 
 The Kitodo Webapp should be available at <http://localhost:8080/kitodo/> now. Give it a try before you continue to configure the system.
 
