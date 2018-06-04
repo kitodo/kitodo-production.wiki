@@ -173,7 +173,7 @@ If you want to use Elasticsearch with authentication, you need to install the [x
 ```
 sudo /usr/share/elasticsearch/bin/elasticsearch-plugin install x-pack
 sudo systemctl restart elasticsearch
-curl -XPOST -u elastic:changeme 'localhost:9200/_xpack/security/role/kitodo_admin' -H "Content-Type: application/json" -d '{ "cluster" : [ "kitodo" ], "indices" : [{ "names" : [ "kitodo*" ],"privileges" : [ "all" ]}]}'
+curl -XPOST -u elastic:changeme 'localhost:9200/_xpack/security/role/kitodo_admin' -H "Content-Type: application/json" -d '{ "indices" : [{ "names" : [ "kitodo*" ],"privileges" : [ "all" ]}]}'
 curl -XPOST -u elastic:changeme 'localhost:9200/_xpack/security/role/kitodo_cluster_monitor' -H "Content-Type: application/json" -d '{ "cluster" : [ "monitor" ]}'
 curl -XPOST -u elastic:changeme 'localhost:9200/_xpack/security/user/kitodoAdmin' -H "Content-Type: application/json" -d '{  "password" : "kitodo123",  "full_name" : "Kitodo Admin",  "email" : "kitodo@example.org",  "roles" : [ "kitodo_admin,kitodo_cluster_monitor" ]}'
 sudo sed -i 's/elasticsearch.user=kitodo/elasticsearch.user=kitodoAdmin/' /var/lib/tomcat8/webapps/kitodo/WEB-INF/classes/kitodo_config.properties
