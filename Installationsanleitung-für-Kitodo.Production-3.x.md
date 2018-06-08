@@ -118,6 +118,7 @@ The Kitodo Webapp should be available at <http://localhost:8080/kitodo/> now. Gi
 ## B) Configuration
 
 ### B1. Update config files
+[//]: # (This is solved with https://github.com/kitodo/kitodo-production/pull/1535 and may be deleted with next release)
 
 We need to change two paths in the main config file `/var/lib/tomcat8/webapps/kitodo/WEB-INF/classes/kitodo_config.properties`.
 
