@@ -1,3 +1,3 @@
-Um Kitodo.Production nutzen zu können, muss eine Person als Benutzer im System registriert sein. Jedem Benutzer muss zudem mindestens ein Projekt und mindestens eine [Benutzergruppe](http://wiki.goobi.org/index.php/Benutzergruppen) (Scanner, Prozessverwaltung, Metadaten, …) zugewiesen werden, damit er im System aktiv sein kann. 
+Um Kitodo.Production nutzen zu können, muss eine Person als Benutzer im System registriert sein. Jedem Benutzer muss zudem mindestens ein Projekt und mindestens eine [Benutzergruppe](https://github.com/kitodo/kitodo-production/wiki/Benutzergruppen) (Scanner, Prozessverwaltung, Metadaten, …) zugewiesen werden, damit er im System aktiv sein kann. 
 
 Weitere Informationen zur Registrierung und Bearbeitung von Benutzern finden sich unter [Bearbeitung Benutzer](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Benutzer).
