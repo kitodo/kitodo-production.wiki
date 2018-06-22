@@ -108,12 +108,26 @@ Plugins need to be copied or linked into the plugin folder `/usr/local/kitodo/pl
 sudo ln -s /var/lib/tomcat8/webapps/kitodo/plugins/opac/OpacPica-Plugin-1.0-SNAPSHOT.jar /usr/local/kitodo/plugins/opac/
 ```
 
-### A11. Login
+### A11. Download modules
+
+Modules need to be downloaded and copied into the modules folder `/usr/local/kitodo/modules/`
+
+```
+sudo mkdir /usr/local/kitodo/modules
+wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.0.0-alpha.2/kitodo-production-3.0.0-alpha.2-modules.zip
+sudo unzip kitodo-production-3.0.0-alpha.2-config.zip -d /usr/local/kitodo/modules
+```
+
+### A12. Login
 
 The Kitodo Webapp should be available at <http://localhost:8080/kitodo/> now. Give it a try before you continue to configure the system.
 
 * user: testAdmin
 * pass: test
+
+### A13. Index example data
+
+Aftger login you can the indexing page by <http://localhost:8080/kitodo/pages/indexingPage.jsf>. Now index the provided example data by clicking on "Start indexing" at whole index
 
 ## B) Configuration
 
