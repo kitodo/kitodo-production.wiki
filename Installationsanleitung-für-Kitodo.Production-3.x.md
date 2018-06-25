@@ -115,7 +115,7 @@ Modules need to be downloaded and copied into the modules folder `/usr/local/kit
 ```
 sudo mkdir /usr/local/kitodo/modules
 wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.0.0-alpha.2/kitodo-production-3.0.0-alpha.2-modules.zip
-sudo unzip kitodo-production-3.0.0-alpha.2-config.zip -d /usr/local/kitodo/modules
+sudo unzip kitodo-production-3.0.0-alpha.2-modules.zip -d /usr/local/kitodo/modules
 ```
 
 ### A12. Login
@@ -127,7 +127,7 @@ The Kitodo Webapp should be available at <http://localhost:8080/kitodo/> now. Gi
 
 ### A13. Index example data
 
-Aftger login you can the indexing page by <http://localhost:8080/kitodo/pages/indexingPage.jsf>. Now index the provided example data by clicking on "Start indexing" at whole index
+After logging in you can access the indexing page (via menu or directly at <http://localhost:8080/kitodo/pages/indexingPage.jsf>). Start indexing the provided example data by clicking on the button "Start indexing" (at whole index).
 
 ## B) Configuration
 
