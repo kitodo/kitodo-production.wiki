@@ -80,7 +80,7 @@ curl -X PUT "localhost:9200/kitodo"
 
 ### A8. Create directories and set permissions
 
-We will download a zip file from the Kitodo GitHub Repository that contains all needed directories and additional config files. We will extract the zip archive into the default folder `usr/local/kitodo`. If you want to use another folder please update paths in `/var/lib/tomcat8/webapps/kitodo/WEB-INF/classes/kitodo_config.properties` (will be generated in the next step) also.
+We will download a zip file from the Kitodo GitHub Repository that contains all needed directories and additional config files. We will extract the zip archive into the default folder `usr/local/kitodo`. If you want to use another folder please update paths in `/var/lib/tomcat8/webapps/kitodo/WEB-INF/classes/kitodo_config.properties` (will be generated in the deployment of war file below) also.
 
 ```
 sudo mkdir /usr/local/kitodo
@@ -89,7 +89,18 @@ sudo unzip kitodo-production-3.0.0-alpha.2-config.zip -d /usr/local/kitodo
 sudo chown -R tomcat8:tomcat8 /usr/local/kitodo
 ```
 
-### A9. Deploy war file into Tomcat
+### A9. Download modules
+
+Modules need to be downloaded and copied into the modules folder, e.g. `/usr/local/kitodo/modules/`
+
+```
+sudo mkdir /usr/local/kitodo/modules
+wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.0.0-alpha.2/kitodo-production-3.0.0-alpha.2-modules.zip
+sudo unzip kitodo-production-3.0.0-alpha.2-modules.zip -d /usr/local/kitodo/modules
+sudo chown -R tomcat8:tomcat8 /usr/local/kitodo/modules
+```
+
+### A10. Deploy war file into Tomcat
 
 Moving the prepared war file from the Kitodo GitHub Repository into the webapps directory triggers Tomcat to deploy the application automatically.
 
@@ -100,23 +111,12 @@ sudo mv kitodo-production-3.0.0-alpha.2.war /var/lib/tomcat8/webapps/kitodo.war
 until curl -s GET "localhost:8080/kitodo/pages/login.jsf" | grep -q -o "KITODO.PRODUCTION" ; do sleep 1; done
 ```
 
-### A10. Install plugins
+### A11. Install plugins
 
 Plugins need to be copied or linked into the plugin folder `/usr/local/kitodo/plugins/`
 
 ```
 sudo ln -s /var/lib/tomcat8/webapps/kitodo/plugins/opac/OpacPica-Plugin-1.0-SNAPSHOT.jar /usr/local/kitodo/plugins/opac/
-```
-
-### A11. Download modules
-
-Modules need to be downloaded and copied into the modules folder `/usr/local/kitodo/modules/`
-
-```
-sudo mkdir /usr/local/kitodo/modules
-wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.0.0-alpha.2/kitodo-production-3.0.0-alpha.2-modules.zip
-sudo unzip kitodo-production-3.0.0-alpha.2-modules.zip -d /usr/local/kitodo/modules
-sudo chown -R tomcat8:tomcat8 /usr/local/kitodo/modules
 ```
 
 ### A12. Login
