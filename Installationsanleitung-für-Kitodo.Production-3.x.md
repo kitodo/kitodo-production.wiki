@@ -116,6 +116,7 @@ Modules need to be downloaded and copied into the modules folder `/usr/local/kit
 sudo mkdir /usr/local/kitodo/modules
 wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.0.0-alpha.2/kitodo-production-3.0.0-alpha.2-modules.zip
 sudo unzip kitodo-production-3.0.0-alpha.2-modules.zip -d /usr/local/kitodo/modules
+sudo chown -R tomcat8:tomcat8 /usr/local/kitodo/modules
 ```
 
 ### A12. Login
