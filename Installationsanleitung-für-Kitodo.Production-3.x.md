@@ -190,21 +190,7 @@ sudo chown -h tomcat8:tomcat8 /var/lib/tomcat8/webapps/kitodo/pages/imagesTemp
 sudo sed -i 's/<\/Context>/    <Resources allowLinking="true" \/>\n<\/Context>/' /var/lib/tomcat8/webapps/kitodo/META-INF/context.xml
 ```
 
-### B5. Optional: Elasticsearch with authentication
-
-If you want to use Elasticsearch with authentication, you need to install the [x-pack extension](https://www.elastic.co/guide/en/elasticsearch/reference/5.6/installing-xpack-es.html), add user and roles and edit the Kitodo config in `/var/lib/tomcat8/webapps/kitodo/WEB-INF/classes/kitodo_config.properties`
-
-```
-sudo /usr/share/elasticsearch/bin/elasticsearch-plugin install x-pack
-sudo systemctl restart elasticsearch
-curl -XPOST -u elastic:changeme 'localhost:9200/_xpack/security/role/kitodo_admin' -H "Content-Type: application/json" -d '{ "indices" : [{ "names" : [ "kitodo*" ],"privileges" : [ "all" ]}]}'
-curl -XPOST -u elastic:changeme 'localhost:9200/_xpack/security/role/kitodo_cluster_monitor' -H "Content-Type: application/json" -d '{ "cluster" : [ "monitor" ]}'
-curl -XPOST -u elastic:changeme 'localhost:9200/_xpack/security/user/kitodoAdmin' -H "Content-Type: application/json" -d '{  "password" : "kitodo123",  "full_name" : "Kitodo Admin",  "email" : "kitodo@example.org",  "roles" : [ "kitodo_admin,kitodo_cluster_monitor" ]}'
-sudo sed -i 's/elasticsearch.user=kitodo/elasticsearch.user=kitodoAdmin/' /var/lib/tomcat8/webapps/kitodo/WEB-INF/classes/kitodo_config.properties
-sudo sed -i 's/elasticsearch.password=kitodo/elasticsearch.password=kitodo123/' /var/lib/tomcat8/webapps/kitodo/WEB-INF/classes/kitodo_config.properties
-```
-
-### B6. restart Tomcat
+### B5. restart Tomcat
 
 To apply changes we need to reload the Kitodo webapp. Assuming there are no other webapps deployed on this server, we could just restart the Tomcat server.
 
