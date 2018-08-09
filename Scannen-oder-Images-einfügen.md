@@ -32,4 +32,4 @@ Verlinkung aus dem Homeverzeichnis entfernen
 In der Regel müssen hier bestimmte Voreinstellungen vorgenommen werden, um diese Funktionen zu ermöglichen.  
 
 # Weitere Informationen
-* Tutorial: [Vorgänge anlegen](https://github.com/kitodo/kitodo-tutorials/blob/master/kitodo2/05_vorgaenge-anlegen.md)
+* Tutorial: [Scannen](https://github.com/kitodo/kitodo-tutorials/blob/master/kitodo2/06_scannen.md)
