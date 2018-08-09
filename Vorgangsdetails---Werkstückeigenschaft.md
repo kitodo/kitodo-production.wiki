@@ -19,3 +19,4 @@ Ab der Version 1.10 ist durch eine erweiterte Suchmaske auch eine Auswahl der We
 
 # Weitere Informationen
 * Tutorial: [Vorgänge anlegen](https://github.com/kitodo/kitodo-tutorials/blob/master/kitodo2/05_vorgaenge-anlegen.md)
+* Anwenderdokumentation: [Vorgangsdetails](https://github.com/kitodo/kitodo-production/wiki/Vorgangsdetails)
