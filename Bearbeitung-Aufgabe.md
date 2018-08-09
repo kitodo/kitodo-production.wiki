@@ -10,11 +10,9 @@ Unter den [Vorgangsdetails](https://github.com/kitodo/kitodo-production/wiki/Vor
 
 Über den Link _Aufgabe hinzufügen_ im unteren Bereich der Übersicht öffnet sich das entsprechende Formular (Funktionsbeschreibung siehe unten).
 
-
 Beispiel:
 
 ![](images/Aufgaben1.jpg)
-
 
 # Aufgabe hinzufügen
 
@@ -72,3 +70,6 @@ Per Mausklick auf den Link öffnet sich ein Fenster mit den aktuell verfügbaren
 Beispiel:
 
 ![](images/Aufgaben5.jpg)
+
+# Weitere Informationen
+* Tutorial: [Produktionsvorlage anlegen und Workflow definieren](https://github.com/kitodo/kitodo-tutorials/blob/master/kitodo2/04_produktionsvorlage-anlegen-und-workflow-definieren.md)
