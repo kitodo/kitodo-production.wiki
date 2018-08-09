@@ -20,6 +20,5 @@ Beispiele für Benutzergruppen in der SLUB:
 Beispiele für Benutzergruppen in der Staats und Universitätsbibliothek Hamburg finden sich unter [Allgemeines zum Workflow (PDF)](https://github.com/kitodo/kitodo-production/wiki/Staats--und-Universit%C3%A4tsbibliothek-Hamburg-Carl-von-Ossietzky#allgemeines-zum-workflow-pdf). 
 
 # Weitere Informationen
-Tutorial: [Benutzerkonfiguration](https://github.com/kitodo/kitodo-tutorials/blob/master/kitodo2/03_benutzerkonfiguration.md)
-
-Anwenderdokumentation: [Bearbeitung Benutzergruppen](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Benutzergruppen).
+* Tutorial: [Benutzerkonfiguration](https://github.com/kitodo/kitodo-tutorials/blob/master/kitodo2/03_benutzerkonfiguration.md)
+* Anwenderdokumentation: [Bearbeitung Benutzergruppen](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Benutzergruppen).
