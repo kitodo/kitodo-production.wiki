@@ -7,7 +7,7 @@ Dies kann auf zwei Arten durchgeführt werden.
 
 # Ablauf
 
-1 Meine Aufgaben
+## 1 Meine Aufgaben
 
 Ein Benutzer, der der [Benutzergruppe](https://github.com/kitodo/kitodo-production/wiki/Benutzergruppen) Scanner zugewiesen ist, sieht alle Vorgänge, die auf Scannen stehen unter meine Aufgaben. Über das Symbol in der Spalte Aktion kann die Aufgabe übernommen werden. 
 
@@ -17,7 +17,7 @@ Dadurch wird der Benutzer automatisch mit dem [Homeverzeichnis](https://github.c
 
 ![](images/Scannen3.jpg)
 
-2 Administrativ / Vorgang suchen
+## 2 Administrativ / Vorgang suchen
 
 Ein Vorgang in der Trefferliste unter Vorgang suchen bietet die Möglichkeit sich ins [Homeverzeichnis](https://github.com/kitodo/kitodo-production/wiki/Homeverzeichnis) zu verlinken, beziehungsweise die Verlinkung zu entfernen: 
 
