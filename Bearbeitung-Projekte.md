@@ -146,7 +146,6 @@ _METS ContentIDs (physische Struktur)_
 
 Dazu liegen keine gesicherten Erkenntnisse vor. 
 
-
 **Beispiel**: Hier zum Beispiel in dem Bereich Rechte (RIGHTS): 
 
 ---
