@@ -21,4 +21,5 @@ Beispiele für Benutzergruppen in der Staats und Universitätsbibliothek Hamburg
 
 # Weitere Informationen
 Tutorial: [Benutzerkonfiguration](https://github.com/kitodo/kitodo-tutorials/blob/master/kitodo2/03_benutzerkonfiguration.md)
+
 Anwenderdokumentation: [Bearbeitung Benutzergruppen](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Benutzergruppen).
