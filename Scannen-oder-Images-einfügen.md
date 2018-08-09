@@ -17,7 +17,7 @@ Dadurch wird der Benutzer automatisch mit dem [Homeverzeichnis](https://github.c
 
 ![](images/Scannen3.jpg)
 
-## 2 Administrativ / Vorgang suchen
+## 2 Vorgang suchen (Administrativ)
 
 Ein Vorgang in der Trefferliste unter Vorgang suchen bietet die Möglichkeit sich ins [Homeverzeichnis](https://github.com/kitodo/kitodo-production/wiki/Homeverzeichnis) zu verlinken, beziehungsweise die Verlinkung zu entfernen: 
 
