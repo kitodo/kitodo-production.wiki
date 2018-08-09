@@ -59,4 +59,5 @@ Es muss daran gedacht werden, dass jeder Aufgabe auch die entsprechende [Benutze
 
 Dies muss für jede Aufgabe (Scannen, Metadaten, ...) wiederholt werden.
 
-
+# Weitere Informationen
+* Tutorial: [Produktionsvorlage anlegen und Workflow definieren](https://github.com/kitodo/kitodo-tutorials/blob/master/kitodo2/04_produktionsvorlage-anlegen-und-workflow-definieren.md)
