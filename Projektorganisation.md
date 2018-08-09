@@ -60,5 +60,7 @@ Angaben, die notwendig sind:
 
 
 # Benutzer
-
 Selbstverständlich müssen alle notwendigen [Benutzer](https://github.com/kitodo/kitodo-production/wiki/Benutzer) für das Projekt zugelassen werden. Hier müssen auch die [Berechtigungsstufen](https://github.com/kitodo/kitodo-production/wiki/Berechtigungsstufen) beachtet werden, die angeben, welcher Benutzer bestimmte Aufgaben übernehmen darf.
+
+# Weitere Informationen
+Tutorial: [Projekt anlegen](https://github.com/kitodo/kitodo-tutorials/blob/master/kitodo2/02_projekt-anlegen.md)
