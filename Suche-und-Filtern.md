@@ -1,3 +1,5 @@
+# Einleitung
+
 In Kitodo.Production kann in einer *Suchmaske* und in dem *Suchfeld* unter *Meine Aufgaben* und *Vorgang Suchen* nach Eigenschaften der Vorgänge gesucht werden. 
 Die unterschiedlichen Möglichkeiten werden auf dieser Seite erläutert. Abgeschlossen wird die Seite mit nützlichen Hinweisen zur Suche. 
 
@@ -238,3 +240,6 @@ Es ist auch möglich, Vorgänge mit bestimmten Inhalten des Vorgangstitels aus d
 Bei Zeitschriften können so anhand der Bandangabe bestimmte Bände ausgeschlossen werden.
 
 Zum Beispiel werden bei der Suche *PPN:XXXXX 185* alle Bände der PPN XXXXX der 1850er Jahre aufgelistet. Wenn jedoch der Band 1855 nicht in der Trefferliste angezeigt werden soll, kann dies mit "-1855" umgesetzt werden. Letztendlich kann ein Suchbefehl so formuliert sein: "*PPN:XXXXX 185 -1855*"
+
+# Weitere Informationen
+Tutorial: [Statistik](https://github.com/kitodo/kitodo-tutorials/blob/master/kitodo2/10_statistik.md)
