@@ -106,4 +106,5 @@ Wenn ein Vorgang erfolgreich angelegt wurde, erscheint ein Menü mit drei Auwahl
 * Durch die Funktion _Weiteren Vorgang anlegen_ wird die Eingabemaske zum Anlegen eines Vorgangs wieder aufgerufen. Man bleibt jedoch im gleichen Workflow (Zum Beispiel VD_18)! Soll ein Vorgang in einem anderen Workflow angelegt werden, muss die Funktion Neuen Vorgang anlegen im linken Frame ausgewählt werden.
 * Durch die Funktion _Den erzeugten Vorgang öffnen_ werden die [Vorgangsdetails](https://github.com/kitodo/kitodo-production/wiki/Vorgangsdetails) angezeigt.
 
- 
+# Weitere Informationen
+* Tutorial: [Vorgänge anlegen](https://github.com/kitodo/kitodo-tutorials/blob/master/kitodo2/05_vorgaenge-anlegen.md)
