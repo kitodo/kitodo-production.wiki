@@ -1,1 +1,1 @@
- 
+ Siehe: Tutorial [Projekt anlegen](https://github.com/kitodo/kitodo-tutorials/blob/master/kitodo2/02_projekt-anlegen.md)
