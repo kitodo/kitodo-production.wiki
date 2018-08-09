@@ -108,3 +108,6 @@ In der Box *Neues Strukturelement* können in den Feldern *Erste Seite* und *Let
 6 *Speichern*
 
 Diese Abfolge wird für jedes Strukturelement wiederholt.
+
+# Weitere Informationen
+Tutorial: [Strukturdaten bearbeiten](https://github.com/kitodo/kitodo-tutorials/blob/master/kitodo2/08_strukturdaten-bearbeiten.md)
