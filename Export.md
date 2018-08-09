@@ -69,4 +69,5 @@ Die Funktion wird mit den Befehlen *Treffer dieser Seite*, beziehungsweise *Gesa
 
 Wird in dem Eingabefeld der Befehl *action:exportDms exportImages:**false*** zu *action:exportDms exportImages:**true*** geändert, werden auch die Images exportiert. Wie beim manuellen Export wird dies nicht im Hintergrund durchgeführt, so dass während des Exports keine andere Aufgabe in Kitodo.Production durchgeführt werden können. Dieser Export sollte nur im "Notfall verwendet werden".
 
- 
+# Weitere Informationen
+Tutorial: [Export in Kitodo.Presentation](https://github.com/kitodo/kitodo-tutorials/blob/master/kitodo2/11_export-in-kitodo-presentation.md)
