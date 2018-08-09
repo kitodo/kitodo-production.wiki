@@ -15,4 +15,4 @@ Die Staatsbibliothek zu Berlin hat einige ihrer [Leitlinien](https://github.com/
 Einem Projekt können mehrere Produktionsvorlagen zugewiesen werden, zum Beispiel wenn einige Vorgänge in einem Projekt in die OCR sollen (Drucke) und andere Vorgänge nicht (Handschriften). Weitere Informationen zur Bearbeitung, bzw. Erstellen von Benutzergruppen finden sich unter [Bearbeitung Projekte](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Projekte).
 
 # Weitere Informationen
-Siehe: Tutorial [Projekt anlegen](https://github.com/kitodo/kitodo-tutorials/blob/master/kitodo2/02_projekt-anlegen.md)
+Tutorial: [Projekt anlegen](https://github.com/kitodo/kitodo-tutorials/blob/master/kitodo2/02_projekt-anlegen.md)
