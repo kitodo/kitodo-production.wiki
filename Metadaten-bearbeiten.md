@@ -73,3 +73,6 @@ Beispiel Strukturelement *Titelblatt*: keine zusätzlichen Metadaten vorgeschlag
 Beispiel *Neue Metadaten hinzufügen*: Auswahlliste zugelassener Metadaten für das Strukturelement:
 ![](images/Metadaten3.jpg)
  
+# Weitere Informationen
+* Tutorial: [Metadaten bearbeiten](https://github.com/kitodo/kitodo-tutorials/blob/master/kitodo2/09_metadaten-bearbeiten.md)
+* Anwenderdokumentation: [Strukturelemente](https://github.com/kitodo/kitodo-production/wiki/Strukturdaten-bearbeiten)
