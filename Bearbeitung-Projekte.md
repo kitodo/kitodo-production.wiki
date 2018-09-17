@@ -134,14 +134,24 @@ _METS Pointer Pfad_
 
 Hier wird der Pfad eingegeben, der in der meta.xml-Datei eines Bandes in dem Element <mets:mptr> in <mets:structMap TYPE="LOGICAL"> eingetragen wird. Dies muss der Pfad zur meta_anchor.xml sein, um die Verknüpfung zur meta_anchor.xml-Datei herzustellen. 
 
-Beispiel SLUB: http://digital.slub-dresden.de/fileadmin/data/20050662Z/20050662Z_anchor.xml 
+Beispiel SLUB: 
+
+---
+<mets:mptr LOCTYPE="URL" xlink:href="http://digital.slub-dresden.de/fileadmin/data/20050662Z/20050662Z_anchor.xml"/>
+---
+
 Je nach System wird dieser Link unterschiedlich gebildet. 
 
 _METS Pointer Pfad (Anker)_
 
 Hier wird der Pfad eingegeben, der in der meta_anchor.xml-Datei eines Bandes in dem Element <mets:mptr> in <mets:structMap TYPE="LOGICAL"> eingetragen wird. Dies muss der Pfad zur meta.xml sein, um die Verknüpfung zur jeweiligen meta.xml-Datei herzustellen. 
 
-Beispiel SLUB: http://digital.slub-dresden.de/fileadmin/data/20050662Z/20050662Z.xml 
+Beispiel SLUB: 
+
+---
+<mets:mptr LOCTYPE="URL" xlink:href="http://digital.slub-dresden.de/fileadmin/data/20050662Z/20050662Z.xml"/> 
+---
+
 Je nach System wird dieser Link unterschiedlich gebildet. 
 
 _METS PURL (logische Struktur)_
