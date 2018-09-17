@@ -136,9 +136,7 @@ Hier wird der Pfad eingegeben, der in der meta.xml-Datei eines Bandes in dem Ele
 
 Beispiel SLUB: 
 
----
 <mets:mptr LOCTYPE="URL" xlink:href="http://digital.slub-dresden.de/fileadmin/data/20050662Z/20050662Z_anchor.xml"/>
----
 
 Je nach System wird dieser Link unterschiedlich gebildet. 
 
@@ -148,9 +146,7 @@ Hier wird der Pfad eingegeben, der in der meta_anchor.xml-Datei eines Bandes in 
 
 Beispiel SLUB: 
 
----
 <mets:mptr LOCTYPE="URL" xlink:href="http://digital.slub-dresden.de/fileadmin/data/20050662Z/20050662Z.xml"/> 
----
 
 Je nach System wird dieser Link unterschiedlich gebildet. 
 
