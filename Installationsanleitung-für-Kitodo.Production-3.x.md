@@ -78,7 +78,6 @@ sudo /bin/systemctl daemon-reload
 sudo /bin/systemctl enable elasticsearch.service
 sudo systemctl start elasticsearch.service
 until curl -s -X GET "localhost:9200/kitodo" | grep -q -o "kitodo" ; do sleep 1; done
-curl -X PUT "localhost:9200/kitodo"
 ```
 
 ### A8. Create directories and set permissions
@@ -131,7 +130,7 @@ The Kitodo Webapp should be available at <http://localhost:8080/kitodo/> now. Gi
 
 ### A13. Index example data
 
-After logging in you can access the indexing page (via menu or directly at <http://localhost:8080/kitodo/pages/indexingPage.jsf>). Start indexing the provided example data by clicking on the button "Start indexing" (at whole index).
+After logging in you can access the indexing page (via menu or directly at <http://localhost:8080/kitodo/pages/indexingPage.jsf>). First create mapping by clicking button "Create mapping". Next, start indexing the provided example data by clicking on the button "Start indexing" (at whole index).
 
 ## B) Configuration
 
