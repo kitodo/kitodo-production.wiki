@@ -184,7 +184,7 @@ Weitere Hinweise:
 
 Soll aus mehreren Werten ausgewählt werden können, so müssen jeweils *select* Tags innerhalb des *item* Tags erstellt werden. Neben den Wert des *select* Tags, der als gespeicherte / genutzter Wert agiert, definiert das *label Attribut* den Anzeigewert:
 
-	<item from="werk" multiselect="false" isdoctype="monograph|manuscript|newspaper" required="true" ughbinding="true" docstruct="topstruct" metadata="slub_script">Schrifttyp
+	<item from="werk" isdoctype="monograph|manuscript|newspaper" required="true" ughbinding="true" docstruct="topstruct" metadata="slub_script">Schrifttyp
 		<select label="Antiqua">Antiqua</select>
 		<select label="Fraktur">Fraktur</select>
 		<select label="keine OCR">keine_OCR</select>
