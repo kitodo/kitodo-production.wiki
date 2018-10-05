@@ -102,28 +102,34 @@ Zu diesem Befehl liegen keine gesicherten Informationen vor.
 
 	action:deleteStep "steptitle:TITLE_STEP"
 
-Mit diesem Befehl kann den Vorgängen eines Treffersets eine Aufgabe gelöscht werden.
+Mit diesem Befehl kann in den Vorgängen eines Treffersets eine Aufgabe gelöscht werden.
 
 ### addStep
 *addStep*: 
 
 	action:addStep "steptitle:TITLE_STEP" number:NUMBER_1_TO_?
 
-Mit diesem Befehl können die Vorgänge eines Treffersets um eine weitere Aufgabe ergänzt werden. 
+Mit diesem Befehl kann den Vorgängen eines Treffersets eine weitere Aufgabe hinzugefügt werden. 
 
 ### setStepStatus
 *setStepStatus*: 
 
 	action:setStepStatus "steptitle:TITLE_STEP" status:NUMBER_0_TO_3
 
-Mit diesem Befehl können in den Vorgängen eines Treffersets der Status einer Aufgabe geändert werden. 
+Mit diesem Befehl kann in den Vorgängen eines Treffersets der Status einer Aufgabe geändert werden. 
+
+- 0 = Gesperrt
+- 1 = Offen
+- 2 = In Bearbeitung
+- 3 = Abgeschlossen
+
 
 ### setStepNumber
 *setStepNumber*: 
 
 	action:setStepNumber "steptitle:TITLE_STEP" number:NUMBER_1_TO_?
 
-Mit diesem Befehl können in den Vorgängen eines Treffersets die Nummer (Reihenfolge) einer Aufgabe geändert werden. 
+Mit diesem Befehl kann in den Vorgängen eines Treffersets die Reihenfolge (Nummer) einer Aufgabe geändert werden. 
 
 ### addModuleToStep
 *addModuleToStep*: 
@@ -158,15 +164,15 @@ Zu diesem Befehl liegen keine gesicherten Informationen vor.
 
 	action:export exportImages:{true|false} exportOcr:{false|true}
 
-Mit diesem Befehl werden die Vorgänge eines Trefferset exportiert, über die Parameter `exportImages` und `exportOcr` kann man bestimmen, ob die Bilddaten und / oder OCR Daten mit exportiert werden oder nicht.
+Mit diesem Befehl werden die Vorgänge eines Trefferset exportiert. Über die Parameter `exportImages` und `exportOcr` kann bestimmt werden, ob die Bilddaten und / oder OCR Daten mit exportiert werden oder nicht.
 
 ### exportDms
 *exportDms*: 
 
 	action:exportDms exportImages:false
 
-Mit diesem Befehl werden die Vorgänge eines Trefferset exportiert, jedoch **ohne** Metadaten. 
+Mit diesem Befehl werden die Vorgänge eines Trefferset exportiert, jedoch **ohne** Bilddaten. 
 
 	action:exportDms exportImages:true
 
-Mit diesem Befehl werden die Vorgänge eines Trefferset exportiert, jedoch **mit** Metadaten.  
+Mit diesem Befehl werden die Vorgänge eines Trefferset exportiert, jedoch **mit** Bilddaten.  
