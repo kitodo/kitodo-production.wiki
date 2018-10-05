@@ -150,7 +150,21 @@ Zu diesem Befehl liegen keine gesicherten Informationen vor.
 
 	action:setTaskProperty "steptitle:TITLE_STEP" property:metadata_readimages_writeimages_validate_exportdms_automatic_batch value:true_OR_false
 
-Zu diesem Befehl liegen keine gesicherten Informationen vor.
+Mit diesem Befehl kann in den Vorgängen eines Treffersets die Eigenschaften einer Aufgabe geändert werden. 
+
+Folgende Aufgabeneigenschaften können aktiviert / deaktiviert werden:
+- metadata = Metadaten
+- readimages = Images lesen
+- writeimages = Images schreiben
+- validate = Beim Abschließen verifizieren
+- exportdms = Export DMS
+- automatic = Automatische Aufgabe
+- batch = Batch Schritt
+
+Aktivierung/Deaktivierung
+- value:true = Aufgabeneigenschaft wird aktiviert
+- value:false = Aufgabeneigenschaft wird deaktiviert 
+
 
 ### tiffWriter
 *tiffWriter*: 
