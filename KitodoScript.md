@@ -1,6 +1,6 @@
 # Einleitung
 
-GoobiScripte dienen dazu, eine Aktion an mehreren Vorgängen durchzuführen, anstatt jeden Vorgang an sich bearbeiten zu müssen. 
+KitodoScripte dienen dazu, eine Aktion an mehreren Vorgängen durchzuführen, anstatt jeden Vorgang an sich bearbeiten zu müssen. 
 
 # Schritt 1: Vorgänge suchen
 
@@ -8,7 +8,7 @@ Führen Sie zunächst eine [Suche](https://github.com/kitodo/kitodo-production/w
 
 # Schritt 2: Vorgänge selektieren
 
-Soll das GoobiScript nicht auf das gesamte Trefferset oder auf die gesamte Trefferseite angewendet werden, müssen zunächst die gewünschten Vorgänge aus dem Trefferset markiert werden. Dies erreicht man, indem zunächst unterhalb des Treffersets die Aktion "Anzeige anpassen" aufgerufen und dort die *Auswahlboxen* markiert werden.
+Soll das KitodoScript nicht auf das gesamte Trefferset oder auf die gesamte Trefferseite angewendet werden, müssen zunächst die gewünschten Vorgänge aus dem Trefferset markiert werden. Dies erreicht man, indem zunächst unterhalb des Treffersets die Aktion "Anzeige anpassen" aufgerufen und dort die *Auswahlboxen* markiert werden.
 
 ![](images/Script1.jpg)
 
@@ -18,7 +18,7 @@ Ein Klick auf *Übernehmen* lädt anschliessend die Seite neu. so dass im Treffe
 
 ![](images/Script2.jpg)
 
-# Schritt 3: GoobiScript auswählen
+# Schritt 3: KitodoScript auswählen
 
 Wenn die Vorgänge, die bearbeitet werden sollen, korrekt ausgewählt wurden, muss das Script ausgewählt werden, das ausgeführt werden soll. 
 
