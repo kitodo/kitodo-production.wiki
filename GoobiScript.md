@@ -53,7 +53,7 @@ Sriptname: *addUserGroup*
 
 Script: `action:addUserGroup "steptitle:TITLE_STEP" group:GROUP_NAME`
 
-Erläuterung: Mit diesem Befehl kann den Vorgängen eines Treffersets einer Aufgabe eine bestimmter Benutzergruppe zugewiesen werden. 
+Erläuterung: Mit diesem Befehl kann den Vorgängen eines Treffersets einer Aufgabe eine bestimmte Benutzergruppe zugewiesen werden. 
 
 ### deleteTiffHeaderFile
 Sriptname: *deleteTiffHeaderFile*
@@ -146,7 +146,6 @@ Erläuterung: Mit diesem Befehl kann in den Vorgängen eines Treffersets der "Sc
 
 - `label` = Skriptname
 - `script` = Skriptpfad
-
 
 ### setTaskProperty
 Sriptname: *setTaskProperty*
