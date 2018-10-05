@@ -177,7 +177,7 @@ Erläuterung: Zu diesem Befehl liegen keine gesicherten Informationen vor.
 
 ### export
 
-**ACHTUNG**: Dieses Script ist in neuen Kitodo-Versionen nicht mehr unter "KitodoScript ausführen" vorhanden. 
+**ACHTUNG: Dieses Script ist in neuen Kitodo-Versionen nicht mehr unter "KitodoScript ausführen" vorhanden.**
 
 Sriptname: *export*
 
