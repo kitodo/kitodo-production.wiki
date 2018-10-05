@@ -42,78 +42,89 @@ Großgeschriebene Textteile (TITLE_STEP, USER_NAME,...) sind Variable, die vor d
 
  
 ### addUser
-*addUser*: 
+Sriptname: *addUser*: 
 
+Script:
 	action:addUser "steptitle:TITLE_STEP" username:USER_NAME
 
 Mit diesem Befehl kann den Vorgängen eines Treffersets einer Aufgabe ein bestimmter Benutzer zugewiesen werden. 
 
 ### addUserGroup
-*addUserGroup*: 
+Sriptname: *addUserGroup*: 
 
+Script:
 	action:addUserGroup "steptitle:TITLE_STEP" group:GROUP_NAME
 
 Mit diesem Befehl kann den Vorgängen eines Treffersets einer Aufgabe eine bestimmter Benutzergruppe zugewiesen werden. 
 
 ### deleteTiffHeaderFile
-*deleteTiffHeaderFile*: 
+Sriptname: *deleteTiffHeaderFile*: 
 
+Script:
 	action:deleteTiffHeaderFile
 
 Zu diesem Befehl liegen keine gesicherten Informationen vor. 
 
 ### swapSteps
-*swapSteps*: 
+Sriptname: *swapSteps*: 
 
+Script:
 	action:swapSteps swap1nr:ORDER_NUMBER_FIRST_STEP "swap1title:TITLE_FIRST_STEP"swap2nr:ORDER_NUMBER_SECOND_STEP "swap2title:TITLE_SECOND_STEP"
 
 Zu diesem Befehl liegen keine gesicherten Informationen vor.
 
 ### importFromFileSystem
-*importFromFileSystem*: 
+Sriptname: *importFromFileSystem*: 
 
+Script:
 	action:importFromFileSystem sourcefolder:SOURCE_FOLDER
 
 Zu diesem Befehl liegen keine gesicherten Informationen vor.
 
 ### swapProzessesOut
-*swapProzessesOut*: 
+Sriptname: *swapProzessesOut*: 
 
+Script:
 	action:swapProzessesOut
 
 Zu diesem Befehl liegen keine gesicherten Informationen vor. -> Das Script scheint nicht zu funktionieren: https://bugs.launchpad.net/goobi-production/+bug/789027
 
 ### setRuleset
-*setRuleset*: 
+Sriptname: *setRuleset*: 
 
+Script:
 	action:setRuleset "ruleset:TITLE_RULESET"
 
 Zu diesem Befehl liegen keine gesicherten Informationen vor.
 
 ### swapProzessesIn
-*swapProzessesIn*: 
+Sriptname: *swapProzessesIn*: 
 
+Script:
 	action:swapProzessesIn
 
 Zu diesem Befehl liegen keine gesicherten Informationen vor.
 
 ### deleteStep
-*deleteStep*: 
+Sriptname: *deleteStep*: 
 
+Script:
 	action:deleteStep "steptitle:TITLE_STEP"
 
 Mit diesem Befehl kann in den Vorgängen eines Treffersets eine Aufgabe gelöscht werden.
 
 ### addStep
-*addStep*: 
+Sriptname: *addStep*: 
 
+Script:
 	action:addStep "steptitle:TITLE_STEP" number:NUMBER_1_TO_?
 
 Mit diesem Befehl kann den Vorgängen eines Treffersets eine weitere Aufgabe hinzugefügt werden. 
 
 ### setStepStatus
-*setStepStatus*: 
+Sriptname: *setStepStatus*: 
 
+Script:
 	action:setStepStatus "steptitle:TITLE_STEP" status:NUMBER_0_TO_3
 
 Mit diesem Befehl kann in den Vorgängen eines Treffersets der Status einer Aufgabe geändert werden. 
@@ -125,29 +136,33 @@ Mit diesem Befehl kann in den Vorgängen eines Treffersets der Status einer Aufg
 
 
 ### setStepNumber
-*setStepNumber*: 
+Sriptname: *setStepNumber*: 
 
+Script:
 	action:setStepNumber "steptitle:TITLE_STEP" number:NUMBER_1_TO_?
 
 Mit diesem Befehl kann in den Vorgängen eines Treffersets die Reihenfolge (Nummer) einer Aufgabe geändert werden. 
 
 ### addModuleToStep
-*addModuleToStep*: 
+Sriptname: *addModuleToStep*: 
 
+Script:
 	action:addModuleToStep "steptitle:TITLE_STEP" "module:MODULE_NAME"
 
 Zu diesem Befehl liegen keine gesicherten Informationen vor.
 
 ### addShellScriptToStep
-*addShellScriptToStep*: 
+Sriptname: *addShellScriptToStep*: 
 
+Script:
 	action:addShellScriptToStep "steptitle:TITLE_STEP" "label:LABEL_FOR_SCRIPT" "script:PATH_TO_SCRIPT"
 
 Zu diesem Befehl liegen keine gesicherten Informationen vor.
 
 ### setTaskProperty
-*setTaskProperty*: 
+Sriptname: *setTaskProperty*: 
 
+Script:
 	action:setTaskProperty "steptitle:TITLE_STEP" property:metadata_readimages_writeimages_validate_exportdms_automatic_batch value:true_OR_false
 
 Mit diesem Befehl kann in den Vorgängen eines Treffersets die Eigenschaften einer Aufgabe geändert werden. 
@@ -167,26 +182,26 @@ Aktivierung/Deaktivierung
 
 
 ### tiffWriter
-*tiffWriter*: 
+Sriptname: *tiffWriter*: 
 
+Script:
 	action:tiffWriter
 
 Zu diesem Befehl liegen keine gesicherten Informationen vor.
 
 ### export
-*export*
+Sriptname: *export*
 
+Script:
 	action:export exportImages:{true|false} exportOcr:{false|true}
 
 Mit diesem Befehl werden die Vorgänge eines Trefferset exportiert. Über die Parameter `exportImages` und `exportOcr` kann bestimmt werden, ob die Bilddaten und / oder OCR Daten mit exportiert werden oder nicht.
 
 ### exportDms
-*exportDms*: 
+Sriptname: *exportDms*: 
 
+Script:
 	action:exportDms exportImages:false
 
-Mit diesem Befehl werden die Vorgänge eines Trefferset exportiert, jedoch **ohne** Bilddaten. 
-
-	action:exportDms exportImages:true
-
-Mit diesem Befehl werden die Vorgänge eines Trefferset exportiert, jedoch **mit** Bilddaten.  
+- `exportImages:false` = Mit diesem Befehl werden die Vorgänge eines Trefferset exportiert, jedoch **ohne** Bilddaten. 
+- `exportImages:true` = Mit diesem Befehl werden die Vorgänge eines Trefferset exportiert, jedoch **mit** Bilddaten. 
