@@ -65,7 +65,7 @@ Now we will ingest a SQL file from the Kitodo GitHub Repository to set up the da
 curl -L https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.0.0-alpha.2/kitodo-production-3.0.0-alpha.2.sql | mysql -u kitodo -D kitodo --password=kitodo
 ```
 
-### A7. Configure Elasticsearch
+### A7. Configure ElasticSearch
 
 The following commands will set configs in `/etc/elasticsearch/elasticsearch.yml` and create an index named `kitodo`.
 
@@ -77,7 +77,19 @@ sudo sed -i 's/#node.name: node-1/node.name: kitodo-1/' /etc/elasticsearch/elast
 sudo /bin/systemctl daemon-reload
 sudo /bin/systemctl enable elasticsearch.service
 sudo systemctl start elasticsearch.service
-until curl -s -X GET "localhost:9200/kitodo" | grep -q -o "kitodo" ; do sleep 1; done
+```
+
+Other ElasticSearch settings can be adjusted in _kitodo_config.properties_ file:
+
+```
+elasticsearch.host=localhost
+elasticsearch.port=9200
+elasticsearch.protocol=http
+elasticsearch.index=kitodo
+elasticsearch.batch=1000
+elasticsearch.useAuthentication=true
+elasticsearch.user=kitodo
+elasticsearch.password=kitodo
 ```
 
 ### A8. Create directories and set permissions
