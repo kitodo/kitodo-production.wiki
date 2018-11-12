@@ -67,7 +67,7 @@ curl -L https://github.com/kitodo/kitodo-production/releases/download/kitodo-pro
 
 ### A7. Configure ElasticSearch
 
-The following commands will set configs in `/etc/elasticsearch/elasticsearch.yml` and create an index named `kitodo`.
+The following commands will set configs in `/etc/elasticsearch/elasticsearch.yml`.
 
 ```
 sudo sed -i 's/#path.data: \/path\/to\/data/path.data: \/var\/lib\/elasticsearch/' /etc/elasticsearch/elasticsearch.yml
