@@ -6,7 +6,8 @@ Bisher wurden folgende Themen eröffnet:
 * [Diskussionen Anwendung Zeitungsmodul](https://github.com/kitodo/kitodo-production/wiki/Diskussionen-Anwendung-%20Zeitungsmodul)
 * [Kitodo und Plone](https://github.com/kitodo/kitodo-production/wiki/Kitodo-und-Plone)
 * [Kitodo.Production und Langzeitarchivierung](https://github.com/kitodo/kitodo-production/wiki/Kitodo.Production-und-Langzeitarchivierung)
+* [Korrektur des href Attributs in Kitodo](https://github.com/kitodo/kitodo-production/wiki/Korrektur-des-href-Attributs-in-Kitodo)
 * [Verwendung der tiffwriter.conf-Datei](https://github.com/kitodo/kitodo-production/wiki/Verwendung-der-tiffwriterconf-Datei)
 * [Verwendung von Default Werten in der Kitodo projects.xml Datei](https://github.com/kitodo/kitodo-production/wiki/Verwendung-von-Default-Werten-in-der-Kitodo-projects.xml-Datei)
-* [Korrektur des href Attributs in Kitodo](https://github.com/kitodo/kitodo-production/wiki/Korrektur-des-href-Attributs-in-Kitodo)
+
 
