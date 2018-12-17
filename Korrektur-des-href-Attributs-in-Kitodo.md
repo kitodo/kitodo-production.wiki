@@ -1,7 +1,7 @@
-#Einleitung
+# Einleitung
 In Kitodo.Production können Namespaces nicht für Attribute vergeben werden. Dies ist jedoch für die korrekte Ausgabe des [xlink:href](https://www.loc.gov/standards/mods/userguide/generalapp.html#xlink)-Attributs in dem MODS-Element [accessCondition](https://www.loc.gov/standards/mods/userguide/accesscondition.html) notwendig. 
 
-#Definition von Namespaces im Regelsatz
+# Definition von Namespaces im Regelsatz
 Im METS-Bereich des [Regelsatzes](https://github.com/kitodo/kitodo-production/wiki/Regelsatz-XML-Datei) ist es möglich, Namespaces für Elemente zu definieren, wie zum Beispiel: 
 
 
@@ -20,7 +20,7 @@ Dies ist in Kitodo.Production 2.x jedoch nur für Nodes möglich, nicht für Att
 
 
 
-#Korrektur der METS-Datei 
+# Korrektur der METS-Datei 
 
 Um ein MODS-konformes href-Attribut zu erzeugen, müssen die METS-Dateien korrigiert werden. Herr Maus schlägt folgende Lösung mit XSLT vor: 
 
@@ -44,6 +44,6 @@ Um ein MODS-konformes href-Attribut zu erzeugen, müssen die METS-Dateien korrig
 
 Vergleiche: https://maillist.slub-dresden.de/pipermail/kitodo-community/2018-December/000247.html. 
 
-#Weitere Informationen
+# Weitere Informationen
 - Thread in der Kitodo-Mailing-Liste: https://maillist.slub-dresden.de/pipermail/kitodo-community/2018-December/000250.html
 - Regelsatz XML Datei: https://github.com/kitodo/kitodo-production/wiki/Regelsatz-XML-Datei
