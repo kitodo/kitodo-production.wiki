@@ -8,4 +8,5 @@ Bisher wurden folgende Themen eröffnet:
 * [Kitodo.Production und Langzeitarchivierung](https://github.com/kitodo/kitodo-production/wiki/Kitodo.Production-und-Langzeitarchivierung)
 * [Verwendung der tiffwriter.conf-Datei](https://github.com/kitodo/kitodo-production/wiki/Verwendung-der-tiffwriterconf-Datei)
 * [Verwendung von Default Werten in der Kitodo projects.xml Datei](https://github.com/kitodo/kitodo-production/wiki/Verwendung-von-Default-Werten-in-der-Kitodo-projects.xml-Datei)
+* [Korrektur des href Attributs in Kitodo](https://github.com/kitodo/kitodo-production/wiki/Korrektur-des-href-Attributs-in-Kitodo)
 
