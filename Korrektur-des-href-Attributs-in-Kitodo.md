@@ -42,7 +42,7 @@ Um ein MODS-konformes href-Attribut zu erzeugen, müssen die METS-Dateien korrig
 	</xsl:transform>
 ---
 
-Vergleiche: https://maillist.slub-dresden.de/pipermail/kitodo-community/2018-December/000247.html. 
+Vergleiche: https://maillist.slub-dresden.de/pipermail/kitodo-community/2018-December/000247.html
 
 # Weitere Informationen
 - Thread in der Kitodo-Mailing-Liste: https://maillist.slub-dresden.de/pipermail/kitodo-community/2018-December/000250.html
