@@ -1,4 +1,4 @@
-# Install Kitodo 3.0.0-alpha.2
+# Install Kitodo 3.0.0-beta.1
 
 Die folgende Anleitung beschreibt exemplarisch die Installation von Kitodo.Production auf einem Debian-System mit lokaler Datenbank. Für andere Distributionen sind insbesondere die Pfadangaben entsprechend anzupassen. Soll ein separater Datenbankserver verwendet werden, ist dies beim Anlegen des Datenbanknutzers für Kitodo bei der Rechtevergabe zu beachten.
 
@@ -6,11 +6,11 @@ Kitodo.Production benötigt mindestens 1 leistungsstarke CPU und 3 GB RAM sowie 
 
 ## A) Installation
 
-We will install the [Kitodo.Production 3.0.0-alpha.2 pre-release](https://github.com/kitodo/kitodo-production/releases/tag/kitodo-production-3.0.0-alpha.2) on a Debian 9.4 operating system with Tomcat 8, MySQL 5.7 and Elasticsearch 5.x. Please follow the instructions.
+We will install the [Kitodo.Production 3.0.0-beta.1 pre-release](https://github.com/kitodo/kitodo-production/releases/tag/kitodo-production-3.0.0-beta.1) on a Debian 9.5 operating system with Tomcat 8, MySQL 5.7 and Elasticsearch 5.x. Please follow the instructions.
 
-### A1. Install Debian 9.4 (Stretch)
+### A1. Install Debian 9.5 (Stretch)
 
-Download and install [Debian 9.4](https://cdimage.debian.org/debian-cd/9.4.0/amd64/iso-cd/).
+Download and install [Debian 9.5](https://cdimage.debian.org/debian-cd/9.5.0/amd64/iso-cd/).
 
 ### A2. Install sudo and reboot
 
@@ -62,12 +62,12 @@ sudo mysql -e "create database kitodo;grant all privileges on kitodo.* to kitodo
 Now we will ingest a SQL file from the Kitodo GitHub Repository to set up the database schema and provide some example data.
 
 ```
-curl -L https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.0.0-alpha.2/kitodo-production-3.0.0-alpha.2.sql | mysql -u kitodo -D kitodo --password=kitodo
+curl -L https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.0.0-beta.1/kitodo-production-3.0.0-beta.1.sql | mysql -u kitodo -D kitodo --password=kitodo
 ```
 
-### A7. Configure Elasticsearch
+### A7. Configure ElasticSearch
 
-The following commands will set configs in `/etc/elasticsearch/elasticsearch.yml` and create an index named `kitodo`.
+The following commands will set configs in `/etc/elasticsearch/elasticsearch.yml`.
 
 ```
 sudo sed -i 's/#path.data: \/path\/to\/data/path.data: \/var\/lib\/elasticsearch/' /etc/elasticsearch/elasticsearch.yml
@@ -77,7 +77,19 @@ sudo sed -i 's/#node.name: node-1/node.name: kitodo-1/' /etc/elasticsearch/elast
 sudo /bin/systemctl daemon-reload
 sudo /bin/systemctl enable elasticsearch.service
 sudo systemctl start elasticsearch.service
-until curl -s -X GET "localhost:9200/kitodo" | grep -q -o "kitodo" ; do sleep 1; done
+```
+
+Other ElasticSearch settings can be adjusted in _kitodo_config.properties_ file:
+
+```
+elasticsearch.host=localhost
+elasticsearch.port=9200
+elasticsearch.protocol=http
+elasticsearch.index=kitodo
+elasticsearch.batch=1000
+elasticsearch.useAuthentication=true
+elasticsearch.user=kitodo
+elasticsearch.password=kitodo
 ```
 
 ### A8. Create directories and set permissions
@@ -86,8 +98,8 @@ We will download a zip file from the Kitodo GitHub Repository that contains all 
 
 ```
 sudo mkdir /usr/local/kitodo
-wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.0.0-alpha.2/kitodo-production-3.0.0-alpha.2-config.zip
-sudo unzip kitodo-production-3.0.0-alpha.2-config.zip -d /usr/local/kitodo
+wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.0.0-beta.1/kitodo-production-3.0.0-beta.1-config.zip
+sudo unzip kitodo-production-3.0.0-beta.1-config.zip -d /usr/local/kitodo
 sudo chown -R tomcat8:tomcat8 /usr/local/kitodo
 ```
 
@@ -97,8 +109,8 @@ Modules need to be downloaded and copied into the modules folder, e.g. `/usr/loc
 
 ```
 sudo mkdir /usr/local/kitodo/modules
-wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.0.0-alpha.2/kitodo-production-3.0.0-alpha.2-modules.zip
-sudo unzip kitodo-production-3.0.0-alpha.2-modules.zip -d /usr/local/kitodo/modules
+wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.0.0-beta.1/kitodo-production-3.0.0-beta.1-modules.zip
+sudo unzip kitodo-production-3.0.0-beta.1-modules.zip -d /usr/local/kitodo/modules
 sudo chown -R tomcat8:tomcat8 /usr/local/kitodo/modules
 ```
 
@@ -107,44 +119,26 @@ sudo chown -R tomcat8:tomcat8 /usr/local/kitodo/modules
 Moving the prepared war file from the Kitodo GitHub Repository into the webapps directory triggers Tomcat to deploy the application automatically.
 
 ```
-wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.0.0-alpha.2/kitodo-production-3.0.0-alpha.2.war
-sudo chown tomcat8:tomcat8 kitodo-production-3.0.0-alpha.2.war
-sudo mv kitodo-production-3.0.0-alpha.2.war /var/lib/tomcat8/webapps/kitodo.war
+wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.0.0-beta.1/kitodo-3.0.0-beta.1.war
+sudo chown tomcat8:tomcat8 kitodo-3.0.0-beta.1.war
+sudo mv kitodo-3.0.0-beta.1.war /var/lib/tomcat8/webapps/kitodo.war
 until curl -s GET "localhost:8080/kitodo/pages/login.jsf" | grep -q -o "KITODO.PRODUCTION" ; do sleep 1; done
 ```
 
-### A11. Install plugins
-
-Plugins need to be copied or linked into the plugin folder `/usr/local/kitodo/plugins/`
-
-```
-sudo ln -s /var/lib/tomcat8/webapps/kitodo/plugins/opac/OpacPica-Plugin-1.0-SNAPSHOT.jar /usr/local/kitodo/plugins/opac/
-```
-
-### A12. Login
+### A11. Login
 
 The Kitodo Webapp should be available at <http://localhost:8080/kitodo/> now. Give it a try before you continue to configure the system.
 
 * user: testAdmin
 * pass: test
 
-### A13. Index example data
+### A12. Index example data
 
-After logging in you can access the indexing page (via menu or directly at <http://localhost:8080/kitodo/pages/indexingPage.jsf>). First create mapping by clicking button "Create mapping". Next, start indexing the provided example data by clicking on the button "Start indexing" (at whole index).
+After logging in you can access the indexing page (via menu "System" or directly at <http://localhost:8080/kitodo/pages/system.jsf>). First create mapping by clicking button "Create mapping". Next, start indexing the provided example data by clicking on the button "Start indexing" (at whole index).
 
-## B) Configuration
+## B) Configuration (optional)
 
-### B1. Update config files
-[//]: # (This is solved with https://github.com/kitodo/kitodo-production/pull/1535 and may be deleted with next release)
-
-We need to change two paths in the main config file `/var/lib/tomcat8/webapps/kitodo/WEB-INF/classes/kitodo_config.properties`.
-
-```
-sudo sed -i 's/dir_Users=\/home\//dir_Users=\/usr\/local\/kitodo\/users\//' /var/lib/tomcat8/webapps/kitodo/WEB-INF/classes/kitodo_config.properties
-sudo sed -i 's/tempfolder=\/usr\/local\/kitodo\/tmp\//tempfolder=\/usr\/local\/kitodo\/temp\//' /var/lib/tomcat8/webapps/kitodo/WEB-INF/classes/kitodo_config.properties
-```
-
-### B2. Optional: change default project settings
+### B1. change default project settings
 
 You may want to set some defaults in config file `/usr/local/kitodo/config/kitodo_projects.xml`.
 
@@ -171,7 +165,7 @@ You may want to set some defaults in config file `/usr/local/kitodo/config/kitod
   - `endswith` (Metadatenfeld endet mit dieser Zeichenfolge)
   - `createelementfrom` (Namen der zusammenzuführenden Metadatenfelder)
 
-### B3. Optional: change further configs
+### B2. change further configs
 
 Further settings may be made in the following config files:
 
@@ -182,7 +176,7 @@ Further settings may be made in the following config files:
 * `/var/lib/tomcat8/webapps/kitodo/WEB-INF/classes/hibernate.cfg.xml` (connection url, username and password to mysql database)
 * `/var/lib/tomcat8/webapps/kitodo/WEB-INF/classes/log4j2.xml` (logging)
 
-### B4. Optional: save temp images in /tmp instead of webapp folder
+### B3. save temp images in /tmp instead of webapp folder
 
 Temporary image files will be saved in the Tomcat webapp folder. You may want to save them in the /tmp directory to save disk space.
 
@@ -192,7 +186,7 @@ sudo chown -h tomcat8:tomcat8 /var/lib/tomcat8/webapps/kitodo/pages/imagesTemp
 sudo sed -i 's/<\/Context>/    <Resources allowLinking="true" \/>\n<\/Context>/' /var/lib/tomcat8/webapps/kitodo/META-INF/context.xml
 ```
 
-### B5. restart Tomcat
+### B4. restart Tomcat
 
 To apply changes we need to reload the Kitodo webapp. Assuming there are no other webapps deployed on this server, we could just restart the Tomcat server.
 
