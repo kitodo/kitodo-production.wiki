@@ -96,12 +96,31 @@ elasticsearch.password=kitodo
 
 We will download a zip file from the Kitodo GitHub Repository that contains all needed directories and additional config files. We will extract the zip archive into the default folder `usr/local/kitodo`. If you want to use another folder please update paths in `/var/lib/tomcat8/webapps/kitodo/WEB-INF/classes/kitodo_config.properties` (will be generated in the deployment of war file below) also.
 
+List of the directories:
+
+* `directory.config=D:/path to/config/`
+* `directory.rulesets=D:/path to/rulesets/`
+* `directory.xslt=D:/path to/xslt/`
+* `directory.metadata=D:/path to/metadata/`
+* `directory.users=D:/path to/users/`
+* `directory.temp=D:/path to/temp/`
+* `script_createDirUserHome=D:/path to/scripts/script_createDirUserHome.bat`
+* `script_createDirMeta=D:/path to/scripts/script_createDirMeta.bat`
+* `script_createSymLink=D:/path to/scripts/script_createSymLink.bat`
+* `script_deleteSymLink=D:/path to/scripts/script_deleteSymLink.bat`
+* `directory.messages=D:/path to/messages/`
+* `directory.debug=D:/path to/debug/`
+* `directory.modules=D:/path to/modules/`
+* `directory.plugins=D:/path to/plugins/`
+
 ```
 sudo mkdir /usr/local/kitodo
 wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.0.0-beta.1/kitodo-production-3.0.0-beta.1-config.zip
 sudo unzip kitodo-production-3.0.0-beta.1-config.zip -d /usr/local/kitodo
 sudo chown -R tomcat8:tomcat8 /usr/local/kitodo
 ```
+
+Note: Create and change path to `messages` directory only in the case when you want to add / edit your own translations. Only those translation files will be used, not the one from class path. It demands that those translation files contain all keys, not only added / updated.
 
 ### A9. Download modules
 
