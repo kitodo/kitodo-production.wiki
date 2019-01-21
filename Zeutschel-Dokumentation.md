@@ -35,3 +35,12 @@ Diese Dokumentation enthält unter anderem:
 * Beispielkonfiguration für Regelsatz und Anzeige im Metadateneditor
 * PICA-Import au Normdatensätzen
 * GND-Normdatenimport im Metadateneditor
+
+### Kitodo.Production 2.2 - TS-1257
+
+Diese Dokumentation enthält unter anderem:
+* Erweiterungen Spielzeiten
+* Generierung von Metadaten unter Verwendung eines Zählers
+* Automatisierte Konvertierung von Metadaten
+
+[TS-1257_BA_Erweiterung-Spielzeiten_D.pdf](Zeutschel_Doku/TS-1257_BA_Erweiterung-Spielzeiten_D.pdf)
