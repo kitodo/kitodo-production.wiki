@@ -1,6 +1,6 @@
 # Installationsanleitungen für aktuelle Kitodo.Production Versionen
 
-- [Kitodo.Production 2.1](https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung-f%C3%BCr-Kitodo.Production-2.1)
+- [Kitodo.Production 2.1 und 2.2](https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung-f%C3%BCr-Kitodo.Production-2.1)
 - [Kitodo.Production 2.0](https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung-f%C3%BCr-Kitodo.Production-2.0)
 
 Die folgenden Anleitungen sind für ältere Versionen von Kitodo.Production und stehen noch zur Dokumentation bereit.
