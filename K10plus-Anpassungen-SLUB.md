@@ -18,7 +18,7 @@ Beim Import aus dem K10plus muss berücksichtigt werden, dass sich einige Metada
 * Zeitung
 * Ephemera
 
-Um den korrekten Dokumenttyp maschinell zu erkennen, ist die Auswertung weitere Metadatenfelder notwendig, wie zum Beispiel 1130, 1131 oder 1140. Einige Metadatenfelder, beziehungasweise die Inhalte der Metadatenfelder stehen mit K10plus-Einführung nicht mehr zur Verfügung. In der SLUB ist dadurch das maschinelle Erkennen von Handschriften (1140 hand) nicht mehr möglich. 
+Um den korrekten Dokumenttyp maschinell zu erkennen, ist die Auswertung weiterer Metadatenfelder notwendig, wie zum Beispiel 1130, 1131 oder 1140. Einige Metadatenfelder, beziehungsweise die Inhalte der Metadatenfelder stehen mit K10plus-Einführung nicht mehr zur Verfügung. In der SLUB ist dadurch das maschinelle Erkennen von Handschriften (1140 hand) nicht mehr möglich. 
 
 In der SLUB wird deshalb das Metadatenfeld 1131 (013D) genutzt, um die Dokumenttypen zu spezifizieren 
 
@@ -49,7 +49,7 @@ Stand: 2019-02-18
 
 * "-" entspricht "keine Änderung"
 * "+" entspricht "Änderung"
-* "?" enspricht "Klärungsbedarf"
+* "?" entspricht "Klärungsbedarf"
 
 | Pica+ (SWB) | Pica+ (K10plus) | Änderung | Benennung K10plus |
 | --- | --- | - | -- |
