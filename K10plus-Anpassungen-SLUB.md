@@ -1,14 +1,15 @@
-#Anpassungen K10plus in der SLUB
-##Wichtige Hinweise
+# Anpassungen K10plus in der SLUB
+## Wichtige Hinweise
 **ACHTUNG!!!** 
 
+* **Die Inhalte dieser Seite sollen die LeserInnen auf die notwendigen Anpassungen von Kitodo.Production aufmerksam machen. Es ist nicht an dieser Stelle nicht möglich, konkrete Empfehlungen zu geben. Die aufgeführten Beispiele sind nur Beispiele !**
 * **Es besteht kein Anspruch auf Vollständigkeit bezüglich der verwendeten PICA-Felder!**
-* **Die Informationen aus dem K10plus (Format-Informationen, ...) werden nicht regelmäßig auf Änderungen überprüft! **
+* **Die Informationen aus dem K10plus (Format-Informationen, ...) werden nicht regelmäßig auf Änderungen überprüft!**
 * **Die aufgeführten Beispiele sind so realistisch wie möglich, eine direkte Anwendung muss jedoch immer geprüft werden!**
 * **Es wird empfohlen, sich auf den jeweiligen Quellseiten direkt zu informieren!**
 
 
-##OPAC-Konfiguration
+## OPAC-Konfiguration
 Stand: 2019-02-18
 
 Beim Import aus dem K10plus muss berücksichtigt werden, dass sich einige Metadatenfelder mit Informationen zum Datenträger oder Inhaltstyp geändert haben. Dies betrifft nur Kitodo-Instanzen, die Oa- oder Ob-Aufnahmen spezifizieren. 
@@ -42,8 +43,8 @@ In der goobi_opac.xml-Datei wird dies zum Beispiel für Programmhefte in folgend
             </setvalue>
 ---
 
-##Regelsatz
-###Import
+## Regelsatz
+### Import
 Stand: 2019-02-18
 
 | Pica+ (SWB) | Pica+ (K10plus) | Änderung | Benennung K10plus |
@@ -82,12 +83,12 @@ Stand: 2019-02-18
 
 
 
-###Export
+### Export
 Stand: 2019-02-18
 
 Wenn Metadatenfelder wie SWB-PPN beim Export durch reguläre Ausdrücke geprüft werden, müssen diese angepasst werden. Dabei ist es möglich, ein neues Feld, für die KXP-PPN zu definieren. Es stehen drei Methoden zur Verfügung: 
  
-####SWB-PPN (9-stellig) und KXP-PPN (10-stellig)
+#### SWB-PPN (9-stellig) und KXP-PPN (10-stellig)
 Es wird eindeutig zwischen 9-stellligen und 10-stelligen PPN unterschieden und in das jeweilige Feld eingetragen.  
 
 ---
@@ -108,7 +109,7 @@ Es wird eindeutig zwischen 9-stellligen und 10-stelligen PPN unterschieden und i
 
 Diese Änderung muss auch in der Präsentation berücksichtigt werden, wenn zum Beispiel mit der SWB-PPN in den SWB-OPAC verlinkt, oder wenn der Wert für andere Funktionen genutzt wird. 
 
-####SWB-PPN (9- und 10-stellig) und KXP-PPN (10-stellig)
+#### SWB-PPN (9- und 10-stellig) und KXP-PPN (10-stellig)
 Gegebenenfalls kann eine Mischung angewendet werden, so dass in SWB-PPN 9- und 10-stellige PPN eingetragen werden und in KXP-PPN nur 10-stellige PPN eingetragen werden. 
 
 ---
@@ -129,7 +130,7 @@ Gegebenenfalls kann eine Mischung angewendet werden, so dass in SWB-PPN 9- und 1
 
 Dadurch ist in folgenden Anwendungen keine Auswertung beider Metadatenfelder notwendig. Dennoch können KXP-PPN spezifisch ausgewertet werden. 
 
-####SWB-PPN (9- und 10-stellig)
+#### SWB-PPN (9- und 10-stellig)
 Wenn keine Trennung der PPN gewünscht ist, können beide PPN in SWB-PPN eingetragen werden. 
 
 ---
