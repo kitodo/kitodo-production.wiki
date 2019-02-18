@@ -42,7 +42,7 @@ Nach betätigen des Links erscheint eine Eingabemaske mit mehreren Eingabemögli
 * *Projekt*: Hier muss ein [Projekt](https://github.com/kitodo/kitodo-production/wiki/Projekt) ausgewählt werden.
 * *Regelsatz*: Hier muss der [Regelsatz](https://github.com/kitodo/kitodo-production/wiki/Regelsatz) für die betreffende Einrichtung ausgewählt werden
 * *Laufzettel*: Hier muss der entsprechende [Laufzettel](https://github.com/kitodo/kitodo-production/wiki/Regelsatz) ausgewählt werden.
-* *In Auswahlliste anzeigen*: Über die Auswirkung dieses Felds gibt es keine gesicherten Erkenntnisse.
+* *In Auswahlliste anzeigen*: Wenn der Haken gesetzt ist, werden die Metadaten in der Auswahlliste beim [Anlegen eines neuen Vorgangs](https://github.com/kitodo/kitodo-production/wiki/Neuen-Vorgang-anlegen) gespeichert. Es wird empfohlen, diesen Haken nicht zu setzen, wenn die Funktion nicht ausdrücklich benötigt wird. 
 * *Ist eine Vorlage*: Erst mit der Bestätigung dieses Feldes wird ein Vorgang als [Produktionsvorlage](https://github.com/kitodo/kitodo-production/wiki/Produktionsvorlage) definiert und entsprechend bereitgestellt.
 
  
