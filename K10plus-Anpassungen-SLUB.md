@@ -2,11 +2,11 @@
 ## Wichtige Hinweise
 **ACHTUNG!!!** 
 
-* **Die Inhalte dieser Seite sollen die LeserInnen auf die notwendigen Anpassungen von Kitodo.Production aufmerksam machen. Es ist nicht an dieser Stelle nicht möglich, konkrete Empfehlungen zu geben. Die aufgeführten Beispiele sind nur Beispiele !**
+* **Die Inhalte dieser Seite sollen die LeserInnen auf die notwendigen Anpassungen von Kitodo.Production aufmerksam machen. Es ist an dieser Stelle nicht möglich, konkrete Empfehlungen zu geben. Die aufgeführten Beispiele sind nur Beispiele !**
 * **Es besteht kein Anspruch auf Vollständigkeit bezüglich der verwendeten PICA-Felder!**
-* **Die Informationen aus dem K10plus (Format-Informationen, ...) werden nicht regelmäßig auf Änderungen überprüft!**
+* **Die Informationen aus dem K10plus-Wiki (Format-Informationen, ...) werden nicht regelmäßig auf Änderungen überprüft!**
 * **Die aufgeführten Beispiele sind so realistisch wie möglich, eine direkte Anwendung muss jedoch immer geprüft werden!**
-* **Es wird empfohlen, sich auf den jeweiligen Quellseiten direkt zu informieren!**
+* **Es wird empfohlen, sich auf den jeweiligen Quell-Seiten direkt zu informieren!**
 
 
 ## OPAC-Konfiguration
