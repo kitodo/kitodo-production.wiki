@@ -47,6 +47,10 @@ In der goobi_opac.xml-Datei wird dies zum Beispiel für Programmhefte in folgend
 ### Import
 Stand: 2019-02-18
 
+* "-" entspricht "keine Änderung"
+* "+" entspricht "Änderung"
+* "?" enspricht "Klärungsbedarf"
+
 | Pica+ (SWB) | Pica+ (K10plus) | Änderung | Benennung K10plus |
 | -- | -- | -- | -- |
 | 003@ $0 | 003@ $0 | - | [Pica-Produktionsnummer](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=0100&kattype=Standard) |
