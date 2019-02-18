@@ -12,23 +12,23 @@
 ## OPAC-Konfiguration
 Stand: 2019-02-18
 
-Beim Import aus dem K10plus muss berücksichtigt werden, dass sich einige Metadatenfelder mit Informationen zum Datenträger oder Inhaltstyp geändert haben. Dies betrifft nur Kitodo-Instanzen, die Oa- oder Ob-Aufnahmen weiter spezifizieren. 
-
-Zum Beispiel können Ob-Aufnahmen folgende Medientypen entsprechen: 
+Beim Import aus dem K10plus muss berücksichtigt werden, dass sich einige Metadatenfelder mit Informationen zum Datenträger oder Inhaltstyp geändert haben. Dies betrifft nur Kitodo-Instanzen, die Oa- oder Ob-Aufnahmen weiter spezifizieren. Zum Beispiel können Ob-Aufnahmen folgenden Dokumenttypen entsprechen: 
 
 * Zeitschrift
 * Zeitung
 * Ephemera
 
-Um den korrekten Medientyp maschinell zu erkennen, ist die Auswertung weitere Metadatenfelder notwendig, wie zum Beispiel 1130, 1131 oder 1140. Einige Metadatenfelder, beziehungasweise die Inhalte der Metadatenfelder stehen mit K10plus-Einführung nicht mehr zur Verfügung. In der SLUB ist dadurch das maschinelle Erkennen von Handschriften (1140 hand) nicht mehr möglich. 
+Um den korrekten Dokumenttyp maschinell zu erkennen, ist die Auswertung weitere Metadatenfelder notwendig, wie zum Beispiel 1130, 1131 oder 1140. Einige Metadatenfelder, beziehungasweise die Inhalte der Metadatenfelder stehen mit K10plus-Einführung nicht mehr zur Verfügung. In der SLUB ist dadurch das maschinelle Erkennen von Handschriften (1140 hand) nicht mehr möglich. 
 
-In der SLUB wird deshalb das Metadatenfeld 1131 (013D) genutzt, um die Medientypen zu spezifizieren 
+In der SLUB wird deshalb das Metadatenfeld 1131 (013D) genutzt, um die Dokumenttypen zu spezifizieren 
 
-* Zeitung (013D !209170026!Zeitung)
-* Ephemera (013D !480135231!Programmheft)
-* Handschrift (013D !208948376!Handschrift)
-* Handschrift (013D !209042451!Musikhandschrift)
-* ...
+| 0500 | Dokumenttyp | PICA+ (K10plus) | Wert |
+|  |-----------|-----------------|------|
+| Obu | Zeitung | 013D $8 | Zeitung |
+| Obu | Ephemera | 013D $8 | Programmheft |
+| Oau | Handschrift | 013D $8 | Handschrift |
+| Oau | Handschrift | 013D $8 | Musikhandschrift |
+
 
 In der goobi_opac.xml-Datei wird dies zum Beispiel für Programmhefte in folgender Weise konfiguriert: 
 
@@ -51,7 +51,7 @@ Stand: 2019-02-18
 * "+" entspricht "Änderung"
 * "?" enspricht "Klärungsbedarf"
 
-| Pica+(SWB) | Pica+(K10plus) | Änderung | Benennung K10plus |
+| Pica+ (SWB) | Pica+ (K10plus) | Änderung | Benennung K10plus |
 | -- | -- | -- | -- |
 | 003@ $0 | 003@ $0 | - | [Pica-Produktionsnummer](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=0100&kattype=Standard) |
 | 006V $0 | 006V $0 | - | [VD16-Nummer - *Feld in Bearbeitung!*](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=2190&kattype=Standard) |
