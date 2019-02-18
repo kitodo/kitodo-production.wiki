@@ -23,7 +23,7 @@ Um den korrekten Dokumenttyp maschinell zu erkennen, ist die Auswertung weitere 
 In der SLUB wird deshalb das Metadatenfeld 1131 (013D) genutzt, um die Dokumenttypen zu spezifizieren 
 
 | 0500 | Dokumenttyp | PICA+ (K10plus) | Wert |
-|  |-----------|-----------------|------|
+| -- |-----------|-----------------|------|
 | Obu | Zeitung | 013D $8 | Zeitung |
 | Obu | Ephemera | 013D $8 | Programmheft |
 | Oau | Handschrift | 013D $8 | Handschrift |
