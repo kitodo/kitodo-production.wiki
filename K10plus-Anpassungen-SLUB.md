@@ -52,7 +52,7 @@ Stand: 2019-02-18
 * "?" enspricht "Klärungsbedarf"
 
 | Pica+ (SWB) | Pica+ (K10plus) | Änderung | Benennung K10plus |
-| -- | -- | -- | -- |
+| --- | --- | - | -- |
 | 003@ $0 | 003@ $0 | - | [Pica-Produktionsnummer](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=0100&kattype=Standard) |
 | 006V $0 | 006V $0 | - | [VD16-Nummer - *Feld in Bearbeitung!*](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=2190&kattype=Standard) |
 | 006R $0 | 006W $0 | + | [VD17-Nummer - *Feld in Bearbeitung!*](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=2191&kattype=Standard) |
