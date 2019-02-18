@@ -111,10 +111,10 @@ Es wird eindeutig zwischen 9-stellligen und 10-stelligen PPN unterschieden und i
 	</Metadata>
 ---
 
-Diese Änderung muss auch in der Präsentation berücksichtigt werden, wenn zum Beispiel mit der SWB-PPN in den SWB-OPAC verlinkt, oder wenn der Wert für andere Funktionen genutzt wird. 
+Diese Änderung muss auch in der Präsentation berücksichtigt werden, wenn zum Beispiel mit der SWB-PPN in den SWB-OPAC verlinkt, oder wenn der Wert für andere Funktionen genutzt wird. Die KXP-PPN kann spezifisch ausgewertet werden. 
 
 #### SWB-PPN (9- und 10-stellig) und KXP-PPN (10-stellig)
-Gegebenenfalls kann eine Mischung angewendet werden, so dass in SWB-PPN 9- und 10-stellige PPN eingetragen werden und in KXP-PPN nur 10-stellige PPN eingetragen werden. 
+Gegebenenfalls kann eine Mischung angewendet werden, so dass in SWB-PPN 9- und 10-stellige PPN und in KXP-PPN nur 10-stellige PPN eingetragen werden. 
 
 ---
 	<Metadata>
@@ -132,7 +132,7 @@ Gegebenenfalls kann eine Mischung angewendet werden, so dass in SWB-PPN 9- und 1
 	</Metadata>
 ---
 
-Dadurch ist in folgenden Anwendungen keine Auswertung beider Metadatenfelder notwendig. Dennoch können KXP-PPN spezifisch ausgewertet werden. 
+Dadurch ist in folgenden Anwendungen keine Auswertung beider Metadatenfelder notwendig. Die KXP-PPN kann spezifisch ausgewertet werden. 
 
 #### SWB-PPN (9- und 10-stellig)
 Wenn keine Trennung der PPN gewünscht ist, können beide PPN in SWB-PPN eingetragen werden. 
@@ -145,6 +145,4 @@ Wenn keine Trennung der PPN gewünscht ist, können beide PPN in SWB-PPN eingetr
 	</Metadata>
 ---
 
-Dadurch ist in folgenden Anwendungen keine Auswertung beider Metadatenfelder notwendig. Dennoch können KXP-PPN spezifisch ausgewertet werden. 
-
-
+Dadurch ist in folgenden Anwendungen keine Auswertung beider Metadatenfelder notwendig. Die KXP-PPN kann nicht spezifisch ausgewertet werden. 
