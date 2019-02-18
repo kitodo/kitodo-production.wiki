@@ -12,7 +12,7 @@
 ## OPAC-Konfiguration
 Stand: 2019-02-18
 
-Beim Import aus dem K10plus muss berücksichtigt werden, dass sich einige Metadatenfelder mit Informationen zum Datenträger oder Inhaltstyp geändert haben. Dies betrifft nur Kitodo-Instanzen, die Oa- oder Ob-Aufnahmen spezifizieren. 
+Beim Import aus dem K10plus muss berücksichtigt werden, dass sich einige Metadatenfelder mit Informationen zum Datenträger oder Inhaltstyp geändert haben. Dies betrifft nur Kitodo-Instanzen, die Oa- oder Ob-Aufnahmen weiter spezifizieren. 
 
 Zum Beispiel können Ob-Aufnahmen folgende Medientypen entsprechen: 
 
