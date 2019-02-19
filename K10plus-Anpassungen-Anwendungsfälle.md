@@ -5,7 +5,7 @@
 * **Die Inhalte dieser Seite sollen die Leserinnen und Leser auf die Auswirkungen der K10plus-Einführung auf die Anwendung von Kitodo.Production aufmerksam machen. Es ist an dieser Stelle nicht möglich, konkrete Lösungen zu beschreiben!**
 * **Es besteht kein Anspruch auf die vollständige Erfassung oder Beschreibung der Probleme!**
 
-
+Siehe auch: [K10plus Anpassungen Konfiguration](https://github.com/kitodo/kitodo-production/wiki/K10plus-Anpassungen-Konfiguration)
 
 ## Anwendungsfall Hierarchien
 
