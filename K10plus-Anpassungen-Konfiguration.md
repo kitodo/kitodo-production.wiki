@@ -77,7 +77,7 @@ Stand: 2019-02-18
 | 033A $n | 033A $n | - | [Veröffentlichungsangabe](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=4030&kattype=Standard) | 
 | 033A $p | 033A $p | - | [Veröffentlichungsangabe](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=4030&kattype=Standard) | 
 | 033Q $a | 009A $a | - | [Besitznachweis des reproduzierten Exemplars - *Feld in Bearbeitung!*](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=4065&kattype=Standard) | 
-| 034D $a | 034D $a | - | [Besitznachweis des reproduzierten Exemplars - *Feld in Bearbeitung!*](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=4065&kattype=Standard) | 
+| 034D $a | 034D $a | - | [Umfang - *Feld in Bearbeitung!*](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=4060&kattype=Standard) | 
 | 036C $a | 036C $a | ? | [Gesamttitel der mehrteiligen Monografie - *Feld in Bearbeitung!*](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=4150&kattype=Standard) | 
 | 036C $y | 036C $d | + | **[Gesamttitel der mehrteiligen Monografie - *Feld in Bearbeitung!*](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=4150&kattype=Standard)** | 
 | 036D $l | 036D/00 $l | ? | [Verknüpfung zur mehrteiligen Monografie (Überordnung) - *Feld in Bearbeitung!*](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=4150&kattype=Standard) | 
