@@ -8,6 +8,7 @@
 * **Die aufgeführten Beispiele sind so realistisch wie möglich, eine direkte Anwendung muss jedoch immer geprüft werden!**
 * **Es wird empfohlen, sich auf den jeweiligen Quell-Seiten direkt zu informieren!**
 
+Siehe auch: [K10plus Anpassungen Anwendungsfälle](https://github.com/kitodo/kitodo-production/wiki/K10plus-Anpassungen-Anwendungsf%C3%A4lle)
 
 ## OPAC-Konfiguration
 Stand: 2019-02-18
