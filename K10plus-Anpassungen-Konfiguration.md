@@ -65,7 +65,7 @@ Stand: 2019-02-18
 | 011@ $a | 011@ $a | - | [Erscheinungsdatum/Entstehungsdatum - Jahr (Anfang) in Sortierform](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=1100&kattype=Standard) |
 | 021A $a | 021A $a | - | [Haupttitel, Titelzusatz, Verantwortlichkeitsangabe](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=4000&kattype=Standard) | 
 | 021A $d | 021A $d | - | [Hauptsachtitel, zu ergänzender Urheber, allg. Materialbenennung, Zusätze, Verfasserangabe](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=4000&kattype=Standard) | 
-| 022A $a | 022A/00 $a | + | **[Werktitel und sonstige unterscheidende Merkmale des Werks](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=3210&kattype=Standard)** | 
+| 022A $a | 022A $a | + | **[Werktitel und sonstige unterscheidende Merkmale des Werks](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=3210&kattype=Standard)** | 
 | 025@ $a | - | + | **[Ansetzungssachtitel *(Nicht-RDA)*](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=3220&kattype=Standard)**
 | 027A $a | 027A $a | - | [Abweichender Titel (Sucheinstieg)](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=3260&kattype=Standard) | 
 | 028A $a | 028A $a | - | [Person/Familie als 1. geistiger Schöpfer](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=3000&kattype=Standard) | 
@@ -76,7 +76,7 @@ Stand: 2019-02-18
 | 032@ $a | 032@ $a | - | [Ausgabevermerk](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=4020&kattype=Standard) | 
 | 033A $n | 033A $n | - | [Veröffentlichungsangabe](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=4030&kattype=Standard) | 
 | 033A $p | 033A $p | - | [Veröffentlichungsangabe](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=4030&kattype=Standard) | 
-| 033Q $a | 009A $a | - | [Besitznachweis des reproduzierten Exemplars - *Feld in Bearbeitung!*](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=4065&kattype=Standard) | 
+| 033Q $a | 009A $a | + | **[Besitznachweis des reproduzierten Exemplars - *Feld in Bearbeitung!*](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=4065&kattype=Standard)** | 
 | 034D $a | 034D $a | - | [Umfang](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=4060&kattype=Standard) | 
 | 036C $a | 036C $a | ? | [Gesamttitel der mehrteiligen Monografie - *Feld in Bearbeitung!*](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=4150&kattype=Standard) | 
 | 036C $y | 036C $d | + | **[Gesamttitel der mehrteiligen Monografie - *Feld in Bearbeitung!*](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=4150&kattype=Standard)** | 
