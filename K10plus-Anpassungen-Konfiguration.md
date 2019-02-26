@@ -122,7 +122,7 @@ Gegebenenfalls kann eine Mischung angewendet werden, so dass in SWB-PPN 9- und 1
 ---
 	<Metadata>
 		<InternalName>CatalogIDSource</InternalName>
-		<ValueCondition>/^([0-8]{8}[0-9X]{1})$|^([0-9]{9}[0-9X]{1})$/</ValueCondition>
+		<ValueCondition>/^([0-9]{8}[0-9X]{1})$|^([0-9]{9}[0-9X]{1})$/</ValueCondition>
 		<WriteXPath>./mods:mods/#mods:identifier[@type='swb-ppn']</WriteXPath>
 	</Metadata>
 ---
@@ -147,7 +147,7 @@ Wenn keine Trennung der PPN gewünscht ist, können beide PPN in SWB-PPN eingetr
 ---
 	<Metadata>
 		<InternalName>CatalogIDSource</InternalName>
-		<ValueCondition>/^([0-8]{8}[0-9X]{1})$|^([0-9]{9}[0-9X]{1})$/</ValueCondition>
+		<ValueCondition>/^([0-9]{8}[0-9X]{1})$|^([0-9]{9}[0-9X]{1})$/</ValueCondition>
 		<WriteXPath>./mods:mods/#mods:identifier[@type='swb-ppn']</WriteXPath>
 	</Metadata>
 ---
