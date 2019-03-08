@@ -28,3 +28,18 @@ Wenn es möglich ist, sollten die Bände eines Titels entweder vor oder nach der
 #### Vorgänge mit bestehenden Bänden
 
 Existiert schon eine Überordnung mit der 9-stelligen PPN muss dies beim [Anlegen der Vorgänge](https://github.com/kitodo/kitodo-production/wiki/Neuen-Vorgang-anlegen) berücksichtigt werden. Beim Anlegen der Bände muss in diesen Fällen vor dem Abspeichern die 10-stellige PPN der Überordnung durch die 9-stellige PPN der Überordnung ersetzt werden. 
+
+## Anwendungsfall 036E [(4170 - Gesamttitel der fortlaufenden Ressource)](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=4170&kattype=Standard)
+
+### Einleitung
+Bisher wurde im SWB in dem Pica-Feld 036E $a [(4170 - Gesamttitel der fortlaufenden Ressource (Vorlageform))](http://swbtools.bsz-bw.de/cgi-bin/help.pl?cmd=kat&val=4170) sowohl der Titel, als auch die Zählung eingetragen.
+
+### Beschreibung
+Im K10plus werden die Werte getrennt erfasst: Titel in 036E $a und Zählung in 036E $l. Dies führt zu zwei Herausforderungen, wenn eine gleiche Anzeige angestrebt wird: 
+1. Zusammenführung der Werte in Kitodo 
+2. Bei mehreren Gesamttiteln dürfen die Werte nicht vermischt werden
+
+### Bearbeitungshinweis
+Mit der Verwendung von Metadatengruppen ([TS-1175_TechnInformation_RDA-Metadata_Kitodo-Production.pdf](TS-1175_TechnInformation_RDA-Metadata_Kitodo-Production.pdf)) können Werte in Kitodo zusammengeführt werden. 
+
+
