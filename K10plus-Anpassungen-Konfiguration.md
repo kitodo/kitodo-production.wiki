@@ -86,6 +86,8 @@ Stand: 2019-02-18
 | 039D $9 | 039I $9 | + | **[Reproduktion andere physische Form](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=4256&kattype=Standard)** | 
 
 
+Weitere Informationen zu 036E finden sich unter [Anwendungsfall 036E](https://github.com/kitodo/kitodo-production/wiki/K10plus-Anpassungen-Anwendungsf%C3%A4lle#anwendungsfall-036e-4170---gesamttitel-der-fortlaufenden-ressource). 
+
 ### Export
 Stand: 2019-02-18
 
