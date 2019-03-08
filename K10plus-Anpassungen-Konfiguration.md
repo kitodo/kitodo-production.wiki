@@ -82,7 +82,7 @@ Stand: 2019-02-18
 | 036C $y | 036C $d | + | **[Gesamttitel der mehrteiligen Monografie / Titelzusatz bzw. paralleler Titelzusatz - *Feld in Bearbeitung!*](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=4150&kattype=Standard)** | 
 | 036D $l | 036D $l | ? | [Verknüpfung zur mehrteiligen Monografie (Überordnung) - *Feld in Bearbeitung!*](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=4150&kattype=Standard) | 
 | 036E $a | 036E $a | ? | [Gesamttitel der fortlaufenden Ressource / Gesamttitel](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=4170&kattype=Standard) | 
-| 036E $a | 036E $l | + | **[Gesamttitel der fortlaufenden Ressource / Zählung in der Hauptreihe](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=4170&kattype=Standard)** Weitere Informationen: [Anwendungsfall 036E](https://github.com/kitodo/kitodo-production/wiki/K10plus-Anpassungen-Anwendungsf%C3%A4lle#anwendungsfall-036e-4170---gesamttitel-der-fortlaufenden-ressource).  | 
+| 036E $a | 036E $l | + | **[Gesamttitel der fortlaufenden Ressource / Zählung in der Hauptreihe](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=4170&kattype=Standard)** - *Weitere Informationen: [Anwendungsfall 036E](https://github.com/kitodo/kitodo-production/wiki/K10plus-Anpassungen-Anwendungsf%C3%A4lle#anwendungsfall-036e-4170---gesamttitel-der-fortlaufenden-ressource)* | 
 | 039D $9 | 039I $9 | + | **[Reproduktion andere physische Form](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=4256&kattype=Standard)** | 
 
 
