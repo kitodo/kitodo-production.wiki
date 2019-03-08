@@ -56,8 +56,8 @@ Stand: 2019-02-18
 | --- | --- | - | -- |
 | 003@ $0 | 003@ $0 | - | [Pica-Produktionsnummer](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=0100&kattype=Standard) |
 | 006V $0 | 006V $0 | - | [VD16-Nummer](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=2190&kattype=Standard) |
-| 006R $0 | 006W $0 | + | [VD17-Nummer](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=2191&kattype=Standard) |
-| 006W $0 | 006M $0 | + | [VD18-Nummer](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=2192&kattype=Standard) |
+| 006R $0 | 006W $0 | + | **[VD17-Nummer](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=2191&kattype=Standard)** |
+| 006W $0 | 006M $0 | + | **[VD18-Nummer](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=2192&kattype=Standard)** |
 | 006Z $0 | 006Z $0 | - | [ZDB-Nummer](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=2110&kattype=Standard) |
 | 007S $0 | 007S $0 | - | [Bibliografische Zitate (Alte Drucke)](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=2277&kattype=Standard) |
 | 010@ $a | 010@ $a | - | [Sprachcodes](http://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=1500&kattype=Standard) |
