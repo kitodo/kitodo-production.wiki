@@ -149,7 +149,7 @@ Wenn keine Trennung der PPN gewünscht ist, können beide PPN in SWB-PPN eingetr
 ---
 	<Metadata>
 		<InternalName>CatalogIDSource</InternalName>
-		<ValueCondition>/^([0-9]{8}[0-9X]{1})$|^([0-9]{9}[0-9X]{1})$/</ValueCondition>
+		<ValueCondition>/^([0-9]{8,9})[0-9X]$/</ValueCondition>
 		<WriteXPath>./mods:mods/#mods:identifier[@type='swb-ppn']</WriteXPath>
 	</Metadata>
 ---
