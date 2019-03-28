@@ -22,7 +22,7 @@ Dies ist in Kitodo.Production 2.x jedoch nur für Nodes möglich, nicht für Att
 
 # Korrektur der METS-Datei 
 
-Um ein MODS-konformes href-Attribut zu erzeugen, müssen die METS-Dateien korrigiert werden. Herr Maus schlägt folgende Lösung mit XSLT vor: 
+Um ein MODS-konformes href-Attribut zu erzeugen, müssen die METS-Dateien korrigiert werden. [David Maus](https://github.com/dmj) schlägt folgende Lösung mit XSLT vor: 
 
 ---
 	<xsl:transform version="1.0"
