@@ -47,3 +47,4 @@ Vergleiche: https://maillist.slub-dresden.de/pipermail/kitodo-community/2018-Dec
 # Weitere Informationen
 - Thread in der Kitodo-Mailing-Liste: https://maillist.slub-dresden.de/pipermail/kitodo-community/2018-December/000250.html
 - Regelsatz XML Datei: https://github.com/kitodo/kitodo-production/wiki/Regelsatz-XML-Datei
+- GitHub-Issue: https://github.com/kitodo/kitodo-production/issues/2238
