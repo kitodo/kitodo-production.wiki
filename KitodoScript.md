@@ -28,7 +28,7 @@ Wenn die Vorgänge, die bearbeitet werden sollen, korrekt ausgewählt wurden, mu
 
 Mit folgenen Befehlen wird das Script ausgelöst:
 
-* *Auswahl*: Das Script wird bei den Vorgängen angewendet, die mit den Auswahlboxenmarkiert wurden.
+* *Auswahl*: Das Script wird bei den Vorgängen angewendet, die mit den Auswahlboxen markiert wurden.
 
 * *Treffer dieser Seite*: Das Script wird bei den Vorgängen angewendet, die auf der Seite angezeigt werden.
 
