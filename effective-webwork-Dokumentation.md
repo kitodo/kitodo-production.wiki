@@ -7,7 +7,7 @@ Auf dieser Seite werden die Links zu den effective webworks Dokumentationen bere
 
 # aDIS MODS Import via SRU und Datei Upload
 
-- [deutsche Dokumentation](https://github.com/kitodo/kitodo-production/wiki/aDIS-Import-via-SRU-und-Datei-Upload)
+- [deutsche Dokumentation](https://github.com/kitodo/kitodo-production/wiki/aDIS-MODS-Import-via-SRU-und-Datei-Upload)
 
 # Projektspezifische Katalog-Konfiguration
 
