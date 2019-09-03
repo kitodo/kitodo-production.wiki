@@ -7,5 +7,8 @@ Auf dieser Seite werden die Links zu den effective webworks Dokumentationen bere
 
 # aDIS Import via SRU und Datei Upload
 
+- [deutsche Dokumentation](aDIS Import via SRU und Datei Upload)
 
 # Projektspezifische Katalog-Konfiguration
+
+- [deutsche Dokumentation](Projektspezifische Katalog Konfiguration)
