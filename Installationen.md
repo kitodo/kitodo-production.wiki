@@ -2,7 +2,7 @@ Diese Auflistung von Kitodo-Installationen soll Anwendern und Entwicklern bei de
 
 | Institution | OS   | Kitodo.Production | Webserver   | PHP | JSP Engine  | Java JRE | Database | Viewer | SOLR | Notes |
 | :---        | :--- | :---              | :---        | :---| :---        | :---     | :---     | :---   | :--- | :---  |
-| [SLUB Dresden](https://www.slub-dresden.de/) | Debian Jessie | 2.2.0 | Apache2 2.4 | | Tomcat 7.0 | OpenJDK 7  | MySQL 5.5 | [Kitodo.Presentation](http://digital.slub-dresden.de/) | | MySQL mit MyISAM Engine und latin1_swedish_ci als Collation / Charset |
+| [SLUB Dresden](https://www.slub-dresden.de/) | Debian Stretch | 2.3.0 | Apache2 2.4 | | Tomcat 8.5 | OpenJDK 8  | MariaDB 10.1 | [Kitodo.Presentation](http://digital.slub-dresden.de/) | | |
 | [UB Mannheim](https://www.bib.uni-mannheim.de/) | Debian Jessie + Stretch | 2.1.0+ | Apache2 2.4 | 7.0.27 | Tomcat 7.0.75-1~bpo8+1 | OpenJDK 8 | MariaDB 10.1.26 | [Kitodo.Presentation 1.3.0](https://digi.bib.uni-mannheim.de/) | 3.6.2 | |
 
 
