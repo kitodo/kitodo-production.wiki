@@ -60,7 +60,7 @@ Sriptname: *deleteTiffHeaderFile*
 
 Script:	`action:deleteTiffHeaderFile`
 
-Erläuterung: Zu diesem Befehl liegen keine gesicherten Informationen vor. 
+Erläuterung: Mit diesem Befehl kann die TiffHeader-Datei (tiffwriter.conf) im Imageverzeichnis gelöscht werden. 
 
 ### swapSteps
 Sriptname: *swapSteps*
@@ -169,11 +169,15 @@ Aktivierung/Deaktivierung
 
 
 ### tiffWriter
+
+**ACHTUNG: Dieses Script ist in neuen Kitodo-Versionen nicht mehr unter "KitodoScript ausführen" vorhanden.**
+
 Sriptname: *tiffWriter*
 
 Script:	`action:tiffWriter`
 
 Erläuterung: Zu diesem Befehl liegen keine gesicherten Informationen vor.
+
 
 ### export
 
@@ -188,8 +192,77 @@ Erläuterung: Mit diesem Befehl werden die Vorgänge eines Trefferset exportiert
 ### exportDms
 Sriptname: *exportDms*
 
-Script:	`action:exportDms exportImages:false`
+Script:	`action:exportDms exportImages:true_OR_false`
 
 Erläuterung: Mit diesem Befehl werden die Vorgänge eines Trefferset mit oder ohne Bilddaten exportiert
-- `exportImages:false` = Export **ohne** Bilddaten. 
-- `exportImages:true` = Export **mit** Bilddaten. 
+- `action:exportDms exportImages:false` = Export **ohne** Bilddaten. 
+- `action:exportDms exportImages:true` = Export **mit** Bilddaten. 
+
+### copydata
+Sriptname: *copydata*
+
+Script: `action:copyData <rule(s)>`
+
+Erläuterung: Mit diesem Befehl können die Metadaten der Vorgänge eines Treffersets kopiert, entfernt oder hinzugefügt werden. 
+
+### rewriteProcessMetadata
+Sriptname: *rewriteProcessMetadata*
+
+Script:  `action:rewriteProcessMetadata`
+
+Erläuterung: Zu diesem Befehl liegen keine gesicherten Informationen vor.
+
+
+### exportDMSMetadataOnly
+Sriptname: *exportDMSMetadataOnly*
+
+Script:  `action:exportDMSMetadataOnly`
+
+Erläuterung: Mit diesem Befehl werden die Metadaten der Vorgänge eines Trefferset ohne OCR- oder Bilddaten exportiert. 
+
+### exportDMSMetadataAndOcr
+Sriptname: *exportDMSMetadataAndOcr*
+
+Script:  `action:exportDMSMetadataAndOcr`
+
+Erläuterung: Mit diesem Befehl werden die Metadaten und OCR-Daten der Vorgänge eines Trefferset ohne Bilddaten exportiert. 
+
+### exportDmsCustomizedConfiguration
+Sriptname: *exportDmsCustomizedConfiguration*
+
+Script:  `action:exportDmsCustomizedConfiguration exportImages:true_OR_false exportOcr:true_OR_false`
+
+Erläuterung: Mit diesem Befehl werden die Metadaten der Vorgänge eines Trefferset exportiert. Der Export der Images der OCR- und der Bilddaten kann konfiguriert werden. Wenn Bilddaten exportiert werden, werden immer OCR-Daten exportiert. 
+
+### runscript
+Sriptname: *runscript*
+
+Script:  `action:runscript "stepname:TITLE_STEP" "script:SCRIPT_NAME"`
+
+Erläuterung: Zu diesem Befehl liegen keine gesicherten Informationen vor.
+
+### deleteProcess
+Sriptname: *deleteProcess*
+
+Script:  `action:deleteProcess contentOnly:true_OR_false`
+
+Erläuterung: Mit diesem Befehl können die Vorgänge eines Treffersets gelöscht werden. Es stehen zwei Optionen zur Verfügung: 
+1. Löschen des Vorgangs: Der komplette Datensatz wird in Kitodo.Production gelöscht. 
+2. Löschen des Vorgang-Inhalt: Der Inhalt (Metadaten, Images, ...) des Vorgangs wird in Kitodo.Production gelöscht. Der Vorgang bleibt erhalten. 
+
+### updateContentFiles
+Sriptname: *updateContentFiles*
+
+Script:  `action:updateContentFiles`
+
+Erläuterung: Zu diesem Befehl liegen keine gesicherten Informationen vor.
+
+### updateImagePath
+Sriptname: *updateImagePath*
+
+Script:  `action:updateImagePath`
+
+Erläuterung: Zu diesem Befehl liegen keine gesicherten Informationen vor.
+
+
+
