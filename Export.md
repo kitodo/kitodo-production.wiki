@@ -61,13 +61,15 @@ Bei der Anwendung von *Metadaten für DMS exportieren* ist unbedingt darauf zu a
 
 Es gibt noch eine weitere Möglichkeit, einen Export durchzuführen, nämlich über das [GoobiScript](https://github.com/kitodo/kitodo-production/wiki/GoobiScript) *exportDms*.
 
-![](images/export2.jpg)
+![](images/export4.jpg)
 
-Wenn diese Funktion ausgewählt wird, wird in dem Eingabefeld der Befehl *action:exportDms* *exportImages:false* angezeigt. Dies bedeutet, dass die Images **nicht** exportiert werden, so dass die Funktion verwendet werden kann, wenn nur die Metadaten (zum Beispiel nach Korrekturen) exportiert werden sollen.
+Wenn diese Funktion ausgewählt wird, wird in dem Eingabefeld der Befehl *action:exportDms exportImages:true_OR_false* angezeigt. Anstatt *true_OR_false* muss entweder true ("*_OR_false*" wird gelöscht) oder false ("*true_OR_*" wird gelöscht) eingetragen werden.
+
+Wird in dem Eingabefeld der Befehl zu *action:exportDms exportImages:**false*** geändert, werden nur die Metadaten exportiert. 
+
+Wird in dem Eingabefeld der Befehl zu *action:exportDms exportImages:**true*** geändert, werden die Metadaten und die Images exportiert. 
 
 Die Funktion wird mit den Befehlen *Treffer dieser Seite*, beziehungsweise *Gesamtes Trefferset* ausgelöst. Hier ist zu beachten, dass die Ergebnisliste nur die Vorgänge enthält, die auch tatsächlich exportiert werden sollen.
-
-Wird in dem Eingabefeld der Befehl *action:exportDms exportImages:**false*** zu *action:exportDms exportImages:**true*** geändert, werden auch die Images exportiert. Wie beim manuellen Export wird dies nicht im Hintergrund durchgeführt, so dass während des Exports keine andere Aufgabe in Kitodo.Production durchgeführt werden können. Dieser Export sollte nur im "Notfall verwendet werden".
 
 # Weitere Informationen
 Tutorial: [Export in Kitodo.Presentation](https://github.com/kitodo/kitodo-tutorials/blob/master/kitodo2/11_export-in-kitodo-presentation.md)
