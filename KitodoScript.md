@@ -170,7 +170,7 @@ Aktivierung/Deaktivierung
 
 ### tiffWriter
 
-**ACHTUNG: Dieses Script ist in neuen Kitodo-Versionen nicht mehr unter "KitodoScript ausführen" vorhanden.**
+**ACHTUNG: Dieses Script ist bis zur Kitodo.Production-Version 2.2.0 vorhanden und wurde in der Kitodo.Production-Version 2.3.0. entfernt**
 
 Sriptname: *tiffWriter*
 
@@ -181,7 +181,7 @@ Erläuterung: Zu diesem Befehl liegen keine gesicherten Informationen vor.
 
 ### export
 
-**ACHTUNG: Dieses Script ist in neuen Kitodo-Versionen nicht mehr unter "KitodoScript ausführen" vorhanden.**
+**ACHTUNG: Dieses Script ist bis zur Kitodo.Production-Version 2.2.0 vorhanden und wurde in der Kitodo.Production-Version 2.3.0. entfernt**
 
 Sriptname: *export*
 
