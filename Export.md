@@ -59,7 +59,13 @@ Bei der Anwendung von *Metadaten für DMS exportieren* ist unbedingt darauf zu a
 
 # Administrativer Export / Export ohne Images
 
-Es gibt noch eine weitere Möglichkeit, einen Export durchzuführen, nämlich über das [GoobiScript](https://github.com/kitodo/kitodo-production/wiki/GoobiScript) *exportDms*.
+Es ist außerdem möglich Exporte über [KitodoScripte](https://github.com/kitodo/kitodo-production/wiki/KitodoScript) *exportDms* durchzuführen, wie zum Beispiel folgende:
+
+## exportDMSMetadataAndOcr
+
+Siehe: [exportDMSMetadataAndOcr](https://github.com/kitodo/kitodo-production/wiki/KitodoScript#exportdmsmetadataandocr)
+
+## exportDms
 
 ![](images/export4.jpg)
 
@@ -70,6 +76,8 @@ Wird in dem Eingabefeld der Befehl zu *action:exportDms exportImages:**false*** 
 Wird in dem Eingabefeld der Befehl zu *action:exportDms exportImages:**true*** geändert, werden die Metadaten und die Images exportiert. 
 
 Die Funktion wird mit den Befehlen *Treffer dieser Seite*, beziehungsweise *Gesamtes Trefferset* ausgelöst. Hier ist zu beachten, dass die Ergebnisliste nur die Vorgänge enthält, die auch tatsächlich exportiert werden sollen.
+
+Siehe: [exportDms](https://github.com/kitodo/kitodo-production/wiki/KitodoScript#exportdms)
 
 # Weitere Informationen
 Tutorial: [Export in Kitodo.Presentation](https://github.com/kitodo/kitodo-tutorials/blob/master/kitodo2/11_export-in-kitodo-presentation.md)
