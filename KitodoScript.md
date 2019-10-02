@@ -22,7 +22,7 @@ Ein Klick auf *Übernehmen* lädt anschliessend die Seite neu. so dass im Treffe
 
 Wenn die Vorgänge, die bearbeitet werden sollen, korrekt ausgewählt wurden, muss das Script ausgewählt werden, das ausgeführt werden soll. 
 
-![](images/Script3.jpg)
+![](images/Script4.jpg)
 
 ## Auslösen der Scripte
 
