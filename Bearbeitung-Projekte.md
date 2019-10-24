@@ -83,7 +83,7 @@ Siehe auch: [Export](https://github.com/kitodo/kitodo-production/wiki/Export).
 
 ## METS Parameter
 
-![](images/Projekt7_fulltext.jpg) 
+![](images/Projekt8.jpg) 
 
 Die Inhalte der Felder sind für den METS-Export notwendig und müssen in jeder Institution bestimmt werden. Sie können aber für weitere Projekte nachgenutzt werden, wenn sich zum Beispiel die Rechtesituation nicht ändert. 
 

@@ -4,7 +4,7 @@ In der Anwenderdokumentation der _Staatsbibliothek zu Berlin - Preußischer Kult
 ---
 ##### _Steckbrief_ 
 
-- Goobi.Production seit März 2008 im Einsatz; zunächst mit Version 1.4.9; ab 2010 mit Version 1.5.1; ab 2017 Goobi.Production-CE-Version 1.11.2
+- Goobi.Production seit März 2008 im Einsatz; zunächst mit Version 1.4.9; ab 2010 mit Version 1.5.1; ab 2017 Goobi.Production-CE-Version 1.11.2; ab 09.2019 kitodo-production-2.3.0
 - Digitalisierung von Druckschriften (Monographien, Mehrbändige Werke, Zeitschriften), Handschriften und Autographen (Musikhandschriften, Orientalische Handschriften, Abendländische Handschriften u.a.m.)
 - Anzahl Vorgänge (Mai 2016): 98.000
 - Präsentation: ursprünglich entspr. Göttinger Präsentation; aktuell Eigenentwicklung
