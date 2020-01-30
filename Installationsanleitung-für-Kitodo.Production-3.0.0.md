@@ -168,17 +168,7 @@ Further settings may be made in the following config files:
 * `/var/lib/tomcat8/webapps/kitodo/WEB-INF/classes/hibernate.cfg.xml` (connection url, username and password to mysql database)
 * `/var/lib/tomcat8/webapps/kitodo/WEB-INF/classes/log4j2.xml` (logging)
 
-### B2. save temp images in /tmp instead of webapp folder
-
-Temporary image files will be saved in the Tomcat webapp folder. You may want to save them in the /tmp directory to save disk space.
-
-```
-sudo ln -s /tmp /var/lib/tomcat8/webapps/kitodo/pages/imagesTemp
-sudo chown -h tomcat8:tomcat8 /var/lib/tomcat8/webapps/kitodo/pages/imagesTemp
-sudo sed -i 's/<\/Context>/    <Resources allowLinking="true" \/>\n<\/Context>/' /var/lib/tomcat8/webapps/kitodo/META-INF/context.xml
-```
-
-### B3. restart Tomcat
+### B2. restart Tomcat
 
 To apply changes we need to reload the Kitodo webapp. Assuming there are no other webapps deployed on this server, we could just restart the Tomcat server.
 
