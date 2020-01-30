@@ -6,7 +6,7 @@ Kitodo.Production benötigt mindestens 1 leistungsstarke CPU und 3 GB RAM sowie 
 
 ## A) Installation
 
-We will install the [Kitodo.Production 3.0.0 release] on a Debian 9.5 operating system with Tomcat 8, MySQL 5.7 and Elasticsearch 5.6.5. Please follow the instructions.
+We will install the [Kitodo.Production 3.0.0 release] on a Debian 9.5 operating system with Tomcat 8, MySQL 5.7 and Elasticsearch 5.x Please follow the instructions.
 
 ### A1. Install Debian 9.5 (Stretch)
 
@@ -20,9 +20,9 @@ Debian recommends to use [sudo](https://wiki.debian.org/sudo) instead of opening
 su -c "apt install -y sudo && adduser $USER sudo && echo \"Defaults timestamp_timeout=300\" >> /etc/sudoers.d/timeout && reboot"
 ```
 
-### A3. Add mysql.com 5.7 and elastic.co 5.6.5 repositories
+### A3. Add mysql.com 5.7 and elastic.co 5.x repositories
 
-We will add official repositories of Oracle and elastic to get the newest versions of MySQL 5.7 and Elasticsearch 5.6.5
+We will add official repositories of Oracle and elastic to get the newest versions of MySQL 5.7 and Elasticsearch 5.x
 
 ```
 sudo apt install -y apt-transport-https dirmngr
