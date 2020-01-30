@@ -116,7 +116,7 @@ List of the directories:
 ```
 sudo mkdir /usr/local/kitodo
 wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.0.0/kitodo-production-3.0.0-config.zip
-sudo unzip kitodo-production-3.0.0-beta.1-config.zip -d /usr/local/kitodo
+sudo unzip kitodo-production-3.0.0-config.zip -d /usr/local/kitodo
 sudo chown -R tomcat8:tomcat8 /usr/local/kitodo
 ```
 
@@ -139,8 +139,8 @@ Moving the prepared war file from the Kitodo GitHub Repository into the webapps 
 
 ```
 wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.0.0/kitodo-3.0.0.war
-sudo chown tomcat8:tomcat8 kitodo-3.0.0-beta.1.war
-sudo mv kitodo-3.0.0-beta.1.war /var/lib/tomcat8/webapps/kitodo.war
+sudo chown tomcat8:tomcat8 kitodo-3.0.0.war
+sudo mv kitodo-3.0.0.war /var/lib/tomcat8/webapps/kitodo.war
 until curl -s GET "localhost:8080/kitodo/pages/login.jsf" | grep -q -o "KITODO.PRODUCTION" ; do sleep 1; done
 ```
 
