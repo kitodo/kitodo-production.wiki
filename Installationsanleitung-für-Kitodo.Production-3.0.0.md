@@ -1,4 +1,4 @@
-# Install Kitodo 3.0.0-beta.1
+# Install Kitodo 3.0.0
 
 Die folgende Anleitung beschreibt exemplarisch die Installation von Kitodo.Production auf einem Debian-System mit lokaler Datenbank. Für andere Distributionen sind insbesondere die Pfadangaben entsprechend anzupassen. Soll ein separater Datenbankserver verwendet werden, ist dies beim Anlegen des Datenbanknutzers für Kitodo bei der Rechtevergabe zu beachten.
 
@@ -6,7 +6,7 @@ Kitodo.Production benötigt mindestens 1 leistungsstarke CPU und 3 GB RAM sowie 
 
 ## A) Installation
 
-We will install the [Kitodo.Production 3.0.0-beta.1 pre-release](https://github.com/kitodo/kitodo-production/releases/tag/kitodo-production-3.0.0-beta.1) on a Debian 9.5 operating system with Tomcat 8, MySQL 5.7 and Elasticsearch 5.x. Please follow the instructions.
+We will install the [Kitodo.Production 3.0.0 release] on a Debian 9.5 operating system with Tomcat 8, MySQL 5.7 and Elasticsearch 5.6.5. Please follow the instructions.
 
 ### A1. Install Debian 9.5 (Stretch)
 
@@ -20,9 +20,9 @@ Debian recommends to use [sudo](https://wiki.debian.org/sudo) instead of opening
 su -c "apt install -y sudo && adduser $USER sudo && echo \"Defaults timestamp_timeout=300\" >> /etc/sudoers.d/timeout && reboot"
 ```
 
-### A3. Add mysql.com 5.7 and elastic.co 5.x repositories
+### A3. Add mysql.com 5.7 and elastic.co 5.6.5 repositories
 
-We will add official repositories of Oracle and elastic to get the newest versions of MySQL 5.7 and Elasticsearch 5.x.
+We will add official repositories of Oracle and elastic to get the newest versions of MySQL 5.7 and Elasticsearch 5.6.5
 
 ```
 sudo apt install -y apt-transport-https dirmngr
@@ -62,7 +62,7 @@ sudo mysql -e "create database kitodo;grant all privileges on kitodo.* to kitodo
 Now we will ingest a SQL file from the Kitodo GitHub Repository to set up the database schema and provide some example data.
 
 ```
-curl -L https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.0.0-beta.1/kitodo-production-3.0.0-beta.1.sql | mysql -u kitodo -D kitodo --password=kitodo
+curl -L https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.0.0/kitodo-production-3.0.0.sql | mysql -u kitodo -D kitodo --password=kitodo
 ```
 
 ### A7. Configure ElasticSearch
@@ -115,7 +115,7 @@ List of the directories:
 
 ```
 sudo mkdir /usr/local/kitodo
-wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.0.0-beta.1/kitodo-production-3.0.0-beta.1-config.zip
+wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.0.0/kitodo-production-3.0.0-config.zip
 sudo unzip kitodo-production-3.0.0-beta.1-config.zip -d /usr/local/kitodo
 sudo chown -R tomcat8:tomcat8 /usr/local/kitodo
 ```
@@ -128,8 +128,8 @@ Modules need to be downloaded and copied into the modules folder, e.g. `/usr/loc
 
 ```
 sudo mkdir /usr/local/kitodo/modules
-wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.0.0-beta.1/kitodo-production-3.0.0-beta.1-modules.zip
-sudo unzip kitodo-production-3.0.0-beta.1-modules.zip -d /usr/local/kitodo/modules
+wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.0.0/kitodo-production-3.0.0-modules.zip
+sudo unzip kitodo-production-3.0.0-modules.zip -d /usr/local/kitodo/modules
 sudo chown -R tomcat8:tomcat8 /usr/local/kitodo/modules
 ```
 
@@ -138,7 +138,7 @@ sudo chown -R tomcat8:tomcat8 /usr/local/kitodo/modules
 Moving the prepared war file from the Kitodo GitHub Repository into the webapps directory triggers Tomcat to deploy the application automatically.
 
 ```
-wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.0.0-beta.1/kitodo-3.0.0-beta.1.war
+wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.0.0/kitodo-3.0.0.war
 sudo chown tomcat8:tomcat8 kitodo-3.0.0-beta.1.war
 sudo mv kitodo-3.0.0-beta.1.war /var/lib/tomcat8/webapps/kitodo.war
 until curl -s GET "localhost:8080/kitodo/pages/login.jsf" | grep -q -o "KITODO.PRODUCTION" ; do sleep 1; done
@@ -157,34 +157,7 @@ After logging in you can access the indexing page (via menu "System" or directly
 
 ## B) Configuration (optional)
 
-### B1. change default project settings
-
-You may want to set some defaults in config file `/usr/local/kitodo/config/kitodo_projects.xml`.
-
-- `<project name="default">` wird als Standard-Projekt verwendet, weitere Projekte können definiert werden
-- `<item>/<hide>` definiert das Mapping einzelner Metadatenfelder, wobei "hide"-Felder in der Oberfläche nicht angezeigt, aber dennoch prozessiert werden
-  - `from="werk"` speichert Wert in Werkstückeigenschaften, `from="vorlage"` speichert Wert in Vorlageneigenschaften
-  - `isdoctype`/`isnotdoctype` bestimmt, ob ein Feld für bestimmte Dokumenttypen angezeigt/nicht angezeigt werden soll; mehrere Dokumenttypen können durch "|" getrennt werden
-  - `ughbinding` bestimmt, ob der Wert in der meta.xml gespeichert wird
-  - `metadata` bestimmt, in welches Metadatenfeld der Wert gespeichert werden soll
-  - `required` definiert Pflichtfelder
-  - `docstruct="topstruct"` speichert den Wert im obersten Strukturelement (z. B. mehrbändiges Werk), docstruct="firstchild" speichert den Wert im ersten Kind-Strukturelement (z. B. Band)
-- `<processtitle>` bestimmt die Bildungsvorschrift für Vorgangstitel
-- `<opac use="true">` definiert, ob ein Katalogimport möglich sein soll
-- `<catalogue>` gibt den Standard-Katalog aus kitodo_opac.xml an
-- `<defaultdoctype>` gibt den voreingestellten Standard-Dokumenttyp aus kitodo_opac.xml an
-- `<templates use="true"/>`
-- `<metadatageneration use="true"/>`
-- `<tifheader>` bestimmt die Bildungsvorschrift der TIF-Header
-- `<dmsImport/>`
-- `<validate>` bestimmt Validierungs- und Umformungsregeln für einzelne Metadatenfelder
-  - `docstruct` (Regel trifft nur auf bestimmte Dokumenttypen zu)
-  - `metadata` (Regel trifft nur auf bestimmtes Metadatenfeld zu)
-  - `startswith` (Metadatenfeld beginnt mit dieser Zeichenfolge)
-  - `endswith` (Metadatenfeld endet mit dieser Zeichenfolge)
-  - `createelementfrom` (Namen der zusammenzuführenden Metadatenfelder)
-
-### B2. change further configs
+### B1. change further configs
 
 Further settings may be made in the following config files:
 
@@ -195,7 +168,7 @@ Further settings may be made in the following config files:
 * `/var/lib/tomcat8/webapps/kitodo/WEB-INF/classes/hibernate.cfg.xml` (connection url, username and password to mysql database)
 * `/var/lib/tomcat8/webapps/kitodo/WEB-INF/classes/log4j2.xml` (logging)
 
-### B3. save temp images in /tmp instead of webapp folder
+### B2. save temp images in /tmp instead of webapp folder
 
 Temporary image files will be saved in the Tomcat webapp folder. You may want to save them in the /tmp directory to save disk space.
 
@@ -205,7 +178,7 @@ sudo chown -h tomcat8:tomcat8 /var/lib/tomcat8/webapps/kitodo/pages/imagesTemp
 sudo sed -i 's/<\/Context>/    <Resources allowLinking="true" \/>\n<\/Context>/' /var/lib/tomcat8/webapps/kitodo/META-INF/context.xml
 ```
 
-### B4. restart Tomcat
+### B3. restart Tomcat
 
 To apply changes we need to reload the Kitodo webapp. Assuming there are no other webapps deployed on this server, we could just restart the Tomcat server.
 
