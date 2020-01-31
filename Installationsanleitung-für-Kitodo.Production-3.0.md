@@ -94,24 +94,23 @@ elasticsearch.password=kitodo
 
 ### A8. Create directories and set permissions
 
-We will download a zip file from the Kitodo GitHub Repository that contains all needed directories and additional config files. We will extract the zip archive into the default folder `usr/local/kitodo`. If you want to use another folder please update paths in `/var/lib/tomcat8/webapps/kitodo/WEB-INF/classes/kitodo_config.properties` (will be generated in the deployment of war file below) also.
+We will download a zip file from the Kitodo GitHub Repository that contains all needed directories and additional config files. We will extract the zip archive into the default folder `/usr/local/kitodo`. If you want to use another folder please update paths in `/var/lib/tomcat8/webapps/kitodo/WEB-INF/classes/kitodo_config.properties` (will be generated in the deployment of war file below) also.
 
 List of the directories:
 
-* `directory.config=D:/path to/config/`
-* `directory.rulesets=D:/path to/rulesets/`
-* `directory.xslt=D:/path to/xslt/`
-* `directory.metadata=D:/path to/metadata/`
-* `directory.users=D:/path to/users/`
-* `directory.temp=D:/path to/temp/`
-* `script_createDirUserHome=D:/path to/scripts/script_createDirUserHome.bat`
-* `script_createDirMeta=D:/path to/scripts/script_createDirMeta.bat`
-* `script_createSymLink=D:/path to/scripts/script_createSymLink.bat`
-* `script_deleteSymLink=D:/path to/scripts/script_deleteSymLink.bat`
-* `directory.messages=D:/path to/messages/`
-* `directory.debug=D:/path to/debug/`
-* `directory.modules=D:/path to/modules/`
-* `directory.plugins=D:/path to/plugins/`
+* `directory.config=/usr/local/kitodo/config/`
+* `directory.rulesets=/usr/local/kitodo/rulesets/`
+* `directory.xslt=/usr/local/kitodo/xslt/`
+* `directory.metadata=/usr/local/kitodo/metadata/`
+* `directory.users=/usr/local/kitodo/users/`
+* `directory.temp=/usr/local/kitodo/temp/`
+* `script_createDirUserHome=/usr/local/kitodo/scripts/script_createDirUserHome.sh`
+* `script_createDirMeta=/usr/local/kitodo/scripts/script_createDirMeta.sh`
+* `script_createSymLink=/usr/local/kitodo/scripts/script_createSymLink.sh`
+* `script_deleteSymLink=/usr/local/kitodo/scripts/script_deleteSymLink.sh`
+* `directory.messages=/usr/local/kitodo/messages/`
+* `directory.debug=/usr/local/kitodo/debug/`
+* `directory.modules=/usr/local/kitodo/modules/`
 
 ```
 sudo mkdir /usr/local/kitodo
@@ -162,8 +161,6 @@ After logging in you can access the indexing page (via menu "System" or directly
 Further settings may be made in the following config files:
 
 * `/usr/local/kitodo/config/kitodo_opac.xml`
-* `/usr/local/kitodo/config/kitodo_metadataDisplayRules.xml`
-* `/usr/local/kitodo/config/kitodo_digitalCollections.xml`
 * `/var/lib/tomcat8/webapps/kitodo/WEB-INF/classes/kitodo_config.properties` (general settings, e.g. filename prefix for images)
 * `/var/lib/tomcat8/webapps/kitodo/WEB-INF/classes/hibernate.cfg.xml` (connection url, username and password to mysql database)
 * `/var/lib/tomcat8/webapps/kitodo/WEB-INF/classes/log4j2.xml` (logging)
