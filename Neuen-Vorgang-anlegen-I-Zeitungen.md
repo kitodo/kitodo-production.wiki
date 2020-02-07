@@ -72,6 +72,6 @@ Wenn ein weiterer Block erstellt werden soll, kann nicht über "Block hinzufüge
 
 **Mehrere Ausgaben pro Tag**
 
-Sollen weitere Ausgaben für einem Tag angelegt werden, an dem schon eine Ausgabe erschienen ist, können über das Symbol (Ausgabe hinzufügen) weitere Ausgaben hinzugefügt werden. Es muss jedoch beachtet werden, dass die PPN digital im Vorgangstitel (zum Beispiel von *DresVo_**416951805-19241208**_sond* zu *DresVo**_416951805-1924120802**_sond*) geändert werden muss.
+Sollen weitere Ausgaben für einem Tag angelegt werden, an dem schon eine Ausgabe erschienen ist, können über das Symbol (Ausgabe hinzufügen) weitere Ausgaben hinzugefügt werden. Es muss jedoch beachtet werden, dass die PPN digital im Vorgangstitel (zum Beispiel von *DresVo_**416951805-19241208**_sond* zu *DresVo_**416951805-1924120802**_sond*) geändert werden muss.
 
 Wenn dies nicht durchgeführt wird, werden die beiden Vorgänge auf Grund derselben PPN in der Präsentation überschrieben.
