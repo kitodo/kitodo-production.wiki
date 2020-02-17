@@ -117,6 +117,7 @@ sudo mkdir /usr/local/kitodo
 wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.0.0/kitodo-production-3.0.0-config.zip
 sudo unzip kitodo-production-3.0.0-config.zip -d /usr/local/kitodo
 sudo chown -R tomcat8:tomcat8 /usr/local/kitodo
+sudo chmod u+x /usr/local/kitodo/scripts/*.sh
 ```
 
 Note: Create and change path to `messages` directory only in the case when you want to add / edit your own translations. Only those translation files will be used, not the one from class path. It demands that those translation files contain all keys, not only added / updated.
