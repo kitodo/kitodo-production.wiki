@@ -47,7 +47,7 @@ Kitodo is an open source software. You can get it free of charge from the Intern
 
 You can find the latest release of Kitodo on the Github homepage. To download it, use the following command:
 
-    wget -O kitodo-production.war https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-2.3.0/kitodo-production-2.3.0.war
+    wget -O kitodo-production.war https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-2.3.1/kitodo-production-2.3.1.war
 
 If you want to use the Active MQ interface of Kitodo, you also need the ActiveMQ software. You can download it in the same way:
 
