@@ -189,13 +189,15 @@ Kitodo needs many files that were unpacked when the web application was first st
 ## 7.3	Set permissions
 The Tomcat must be able to read in many directories and also be able to write in some and run some scripts. For WebDAV, Apache must be able to write in the webdav directory:
 
-    chown tomcat8 /etc/kitodo/config /etc/kitodo/messages /etc/kitodo/rulesets /usr/local/kitodo/scripts /etc/kitodo/xslt
-    chown tomcat8 /usr/local/kitodo/success /usr/local/kitodo/error /mnt/data/metadata /mnt/data/var/hotfolder
+    chown tomcat8 /etc/kitodo/config /etc/kitodo/messages /etc/kitodo/rulesets
+    chown tomcat8 /usr/local/kitodo/scripts /etc/kitodo/xslt /usr/local/kitodo/success
+    chown tomcat8 /usr/local/kitodo/error /mnt/data/metadata /mnt/data/var/hotfolder
     chown www-data /usr/local/kitodo/webdav
     chmod u+x /usr/local/kitodo/scripts/*.sh
-    chmod u+rx /etc/kitodo/config /etc/kitodo/messages /etc/kitodo/rulesets /usr/local/kitodo/scripts /etc/kitodo/xslt 
-    chmod u+rx /usr/local/kitodo/success /usr/local/kitodo/error
-    chmod u+rwx /mnt/data/metadata /mnt/data/var/zedExporter/new /mnt/data/var/zedExporter/temp /usr/local/kitodo/webdav
+    chmod u+rx /etc/kitodo/config /etc/kitodo/messages /etc/kitodo/rulesets
+    chmod u+rx /usr/local/kitodo/scripts /etc/kitodo/xslt /usr/local/kitodo/success
+    chmod u+rx /usr/local/kitodo/error
+    chmod u+rwx /mnt/data/metadata /mnt/data/var/zedExporter/new /mnt/data/var/hotfolder
 
 Two scripts have to be edited to execute some commands with `sudo`, see the following examples. Add the block of commands below the comment to automatically configures WebDAV access for new users. You can do this with an editor of your choice:
 
@@ -239,40 +241,40 @@ In folder `/usr/local/kitodo/scripts` we have to create the following file:
 davuser.conf.tmpl
 ```
 <IfModule mod_dav_fs.c>
-        DavLockDB /usr/local/kitodo/webdav/DavLockDB
+   DavLockDB /usr/local/kitodo/webdav/DavLockDB
 </IfModule>
 
 <IfModule mod_dav.c>
-        LimitXMLRequestBody 10240
-        LimitRequestBody 0
+   LimitXMLRequestBody 10240
+   LimitRequestBody 0
 
-        BrowserMatch "Microsoft Data Access Internet Publishing Provider" redirect-carefully
-        BrowserMatch "^Microsoft-WebDAV-MiniRedir" redirect-carefully
+   BrowserMatch "Microsoft Data Access Internet Publishing Provider" redirect-carefully
+   BrowserMatch "^Microsoft-WebDAV-MiniRedir" redirect-carefully
 
-        Alias /webdav/XXXUSERXXX "/home/XXXUSERXXX"
+   Alias /webdav/XXXUSERXXX "/home/XXXUSERXXX"
 
-        <Directory /home/XXXUSERXXX>
-                Dav on
+   <Directory /home/XXXUSERXXX>
+      Dav on
 
-                AddDefaultCharset utf-8
-                Options Indexes FollowSymLinks
+      AddDefaultCharset utf-8
+      Options Indexes FollowSymLinks
 
-                AuthType Basic
-                AuthName "XXXUSERXXX WebDAV realm"
+      AuthType Basic
+      AuthName "XXXUSERXXX WebDAV realm"
 
-                AuthBasicProvider ldap
-                AuthLDAPUrl "ldap://localhost/ou=users,#RDN#"
-                BrowserMatch "Microsoft Data Access Internet Publishing Provider" redirect-carefully
-                BrowserMatch "^Microsoft-WebDAV-MiniRedir" redirect-carefully
+      AuthBasicProvider ldap
+      AuthLDAPUrl "ldap://localhost/ou=users,#RDN#"
+      BrowserMatch "Microsoft Data Access Internet Publishing Provider" redirect-carefully
+      BrowserMatch "^Microsoft-WebDAV-MiniRedir" redirect-carefully
 
-                <LimitExcept OPTIONS>
-                        Require user XXXUSERXXX
-                </LimitExcept>
+      <LimitExcept OPTIONS>
+         Require user XXXUSERXXX
+      </LimitExcept>
 
-                Order allow,deny
-                Allow from all
+      Order allow,deny
+      Allow from all
 
-        </Directory>
+   </Directory>
 </IfModule>
 ```
 With the command `sudoedit /etc/sudoers.d/kitodo` we create a file with the following content:
