@@ -78,8 +78,8 @@ If the question is about the password, this is `kitodo`, except you changed it. 
 ## 4.3	Edit all users so that their names are only lowercase
 We have found that problems arise in Samba drive share access when usernames in Kitodo contain uppercase letters. Kitodo exemplary users in the database have a capital letter in the middle (aka. camel case) and that causes problems. That is why you should make it lowercase and this is how it works: You log in to MySQL again with the `mysql -D kitodo -u kitodo -p` command. If the question is about the password, that is `kitodo`. Then issue the following command to find out the character set name:
 
-    SELECT character_set_name FROM information_schema.COLUMNS WHERE table_schema = "kitodo" AND table_name = "benutzer"
-    AND column_name = "login";
+    SELECT character_set_name FROM information_schema.COLUMNS WHERE table_schema = "kitodo"
+    AND table_name = "benutzer" AND column_name = "login";
 
 Then issue this command and use in place of `#…#` what came out of the previous command:
 
