@@ -6,7 +6,7 @@ Kitodo.Production benötigt mindestens 1 leistungsstarke CPU und 3 GB RAM sowie 
 
 ## A) Installation
 
-We will install the [Kitodo.Production 3.0.0 release](https://github.com/kitodo/kitodo-production/releases/tag/kitodo-production-3.0.0) on a Debian 9.x operating system with Tomcat 8, MySQL 5.7 and Elasticsearch 5.x Please follow the instructions.
+We will install the [Kitodo.Production 3.0.1 release](https://github.com/kitodo/kitodo-production/releases/tag/kitodo-production-3.0.1) on a Debian 9.x operating system with Tomcat 8, MySQL 5.7 and Elasticsearch 5.x Please follow the instructions.
 
 ### A1. Install Debian 9.x (Stretch)
 
@@ -62,7 +62,7 @@ sudo mysql -e "create database kitodo;grant all privileges on kitodo.* to kitodo
 Now we will ingest a SQL file from the Kitodo GitHub Repository to set up the database schema and provide some example data.
 
 ```
-curl -L https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.0.0/kitodo-production-3.0.0.sql | mysql -u kitodo -D kitodo --password=kitodo
+curl -L https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.0.1/kitodo-production-3.0.1.sql | mysql -u kitodo -D kitodo --password=kitodo
 ```
 
 ### A7. Configure ElasticSearch
@@ -114,8 +114,8 @@ List of the directories:
 
 ```
 sudo mkdir /usr/local/kitodo
-wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.0.0/kitodo-production-3.0.0-config.zip
-sudo unzip kitodo-production-3.0.0-config.zip -d /usr/local/kitodo
+wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.0.1/kitodo-production-3.0.1-config.zip
+sudo unzip kitodo-production-3.0.1-config.zip -d /usr/local/kitodo
 sudo chown -R tomcat8:tomcat8 /usr/local/kitodo
 sudo chmod u+x /usr/local/kitodo/scripts/*.sh
 ```
@@ -128,8 +128,8 @@ Modules need to be downloaded and copied into the modules folder, e.g. `/usr/loc
 
 ```
 sudo mkdir /usr/local/kitodo/modules
-wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.0.0/kitodo-production-3.0.0-modules.zip
-sudo unzip kitodo-production-3.0.0-modules.zip -d /usr/local/kitodo/modules
+wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.0.1/kitodo-production-3.0.1-modules.zip
+sudo unzip kitodo-production-3.0.1-modules.zip -d /usr/local/kitodo/modules
 sudo chown -R tomcat8:tomcat8 /usr/local/kitodo/modules
 ```
 
@@ -138,9 +138,9 @@ sudo chown -R tomcat8:tomcat8 /usr/local/kitodo/modules
 Moving the prepared war file from the Kitodo GitHub Repository into the webapps directory triggers Tomcat to deploy the application automatically.
 
 ```
-wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.0.0/kitodo-3.0.0.war
-sudo chown tomcat8:tomcat8 kitodo-3.0.0.war
-sudo mv kitodo-3.0.0.war /var/lib/tomcat8/webapps/kitodo.war
+wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.0.1/kitodo-3.0.1.war
+sudo chown tomcat8:tomcat8 kitodo-3.0.1.war
+sudo mv kitodo-3.0.1.war /var/lib/tomcat8/webapps/kitodo.war
 until curl -s GET "localhost:8080/kitodo/pages/login.jsf" | grep -q -o "KITODO.PRODUCTION" ; do sleep 1; done
 ```
 
