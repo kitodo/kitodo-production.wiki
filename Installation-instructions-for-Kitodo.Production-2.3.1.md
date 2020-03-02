@@ -18,7 +18,7 @@ For MySQL you only need an administrator password.
 | Setting	| Type	| Value |
 |---|---|---|
 | No configuration	| Boolean	| False |
-| Domain	| String	| Here we need the so-called fully qualified domain name (FQDN). To do this, enter the `hostname -f` command. In your mind, replace each period with a `,dc=`.<br/>Example:<br/>The command reports:<br/>`kitprod.subnet.myorganization.org`<br/>The FQDN is: <br/>`dc=kitprod,dc=subnet,dc=myorganization,dc=org`<br/>We refer to this string as `#FQDN#` below.
+| Domain	| String	| Here we need the so-called fully qualified domain name (FQDN). To do this, enter the `hostname -f` command. In your mind, replace each period with a `,` and prefix each segment with `dc=`.<br/>Example:<br/>The command reports:<br/>`kitprod.subnet.myorganization.org`<br/>The FQDN is: <br/>`dc=kitprod,dc=subnet,dc=myorganization,dc=org`<br/>We refer to this string as `#FQDN#` below.
 | Organization	| String	| Here you can enter something about how the server calls itself to the outside. (This is essentially meaningless.) For example: My organization Kitodo Production LDAP Server
 | Password	| Password	| You enter an administrator password for the LDAP server. You will need to store this password later in plain text in a configuration file, so do not choose a valuable password. If in doubt, use `kitodo`. |
 | Backend	| Select	| MDB |
