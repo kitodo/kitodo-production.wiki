@@ -12,8 +12,7 @@ Da es keine allgemeingültige Lösung gibt, können nur Lösungen beschrieben we
 ## Einleitung 
 Die SLUB führt die [Content Preservation](http://www.slub-dresden.de/ueber-uns/slubarchiv/erhalt-der-interpretierbarkeit/) und nicht die [Bitstream Preservation](http://www.slub-dresden.de/ueber-uns/slubarchiv/erhalt-der-korrektheit/) durch. Dadurch bestehen hohe Qualitätsansprüche an die Dateien, weshalb nur so wenige Dateien wie nötig im LZA archiviert werden. Da die LZA auch Geld kostet, sollten nur die notwendigsten Dateien dort aufgenommen werden. Derivate, wie PDF-Dateien können ja bei Bedarf wieder hergestellt werden – unter Umständen sogar in einer besseren Qualität. 
 
-Eine Übersicht an die Anforderung an TIFF-Dateien finden Sie unter: 
-http://www.slub-dresden.de/ueber-uns/slubarchiv/technische-standards-fuer-die-ablieferung-von-digitalen-dokumenten/handreichung-tiff/
+Eine [Übersicht an die technischen Anforderung an die Digitalisate](https://slubarchiv.slub-dresden.de/technische-standards-fuer-die-ablieferung-von-digitalen-dokumenten/) für die LZA finden Sie auf den Webseiten des SLUBArchivs.
 
 Die Informationen wurden dem Thread *[Goobi]  Meta.xml , Daten aus Goobi-Production und Langzeitarchivierung* der Goobi-Mailingliste entnommen. 
 
