@@ -59,6 +59,9 @@ Falls Sie diesen Schritt wiederholen wollen oder müssen, geben Sie dazu nachein
 
 ## 5. ElasticSearch installieren
 
+Beachten Sie, dass Sie ElasticSearch Version 5 installieren müssen. Aufgrund von Inkompatibilitäten, die mit Version 6 eingeführt wurden, können Sie derzeit keine neuere Hauptversion verwenden.
+Die folgende Befehlssequenz installiert ElasticSearch 5 mithilfe der Paketverwaltung:
+
 ```sh
 export JAVA_HOME=/usr/lib/jvm/default-java
 wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -
