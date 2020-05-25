@@ -45,3 +45,15 @@ Falls Sie diesen Schritt wiederholen wollen oder müssen, geben Sie dazu nachein
 
     sudo apt-get purge libnss-ldap
     sudo apt-get install libnss-ldap
+
+## 5. ElasticSearch installieren
+
+```sh
+export JAVA_HOME=/usr/lib/jvm/default-java
+wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -
+sudo add-apt-repository "deb https://artifacts.elastic.co/packages/5.x/apt stable main"
+sudo apt-get update
+sudo apt-get install elasticsearch
+sudo systemctl enable elasticsearch
+sudo systemctl start elasticsearch
+```
