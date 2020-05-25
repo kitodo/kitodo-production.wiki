@@ -1,10 +1,20 @@
 ## 1. Vorbereitende Schritte
 
+### 1a. Host-Konfiguration überprüfen
+
 Prüfen Sie vor der Installation mit dem Kommando
 
     sudo hostname -f
 
 ob der vollqualifizierte Domainname (FQDN) dem geplanten Servernamen entspricht. Dieser wird während der LDAP-Installation für die Bildung des Root Distinguished Name (RDN) und die Basiskonfiguration des LDAP genutzt, was sich später nur umständlich korrigieren lässt. Hier sollte der FQDN, z.B. `rechnername.rz.example.de`, angezeigt werden, nicht bloß `rechnername`. Wenn nicht, konfigurieren Sie zuerst `/etc/hosts` richtig.
+
+### 1b. Datenpartition bereitstellen
+
+Die Digitalisierung erzeugt viele Daten. In der Regel werden diese Daten auf einer eigenen Partition gespeichert, bei der es sich wahrscheinlich um ein Netzwerkgerät (auch bekannt als NAS) handelt. Mit dem folgenden Befehl erstellen wir einen Einhängepunkt für die Datenpartition als `/mnt/data`:
+
+    sudo mkdir /mnt/data
+
+Wie der Datenspeicher bereitgestellt wird, hängt stark von der verwendeten Hardware und den verwendeten Netzwerken ab. Wenn Sie eine Datenpartition verwenden möchten, stellen Sie sicher, dass die Datenpartition am angegebenen Bereitstellungspunkt bereitgestellt ist. Jetzt ist es ein guter Moment, um zu überlegen, ob Sie LVM einrichten möchten.
 
 ## 2. Benötigte Softwarepakete installieren
 
@@ -58,3 +68,4 @@ sudo apt-get install elasticsearch
 sudo systemctl enable elasticsearch
 sudo systemctl start elasticsearch
 ```
+
