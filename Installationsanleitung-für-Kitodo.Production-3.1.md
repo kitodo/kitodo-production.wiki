@@ -72,3 +72,22 @@ sudo systemctl enable elasticsearch
 sudo systemctl start elasticsearch
 ```
 
+## 6. Datenbank vorbereiten
+
+Während die Digitalisierungsdaten in Dateien auf dem Datenbereitstellungspunkt gespeichert werden, werden die Prozessdaten (Projekte, Mitarbeiter, Fortschritt von Objekten im Workflow usw.) in einer Datenbank gespeichert. Sie müssen eine Datenbank auf dem MySQL-Server erstellen und den Zugriff für P3 konfigurieren.
+
+```sql
+sudo mysql
+create database kitodo;
+create user 'kitodo'@'localhost' identified by 'kitodo';
+grant all on kitodo.* to 'kitodo'@'localhost';
+exit;
+```
+
+Anschließend laden Sie die Datenbankinhaltsvorlage herunter und laden sie in die Datenbank:
+
+```sh
+wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.1.0\
+/kitodo-production-3.1.0.sql
+mysql -u kitodo -pkitodo -D kitodo < kitodo-production-3.1.0.sql
+```
