@@ -1,6 +1,6 @@
 ## 1. Vorbereitende Schritte
 
-### 1a. Host-Konfiguration überprüfen
+### 1a) Host-Konfiguration überprüfen
 
 Prüfen Sie vor der Installation mit dem Kommando
 
@@ -8,7 +8,7 @@ Prüfen Sie vor der Installation mit dem Kommando
 
 ob der vollqualifizierte Domainname (FQDN) dem geplanten Servernamen entspricht. Dieser wird während der LDAP-Installation für die Bildung des Root Distinguished Name (RDN) und die Basiskonfiguration des LDAP genutzt, was sich später nur umständlich korrigieren lässt. Hier sollte der FQDN, z.B. `rechnername.rz.example.de`, angezeigt werden, nicht bloß `rechnername`. Wenn nicht, konfigurieren Sie zuerst `/etc/hosts` richtig.
 
-### 1b. Datenpartition bereitstellen
+### 1b) Datenpartition bereitstellen
 
 Die Digitalisierung erzeugt viele Daten. In der Regel werden diese Daten auf einer eigenen Partition gespeichert, bei der es sich wahrscheinlich um ein Netzwerkgerät (auch bekannt als NAS) handelt. Mit dem folgenden Befehl erstellen wir einen Einhängepunkt für die Datenpartition als `/mnt/data`:
 
@@ -16,7 +16,7 @@ Die Digitalisierung erzeugt viele Daten. In der Regel werden diese Daten auf ein
 
 Wie der Datenspeicher bereitgestellt wird, hängt stark von der verwendeten Hardware und den verwendeten Netzwerken ab. Wenn Sie eine Datenpartition verwenden möchten, stellen Sie sicher, dass die Datenpartition am angegebenen Bereitstellungspunkt bereitgestellt ist. Jetzt ist es ein guter Moment, um zu überlegen, ob Sie LVM einrichten möchten.
 
-## 2. Benötigte Softwarepakete installieren
+## 2. Softwarepakete installieren
 
 Installieren Sie mit der Paketverwaltung Tomcat 8, MySQL, ImageMagick, LDAP incl. Utils, Samba, den Apache Webserver und den Jakarta Connector. Für die Installation benötigen wir außerdem HTTPS-Unterstützung für Apt, Unzip und das Tool dos2unix. Während der Installation werden Sie nach dem Passwort für den LDAP-Server gefragt. Das Passwort wird von Production unverschlüsselt in der Datenbank gespeichert. Wählen Sie kein wertvolles Passwort.
 
@@ -36,9 +36,9 @@ können wir den Inhalt des LDAP-Servers anzeigen. Die Einträge sind durch Leerz
 
 Wenn Sie ein Testsystem einrichten, das keinen DNS-Namen erhalten soll, wird als RDN `dc=nodomain` verwendet. Der LDAP-Admin-Benutzer hat den Common Name (CN) `cn=admin,dc=nodomain`. Diese Angaben werden auch in dieser Installationsanleitung verwendet. Wenn Sie den Rechner in Ihrem Netzwerk installieren, wird hier etwas wie `dc=rz,dc=example,dc=de` stehen. Benutzen Sie dann diese Zeichenkette anstelle von `dc=nodomain` im weiteren Verlauf der Installationsanleitung.
 
-## 4. Name Service Switch (NSS) installieren
+## 4. Name Service Switch installieren
 
-Nun installieren wir noch das das NSS-Modul für LDAP:
+Nun installieren wir noch die Name-Service-Switch-LDAP-Bibliothek:
 
     sudo apt-get install libnss-ldap
 
