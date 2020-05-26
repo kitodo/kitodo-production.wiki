@@ -202,9 +202,9 @@ Starten Sie danach den Tomcat neu:
 
 Laden Sie die Software, die Module und die Konfigurationsdateien herunter, erstellen Sie einen Programmordner, entpacken Sie die Module und Konfigurationsdateien. Den metadata-Ordner legen Sie auf die Datenpartition. Vergeben Sie die notwendigen Berechtigungen:
 ```sh
-wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.1.0/ kitodo-3.1.0.war
-wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.1.0/ kitodo-production-3.1.0-modules.zip
-wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.1.0/ kitodo-production-3.1.0-config.zip
+wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.1.0/kitodo-3.1.0.war
+wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.1.0/kitodo-production-3.1.0-modules.zip
+wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.1.0/kitodo-production-3.1.0-config.zip
 sudo mkdir -p /usr/local/kitodo/modules
 sudo unzip kitodo-production-3.1.0-modules.zip -d /usr/local/kitodo/modules
 sudo unzip kitodo-production-3.1.0-config.zip -x scripts/*.bat -d /usr/local/kitodo
