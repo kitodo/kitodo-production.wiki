@@ -146,4 +146,78 @@ Die Datei laden Sie in LDAP mit:
 
 ## 8. Samba konfigurieren
 
-Bearbeiten Sie die Datei `/etc/samba/smb.conf`:
+Bearbeiten Sie die Datei `/etc/samba/smb.conf`, sodass sie folgendes enthält:
+```smb.conf
+[global]
+workgroup = KITODO
+unix extensions = no
+wide links = yes
+load printers = no
+security = user
+invalid users = root
+encrypt passwords = yes
+passdb backend = ldapsam:ldap://127.0.0.1
+ldap suffix = dc=nodomain
+ldap user suffix = ou=users
+ldap group suffix = ou=groups
+ldap admin dn = cn=admin,dc=nodomain
+ldap ssl = no
+ldap passwd sync = yes
+ldap delete dn = no
+
+[homes]
+comment = Home Directories
+path = /usr/local/kitodo/users/%U
+read only = no
+browseable = no
+valid users = %S
+guest ok = no
+inherit permissions = yes
+```
+Passen Sie die Konfiguration des Name Service Switch, `/etc/nsswitch.conf` an:
+Ergänzen Sie die Zeile `passwd:` um das Argument `ldap`:
+
+    passwd:         compat systemd ldap
+
+Setzen Sie in Samba das LDAP-Passwort:
+
+    sudo smbpasswd -w 'LDAP-Admin-Passwort'
+
+Starten Sie die Samba-Dienste neu:
+
+    sudo systemctl restart smbd nmbd
+
+## 9. Tomcat konfigurieren
+
+Passen Sie die Default-Einstellungen des Tomcat, `/etc/default/tomcat8` an:
+Ergänzen Sie die Zeile `JAVA_OPTS`, um dem Tomcat mehr Arbeitsspeicher (4G, davon 256m für den Programmcode) zu geben:
+
+    JAVA_OPTS="-Djava.awt.headless=true -XX:+UseConcMarkSweepGC -Xmx4G -XX:MaxPermSize=256m"
+
+Starten Sie danach den Tomcat neu:
+
+    sudo service tomcat8 restart
+
+## 10. Programmordner erstellen
+
+Laden Sie die Software, die Module und die Konfigurationsdateien herunter, erstellen Sie einen Programmordner, entpacken Sie die Module und Konfigurationsdateien. Den metadata-Ordner legen Sie auf die Datenpartition. Vergeben Sie die notwendigen Berechtigungen:
+```sh
+wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.1.0/ kitodo-3.1.0.war
+wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.1.0/ kitodo-production-3.1.0-modules.zip
+wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.1.0/ kitodo-production-3.1.0-config.zip
+sudo mkdir -p /usr/local/kitodo/modules
+sudo unzip kitodo-production-3.1.0-modules.zip -d /usr/local/kitodo/modules
+sudo unzip kitodo-production-3.1.0-config.zip -x scripts/*.bat -d /usr/local/kitodo
+sudo mkdir /usr/local/kitodo/messages
+sudo unzip -j kitodo-3.1.0.war WEB-INF/classes/messages/* -d /usr/local/kitodo/messages
+cd /usr/local/kitodo
+sudo mv metadata /mnt/data
+sudo ln -s /mnt/data/metadata
+sudo mkdir logs temp
+sudo chown -R workshop:users config messages rulesets xslt
+sudo chown -R tomcat8:tomcat8 diagrams logs metadata temp users
+sudo dos2unix scripts/*.sh
+sudo chown tomcat8 scripts/*.sh
+sudo chmod 544 scripts/*.sh
+cd
+```
