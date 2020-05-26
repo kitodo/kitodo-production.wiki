@@ -257,7 +257,7 @@ Erstellen Sie mit dem Kommando `sudo visudo -f /etc/sudoers.d/kitodo` eine Datei
 User_Alias TOMCAT_USER = tomcat8
 
 Cmnd_Alias CHOWN_METADATA = /bin/chown -R * /usr/local/kitodo/metadata/*
-Cmnd_Alias CHOWN_USERS = /bin/chown * / usr/local/kitodo/users/*
+Cmnd_Alias CHOWN_USERS = /bin/chown * /usr/local/kitodo/users/*
 
 TOMCAT_USER ALL=NOPASSWD: CHOWN_METADATA, CHOWN_USERS
 ```
