@@ -87,8 +87,7 @@ exit;
 Anschließend laden Sie die Datenbankinhaltsvorlage herunter und laden sie in die Datenbank:
 
 ```sh
-wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.1.0\
-/kitodo-production-3.1.0.sql
+wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.1.0/kitodo-production-3.1.0.sql
 mysql -u kitodo -pkitodo -D kitodo < kitodo-production-3.1.0.sql
 ```
 
@@ -104,8 +103,7 @@ exit;
 
 Laden Sie das Samba-Schema in LDAP:
 
-    zcat /usr/share/doc/samba/examples/LDAP/samba.ldif.gz | sudo ldapadd -Q -Y EXTERNAL -H \
-        ldapi:///
+    zcat /usr/share/doc/samba/examples/LDAP/samba.ldif.gz | sudo ldapadd -Q -Y EXTERNAL -H  ldapi:///
 
 Erstellen Sie im LDAP einen Eintrag für die Gruppe der Production-Benutzenden. Erstellen Sie dazu eine Datei `users.ldif` mit folgendem Inhalt:
 
