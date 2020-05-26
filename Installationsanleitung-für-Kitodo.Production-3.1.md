@@ -278,3 +278,38 @@ Erstellen Sie die Datei `/etc/logrotate.d/kitodo` z.B. mit folgendem Inhalt:
     nomail
  }
 ```
+
+## 13. Visuelle Konfiguration
+Sie erreichen die Webanwendung im WWW-Browser unter der Adresse: `http://`_host_`:8080/kitodo`. Melden Sie sich mit dem Benutzernamen `testadmin` und dem Passwort `test` an.
+
+### 13a) Indexaufbau
+Es öffnet sich die Seite System – Indexierung. Erzeugen Sie das ElasticSearch-Mapping und indexieren Sie den gesamten Index komplett.
+
+### 13b) LDAP-Konfiguration
+Wechseln Sie dann über das Hauptmenü, den “Zauberwürfel” rechts oben, zu _Benutzer_. Erstellen Sie mit dem “Neu”-Button einen neuen LDAP-Server mit folgenden Einstellungen:
+
+| | |
+--- | ---
+Manager login | `cn=admin,dc=nodomain`
+nextFreeUnixIdPattern | `cn=NextFreeUnixId,dc=nodomain `
+URL | `ldap://localhost:389/`
+Manager password | _LDAP-Admin-Passwort_
+
+Wechseln Sie zum Tab “LDAP-Gruppen”. Ermitteln Sie den Secure Identifier (SID) mit dem Kommando:
+
+    sudo net getlocalsid
+
+Passen Sie die Einstellungen der LDAP-Gruppe wie folgt an:
+
+| | | Beispiel |
+--- | --- | ---
+User DN | `cn={login},ou=users,dc=nodomain` | `cn={login},ou=users,dc=nodomain`
+gidNumber | _Gruppennummer_ | `100`
+sambaSID | _SID_`-{uidnumber*2+1001}` | `S-1-5-21-123456789-1234567890-1234567890-{uidnumber*2+1001}`
+LDAP-Server | _den soeben erstellten Server auswählen_ | Lokaler LDAP-Server
+loginShell | `/bin/false` | `/bin/false`
+sambaPrimaryGruopSID | _SID_`-1000` | `S-1-5-21-123456789-1234567890-1234567890-1000`
+
+Aktivieren Sie auf dem Tab “LDAP-Gruppen” unten die LDAP-Authentifizierung. Wechseln Sie dann zur Seite Benutzer – Benutzer und bearbeiten der Reihe nach die Benutzenden. Schreiben Sie bei jedem Benutzenden die LDAP-Konfiguration.
+
+Passen Sie die Konfiguration der Webanwendung unter `/var/lib/tomcat8/webapps/kitodo##3.1.0/WEB-INF/classes/kitodo_config.properties` an: Ändern Sie die Zeile `ldap_use` auf den Wert `true`.
