@@ -91,3 +91,62 @@ wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-produc
 /kitodo-production-3.1.0.sql
 mysql -u kitodo -pkitodo -D kitodo < kitodo-production-3.1.0.sql
 ```
+
+Melden Sie sich an der Datenbank an. Wandeln Sie alle Benutzernamen in Kleinbuchstaben um:
+
+```sql
+mysql -u kitodo -pkitodo -D kitodo
+update user set login = lower(login);
+exit;
+```
+
+## 7. LDAP für Samba vorbereiten
+
+Laden Sie das Samba-Schema in LDAP:
+
+    zcat /usr/share/doc/samba/examples/LDAP/samba.ldif.gz | sudo ldapadd -Q -Y EXTERNAL -H \
+        ldapi:///
+
+Erstellen Sie im LDAP einen Eintrag für die Gruppe der Production-Benutzenden. Erstellen Sie dazu eine Datei `users.ldif` mit folgendem Inhalt:
+
+```ldif
+dn: ou=users,dc=nodomain
+objectClass: organizationalUnit
+ou: users
+```
+
+Die Datei laden Sie in LDAP mit:
+
+    ldapadd -x -D cn=admin,dc=nodomain -w 'LDAP-Admin-Passwort' < users.ldif
+
+Ermitteln Sie die Gruppennummer für alle Benutzenden:
+
+    grep users /etc/group
+
+Es handelt sich um die Zahl zwischen dem zweiten und dritten Doppelpunkt. (Meistens ist das die 100.)
+
+Ermitteln Sie die höchste vergebene Benutzendennummer. Betrachten Sie dazu die Datei `/etc/passwd`.
+
+    less /etc/passwd
+
+Jede Zeile entspricht einem Benutzendenkonto. Die Benutzendennummer steht zwischen dem zweiten und dritten Doppelpunkt (die erste der beiden Zahlen). Alle Benutzenden, die keine Systemkonten sind, haben eine Benutzendennummer ab 1000 aufsteigend. Suchen Sie die erste Zahl größer 1000, die _nicht mehr_ vorkommt. Dies ist die nächste _freie_ Benutzendennummer. Die Anzeige beenden Sie mit einem Druck auf die Taste <kbd>Q</kbd>.
+
+Erstellen Sie eine Datei `nextfreeunixid.ldap` mit folgendem Inhalt. Setzen Sie dabei die ermittelten Angaben ein:
+```ldif
+dn: cn=NextFreeUnixId,dc=nodomain
+objectClass: inetOrgPerson
+sn: NextFreeUnixId
+objectClass: posixAccount
+cn: NextFreeUnixId
+uid: nextfreeunixid
+uidNumber: #die nächste freie Benutzendennummer#
+gidNumber: #die ermittelte Gruppennummer#
+homeDirectory: /dev/null
+```
+Die Datei laden Sie in LDAP mit:
+
+    ldapadd -x -D cn=admin,dc=nodomain -w 'LDAP-Admin-Passwort' < nextfreeunixid.ldif
+
+## 8. Samba konfigurieren
+
+Bearbeiten Sie die Datei `/etc/samba/smb.conf`:
