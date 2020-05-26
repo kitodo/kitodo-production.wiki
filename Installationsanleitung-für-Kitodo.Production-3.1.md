@@ -187,18 +187,7 @@ Starten Sie die Samba-Dienste neu:
 
     sudo systemctl restart smbd nmbd
 
-## 9. Tomcat konfigurieren
-
-Passen Sie die Default-Einstellungen des Tomcat, `/etc/default/tomcat8` an:
-Ergänzen Sie die Zeile `JAVA_OPTS`, um dem Tomcat mehr Arbeitsspeicher (4G, davon 256m für den Programmcode) zu geben:
-
-    JAVA_OPTS="-Djava.awt.headless=true -XX:+UseConcMarkSweepGC -Xmx4G -XX:MaxPermSize=256m"
-
-Starten Sie danach den Tomcat neu:
-
-    sudo service tomcat8 restart
-
-## 10. Programmordner und -dateien erstellen
+## 9. Programmordner und -dateien erstellen
 
 Laden Sie die Software, die Module und die Konfigurationsdateien herunter, erstellen Sie einen Programmordner, entpacken Sie die Module und Konfigurationsdateien. Den metadata-Ordner legen Sie auf die Datenpartition. Vergeben Sie die notwendigen Berechtigungen:
 ```sh
@@ -258,7 +247,18 @@ Cmnd_Alias CHOWN_USERS = /bin/chown * / usr/local/kitodo/users/*
 TOMCAT_USER ALL=NOPASSWD: CHOWN_METADATA, CHOWN_USERS
 ```
 
-## 11. Webanwendung ausspielen
+## 11. Tomcat konfigurieren
+
+Passen Sie die Default-Einstellungen des Tomcat, `/etc/default/tomcat8` an:
+Ergänzen Sie die Zeile `JAVA_OPTS`, um dem Tomcat mehr Arbeitsspeicher (4G, davon 256m für den Programmcode) zu geben:
+
+    JAVA_OPTS="-Djava.awt.headless=true -XX:+UseConcMarkSweepGC -Xmx4G -XX:MaxPermSize=256m"
+
+Starten Sie danach den Tomcat neu:
+
+    sudo service tomcat8 restart
+
+Installieren Sie die Webanwendung:
 
     sudo cp kitodo-3.1.0.war /var/lib/tomcat8/webapps/kitodo##3.1.0.war
 
