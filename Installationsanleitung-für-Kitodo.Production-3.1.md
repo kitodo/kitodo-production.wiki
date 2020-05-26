@@ -198,7 +198,7 @@ Starten Sie danach den Tomcat neu:
 
     sudo service tomcat8 restart
 
-## 10. Programmordner erstellen
+## 10. Programmordner und -dateien erstellen
 
 Laden Sie die Software, die Module und die Konfigurationsdateien herunter, erstellen Sie einen Programmordner, entpacken Sie die Module und Konfigurationsdateien. Den metadata-Ordner legen Sie auf die Datenpartition. Vergeben Sie die notwendigen Berechtigungen:
 ```sh
@@ -216,8 +216,65 @@ sudo ln -s /mnt/data/metadata
 sudo mkdir logs temp
 sudo chown -R workshop:users config messages rulesets xslt
 sudo chown -R tomcat8:tomcat8 diagrams logs metadata temp users
+```
+
+## 10. Skripte konfiguriren
+```
 sudo dos2unix scripts/*.sh
 sudo chown tomcat8 scripts/*.sh
 sudo chmod 544 scripts/*.sh
 cd
+```
+
+Ändern Sie die Datei `/usr/local/kitodo/scripts/script_createDirUserHome.sh` wie folgt:
+```sh
+#!/bin/sh
+User="$1"
+Home="$2"
+
+/bin/mkdir "$Home"
+/bin/chmod g+w "$Home"
+sudo /bin/chown $User "$Home"
+```
+
+Ändern Sie die Datei `sudo nano /usr/local/kitodo/scripts/script_createSymLink.sh` wie folgt:
+```sh
+#!/bin/sh
+Source="$1"
+Target="$2"
+User="$3"
+
+/bin/ln –s "$Source" "$Target"
+sudo /bin/chown -R $User "$Source"
+```
+
+Erstellen Sie mit dem Kommando `sudo visudo -f /etc/sudoers.d/kitodo` eine Datei mit folgendem Inhalt:
+```sudoers
+User_Alias TOMCAT_USER = tomcat8
+
+Cmnd_Alias CHOWN_METADATA = /bin/chown -R * /usr/local/kitodo/metadata/*
+Cmnd_Alias CHOWN_USERS = /bin/chown * / usr/local/kitodo/users/*
+
+TOMCAT_USER ALL=NOPASSWD: CHOWN_METADATA, CHOWN_USERS
+```
+
+## 11. Webanwendung ausspielen
+
+    sudo cp kitodo-3.1.0.war /var/lib/tomcat8/webapps/kitodo##3.1.0.war
+
+## 12. Logrotation konfigurieren
+
+Erstellen Sie die Datei `/etc/logrotate.d/kitodo` z.B. mit folgendem Inhalt:
+```logrotate
+/usr/local/kitodo/logs/kitodo.log {
+    copytruncate
+    daily
+    rotate 7
+    ifempty
+    compress
+    compresscmd /usr/bin/gzip
+    uncompresscmd /usr/bin/gunzip
+    missingok
+    nomail
+ }
 ```
