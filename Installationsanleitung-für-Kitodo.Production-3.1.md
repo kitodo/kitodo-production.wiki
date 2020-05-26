@@ -1,3 +1,18 @@
+## Übersicht
+1. [Vorbereitende Schritte](#1-vorbereitende-schritte)  
+2. [Softwarepakete installieren](#2-softwarepakete-installieren)  
+3. [Root Distinguished Name ermitteln](#3-root-distinguished-name-ermitteln)  
+4. [Name Service Switch installieren](#4-name-service-switch-installieren)  
+5. [ElasticSearch installieren](#5-elasticsearch-installieren)  
+6. [Datenbank vorbereiten](#6-datenbank-vorbereiten)  
+7. [LDAP für Samba vorbereiten](#7-ldap-für-samba-vorbereiten)  
+8. [Samba konfigurieren](#8-samba-konfigurieren)  
+9. [Programmordner und -dateien erstellen](#9-programmordner-und--dateien-erstellen)  
+10. [Skripte konfigurieren](#10-skripte-konfigurieren)  
+11. [Tomcat konfigurieren](#11-tomcat-konfigurieren)  
+12. [Logrotation konfigurieren](#12-logrotation-konfigurieren)  
+13. [Visuelle Konfiguration](#13-visuelle-konfiguration)  
+
 ## 1. Vorbereitende Schritte
 
 ### 1a) Host-Konfiguration überprüfen
@@ -207,7 +222,7 @@ sudo chown -R workshop:users config messages rulesets xslt
 sudo chown -R tomcat8:tomcat8 diagrams logs metadata temp users
 ```
 
-## 10. Skripte konfiguriren
+## 10. Skripte konfigurieren
 ```
 sudo dos2unix scripts/*.sh
 sudo chown tomcat8 scripts/*.sh
