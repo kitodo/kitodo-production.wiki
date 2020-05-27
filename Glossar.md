@@ -56,11 +56,23 @@
 
 **Elternvorgang** &nbsp; Ein übergeordneter Vorgang ist ein hiararchischer Vorgang, der untergeordnete Vorgänge aufweist. Übergeordnete Vorgänge sind normalerweise keine wirklichen Vorgänge, an denen gearbeitet werden muss, sondern abstrakte Einheiten, die lediglich aus Daten bestehen, die den untergeordneten Vorgängen gemeinsam sind. Sie dienen dazu, die untergeordneten Vorgänge miteinander zu verknüpfen und die gemeinsam genutzten Daten an einem gemeinsamen Ort zu bearbeiten, um zu verhindern, dass bei Änderungen bei alle untergeordneten Vorgänge dieselben Informationen geändert werden müssen.
 
+**Entwicklungsfonds** &nbsp; Ein Fonds ist Geld, das für einen bestimmten Zweck zusammengehalten wird, in diesem Fall, um die Softwarewartung daraus zu bezahlen.
+
+**Entwicklungsplanung** &nbsp; Während der Entwicklungsplanung werden die nächsten Entwicklungsschritte in eine vernünftige Reihenfolge gebracht und Wünsche mit niedriger Priorität werden aussortiert, um einen maximalen Fortschritt aus einer begrenzten Menge an Arbeit herauszuholen, die dafür aufgewendet werden muss.
+
 **Exemplardatensatz** &nbsp; Objektdatenbanken (z.B. Bibliothekskataloge) können so strukturiert sein, dass es einen Datensatz für das Konzept eines Objekts gibt (z.B. ein bestimmtes Buch eines bestimmten Autors in einer bestimmten Ausgabe) und einen oder mehrere Exemplarsatz für jede physische Manifestation dieses Objekts (d.h. einen Exemplarsatz für jede physische Kopie dieses Buches, die in der Datenbank aufgezeichnet ist. Diese Kopien können sich beispielsweise an verschiedenen Orten befinden.)
 
 **Export** &nbsp; Während des Exports wird das Digitalisat im DMS veröffentlicht. Dies bedeutet normalerweise, dass die zur Veröffentlichung gewünschten Dateien kopiert werden und die Metadatendatei aus dem internen Format in ein Format konvertiert wird, das das DMS versteht.
 
 **Export-Ordner** &nbsp; Hier werden die Dateien beim Export geschrieben.
+
+**Feature** &nbsp; siehe [Funktionswunsch](#funktionswunsch)
+
+**Feldgewichtung** &nbsp; Feldgewichte bestimmen die Reihenfolge der Suchergebnisse in einer Suchmaschine. In der Regel hat das Titelfeld ein hohes Gewicht. Wenn der Suchbegriff im Titelfeld gefunden wurde, steht der Treffer mehr oben auf der Trefferliste, als wenn er nur in einem unsichtbaren Kommentar einer Person, die an dem Vorgang arbeitet, gefunden wird.
+
+**<a name="funktionswunsch">Funktionswunsch</a>** &nbsp; Eine Feature meint eine Funktionalität, die hinzugefügt werden soll (oder kürzlich hinzugefügt wurde).
+
+**GitHub** &nbsp; GitHub ist der Webserver, den Sie gerade besuchen. Der Quellcode der Software wird hier als Git-Repository gespeichert, daher der Name.
 
 **Hierarchien** &nbsp; Die möglichen Hierarchien verschiedener Divisions kann im Regelsatz mit `<restriction>` und `<permit>` eingeschränkt werden. Ohne diese können alle Divisions innerhalb einer anderen Division verwendet werden.
 
