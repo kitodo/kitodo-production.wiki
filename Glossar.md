@@ -220,13 +220,27 @@
 
 **Taskmanager** &nbsp; Der Task-Manager verwaltet die Ausführung automatischer Aufgaben oder manuell gestarteter Aufgaben, deren Fertigstellung viel Zeit in Anspruch nehmen kann. Es wird darauf geachtet, dass nicht zu viele Aufgaben gleichzeitig ausgeführt werden (was zu viele Systemressourcen benutzen und die Benutzeroberfläche noch langsamer reagieren lassen würde), der Fortschritt der verschiedenen Aufgaben wird angezeigt, und es werden Aufgaben gemeldet, die fehlgeschlagen sind, sodass ein Administratorbenutzer sich um sie kümmern kann.
 
+**Testen** &nbsp; Mithilfe von Tests wird überprüft, ob eine Funktion das tut, was sie soll. Es gibt im Quellcode von Production viele Tests, die automatisch ausgeführt werden, aber es sind auch manuelle Tests erforderlich, ob der Komplex korrekt zusammenspielt.
+
 **Titel** &nbsp; Der Titel ist die Beschriftung, mit der etwas benannt wird. Ein Projekt hat einen Titel, ebenso ein Vorgang und die vielen anderen Elemente, die in Production verwendet werden.
+
+**Todos** &nbsp; Dies meint die Liste der Dinge, die in der Software geändert werden müssen.
+
+**Trefferset** &nbsp; Die Trefferliste ist das, was nach einer Suche aus einer Suchmaschine kommt.
 
 **Trim-Mode** &nbsp; Der Trimmmodus gibt an, ob umgebende Klammern gelöscht werden.
 
+_„Triple-Ei-F“_ (**IIIF**) &nbsp; Das internationale Rahmenwerk für die Interoperabilität von Bildern (_engl_. International Image Interoperability Framework) ist eine Reihe von Standards, die von international wichtigen  Bibliotheken entwickelt wurden, um den Austausch digitalisierter Medien zu ermöglichen. Es basiert stark auf fortschrittlichen Techniken wie Linked Data, die wir in Production abgelehnt haben.
+
+**Übersetzungen** &nbsp; Das Übersetzen einer Software scheint auf den ersten Blick eine einfache Aufgabe zu sein, bringt jedoch eine Reihe von Hindernissen mit sich. Diese reichen von einer unterschiedlichen Wortreihenfolge, die möglicherweise eine Umordnung der vom Programm in den Text eingefügten Werte erfordert, über verschiedene Zahlen- und Datumsformate bis hin zu einem unterschiedlichen Platzbedarf, den die Anzeige des Textes erfordert (vergleiche Japanisch mit Deutsch oder gar Russisch).
+
 **Unterordner** &nbsp; Die Unterordner befinden sich im Vorgangsordner und enthalten die Dateien mit den digitalisierten Medien.
 
+**Vergabeordnung des öffentlichen Dienstes** &nbsp; Die „Verordnung über die Vergabe öffentlicher Aufträge“ definiert Regeln, an die sich Regierungsorganisationen wie öffentliche Bibliotheken in Deutschland halten müssen, wenn sie Dienstleistungen von Unternehmen kaufen wollen.
+
 **Verzeichnis** &nbsp; Verzeichnisse werden zum Speichern von Dateien in einem Dateisystem verwendet.
+
+**Volltextsuche** &nbsp; Durchsuchen des gedruckten Textes eines Buches mit einer Suchmaschine.
 
 **<a name="vorgang">Vorgang</a>** &nbsp; Ein Vorgang ist die digitale Einheit des Digitalisierungsauftrags, die sich auf ein einzelnes zu digitalisierendes physisches Medienstück bezieht. Für jedes zu digitalisierende Medium gibt es genau einen Vorgang im System.
 
@@ -242,6 +256,12 @@
 
 **Workflowdiagramm** &nbsp; Der Workflow wird als eine Art Grafik angezeigt, die auf eine unter Programmierern weithin bekannte Weise gezeichnet wird.
 
+**Workshop** &nbsp; Ein Workshop ist ein Treffen (entweder physisch oder online) von interessierten Personen, um gemeinsam zu planen oder sich gegenseitig zu unterrichten.
+
 **X-Path-Ausdruck** &nbsp; Dies ist eine Folge von Zeichen, eine Art Programmiersprache, die auf einen bestimmten Inhalt in einer XML-Datei zeigt.
 
 **<a name="xslt">XSLT</a>** &nbsp; XSLT ist eine Computersprache, mit der beschrieben wird, wie eine XML-Datendatei (z. B. eine Tabelle) in einen anderen XML-Dialekt (z. B. eine WWW-Seite) konvertiert werden kann. Production verwendet XSLT, um Eingabedaten aus entfernten Datenbanken in das interne Datenformat umzuwandeln und interne Daten während des Exports in exportierbare Formate umzuwandeln. Sie benötigen fundierte Kenntnisse des Quellformats, des Zielformats und der XSLT-Sprache, um diese Konfigurationen zu bearbeiten.
+
+**Zeitschriften** &nbsp; Zeitschriften sind dünne Bücher, normalerweise ohne Hardcover, die wiederholt zu einem bestimmten Thema veröffentlicht werden, um den Leser über dieses Thema auf dem Laufenden zu halten. In der Neuzeit, vor der Entwicklung von Film, Radio, Fernsehen oder Internet, waren sie das Hauptinstrument, um über ein spezielles Thema auf dem Laufenden zu bleiben. Dies wurde bis heute sowohl in der Wissenschaft als auch im Mainstream beibehalten, obwohl ihr Einfluss aufgrund anderer verfügbarer Medien abnimmt.
+
+**Zugriffsmanagement** &nbsp; Die Zugriffsverwaltung definiert Zugriffsklassen in Presentation, mit denen der Zugriff basierend auf IP-Adressen oder nach Anmeldung eingeschränkt werden kann.
