@@ -74,6 +74,8 @@
 
 **GitHub** &nbsp; GitHub ist der Webserver, den Sie gerade besuchen. Der Quellcode der Software wird hier als Git-Repository gespeichert, daher der Name.
 
+**Hierarchie** &nbsp; In Production können Vorgänge hierarchisch organisiert sein. Dies ermöglicht es, gemeinsam genutzte Daten in einem übergeordneten Vorgang zu halten, wobei einzelne Vorgänge diesem untergeordnet sind. Dieses Design kann verwendet werden, um die Struktur der zu digitalisierenden Medien darzustellen.
+
 **Hierarchien** &nbsp; Die möglichen Hierarchien verschiedener Divisions kann im Regelsatz mit `<restriction>` und `<permit>` eingeschränkt werden. Ohne diese können alle Divisions innerhalb einer anderen Division verwendet werden.
 
 **Hierarchischer Import** &nbsp; Während eines hierarchischen Imports wird nicht nur der ausgewählte Datensatz importiert, sondern auch übergeordnete Datensätze, falls vorhanden. Zum Beispiel ist es für einen Band eines Lexikons schön zu wissen, dass dies “Band E−G” ist. Es ist jedoch noch besser zu wissen, um einen Band welches Lexikons es sich handelt, eine Information, die in der hierarchisch übergeordneten Einheit, die das Lexikon als mehrbändiges Werk abbildet, gespeichert ist.
