@@ -86,13 +86,31 @@
 
 **Import** &nbsp; Während des Imports wird ein Datensatz (ggf. mehrere) aus einer anderen Datenbank in das System abgerufen.
 
-**Internformat** &nbsp; Intern werden die Daten eines Prozesses in einem Format dargestellt, das sich an der Art und Weise orientiert, wie die Daten im Programm verarbeitet werden. Das Werkstück hat ein Wurzelelement, das durch eingeschlossene Strukturelemente unterteilt werden kann, und ihnen können Medieneinheiten zugewiesen werden. Zum Speichern wird dieses Format in eine Art METS-XML konvertiert.
+**Indexoptimierung** &nbsp; Der Index einer Suchmaschine muss von Zeit zu Zeit optimiert werden. Dies verbessert die Suchgeschwindigkeit und verringert den Speicherplatz auf der Festplatte, indem in der Regel veraltete Daten entfernt und Binärbäume neu ausgeglichen werden, was im normalen Betrieb nicht möglich ist.
+
+**Internformat** &nbsp; Intern werden die Daten eines Vorgangs in einem Format dargestellt, das sich an der Art und Weise orientiert, wie die Daten im Programm verarbeitet werden. Das Werkstück hat ein Wurzelelement, das durch eingeschlossene Strukturelemente unterteilt werden kann, und ihnen können Medieneinheiten zugewiesen werden. Zum Speichern wird dieses Format in eine Art METS-XML konvertiert.
+
+**Innovationsstau** &nbsp; Arbeiten, die am besten bereits erledigt sein sollten, aber nie ausgeführt wurden, werden als Innovationsrückstand bezeichnet.
+
+**Installation** &nbsp; Während der Installation wird eine Software für die Arbeit auf einem Computer eingerichtet. Dieser Prozess kann stark automatisiert sein (wie es für Personalcomputer-Software typisch ist) oder mehr oder weniger Handbindung erfordern, wenn mehrere Systemkomponenten ins Spiel kommen, wie dies bei Production der Fall ist.
+
+**Installationsanleitung** &nbsp; Die Installationsanleitungen bietet eine Art Kochrezept für die Installation.
+
+**Intranet** &nbsp; Das Ensemble von Servern, die normalerweise nur Mitgliedern eines Unternehmens oder einer Institution zur Verfügung stehen, wird als Intranet bezeichnet. Die meistbesuchte Webseite des Intranets ist häufig das Menü der Kantine.
+
+**Issue** &nbsp; Ein Thema ist ein Gegenstand einer Diskussionen. Sie können als Probleme angesehen werden, die nach einer Lösung suchen und reichen von fehlenden Informationen, Fragen und Missverständnissen bis hin zu eindeutigen Beschreibungen des Fehlerverhaltens oder Funktionsanfragen.
+
+**Jira** &nbsp; Dies war Teil des Intranets, bevor wir zur Arbeit mit GitHub übergingen.
+
+**Kalender** &nbsp; Der Kalendereditor ist Teil der Benutzeroberfläche zum Digitalisieren von Zeitungen. Angenommen, eine Bibliothek hat über viele Jahre Zeitung gesammelt. Jetzt sollen diese digitalisiert werden, und es muss in Production ein Vorgang für jede Ausgabe erstellt werden, die jemals in der Zeitung erschienen ist. Der Kalendereditor zeigt einen riesigen Kalender auf dem Bildschirm an und hilft dabei.
 
 **Katalog** &nbsp; In Bibliotheken ist ein Katalog die Hauptdatenbank, in der alle Medien der Bibliothek aufgezeichnet werden. Es verwaltet die wichtigen Vorgänge, wie das Ausleihen eines Buches.
 
 **Katalogknoten** &nbsp; Jede Datenbank, aus der Production importieren kann, ist in `kitodo_opac.xml` als `<catalogue>`-Knoten definiert.
 
 **Key** &nbsp; Der Schlüssel gibt an, worum es bei einem Metadateneintrag geht. Die Metadaten werden in einer Reihe von Einträgen gespeichert, wobei jeder einen Schlüssel hat. Die Schlüssel können Dinge wie Titel, Ausgabe, Verlag, Umdrehungen pro Minute, etc. sein.
+
+**Kindvorgang** &nbps; Ein Vorgang wird als untergeordneter Prozess bezeichnet, wenn er mit einem abstrakten übergeordneten Vorgang verknüpft ist, der dann als übergeordneter Vorgang bezeichnet wird. In Production kann ein Elternteil mehrere Kinder haben, aber ein Kind kann nur einen Elternteil haben. Eltern können wiederum Kinder anderer Eltern sein und mehrstufige Hierarchien bilden.
 
 **`kitodo_config.properties`** &nbsp; Dies ist die Hauptkonfigurationsdatei der Anwendung. Sie enthält Basiskonfigurationsparameter, die während der Ausführung für die gesamte Software gelten.
 
@@ -102,13 +120,15 @@
 
 **Knoten <interfaceType>** &nbsp; Der Schnittstellentypknoten definiert, welche Abfragesprache eine entfernte Datenbank versteht, z.B. SRU oder Solar.
 
+**Konfiguration** &nbsp; Konfiguration bedeutet, eine Software an eine bestimmte Umgebung anzupassen.
+
 **Konfigurationsdatei** &nbsp; Eine Konfigurationsdatei definiert das Verhalten der Anwendung, normalerweise auf systemweiter Ebene, und deklariert technische Aspekte, z.B. Dateisystempfade.
 
 **Laufzettel** &nbsp; Für jedes zu digitalisierende Medium wird zunächst ein Vorgang erstellt. In diesem Schritt wird das Laufzettel auf ein Blatt Papier gedruckt und in das Medium eingelegt oder mit einem Gummiring daran befestigt. Das Laufzettel enthält den Vorgangstitel und andere identifizierende Metadaten. Der Mitarbeitende der Digitalisierungsstation nimmt ein Medium und übernimmt mit dem Laufzettel die entsprechende Aufgabe. Die Reihenfolge der Verarbeitung an dieser Station richtet sich möglicherweise nicht nach der Reihenfolge der Aufgaben in der Schnittstelle von Production, sondern nach der Reihenfolge der physischen Medien in ihrem Behälter oder Regal. Mit einem optionalen Barcode auf dem Laufzettel und einem Scanner, der dies unterstützt, muss der Mitarbeitende nicht einmal auf der Tastatur nach der Aufgabe in Production suchen, sondern es reicht aus, den Laufzettel zu scannen, um die Aufgabe zu starten.
 
 **LDAP** &nbsp; LDAP ist ein IT-Service, der in den 1980er Jahren erfunden wurde, um Karteikästen zu ersetzen. In Production kann es verwendet werden, um Production-Benutzer auf serverweiter Ebene zu verwalten. Dies ist eine Möglichkeit, jedem Benutzer ein Netzwerklaufwerk zum Hoch- und Herunterladen von Medien mithilfe anderer Serverdienste wie Samba bereitzustellen. Oder es kann verwendet werden, um Benutzerkennwörter mit einem institutionellen LDAP zu vergleichen (hauptsächlich, damit Benutzer überall dasselbe Kennwort haben). Es ist nicht möglich, beide gleichzeitig zu verwenden.
 
-**<a name="mandant">Mandant</a>** &nbsp; Mit der Option Mandanten können Filter auf sehr hoher Ebene definiert werden. Einem Mandanten können Projekte, Prozesse usw. zugewiesen werden. Der Benutzer kann immer die Daten genau eines Mandanten anzeigen, wodurch es möglich ist, Arbeitszeit für verschiedene Kunden abzurechnen oder Kunden Zugriff auf das System zu gewähren, ohne dass sie Zugriff auf die Daten anderer Kunden haben. Und vergleichbare Konstruktionen.
+**<a name="mandant">Mandant</a>** &nbsp; Mit der Option Mandanten können Filter auf sehr hoher Ebene definiert werden. Einem Mandanten können Projekte, Vorgänge usw. zugewiesen werden. Der Benutzer kann immer die Daten genau eines Mandanten anzeigen, wodurch es möglich ist, Arbeitszeit für verschiedene Kunden abzurechnen oder Kunden Zugriff auf das System zu gewähren, ohne dass sie Zugriff auf die Daten anderer Kunden haben. Und vergleichbare Konstruktionen.
 
 **Messages-Datei** &nbsp; Die Messages-Dateien enthalten die im Frontend sichtbaren Texte. Wenn Sie das Frontend in einer anderen Sprache verwenden möchten, müssen Sie den Inhalt dieser Dateien übersetzen.
 
@@ -166,7 +186,7 @@
 
 **Taskmanager** &nbsp; Der Task-Manager verwaltet die Ausführung automatischer Aufgaben oder manuell gestarteter Aufgaben, deren Fertigstellung viel Zeit in Anspruch nehmen kann. Es wird darauf geachtet, dass nicht zu viele Aufgaben gleichzeitig ausgeführt werden (was zu viele Systemressourcen benutzen und die Benutzeroberfläche noch langsamer reagieren lassen würde), der Fortschritt der verschiedenen Aufgaben wird angezeigt, und es werden Aufgaben gemeldet, die fehlgeschlagen sind, sodass ein Administratorbenutzer sich um sie kümmern kann.
 
-**Titel** &nbsp; Der Titel ist die Beschriftung, mit der etwas benannt wird. Ein Projekt hat einen Titel, ebenso ein Prozess und die vielen anderen Elemente, die in Production verwendet werden.
+**Titel** &nbsp; Der Titel ist die Beschriftung, mit der etwas benannt wird. Ein Projekt hat einen Titel, ebenso ein Vorgang und die vielen anderen Elemente, die in Production verwendet werden.
 
 **Trim-Mode** &nbsp; Der Trimmmodus gibt an, ob umgebende Klammern gelöscht werden.
 
