@@ -1,16 +1,34 @@
+**2.x** &nbsp; Dies ist eine Abkürzung für Kitodo.Production-Version 2
+
+**3.x** &nbsp; Das bezieht sich auf die aktuelle Version 3 von Kitodo.Production.
+
 **Abbildungsdatei** &nbsp; Siehe [XSLT](#xslt)
+
+**absolute URL** &nbsp; Absolute URLs kennen Sie von Ihrem Webbrowser. Sie werden in einem kleinen Feld oben auf der Seite angezeigt und beginnen normalerweise mit `https://`. Sie verweisen unabhängig von der technischen Struktur auf eine Datei im WWW. Sie stehen im Gegensatz zu _relativen URLs_, die nur im selben Kontext verwendet werden können und von einer Seite zur anderen verweisen, wobei ihre Position impliziert ist.
 
 **aktiv** &nbsp; Ein Projekt ist normalerweise aktiv. Es kann in den Projekt-Einstellungen auf nicht mehr aktiv gesetzt werden, wenn es abgeschlossen ist. 
 
 **Aufgabe** &nbsp; Aufgaben sind die kleinsten Arbeitseinheiten, die von Production organisiert werden. Das Arbeit mit Production bedeutet üblicherweise, dass Sie sich anmelden. Anschließend wird eine Liste mit Aufgaben angezeigt, an denen gearbeitet werden muss. Sie übernehmen eine Aufgabe, führen aus was Sie in der Aufgabe tun müssen, und schließen sie dann ab.
 
+**Aufwandsschätzung** &nbsp; Vor der Softwareentwicklung wird normalerweise der Aufwand geschätzt. Hierzu gibt es mechanisierte Verfahren, die von im Voraus bekannten Parametern zu einem groben Aufwand in Stunden oder Tagen der Programmierung führen. Ein Beispiel finden Sie unter [Function-Point-Verfahren](https://de.wikipedia.org/wiki/Function-Point-Verfahren).
+
 **Automatischer Schritt** &nbsp; Ein automatischer Schritt des Workflows ist ein Schritt, den das Programm automatisch ausführt und für den keine menschliche Arbeit aufgewendet werden muss.
+
+**Benutzungsschnittstelle** &nbsp; Die Benutzeroberfläche umfasst alle Elemente, die für die Benutzer sichtbar sind, die mit einer Software interagieren, z. B. Texte, Links und Steuerelemente.
 
 **Berechtigung** &nbsp; Für fast jede Aktivität, die in Production ausgeführt werden kann, gibt es eine eigene Berechtigung. Wenn Sie in einer Rolle sind, die diese Berechtigung besitzt, dürfen Sie tun, was die Berechtigung Ihnen erlaubt, andernfalls nicht.
 
 **<a name="bildgenerierung">Bildgenerierung<a>** &nbsp; Mit Production werden digitalisierte Bilder verwaltet. Bei diesen Bildern handelt es sich normalerweise um Scans in hoher Auflösung und Qualität mit großen Dateien, bis zu Gigabytes, und in Geschäftsdformaten wie TIFF. Wenn Sie alle Bilder eines Vorgangs im Metadaten-Editor anzeigen möchten, benötigen Sie kleine Bilder in einem webkompatiblen Format. Um sie zu erhalten, kann Production ImageMagick ausführen, um diese zu generieren.
 
+**Bug** &nbsp; Bug (_engl._ Wanze) ist ein Fehler in einer Software. Der Name geht auf die Zeit der ersten elektischen Rechenmaschinen zurück, als tatsächlich eine Wanze in ein Relais kletterte und eine Unterbrechung des Stromkreises verursachte, die zu einem falschen Ergebnis der Berechnung führte.
+
+**Bulk-Import** &nbsp; Während des Massenimports werden viele Medien in das Softwaresystem importiert.
+
+**Button** &nbsp; Eine Schaltfläche ist ein Eingabeelement, das Sie drücken können, um eine Aktion auszuführen.
+
 **Client** &nbsp; Siehe [Mandant](#mandant)
+
+**Codepflege** &nbsp; Dies umfasst Arbeiten, die erforderlich sind, um ein Softwaresystem in einer Umgebung am Laufen zu halten, die auch regelmäßig aktualisiert wird. Es bedeutet auch, dass die Benutzeroberfläche von Zeit zu Zeit aktualisiert wird, um den sich ändernden Erwartungen der Benutzer gerecht zu werden.
 
 **Codomain** &nbsp; Die Zielmenge 𝔹 (engl. codomain) gibt die Klasse an, die ein Metadateneintrag annehmen kann. Beispielsweise können Zählungen normalerweise nur natürliche Zahlen (ℕ) annehmen.
 
