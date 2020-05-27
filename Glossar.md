@@ -32,6 +32,8 @@
 
 **Codomain** &nbsp; Die Zielmenge 𝔹 (engl. codomain) gibt die Klasse an, die ein Metadateneintrag annehmen kann. Beispielsweise können Zählungen normalerweise nur natürliche Zahlen (ℕ) annehmen.
 
+**Community** &nbsp; Die Community umreißt alle Personen und Institutionen, die mit Kitodo.Production oder Presentation arbeiten und dazu beitragen, indem sie Fragen stellen, neue Funktionen erwähnen, Fehler finden, Geld geben, Programmcode schreiben und vieles mehr.
+
 **Content** &nbsp; Der Inhalt eines XML-Elements ist alles, was zwischen dem öffnenden und dem schließenden Tag steht.
 
 **<a name="vorgang">Dateigruppe</a>** &nbsp; Eine Dateigruppe repräsentiert alle ähnlichen Ausprägungen der Dateien eines Vorgangs, z.B. alle Miniaturansichten.
