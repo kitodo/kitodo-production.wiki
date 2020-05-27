@@ -22,7 +22,7 @@
 
 **Bug** &nbsp; Bug (_engl._ Wanze) ist ein Fehler in einer Software. Der Name geht auf die Zeit der ersten elektischen Rechenmaschinen zurück, als tatsächlich eine Wanze in ein Relais kletterte und eine Unterbrechung des Stromkreises verursachte, die zu einem falschen Ergebnis der Berechnung führte.
 
-**Bulk-Import** &nbsp; Während des Massenimports werden viele Medien in das Softwaresystem importiert.
+**Bulk-Import** &nbsp; siehe [Massenimport](#massenimport).
 
 **Button** &nbsp; Eine Schaltfläche ist ein Eingabeelement, das Sie drücken können, um eine Aktion auszuführen.
 
@@ -128,25 +128,43 @@
 
 **LDAP** &nbsp; LDAP ist ein IT-Service, der in den 1980er Jahren erfunden wurde, um Karteikästen zu ersetzen. In Production kann es verwendet werden, um Production-Benutzer auf serverweiter Ebene zu verwalten. Dies ist eine Möglichkeit, jedem Benutzer ein Netzwerklaufwerk zum Hoch- und Herunterladen von Medien mithilfe anderer Serverdienste wie Samba bereitzustellen. Oder es kann verwendet werden, um Benutzerkennwörter mit einem institutionellen LDAP zu vergleichen (hauptsächlich, damit Benutzer überall dasselbe Kennwort haben). Es ist nicht möglich, beide gleichzeitig zu verwenden.
 
+**Letter of Intend** &nbsp; Eine Letter of Intend ist eine schriftliche Äußerung eines Unternehmens oder einer Institution, in dem diese ihre Absicht erklärt, zu einem Projekt beizutragen.
+
+**Link** &nbsp; Ein Link ist ein Text, der häufig in Farbe und unterstrichen angezeigt wird und auf eine andere Quelle im Internet verweist. Das Wort kann auch eine der beiden Funktionen bedeuten, einen Text, auf den Sie klicken können (für was auch immer), oder einen Verweis auf eine andere Ressource im Internet (auch wenn diese nicht für die Anzeige bestimmt ist).
+
 **<a name="mandant">Mandant</a>** &nbsp; Mit der Option Mandanten können Filter auf sehr hoher Ebene definiert werden. Einem Mandanten können Projekte, Vorgänge usw. zugewiesen werden. Der Benutzer kann immer die Daten genau eines Mandanten anzeigen, wodurch es möglich ist, Arbeitszeit für verschiedene Kunden abzurechnen oder Kunden Zugriff auf das System zu gewähren, ohne dass sie Zugriff auf die Daten anderer Kunden haben. Und vergleichbare Konstruktionen.
+
+**<a name="massenimport">Massenimport</a>** &nbsp; Während des Massenimports werden viele Medien in das Softwaresystem importiert.
 
 **Messages-Datei** &nbsp; Die Messages-Dateien enthalten die im Frontend sichtbaren Texte. Wenn Sie das Frontend in einer anderen Sprache verwenden möchten, müssen Sie den Inhalt dieser Dateien übersetzen.
 
 **meta.xml-Datei** &nbsp; Die `meta.xml`-Datei beschreibt den Inhalt des Vorgangsverzeichnisses, wie die Dateien eine Gesamtstruktur (z. B. ein Buch) mit ihren Unterteilungen (z. B. Kapiteln) bilden, und ihre Beziehungen (wie ein Bild in voller Größe, das mit einem Miniaturbild verknüpft ist) in einem technisch austauschbaren XML-Format mit dem Namen METS.
 
+**Mehrbändigkeit** &nbsp; Dies ist ein Buch, das zu lang ist, um in ein einziges physisches Buch zu passen. Stellen Sie sich ein gedrucktes Lexikon mit mehreren Bänden vor.
+
 **Metadaten** &nbsp; Im Kontext von Production sind Metadaten semantisch beschriftete Zeichenketten, die die Struktur und ihre Unterteilungen eines digitalisierten Werks beschreiben.
 
-**Mets** &nbsp; METS ist eine bestimmte Art von XML-Datei, die im Bereich von Bibliotheken zur Beschreibung von Medieninhalten verwendet wird. Außerhalb dieser Domäne ist es von begrenztem Nutzen. Beispielsweise verwenden PDFs und E-Books völlig andere Ansätze.
+**METS** &nbsp; METS ist eine bestimmte Art von XML-Datei, die im Bereich von Bibliotheken zur Beschreibung von Medieninhalten verwendet wird. Außerhalb dieser Domäne ist es von begrenztem Nutzen. Beispielsweise verwenden PDFs und E-Books völlig andere Ansätze.
 
 **METS-Filegroup** &nbsp; Siehe [Dateigruppe](#dateigruppe)
 
 **METS-Werte** &nbsp; Sie können einige Werte festlegen, die erforderlich sind, damit beim Export gültige METS-Dateien geschrieben werden. Dies kann in den Projekteinstellungen konfiguriert werden.
 
+**Migration** &nbsp; Hierbei wird von einer Version einer Software zu einer anderen Version oder einer anderen verwandten Software gewechselt. Dies beinhaltet normalerweise Schritte der Datentransformation, da die Datenspeicherformate verschiedener Software selten übereinstimmen.
+
+**Mittel** &nbsp; Dies bezeichnet das Geld, das zur Verfügung steht, um etwas zu erreichen.
+
 **MODS** &nbsp; MODS ist ein XML-Snippet-Format, das beim Datenaustausch zwischen Bibliotheken verwendet wird. Es definiert Kategorien bibliografischer Metadaten, d.h. was ein Titel oder ein Autor ist und wie er in XML formatiert werden muss, um maschinenaustauschbar zu sein.
 
 **Module** &nbsp; Das Production-Programm ist in mehrere Module unterteilt, die in separaten JAR-Dateien vorliegen. Die Idee dahinter ist, dass es in Zukunft möglicherweise verschiedene Module für eine bestimmte Aufgabe gibt und Sie beim Einrichten Ihrer Site das entsprechende auswählen können. Derzeit gibt es nur ein Modul für jede Art von Aufgabe.
 
+**OCR** &nbsp; Obwohl ein gedruckter Text, der gescannt wurde, von einem Menschen leicht gelesen werden kann, ist das gescannte Bild für einen Computer nicht mehr als viele einzelne Punkte in verschiedenen Farben. Die Aufgabe der optischen Zeichenerkennung besteht darin, diese Sammlungen farbiger Punkte wieder in Buchstabenfolgen umzuwandeln, aus denen ein Text besteht. Dieser Schritt ist z.B. notwendig, um den Text dann in einer Suchmaschine durchsuchbar zu machen.
+
+**OCR-D* &nbsp; OCR-D war ein Projekt zur wissenschaftlichen Bearbeitung gescannter Bücher aus der Moderne mittels OCR. Während des Projekts wurden verfügbare Tools für OCR evaluiert, Erfahrungen mit ihnen gesammelt und verbessert.
+
 **OPAC** &nbsp; Ein OPAC ist ein Bibliothekskatalog, d.h. ein Verzeichnis aller Medien, die eine Bibliothek besitzt und auf das online zugegriffen werden kann.
+
+**Open Source** &nbsp; Open Source ist eine Software, deren Programmcode öffentlich ist. Das heißt, Sie können den Programmcode über das Internet abrufen. In der Regel dürfen Sie sie kostenlos verwenden und an Ihre Bedürfnisse anpassen. Je nach Lizenzmodell müssen Sie möglicherweise Ihre Änderungen veröffentlichen oder müssen andere Einschränkungen beachten.
 
 **Optionen** &nbsp; Sie können im Regelsatz mehrere Wertoptionen für einen Metadatenschlüssel definieren. Die Eingabe wird dann als eine Art Auswahl angezeigt, damit der Bediener aus der Liste auswählen kann.
 
@@ -154,13 +172,23 @@
 
 **Parsen** &nbsp; Dieser Fachbegriff beschreibt das Laden einer Datei. Die Datei muss wohlgeformt sein, was bedeutet, dass sie den durch das Dateiformat definierten Regeln entsprechen muss. Andernfalls kann das Parsen fehlschlagen oder Unsinn erzeugen.
 
+**Performance** &nbsp; Leistung meint die Geschwindigkeit, mit der eine Anwendung arbeitet. In der Regel denken Sie nicht über die Leistung von Software nach, es sei denn, Sie stellen fest, dass die Software langsam ist.
+
+**Pipeline** &nbsp; Entwicklungsprojekte, die in der Pipeline stehen, sind anstehende Projekte zur Erweiterung der Software, die wir planen.
+
 **Preset** &nbsp; Mit dem Regelsatz können Sie eine Wertevoreinstellung für einen Metadatenschlüssel definieren, sodass der häufigste Wert nicht jedes Mal manuell eingegeben oder ausgewählt werden muss.
 
 **Projekt** &nbsp; Ein Projekt definiert den Organisationsrahmen für die Digitalisierung einer größeren Anzahl von Medien. In der Regel sind Kriterien außerhalb von Production, wie z.B. die Finanzierung, für die Durchführung eines Projekts relevant. Es kann Projekte mit einem geschlossenen Umfang geben (z.B. alle Schallplatten eines bestimmten Genres in einem bestimmten Jahrzehnt), oder Projekte mit einem offenen Umfang, wie ein „Dokumentlieferdienst“. Mit Production können Mitarbeiter bestimmten Projekten zugewiesen werden, um sie nicht mit Aufgaben zu belästigen, für die sie nicht verantwortlich sind.
 
+**Proof of concept** &nbsp; Ein Proof of Concept ist eine erste Implementierung einer Funktionalität, um zu zeigen, dass dies überhaupt möglich ist. In der Regel sind nicht alle Funktionen verfügbar, und die Verwendung ist unhandlich. Möglicherweise sind hohe Berechtigungen und detailliertes Fachwissen erforderlich, damit es überhaupt funktioniert, aber Sie können sich vorstellen, wohin die Geschichte führen könnte.
+
+**Quellcode** &nbsp; Der Quellcode ist ein Kompromiss zwischen den Anweisungen, die ein Computerkern verarbeiten kann, und dem, worüber Menschen nachdenken können. Dies ist, was der Programmierer schreibt, und die Programmiersprache gibt dem Programmierer z.B. die Möglichkeit, die Funktionen mit lesbaren Namen zu benennen (obwohl diese Namen für den Computer, auf dem das Programm später ausgeführt wird, bedeutungslos sind), damit sie für Menschen einen Sinn ergeben, während sie in einem Stil gehalten werden, den ein Computer ausführen kann.
+
 **<a name="xslt">Regelsatz</a>** &nbsp; Der Regelsatz ist eine Datei, die im Entwicklungsprozess ausdrücklich erforderlich war. Darin sind Definitionen von Abteilungen zur hierarchischen Strukturierung der digitalen Inhalte (wie Buch, Inhaltsverzeichnis, Kapitel, Index) und Schlüssel für Metadaten zur Beschreibung dieser enthalten. Es können Regeln definiert werden, welche Abteilungen in welche anderen Abteilungen eingeschlossen werden können und welche Metadatenschlüssel zur Beschreibung dieser oder jener Abteilung verwendet werden können. Dies ist eine sehr komplexe Angelegenheit.
 
 **Release** &nbsp; Ein Release entspricht einer Version oder Edition einer Software.
+
+**Releasemanagement** &nbsp; Das Release-Management verwaltet das Hauptsoftware-Repository. Es ist dafür verantwortlich, dass die Anwendung schrittweise entwickelt wird, ohne durch die Entwicklungen beschädigt zu werden, und insbesondere veröffentlicht sie ab und zu neue Versionen.
 
 **`<returnFormat>`** &nbsp; Das Rückgabeformat gibt das semantische Beschreibungsformat des für den Metadatenimport verwendeten XML an (z.B. MODS).
 
@@ -170,9 +198,15 @@
 
 **Ruleset** &nbsp; Siehe [Regelsatz](#regelsatz)
 
-**Script** &nbsp; Der Begriff „Skript“ ist mehrdeutig und wird für verschiedene Dinge verwendet, siehe [Kitodo-Script](#kitodoScript), [Skriptschritt](#skriptschritt) und [Shell-Skript](#shellScript). Es kann auch das Schriftsystem gemeint sein, in dem eine schriftliche Ressource geschrieben wude (z. B. lateinisch (Antiqua / Fraktur), griechisch, kyrillisch oder arabisch).
+**Schnittstelle** &nbsp; Schnittstellen beschreiben, wie eine Software mit dem zugrunde liegenden Betriebssystem und der Laufzeitumgebung, den Benutzern und anderen Softwaresystemen interagiert.
+
+**Script** &nbsp; Der Begriff „Skript“ ist mehrdeutig und wird für verschiedene Dinge verwendet, siehe [Kitodo-Script](#kitodoScript), [Skriptschritt](#skriptschritt) und [Shell-Skript](#shellScript). Es kann auch eine Sammlung von SQL-Befehlen für die Datenbank gemeint sein, oder das Schriftsystem, in dem eine geschriebene Ressource niedergeschrieben wude (z.B. lateinisch, kyrillisch, griechisch, arabisch, …).
 
 **<a name="skriptschritt">Skriptschritt</a>** Eine automatische Aufgabe im Workflow, die ein [Shell-Skript](#shellScript) ausführt.
+
+**Software-Plattform** &nbsp; Die Plattform ist die zugrunde liegende Software, die zum Ausführen eines Programms verwendet wird. Dies ist das Betriebssystem und Zwischensoftware wie eine Java-Laufzeitumgebung oder Typo3.
+
+**Solr** &nbsp; Solr ist eine Suchmaschinensoftware.
 
 **Strukturelement** &nbsp; Unterteilungen werden verwendet, um die gesamte Menge digitaler Dateien in etwas Sinnvolles zu strukturieren, beispielsweise in ein Buch mit Kapiteln.
 
