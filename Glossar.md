@@ -38,6 +38,8 @@
 
 **<a name="vorgang">Dateigruppe</a>** &nbsp; Eine Dateigruppe repräsentiert alle ähnlichen Ausprägungen der Dateien eines Vorgangs, z.B. alle Miniaturansichten.
 
+**Datenbank** &nbsp; Eine Datenbank ist ein Programm, das Daten mit einer festen Struktur und einem gewissen Grad an Komplexität speichert und deren Aktualisierung und Suche ermöglicht. Datenbanken haben seit den 1970er Jahren viel zur wirtschaftlichen Datenverarbeitung beigetragen. Sie können nur begrenzt Daten mit unterschiedlicher Komplexität verarbeiten, z.B. Metadaten. Production verwendet eine Datenbank zum Speichern seiner Prozessdaten, während Metadaten in Dateien gespeichert werden.
+
 **Digitalisiertes Werk** &nbsp; Nachdem ein Vorgang den Workflow erfolgreich durchlaufen hat, ist das digitalisierte Werk das Ergebnis, das in DMS exportiert wird.
 
 **Digitalisierungsvorgang** &nbsp; Siehe [Vorgang](#vorgang)
@@ -48,7 +50,11 @@
 
 **Dokumenttyp** &nbsp; Der Dokumenttyp ist eine Klassifizierung der Art, von der ein (physisches oder digitales) Werk sein kann. Der Dokumenttyp kann etwas reales sein, wie ein Buch (oder präziser eine Monographie, eine Anthologie, ein Band eines mehrbändigen Werks), ein Foto oder eine Schallplatte. Es kann auch etwas Abstraktes wie eine Serie oder ein Jahr des Erscheinens einer seriellen Publikation sein.
 
+**Drittsystem** &nbsp; Als Drittsystem werden alle anderen Computersysteme bezeichnet, mit denen die Software interagiert.
+
 **ElasticSearch** &nbsp; ElasticSearch ist eine Suchmaschine. Das ist ein separates Programm, das Daten so vorbereitet, bestimmte Begriffe in einer großen Datenmenge in sehr kurzer Zeit zu finden. ElasticSearch wird verwendet, um den Inhalt von Production und auch die Metadaten zu indizieren und durchsuchbar zu machen.
+
+**Elternvorgang** &nbsp; Ein übergeordneter Vorgang ist ein hiararchischer Vorgang, der untergeordnete Vorgänge aufweist. Übergeordnete Vorgänge sind normalerweise keine wirklichen Vorgänge, an denen gearbeitet werden muss, sondern abstrakte Einheiten, die lediglich aus Daten bestehen, die den untergeordneten Vorgängen gemeinsam sind. Sie dienen dazu, die untergeordneten Vorgänge miteinander zu verknüpfen und die gemeinsam genutzten Daten an einem gemeinsamen Ort zu bearbeiten, um zu verhindern, dass bei Änderungen bei alle untergeordneten Vorgänge dieselben Informationen geändert werden müssen.
 
 **Exemplardatensatz** &nbsp; Objektdatenbanken (z.B. Bibliothekskataloge) können so strukturiert sein, dass es einen Datensatz für das Konzept eines Objekts gibt (z.B. ein bestimmtes Buch eines bestimmten Autors in einer bestimmten Ausgabe) und einen oder mehrere Exemplarsatz für jede physische Manifestation dieses Objekts (d.h. einen Exemplarsatz für jede physische Kopie dieses Buches, die in der Datenbank aufgezeichnet ist. Diese Kopien können sich beispielsweise an verschiedenen Orten befinden.)
 
