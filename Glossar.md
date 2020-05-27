@@ -4,7 +4,7 @@
 
 **Abbildungsdatei** &nbsp; Siehe [XSLT](#xslt)
 
-**absolute URL** &nbsp; Absolute URLs kennen Sie von Ihrem Webbrowser. Sie werden in einem kleinen Feld oben auf der Seite angezeigt und beginnen normalerweise mit `https://`. Sie verweisen unabhängig von der technischen Struktur auf eine Datei im WWW. Sie stehen im Gegensatz zu _relativen URLs_, die nur im selben Kontext verwendet werden können und von einer Seite zur anderen verweisen, wobei ihre Position impliziert ist.
+**absolute URL** &nbsp; Absolute URLs kennen Sie von Ihrem Webbrowser. Sie werden in einem kleinen Feld oben auf der Seite angezeigt und beginnen normalerweise mit _https://_. Sie verweisen unabhängig von der technischen Struktur auf eine Datei im WWW. Sie stehen im Gegensatz zu _relativen URLs_, die nur im selben Kontext verwendet werden können und von einer Seite zur anderen verweisen, wobei ihre Position impliziert ist.
 
 **aktiv** &nbsp; Ein Projekt ist normalerweise aktiv. Es kann in den Projekt-Einstellungen auf nicht mehr aktiv gesetzt werden, wenn es abgeschlossen ist. 
 
@@ -160,7 +160,7 @@
 
 **OCR** &nbsp; Obwohl ein gedruckter Text, der gescannt wurde, von einem Menschen leicht gelesen werden kann, ist das gescannte Bild für einen Computer nicht mehr als viele einzelne Punkte in verschiedenen Farben. Die Aufgabe der optischen Zeichenerkennung besteht darin, diese Sammlungen farbiger Punkte wieder in Buchstabenfolgen umzuwandeln, aus denen ein Text besteht. Dieser Schritt ist z.B. notwendig, um den Text dann in einer Suchmaschine durchsuchbar zu machen.
 
-**OCR-D* &nbsp; OCR-D war ein Projekt zur wissenschaftlichen Bearbeitung gescannter Bücher aus der Moderne mittels OCR. Während des Projekts wurden verfügbare Tools für OCR evaluiert, Erfahrungen mit ihnen gesammelt und verbessert.
+**OCR-D** &nbsp; OCR-D war ein Projekt zur wissenschaftlichen Bearbeitung gescannter Bücher aus der Moderne mittels OCR. Während des Projekts wurden verfügbare Tools für OCR evaluiert, Erfahrungen mit ihnen gesammelt und verbessert.
 
 **OPAC** &nbsp; Ein OPAC ist ein Bibliothekskatalog, d.h. ein Verzeichnis aller Medien, die eine Bibliothek besitzt und auf das online zugegriffen werden kann.
 
