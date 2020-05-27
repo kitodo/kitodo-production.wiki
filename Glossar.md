@@ -36,7 +36,7 @@
 
 **Content** &nbsp; Der Inhalt eines XML-Elements ist alles, was zwischen dem öffnenden und dem schließenden Tag steht.
 
-**<a name="vorgang">Dateigruppe</a>** &nbsp; Eine Dateigruppe repräsentiert alle ähnlichen Ausprägungen der Dateien eines Vorgangs, z.B. alle Miniaturansichten.
+**<a name="dateigruppe">Dateigruppe</a>** &nbsp; Eine Dateigruppe repräsentiert alle ähnlichen Ausprägungen der Dateien eines Vorgangs, z.B. alle Miniaturansichten.
 
 **Datenbank** &nbsp; Eine Datenbank ist ein Programm, das Daten mit einer festen Struktur und einem gewissen Grad an Komplexität speichert und deren Aktualisierung und Suche ermöglicht. Datenbanken haben seit den 1970er Jahren viel zur wirtschaftlichen Datenverarbeitung beigetragen. Sie können nur begrenzt Daten mit unterschiedlicher Komplexität verarbeiten, z.B. Metadaten. Production verwendet eine Datenbank zum Speichern seiner Prozessdaten, während Metadaten in Dateien gespeichert werden.
 
