@@ -14,6 +14,6 @@
 __________
 D) Debian Linux  
 U) Ubuntu Linux  
-1&#8203;) ohne/missing LDAP, Samba  
-2&#8203;) ohne/missing Active MQ  
-3&#8203;) ohne/missing Apache, WebDAV
+1&#8203;) ohne LDAP, Samba  
+2&#8203;) ohne Active MQ  
+3&#8203;) ohne Apache, WebDAV
