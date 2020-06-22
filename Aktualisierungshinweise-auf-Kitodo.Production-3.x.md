@@ -11,12 +11,12 @@
     * [ImageMagick installieren](#imagemagick-installieren)
     * [Programmdateien aktualisieren](#programmdateien-aktualisieren)
 * [Migration der Anwendung](#migration-der-anwendung)
-    * Metadaten konvertieren
-    * Suchmaschinenindex aufbauen
-    * Bildderivate generieren
-    * Workflows erstellen
-    * Hierarchien erzeugen
-    * Zeitungsverläufe migrieren
+    * [Metadaten konvertieren](#metadaten-konvertieren)
+    * [Suchmaschinenindex aufbauen](#suchmaschinenindex-aufbauen)
+    * [Bildderivate generieren](#bildderivate-generieren)
+    * [Workflows erstellen](#workflows-erstellen)
+    * [Hierarchien erzeugen](#hierarchien-erzeugen)
+    * [Zeitungsverläufe migrieren](#zeitungsverläufe-migrieren)
 
 
 ## Schätzungen der benötigten Zeit
@@ -27,8 +27,8 @@ Die folgenden Werte sind grobe Zusammenfassungen erlebter Zeiträume, die unter 
 🕑 Metadaten konvertieren: ≈ 20 Min. / 1000 Vorgänge (abweichend wurden Werte bis zu 2 Std. / 1000 Vorgänge gemeldet)  
 🕑 Indexierung: ≈ 20 Min. / 1000 Vorgänge  
 🕑 Hierarchiemigration: ≈ 1 Stunde / 1000 Vorgänge  
-🕑 Bilder generieren: 1000 Bilder / Stunde  
-🕑 Zeitungsmigration: keine Prognose bekannt
+🕑 Bilder generieren: 1000 Bilder / Stunde und Thread  
+🕑 Zeitungsmigration: _keine Prognose bekannt_
 
 
 ## Voraussetzungen
@@ -287,6 +287,13 @@ Wechseln Sie zurück zur Registerkarte “Indexierung”. Erstellen Sie das Inde
 
 
 ### Bildderivate generieren
+
+Überprüfen Sie zum Generieren von Bildableitungen zunächst Ihre Projektkonfiguration. Es gibt einen Ordnerbereich. Stellen Sie sicher, dass der Quellordner korrekt konfiguriert ist. Aktivieren Sie die Bilderzeugung für jeden Ordner, dessen Inhalt generiert werden soll.
+
+Zunächst müssen Sie möglicherweise zusätzliche Bildordner erstellen, falls diese noch nicht vorhanden sind. Gehen Sie zu Prozesse und wählen Sie alle Prozesse aus, deren Bilder Sie generieren möchten. Führen Sie KitodoScript `action:createFolders` aus.
+
+Anschließend können Sie KitodoScript `action:generateImages folders:all images:all` ausführen. Die Bilder werden asynchron im Hintergrund generiert. Sie können den Fortschritt im Task-Manager überwachen.
+
 
 ### Workflows erstellen
 
