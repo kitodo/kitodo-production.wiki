@@ -1,3 +1,4 @@
+- [[Aktualisierungshinweise auf Kitodo.Production 3.x]]
 - [[Aktualisierungshinweise auf Kitodo.Production 2.3.0]]
 - [[Aktualisierungshinweise auf Kitodo.Production 2.2.0]]
 - [[Aktualisierungshinweise auf Kitodo.Production 2.1.0]]
