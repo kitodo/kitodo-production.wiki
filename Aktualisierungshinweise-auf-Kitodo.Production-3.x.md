@@ -1,4 +1,5 @@
 ## Übersicht
+* [Schätzung der benötigten Zeit](#schätzungen-der-benötigten-zeit)
 * [Voraussetzungen](#voraussetzungen)
 * [Vorbereitende Schritte](#vorbereitende-schritte)
     * [XStream-Dateien konvertieren](#xstream-dateien-konvertieren)
@@ -16,6 +17,18 @@
     * Workflows erstellen
     * Hierarchien erzeugen
     * Zeitungsverläufe migrieren
+
+
+## Schätzungen der benötigten Zeit
+
+Die folgenden Werte sind grobe Zusammenfassungen erlebter Zeiträume, die unter verschiedenen technischen Umständen gewonnen wurden und Ihnen eine vage Vorstellung davon geben sollen, wie lange die technischen Prozesse der Migration dauern können. Ihre eigenen Erfahrungen können jedoch abweichen.
+
+🕑 Datenbankmigration: ≈ 1 Minute je 1000 Vorgänge  
+🕑 Metadaten konvertieren: ≈ 20 Min. / 1000 Vorgänge (abweichend wurden Werte bis zu 2 Std. / 1000 Vorgänge gemeldet)  
+🕑 Indexierung: ≈ 20 Min. / 1000 Vorgänge  
+🕑 Hierarchiemigration: ≈ 1 Stunde / 1000 Vorgänge  
+🕑 Bilder generieren: 1000 Bilder / Stunde  
+🕑 Zeitungsmigration: keine Prognose bekannt
 
 
 ## Voraussetzungen
