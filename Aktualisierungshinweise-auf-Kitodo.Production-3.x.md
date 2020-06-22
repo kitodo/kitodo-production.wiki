@@ -2,12 +2,13 @@
 * [Voraussetzungen](#voraussetzungen)
 * [Vorbereitende Schritte](#vorbereitende-schritte)
     * [XStream-Dateien konvertieren](#xstream-dateien-konvertieren)
-    * Filter anlegen
+    * [Filter anlegen](#filter-anlegen)
 * [Update des Systems](#update-des-systems)
-    * Regelsätze erstellen
-    * Datenbank migrieren
-    * ElasticSearch installieren
-    * Programmdateien aktualisieren
+    * [Regelsätze erstellen](#regelsätze-erstellen)
+    * [Datenbank migrieren](#datenbank-migrieren)
+    * [ElasticSearch installieren](#elasticsearch-installieren)
+    * [ImageMagick installieren](#imagemagick-installieren)
+    * [Programmdateien aktualisieren](#programmdateien-aktualisieren)
 * [Migration der Anwendung](#migration-der-anwendung)
     * Metadaten konvertieren
     * Suchmaschinenindex aufbauen
