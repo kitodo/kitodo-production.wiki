@@ -248,7 +248,7 @@ Löschen Sie den Ordner `messages`.
 
 Kopieren Sie alle XSLT-Skripten aus `webapps/kitodo/WEB-INF/classes/xslt/` in den `xslt`-Ordner. Ersetzen Sie die vorhandenen Regelsätze durch die neu erstellten. Erstellen Sie für jeden Regelsatz eine Export-XSLT-Datei gleichen Namens (nur mit der Endung `.xsl` anstelle `.xml`). Sie können sich dabei am Beispiel `ruleset_default.xsl` orientieren.
 
-Hinterlegen Sie die `kitodo_opac.xml`-Datei aus der Config-Zip-Datei im `config`-Ordner und die XSL-Dateien aus der Zip-Datei im `xslt`-Ordner.
+Hinterlegen Sie die Dateien `kitodo_opac.xml` und `kitodo_fileFormats.xml` aus der Config-Zip-Datei im `config`-Ordner und die XSL-Dateien aus der Zip-Datei im `xslt`-Ordner.
 
 Während der Migration empfehlen wir, den Log-Level auf die Einstellung `trace` (Ablaufverfolgung) zu erhöhen. Dies führt zu einer hilfreicheren Ausgabe während der Migration. Ändern Sie beispielsweise die Datei `webapps/kitodo/WEB-INF/log4j2.xml` wie folgt:
 
