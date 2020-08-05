@@ -10,7 +10,7 @@
 
 **Aufgabe** &nbsp; Aufgaben sind die kleinsten Arbeitseinheiten, die von Production organisiert werden. Das Arbeit mit Production bedeutet üblicherweise, dass Sie sich anmelden. Anschließend wird eine Liste mit Aufgaben angezeigt, an denen gearbeitet werden muss. Sie übernehmen eine Aufgabe, führen aus was Sie in der Aufgabe tun müssen, und schließen sie dann ab.
 
-**Aufwandsschätzung** &nbsp; Vor der Softwareentwicklung wird normalerweise der Aufwand geschätzt. Hierzu gibt es mechanisierte Verfahren, die von im Voraus bekannten Parametern zu einem groben Aufwand in Stunden oder Tagen der Programmierung führen. Ein Beispiel finden Sie unter [Function-Point-Verfahren](https://de.wikipedia.org/wiki/Function-Point-Verfahren).
+**Aufwandsschätzung** &nbsp; Vor der Softwareentwicklung wird normalerweise der Aufwand geschätzt. Hierzu gibt es mechanisierte Verfahren, die von im Voraus bekannten Parametern zu einem groben Aufwand in Stunden oder Tagen der Programmierung führen. Ein Beispiel ist das [Function-Point-Verfahren](https://de.wikipedia.org/wiki/Function-Point-Verfahren).
 
 **Automatischer Schritt** &nbsp; Ein automatischer Schritt des Workflows ist ein Schritt, den das Programm automatisch ausführt und für den keine menschliche Arbeit aufgewendet werden muss.
 
@@ -116,6 +116,8 @@
 
 **`kitodo_opac.xml`** &nbsp; In dieser Datei müssen alle Datenbanken registriert sein, aus denen Daten importiert werden können.
 
+**<a name="kitodoScript">Kitodo-Script</a>** &nbsp; Der Dialog Kitodo-Skript der Vorgangsliste bietet Optionen zum Auslösen von Verwaltungsaufgaben im System. Diese Funktionalität wurde größtenteils aus praktischen Gründen für administrative Benutzer eingebaut, und zugunsten einer schnellen Bereitstellung der erforderlichen Funktion wurde auf eine ausgestaltete Benutzerschnittstelle verzichtet.
+
 **Klassifizierung** &nbsp; Während des Imports wird ermittelt, welche Art von Datensatz wir aus der Datenbank erhalten haben. Da Datenbanken diese Daten möglicherweise nicht homogen speichern, kann dies schwierig sein. Dies passiert im Import-XSLT-Skript.
 
 **Knoten <interfaceType>** &nbsp; Der Schnittstellentypknoten definiert, welche Abfragesprache eine entfernte Datenbank versteht, z.B. SRU oder Solar.
@@ -202,7 +204,9 @@
 
 **Script** &nbsp; Der Begriff „Skript“ ist mehrdeutig und wird für verschiedene Dinge verwendet, siehe [Kitodo-Script](#kitodoScript), [Skriptschritt](#skriptschritt) und [Shell-Skript](#shellScript). Es kann auch eine Sammlung von SQL-Befehlen für die Datenbank gemeint sein, oder das Schriftsystem, in dem eine geschriebene Ressource niedergeschrieben wude (z.B. lateinisch, kyrillisch, griechisch, arabisch, …).
 
-**<a name="skriptschritt">Skriptschritt</a>** Eine automatische Aufgabe im Workflow, die ein [Shell-Skript](#shellScript) ausführt.
+**<a name="shellScript">Shell-Skript</a>** &nbsp; Das Ausführen eines Shell-Skripts bietet die Möglichkeit, eine Befehlszeile (d.h. jedes Programm, das Sie über die Befehlszeile ausführen können) auf dem zugrunde liegenden Betriebssystem auszuführen. Die Befehlszeile wird mit den Berechtigungen des Benutzerkontos ausgeführt, auf dem Tomcat ausgeführt wird.
+
+**<a name="skriptschritt">Skriptschritt</a>** &nbsp; Eine automatische Aufgabe im Workflow, die ein [Shell-Skript](#shellScript) ausführt.
 
 **Software-Plattform** &nbsp; Die Plattform ist die zugrunde liegende Software, die zum Ausführen eines Programms verwendet wird. Dies ist das Betriebssystem und Zwischensoftware wie eine Java-Laufzeitumgebung oder Typo3.
 
@@ -260,7 +264,7 @@ _„Triple-Ei-F“_ (**IIIF**) &nbsp; Das internationale Rahmenwerk für die Int
 
 **X-Path-Ausdruck** &nbsp; Dies ist eine Folge von Zeichen, eine Art Programmiersprache, die auf einen bestimmten Inhalt in einer XML-Datei zeigt.
 
-**<a name="xslt">XSLT</a>** &nbsp; XSLT ist eine Computersprache, mit der beschrieben wird, wie eine XML-Datendatei (z. B. eine Tabelle) in einen anderen XML-Dialekt (z. B. eine WWW-Seite) konvertiert werden kann. Production verwendet XSLT, um Eingabedaten aus entfernten Datenbanken in das interne Datenformat umzuwandeln und interne Daten während des Exports in exportierbare Formate umzuwandeln. Sie benötigen fundierte Kenntnisse des Quellformats, des Zielformats und der XSLT-Sprache, um diese Konfigurationen zu bearbeiten.
+**<a name="xslt">XSLT</a>** &nbsp; XSLT ist eine Computersprache, mit der beschrieben wird, wie eine XML-Datendatei (z.B. eine Tabelle) in einen anderen XML-Dialekt (z.B. eine WWW-Seite) konvertiert werden kann. Production verwendet XSLT, um Eingabedaten aus entfernten Datenbanken in das interne Datenformat umzuwandeln und interne Daten während des Exports in exportierbare Formate umzuwandeln. Sie benötigen fundierte Kenntnisse des Quellformats, des Zielformats und der XSLT-Sprache, um diese Konfigurationen zu bearbeiten.
 
 **Zeitschriften** &nbsp; Zeitschriften sind dünne Bücher, normalerweise ohne Hardcover, die wiederholt zu einem bestimmten Thema veröffentlicht werden, um den Leser über dieses Thema auf dem Laufenden zu halten. In der Neuzeit, vor der Entwicklung von Film, Radio, Fernsehen oder Internet, waren sie das Hauptinstrument, um über ein spezielles Thema auf dem Laufenden zu bleiben. Dies wurde bis heute sowohl in der Wissenschaft als auch im Mainstream beibehalten, obwohl ihr Einfluss aufgrund anderer verfügbarer Medien abnimmt.
 
