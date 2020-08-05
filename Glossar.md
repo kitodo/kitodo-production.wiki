@@ -110,7 +110,7 @@
 
 **Key** &nbsp; Der Schlüssel gibt an, worum es bei einem Metadateneintrag geht. Die Metadaten werden in einer Reihe von Einträgen gespeichert, wobei jeder einen Schlüssel hat. Die Schlüssel können Dinge wie Titel, Ausgabe, Verlag, Umdrehungen pro Minute, etc. sein.
 
-**Kindvorgang** &nbps; Ein Vorgang wird als untergeordneter Prozess bezeichnet, wenn er mit einem abstrakten übergeordneten Vorgang verknüpft ist, der dann als übergeordneter Vorgang bezeichnet wird. In Production kann ein Elternteil mehrere Kinder haben, aber ein Kind kann nur einen Elternteil haben. Eltern können wiederum Kinder anderer Eltern sein und mehrstufige Hierarchien bilden.
+**Kindvorgang** &nbsp; Ein Vorgang wird als untergeordneter Prozess bezeichnet, wenn er mit einem abstrakten übergeordneten Vorgang verknüpft ist, der dann als übergeordneter Vorgang bezeichnet wird. In Production kann ein Elternteil mehrere Kinder haben, aber ein Kind kann nur einen Elternteil haben. Eltern können wiederum Kinder anderer Eltern sein und mehrstufige Hierarchien bilden.
 
 **`kitodo_config.properties`** &nbsp; Dies ist die Hauptkonfigurationsdatei der Anwendung. Sie enthält Basiskonfigurationsparameter, die während der Ausführung für die gesamte Software gelten.
 
