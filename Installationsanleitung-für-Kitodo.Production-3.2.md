@@ -267,8 +267,11 @@ Ergänzen Sie die Zeile `JAVA_OPTS`, um dem Tomcat mehr Arbeitsspeicher (4G, dav
 
     JAVA_OPTS="-Djava.awt.headless=true -XX:+UseConcMarkSweepGC -Xmx4G -XX:MaxPermSize=256m"
 
+Wenn `systemd` im `ProtectSystem`-Modus `full` oder `strict` läuft (neuere Linux-Distributionen), muss der Schreibzugriff auf die Verzeichnishierarchie unter `/usr/local/kitodo/` freigegeben werden, indem in der Datei `/etc/systemd/system/tomcat.service` im Abschnitt `[Service]` die Zeile `ReadWritePaths=/usr/local/kitodo/` hinzugefügt wird. (Die Zeile `ReadWritePaths=` wird für jeden freizugebenden Pfad wiederholt.)
+
 Starten Sie danach den Tomcat neu:
 
+    sudo systemctl daemon-reload
     sudo service tomcat8 restart
 
 Installieren Sie die Webanwendung:
