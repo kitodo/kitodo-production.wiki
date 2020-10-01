@@ -246,7 +246,7 @@ Source="$1"
 Target="$2"
 User="$3"
 
-/bin/ln –s "$Source" "$Target"
+/bin/ln -s "$Source" "$Target"
 sudo /bin/chown -R $User "$Source"
 ```
 
