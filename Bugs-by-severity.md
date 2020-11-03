@@ -1,4 +1,4 @@
-<!-- Bugs recorded up to: 3600 -->
+<!-- Bugs recorded up to: 3713 -->
 ### `10` Dangerous
 _There is a risk of life and limb or property damage, exploitable security issue or the risk of loss of work._
 
@@ -12,6 +12,7 @@ _An essential functionality of the application is not given. There is no work-ar
 * [Process link cannot be deleted (#3275)](../issues/3275)
 * [CopyData has stopped working (#3368)](../issues/3368)
 * [For process with workflow created by migration, all tasks are closed (#3569)](../issues/3569)
+* [Indexing is pausing on long index run (#3713)](../issues/3713)
 
 
 ### `8` Faulty
@@ -27,6 +28,14 @@ _A target functionality is not given._
 * [Metadata should be searchable via advanced search (#3512)](../issues/3512)
 * [Extended Search: "does not contain" option for project-search does not work (#3523)](../issues/3523)
 * [Missing notification function to all users (#3586)](../issues/3586)
+* [Missing issue title and identifier in the METS-files of issues (#3634)](../issues/3634) ✓
+* [Import breaks user interface when person has multiple roles (#3640)](../issues/3640)
+* ["Assign to next element" not available in the Erweiterter Strukturbaum (#3646)](../issues/3646)
+* [Error deleting 'project' (#3649)](../issues/3649)
+* [Don't forget metadata when changing DocType (#3664)](../issues/3664)
+* [Script task as first task is not started (#3672)](../issues/3672)
+* [Faulty script task is completed (#3673)](../issues/3673)
+* [Setting task to 'in process' via administrative action should also set processing user (#3692)](../issues/3692)
 
 
 ### `7` Inconvenient
@@ -57,9 +66,24 @@ _A target functionality is not available, but there is a work-around. Likewise: 
 * [Process title cannot be selected to copy it (#3578)](../issues/3578)
 * [Selection list missing by adding matadata for newspaper issues (#3593)](../issues/3593)
 * [TSL/ATS is formed too late (#3600)](../issues/3600)
+* [Missing search button on the process list (#3606)](../issues/3606)
+* [Use rulesets automatically (#3658)](../issues/3658)
+* [Add search slot on the user page (#3660)](../issues/3660)
+* [Allow to duplicate project across clients (#3661)](../issues/3661)
+* [Date is lost in the calendar editor (#3674)](../issues/3674)
+* [Application restart cannot occur during bulk process creation (#3677)](../issues/3677)
+* [Update display for other users on changes (#3702)](../issues/3702)
+* [Also attach the option to change to the next page above (#3703)](../issues/3703)
 
 
-### `6` Unsightly
+### `6` Fragile
+_An error is badly intercepted. A tiny incorrect operation leads to bad things._
+
+* [Remove switch to create unreachable production templates (#3311)](../issues/3311)
+* [Folder labels are not validated (#3546)](../issues/3546)
+
+
+### `5` Unsightly
 _Slipped layout, typographical errors, …_
 
 * [Keep the menu in place when the display gets small (#3309)](../issues/3309)
@@ -67,13 +91,9 @@ _Slipped layout, typographical errors, …_
 * [Duplicate notification when generating images (#3420)](../issues/3420)
 * [Misnomer: Permissions referred to as authorities (#3500)](../issues/3500)
 * [Improve reaction speed of pages with a table (#3533)](../issues/3533)
-
-
-### `5` Fragile
-_An error is badly intercepted. A small incorrect operation leads to the program crash._
-
-* [Remove switch to create unreachable production templates (#3311)](../issues/3311)
-* [Folder labels are not validated (#3546)](../issues/3546)
+* [Deleting last list element of a page does not navigate to the previous page (#3641)](../issues/3641)
+* [Duplicate 'correction message' entry in list column configuration (#3642)](../issues/3642)
+* [Wrong header in "Permissions" tab of Workflow editor (#3704)](../issues/3704)
 
 
 ### `4` At a loss
@@ -106,6 +126,15 @@ _Poor operator guidance, the meaning of input elements is not revealed, nothing 
 * [Update configuration files in the repository (#3571)](../issues/3571)
 * [Tasks in list is correction: false (#3579)](../issues/3579)
 * [Deactivate delete-button for alwaysShowing (#3589)](../issues/3589)
+* [Enable multiselect in structure trees (#3629)](../issues/3629)
+* [Improve error message if no source folder for generating images is selected (#3632)](../issues/3632)
+* [Edit user shows more projects than project list (#3648)](../issues/3648)
+* [Add permission descriptions in role editor (#3653)](../issues/3653)
+* [Help texts not translated in the workflow editor (#3654)](../issues/3654)
+* [Do not use secret subfolder ”images” for linking (#3659)](../issues/3659)
+* [After a script task has finished, the process is updated slowly (#3671)](../issues/3671)
+* [No progress in creating newspaper processes (#3676)](../issues/3676)
+* [System accepts endless workflows (#3682)](../issues/3682)
 
 
 ### `3` Opaque
@@ -144,3 +173,4 @@ _Discussion with an open outcome, no clear goal yet._
 
 * [What about the LDAP on/off switch? (#3336)](../issues/3336)
 * [How to update minor version (#3396)](../issues/3396)
+* [Indexing issue: illegal character in path (#3694)](../issues/3694)
