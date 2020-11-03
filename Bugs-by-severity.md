@@ -1,4 +1,4 @@
-<!-- Bugs recorded up to: 3713 -->
+<!-- Bugs recorded up to: 3932 -->
 ### `10` Dangerous
 _There is a risk of life and limb or property damage, exploitable security issue or the risk of loss of work._
 
@@ -13,6 +13,10 @@ _An essential functionality of the application is not given. There is no work-ar
 * [CopyData has stopped working (#3368)](../issues/3368)
 * [For process with workflow created by migration, all tasks are closed (#3569)](../issues/3569)
 * [Indexing is pausing on long index run (#3713)](../issues/3713)
+* [Calendar cannot be saved (#3722)](../issues/3722)
+* [Double setting for beginning of the year (#3741)](../issues/3741)
+* [Structure tree is not sorted correctly (#3751)](../issues/3751)
+* [Metadata editor crashes with metadata group not defined in the ruleset (#3762)](../issues/3762)
 
 
 ### `8` Faulty
@@ -36,9 +40,37 @@ _A target functionality is not given._
 * [Script task as first task is not started (#3672)](../issues/3672)
 * [Faulty script task is completed (#3673)](../issues/3673)
 * [Setting task to 'in process' via administrative action should also set processing user (#3692)](../issues/3692)
+* [VariableReplacer does not work properly in the script step (#3718)](../issues/3692)
+* [pica2kitodo_default.xsl not working with all catalogs (#3800)](../issues/3800)
+* [Configuration of metadata for year-elements (#3812)](../issues/3812)
+* [Automatic Tasks in strange state: somehow finished, but process is not propagated to next state (#3818)](../issues/3818)
+* [OPAC import replcesShelfmarksource with CatalogIDDigital (#3880)](../issues/3880)
 
 
-### `7` Inconvenient
+### `7` Fragile
+_An error is badly intercepted. A tiny incorrect operation leads to bad things._
+
+* [Remove switch to create unreachable production templates (#3311)](../issues/3311)
+* [Folder labels are not validated (#3546)](../issues/3546)
+* [Calendar editor missing confirmation when deleting blocks (#3864)](../issues/3864)
+
+
+### `6` Unsightly
+_Slipped layout, typographical errors, …_
+
+* [Keep the menu in place when the display gets small (#3309)](../issues/3309)
+* [Pages twice in create structure element dialog (#3394)](../issues/3394)
+* [Duplicate notification when generating images (#3420)](../issues/3420)
+* [Misnomer: Permissions referred to as authorities (#3500)](../issues/3500)
+* [Improve reaction speed of pages with a table (#3533)](../issues/3533)
+* [Deleting last list element of a page does not navigate to the previous page (#3641)](../issues/3641)
+* [Duplicate 'correction message' entry in list column configuration (#3642)](../issues/3642)
+* [Wrong header in "Permissions" tab of Workflow editor (#3704)](../issues/3704)
+* [Days of the week in the calendar are cut off in English (#3721)](../issues/3721)
+* [Size of metadata field does not adjust to content (#3882)](../issues/3882)
+
+
+### `5` Inconvenient
 _A target functionality is not available, but there is a work-around. Likewise: A target functionality can only be achieved with an unnecessarily high operating effort._
 
 * [Add button for everything on the migration page (#3170)](../issues/3170)
@@ -74,26 +106,14 @@ _A target functionality is not available, but there is a work-around. Likewise: 
 * [Application restart cannot occur during bulk process creation (#3677)](../issues/3677)
 * [Update display for other users on changes (#3702)](../issues/3702)
 * [Also attach the option to change to the next page above (#3703)](../issues/3703)
-
-
-### `6` Fragile
-_An error is badly intercepted. A tiny incorrect operation leads to bad things._
-
-* [Remove switch to create unreachable production templates (#3311)](../issues/3311)
-* [Folder labels are not validated (#3546)](../issues/3546)
-
-
-### `5` Unsightly
-_Slipped layout, typographical errors, …_
-
-* [Keep the menu in place when the display gets small (#3309)](../issues/3309)
-* [Pages twice in create structure element dialog (#3394)](../issues/3394)
-* [Duplicate notification when generating images (#3420)](../issues/3420)
-* [Misnomer: Permissions referred to as authorities (#3500)](../issues/3500)
-* [Improve reaction speed of pages with a table (#3533)](../issues/3533)
-* [Deleting last list element of a page does not navigate to the previous page (#3641)](../issues/3641)
-* [Duplicate 'correction message' entry in list column configuration (#3642)](../issues/3642)
-* [Wrong header in "Permissions" tab of Workflow editor (#3704)](../issues/3704)
+* [Role selection ignores client changes (#3723)](../issues/3723)
+* [Processes selection rises from the dead (#3727)](../issues/3727)
+* [ID column to short for big IDs (#3738)](../issues/3738)
+* [All processes selection should be possible for one or all table pages (#3747)](../issues/3747)
+* [Automatic meta data creation (linkage of files) (#3817)](../issues/3817)
+* [Meta data editor: At first time need to press the Save-Button twice (#3821)](../issues/3821)
+* [MetadataLock not updated when user leaves metadata editor via menu (#3860)](../issues/3860)
+* [Automatic date completion causes input problems (#3868)](../issues/3868)
 
 
 ### `4` At a loss
@@ -135,6 +155,16 @@ _Poor operator guidance, the meaning of input elements is not revealed, nothing 
 * [After a script task has finished, the process is updated slowly (#3671)](../issues/3671)
 * [No progress in creating newspaper processes (#3676)](../issues/3676)
 * [System accepts endless workflows (#3682)](../issues/3682)
+* [Roles have the same name (#3724)](../issues/3724)
+* [Rulesets of several clients must not have the same name (#3726)](../issues/3726)
+* [Export step is not completed (#3734)](../issues/3734)
+* [Active workflow can be edited (#3746)](../issues/3746)
+* [KitodoScript unaware of no selection (#3748)](../issues/3748)
+* [All tasks of prepared workflow are parallel task (#3756)](../issues/3756)
+* [Get rid of kitodo_projects.xml (#3777)](../issues/3777)
+* [Preset name when duplicating projects and process templates (#3789)](../issues/3789)
+* [Automatic task stays at 0% in task manager (#3791)](../issues/3791)
+* [Metadata editor: detail view incorrect if the size of the browser window is reduced (#3918)](../issues/3918)
 
 
 ### `3` Opaque
@@ -150,6 +180,9 @@ _Confusing program code, cleaning up necessary._
 * [Deleting a process is inefficient (#3448)](../issues/3448)
 * [Application tries to load missing resources (#3497)](../issues/3497)
 * [Missing shared interface for objects from database or index (#3540)](../issues/3540)
+* [Column indexAction not updated (#3719)](../issues/3719)
+* [Remove or repair user property configProductionDateShow (#3889)](../issues/3889)
+* [User contains JSON data where a relation should be (#3890)](../issues/3890)
 
 
 ### `2` Non-interoperable
@@ -166,6 +199,11 @@ _A completely new type of functionality is desired._
 * [Support different modules per interface simultaneously (#3154)](../issues/3154)
 * [Deleting process directory through script call (#3258)](../issues/3258)
 * [Search for ruleset name with no result (#3337)](../issues/3337)
+* [How to configure Folders for PDF (#3779)](../issues/3779)
+* [Sorting in lists (#3792)](../issues/3792)
+* [Meta data editor - validation warning (#3834)](../issues/3834)
+* [Support mets:area (#3837)](../issues/3837)
+* [Missing issue title in the METS-files of issues (#3932)](../issues/3932)
 
 
 ### `0` Conception
@@ -174,3 +212,4 @@ _Discussion with an open outcome, no clear goal yet._
 * [What about the LDAP on/off switch? (#3336)](../issues/3336)
 * [How to update minor version (#3396)](../issues/3396)
 * [Indexing issue: illegal character in path (#3694)](../issues/3694)
+* [Desktop sometimes appears incomplete in Vivaldi (#3745)](../issues/3745)
