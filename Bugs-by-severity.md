@@ -1,14 +1,18 @@
-<!-- Bugs recorded up to: 3932 -->
-### `10` Dangerous
-_There is a risk of life and limb or property damage, exploitable security issue or the risk of loss of work._
+ℹ️ As of November 3, 2020. Issues recorded up to № 4,087. ✓ = linked branch awaiting merge. ~~Solved.~~
 
+⚠️ This classification is highly subjective.
+
+### 10 Dangerous
+_A risk of life or limb, property damage, security issue or the risk of loss of work._
+
+* [Replace current mechanism to store encrypted passwords (#456)](../issues/456)
 * [Metadata editor does not create backup files (#3379)](../issues/3379)
 
 
-### `9` Unusable
+### 9 Unusable
 _An essential functionality of the application is not given. There is no work-around._
 
-* [Creating hierarchical processes uses wrong template (#3190)](../issues/3190)
+* [Migrating hierarchical processes uses wrong template (#3190)](../issues/3190)
 * [Process link cannot be deleted (#3275)](../issues/3275)
 * [CopyData has stopped working (#3368)](../issues/3368)
 * [For process with workflow created by migration, all tasks are closed (#3569)](../issues/3569)
@@ -17,9 +21,13 @@ _An essential functionality of the application is not given. There is no work-ar
 * [Double setting for beginning of the year (#3741)](../issues/3741)
 * [Structure tree is not sorted correctly (#3751)](../issues/3751)
 * [Metadata editor crashes with metadata group not defined in the ruleset (#3762)](../issues/3762)
+* [Error page did not disappear (#4026)](../issues/4026) ✓
+* [On Export: Duplication of smLink entries (#4064)](../issues/4064)
+* [Always showing multi-select metadata is not saved (#4068)](../issues/4068) ✓
+* [Multi-line single-select metadata is not saved (#4069)](../issues/4069) ✓
 
 
-### `8` Faulty
+### 8 Faulty
 _A target functionality is not given._
 
 * [Edit metadata in the task being performed (#3156)](../issues/3156)
@@ -45,9 +53,12 @@ _A target functionality is not given._
 * [Configuration of metadata for year-elements (#3812)](../issues/3812)
 * [Automatic Tasks in strange state: somehow finished, but process is not propagated to next state (#3818)](../issues/3818)
 * [OPAC import replcesShelfmarksource with CatalogIDDigital (#3880)](../issues/3880)
+* [Wildcard search does not work properly (#3938)](../issues/3938)
+* [Image derivatives of certain width (#3950)](../issues/3950) ✓
+* [There is no possibility to choose a teaser image (#4017)](../issues/4017)
 
 
-### `7` Fragile
+### 7 Fragile
 _An error is badly intercepted. A tiny incorrect operation leads to bad things._
 
 * [Remove switch to create unreachable production templates (#3311)](../issues/3311)
@@ -55,7 +66,7 @@ _An error is badly intercepted. A tiny incorrect operation leads to bad things._
 * [Calendar editor missing confirmation when deleting blocks (#3864)](../issues/3864)
 
 
-### `6` Unsightly
+### 6 Unsightly
 _Slipped layout, typographical errors, …_
 
 * [Keep the menu in place when the display gets small (#3309)](../issues/3309)
@@ -68,9 +79,13 @@ _Slipped layout, typographical errors, …_
 * [Wrong header in "Permissions" tab of Workflow editor (#3704)](../issues/3704)
 * [Days of the week in the calendar are cut off in English (#3721)](../issues/3721)
 * [Size of metadata field does not adjust to content (#3882)](../issues/3882)
+* [Wrong and alien warning message when starting export (#4019)](../issues/4019)
+* [Empty line in drop down menu (#4050)](../issues/4050) ✓
+* [Metadata with multiple options not saved without preset (#4061)](../issues/4061)
+* [Too long texts in ReadTheDocs (#4080)](../issues/4080)
 
 
-### `5` Inconvenient
+### 5 Inconvenient
 _A target functionality is not available, but there is a work-around. Likewise: A target functionality can only be achieved with an unnecessarily high operating effort._
 
 * [Add button for everything on the migration page (#3170)](../issues/3170)
@@ -114,9 +129,16 @@ _A target functionality is not available, but there is a work-around. Likewise: 
 * [Meta data editor: At first time need to press the Save-Button twice (#3821)](../issues/3821)
 * [MetadataLock not updated when user leaves metadata editor via menu (#3860)](../issues/3860)
 * [Automatic date completion causes input problems (#3868)](../issues/3868)
+* [Unnecessary OPAC search in creation of processes for periodical volumes (#3966)](../issues/3966)
+* [Make catalogue search for creating of children processes configurable (#3970)](../issues/3970)
+* [Creation of processes for newspaper issues: Depiction of button "Add metadata" (#3974)](../issues/3974)
+* [Indexing does not work (#3999)](../issues/3999)
+* [Application should start and log an error if Active MQ server cannot be reached (#4029)](../issues/4029) ✓
+* [Complaint about missing SVG when duplicating workflow (#4034)](../issues/4034)
+* [Changes in "Sub-folders and METS file groups" cannot be saved (#4067)](../issues/4067)
 
 
-### `4` At a loss
+### 4 At a loss
 _Poor operator guidance, the meaning of input elements is not revealed, nothing seems to happen when a function is triggered (if the function actually works). Likewise: No error message in the event of an error, it gives the impression that the function_ has worked _where it did not._
 
 * [Missing ruleset files (#3137)](../issues/3137)
@@ -165,9 +187,19 @@ _Poor operator guidance, the meaning of input elements is not revealed, nothing 
 * [Preset name when duplicating projects and process templates (#3789)](../issues/3789)
 * [Automatic task stays at 0% in task manager (#3791)](../issues/3791)
 * [Metadata editor: detail view incorrect if the size of the browser window is reduced (#3918)](../issues/3918)
+* [Re-opening closed child processes does not update the state of potentially closed parent process (#3957)](../issues/3957)
+* [SqlExceptionHelper - Connections could not be acquired from the underlying database! (#3997)](../issues/3997)
+* [Schema-validation: missing table [client_x_listColumn] (#3998)](../issues/3998)
+* [Show errors when creating symbolic links (#4015)](../issues/4015)
+* [script_createSymLink.sh with wrong content in release (#4016)](../issues/4016)
+* [Remove METS PURL and CONTENTIDS from project settings (#4018)](../issues/4018)
+* [Structure tree should show image number (or name), not internal order number (#4038)](../issues/4038)
+* [Unhelpful error message on error in ruleset XML (#4073)](../issues/4073) ✓
+* [Not filled DialogBox in Metadata-Editor "Validate" (#4081)](../issues/4081)
+* [Not filled dialog box when pressing "Import to DMS" (#4082)](../issues/4082)
 
 
-### `3` Opaque
+### 3 Opaque
 _Confusing program code, cleaning up necessary._
 
 * [Change the way the Elasticsearch index is addressed (#3153)](../issues/3153)
@@ -183,16 +215,18 @@ _Confusing program code, cleaning up necessary._
 * [Column indexAction not updated (#3719)](../issues/3719)
 * [Remove or repair user property configProductionDateShow (#3889)](../issues/3889)
 * [User contains JSON data where a relation should be (#3890)](../issues/3890)
+* [Clean up lists implementation in Hibernate (#3934)](../issues/3934)
+* [Tests failing because of deleted mets.xml file (#3939)](../issues/3939)
+* [Misnomer: Rename ConfigCore and ParameterCore (#4032)](../issues/4032)
 
 
-### `2` Non-interoperable
+### 2 Non-interoperable
 _An in-house solution is used where a standard solution could be used._
 
-* [Replace current mechanism to store encrypted passwords (#456)](../issues/456)
 * [Support image processing by an image server (#3371)](../issues/3371)
 
 
-### `1` New feature
+### 1 New feature
 _A completely new type of functionality is desired._
 
 * [Save filter settings per user (#25)](../issues/25)
@@ -204,12 +238,14 @@ _A completely new type of functionality is desired._
 * [Meta data editor - validation warning (#3834)](../issues/3834)
 * [Support mets:area (#3837)](../issues/3837)
 * [Missing issue title in the METS-files of issues (#3932)](../issues/3932)
+* [Enable individual users are authenticated against database even when LDAP is on (#4014)](../issues/4014)
 
 
-### `0` Conception
+### 0 Conception
 _Discussion with an open outcome, no clear goal yet._
 
 * [What about the LDAP on/off switch? (#3336)](../issues/3336)
 * [How to update minor version (#3396)](../issues/3396)
 * [Indexing issue: illegal character in path (#3694)](../issues/3694)
 * [Desktop sometimes appears incomplete in Vivaldi (#3745)](../issues/3745)
+* [Shouldn't the "unstructured media" be labeled with the doctype? (#4039)](../issues/4039)
