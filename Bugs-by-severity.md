@@ -1,4 +1,4 @@
-<!-- Bugs recorded up to: 3478 -->
+<!-- Bugs recorded up to: 3600 -->
 ### `10` Dangerous
 _There is a risk of life and limb or property damage, exploitable security issue or the risk of loss of work._
 
@@ -11,6 +11,7 @@ _An essential functionality of the application is not given. There is no work-ar
 * [Creating hierarchical processes uses wrong template (#3190)](../issues/3190)
 * [Process link cannot be deleted (#3275)](../issues/3275)
 * [CopyData has stopped working (#3368)](../issues/3368)
+* [For process with workflow created by migration, all tasks are closed (#3569)](../issues/3569)
 
 
 ### `8` Faulty
@@ -22,6 +23,10 @@ _A target functionality is not given._
 * [Advanced search’s task status filter not working (#3341)](../issues/3341)
 * [Incomplete validation by creation of new processes (#3403)](../issues/3403)
 * [Generation of “TSL/ATS” for volumes of multivolume works without title (#3408)](../issues/3408)
+* [Add new InsertionPosition for structural elements in metadata editor (#3486)](../issues/3486)
+* [Metadata should be searchable via advanced search (#3512)](../issues/3512)
+* [Extended Search: "does not contain" option for project-search does not work (#3523)](../issues/3523)
+* [Missing notification function to all users (#3586)](../issues/3586)
 
 
 ### `7` Inconvenient
@@ -42,6 +47,16 @@ _A target functionality is not available, but there is a work-around. Likewise: 
 * [Missing TSL/ATS in parent process of multivolume work (#3463)](../issues/3463)
 * [Focused PF components block other PF components (#3472)](../issues/3472)
 * [Leaving pages unstructured needs always a retry of the moving action in the structure tree (#3476)](../issues/3476)
+* [MetadataEditor: Title metadata not updated on change/blur (#3501)](../issues/3501)
+* [Make "Extended Search" more visible (#3519)](../issues/3519)
+* [Combination of "process data" and "process metadata" for creation of a new process (#3529)](../issues/3529)
+* [Unsorted file links in the METS file (#3543)](../issues/3543)
+* [Default values in kitodo_opac.xml (#3561)](../issues/3561)
+* [Pagination popup impedes pagination (#3572)](../issues/3572)
+* [Cumbersome to view workflow details (#3576)](../issues/3576)
+* [Process title cannot be selected to copy it (#3578)](../issues/3578)
+* [Selection list missing by adding matadata for newspaper issues (#3593)](../issues/3593)
+* [TSL/ATS is formed too late (#3600)](../issues/3600)
 
 
 ### `6` Unsightly
@@ -50,12 +65,15 @@ _Slipped layout, typographical errors, …_
 * [Keep the menu in place when the display gets small (#3309)](../issues/3309)
 * [Pages twice in create structure element dialog (#3394)](../issues/3394)
 * [Duplicate notification when generating images (#3420)](../issues/3420)
+* [Misnomer: Permissions referred to as authorities (#3500)](../issues/3500)
+* [Improve reaction speed of pages with a table (#3533)](../issues/3533)
 
 
 ### `5` Fragile
 _An error is badly intercepted. A small incorrect operation leads to the program crash._
 
 * [Remove switch to create unreachable production templates (#3311)](../issues/3311)
+* [Folder labels are not validated (#3546)](../issues/3546)
 
 
 ### `4` At a loss
@@ -81,6 +99,14 @@ _Poor operator guidance, the meaning of input elements is not revealed, nothing 
 * [Inconsistent information about export in the taskmanager (#3440)](../issues/3440)
 * [Mandatory fields are not marked (#3450)](../issues/3450)
 * [Help text is missing (#3478)](../issues/3478)
+* [Edit permissions inconsistent (#3490)](../issues/3490)
+* [White page if ElasticSearch cannot be reached (#3496)](../issues/3496)
+* [Adjustments on filter menu "Add filter" (#3511)](../issues/3511)
+* [Provide XSD file for kitodo_opac.xml (#3555)](../issues/3555)
+* [Update configuration files in the repository (#3571)](../issues/3571)
+* [Tasks in list is correction: false (#3579)](../issues/3579)
+* [Deactivate delete-button for alwaysShowing (#3589)](../issues/3589)
+
 
 ### `3` Opaque
 _Confusing program code, cleaning up necessary._
@@ -93,6 +119,8 @@ _Confusing program code, cleaning up necessary._
 * [Replace short variable names (#3331)](../issues/3331)
 * [Simplify properties of processes (#3335)](../issues/3335)
 * [Deleting a process is inefficient (#3448)](../issues/3448)
+* [Application tries to load missing resources (#3497)](../issues/3497)
+* [Missing shared interface for objects from database or index (#3540)](../issues/3540)
 
 
 ### `2` Non-interoperable
