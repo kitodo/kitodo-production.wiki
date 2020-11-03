@@ -1,4 +1,4 @@
-<!-- Bugs recorded up to: 3,400 -->
+<!-- Bugs recorded up to: 3478 -->
 ### `10` Dangerous
 _There is a risk of life and limb or property damage, exploitable security issue or the risk of loss of work._
 
@@ -20,9 +20,11 @@ _A target functionality is not given._
 * [Allow configuration of acquisition stage per workflow step (#3155)](../issues/3154)
 * [Show existence of images in process list (#3292)](../issues/3292)
 * [Advanced search’s task status filter not working (#3341)](../issues/3341)
+* [Incomplete validation by creation of new processes (#3403)](../issues/3403)
+* [Generation of “TSL/ATS” for volumes of multivolume works without title (#3408)](../issues/3408)
 
 
-### `7` Sluggish
+### `7` Inconvenient
 _A target functionality is not available, but there is a work-around. Likewise: A target functionality can only be achieved with an unnecessarily high operating effort._
 
 * [Add button for everything on the migration page (#3170)](../issues/3170)
@@ -35,6 +37,11 @@ _A target functionality is not available, but there is a work-around. Likewise: 
 * [Allow to save changes to the project immediately (#3346)](../issues/3346)
 * [Folder properties not visible when locked for changes (#3384)](../issues/3384)
 * [Metadata editor is small after many mistakes (#3392)](../issues/3392)
+* [Automatic recognition of multivolume works (#3407)](../issues/3407)
+* [Order of structure elements by adding a new docstruct (#3413)](../issues/3413)
+* [Missing TSL/ATS in parent process of multivolume work (#3463)](../issues/3463)
+* [Focused PF components block other PF components (#3472)](../issues/3472)
+* [Leaving pages unstructured needs always a retry of the moving action in the structure tree (#3476)](../issues/3476)
 
 
 ### `6` Unsightly
@@ -42,6 +49,7 @@ _Slipped layout, typographical errors, …_
 
 * [Keep the menu in place when the display gets small (#3309)](../issues/3309)
 * [Pages twice in create structure element dialog (#3394)](../issues/3394)
+* [Duplicate notification when generating images (#3420)](../issues/3420)
 
 
 ### `5` Fragile
@@ -70,7 +78,9 @@ _Poor operator guidance, the meaning of input elements is not revealed, nothing 
 * [On desktop, projects list is incomplete (#3388)](../issues/3388)
 * [Misleading error if import returns no docType (#3389)](../issues/3389)
 * [Generate process title results in error (#3390)](../issues/3390)
-
+* [Inconsistent information about export in the taskmanager (#3440)](../issues/3440)
+* [Mandatory fields are not marked (#3450)](../issues/3450)
+* [Help text is missing (#3478)](../issues/3478)
 
 ### `3` Opaque
 _Confusing program code, cleaning up necessary._
@@ -82,6 +92,7 @@ _Confusing program code, cleaning up necessary._
 * [Selenium tests link existing processes / delete link (#3330)](../issues/3330)
 * [Replace short variable names (#3331)](../issues/3331)
 * [Simplify properties of processes (#3335)](../issues/3335)
+* [Deleting a process is inefficient (#3448)](../issues/3448)
 
 
 ### `2` Non-interoperable
