@@ -6,7 +6,7 @@
 _A risk of life or limb, property damage, security issue or the risk of loss of work._
 
 * [Replace current mechanism to store encrypted passwords (#456)](../issues/456)
-* [Metadata editor does not create backup files (#3379)](../issues/3379)
+* [Metadata editor does not create backup files (#3379)](../issues/3379) ✓
 
 
 ### 9 Unusable
