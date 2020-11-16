@@ -7,8 +7,8 @@ In der Anwenderdokumentation der _Staats- und Universitätsbibliothek Hamburg Ca
 - Kitodo.Production 1.11.2 seit April 2016 im Einsatz
 - Digitalisierung von Druckschriften (Monographien, Mehrbändige Werke, Zeitschriften, Zeitungen), Handschriften, Nachlassmaterial und Graphik 
 - Anzahl Vorgänge (Mai 2016): 221.190 (davon 199.530 Zeitungsvorgänge)
-- Präsentation: Kitodo.Presentation ([https://github.com/kitodo/kitodo-presentation](https://github.com/kitodo/kitodo-presentation))
-- URL der Digitalisierten Sammlungen: [http://digitalisate.sub.uni-hamburg.de](http://digitalisate.sub.uni-hamburg.de)
+- Präsentation Digitale Sammlungen: Kitodo.Presentation 2.3.1 ([https://github.com/kitodo/kitodo-presentation](https://github.com/kitodo/kitodo-presentation))
+- URL der Digitalen Sammlungen: [http://digitalisate.sub.uni-hamburg.de](http://digitalisate.sub.uni-hamburg.de)
 - OAI-Schnittstelle: [http://digitalisate.sub.uni-hamburg.de/oai](http://digitalisate.sub.uni-hamburg.de/oai)
 
 ---
