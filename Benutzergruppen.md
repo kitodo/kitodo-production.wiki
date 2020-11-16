@@ -8,6 +8,7 @@ Die Benennung der Benutzergruppen ist vom Anwender frei wählbar, sollte aber in
 Beispiele für Benutzergruppen in der SLUB: 
 
 * Administration
+* Archivierung
 * Imagenachbearbeitung
 * Import DMS
 * LZA Validierung
