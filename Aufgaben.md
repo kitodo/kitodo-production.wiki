@@ -27,14 +27,15 @@ Zum Beispiel:
 
 In der SLUB werden hauptsächlich folgende Aufgaben verwendet: 
 
-* Anlegen eines Vorganges
-* Scannen
-* LZA Validierung
-* Erfassen der Meta- und Strukturdaten 
-* OCR
-* Export / Import in das DMS
+1. Anlegen eines Vorganges
+2. Scannen
+3. LZA Validierung nach Scannen
+4. Erfassen der Meta- und Strukturdaten
+5. LZA Validierung vor Export
+6. OCR durchführen
+7. Export / Import in das DMS
+8. Archivierung LZA SLUB
 
-OCR wird nur bei bei bestimmten Projekten verwendet. Wenn eine OCR nicht geplant ist (zum Beispiel bei Handschriften), wird die Aufgabe nicht vergeben. 
 
 # Weitere Informationen
 * Tutorial: [Produktionsvorlage anlegen und Workflow definieren](https://github.com/kitodo/kitodo-tutorials/blob/master/kitodo2/04_produktionsvorlage-anlegen-und-workflow-definieren.md)
