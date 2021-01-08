@@ -1,4 +1,4 @@
-ℹ️ As of January 7, 2021. Issues recorded up to № 4,087. ✓ = linked branch awaiting merge.
+ℹ️ As of January 7, 2021. Issues recorded up to № 4,130. ✓ = linked branch awaiting merge.
 
 ⚠️ This classification is highly subjective.
 
