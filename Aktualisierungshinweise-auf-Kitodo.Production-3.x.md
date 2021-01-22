@@ -4,7 +4,6 @@
 * [Vorbereitende Schritte](#vorbereitende-schritte)
     * [XStream-Dateien konvertieren](#xstream-dateien-konvertieren)
     * [Metadaten in Zeitungsvorgängen verschieben](#metadaten-in-zeitungsvorgängen-verschieben)
-    * [Filter anlegen](#filter-anlegen)
 * [Update des Systems](#update-des-systems)
     * [Regelsätze erstellen](#regelsätze-erstellen)
     * [Datenbank migrieren](#datenbank-migrieren)
@@ -52,13 +51,6 @@ In mehreren Einrichtungen wurden beim Anlegen von Zeitungsvorgängen in Producti
 Die Systax der `action:copyData` unterscheidet sich leicht von den anderen KitodoScript-Aktionen. Die Regeln werden direkt hinter dem Kommando ohne ein Präfix und ohne umschließende Anführungszeichen angegeben. Beispiel:
 
     action:copyData /PublicationYear[0]/PublicationMonth[*]/PublicationDay[*]/Issue@DatePublished \=format "%1$04d-%2$02d-%3$02d" #1@TitleDocMain #2@TitleDocMainShort #3@TitleDocMainShort
-
-
-### Filter anlegen
-
-Dies ist ein eher hypothetischer Schritt für ein System mit Live-Daten, aber bei einem Testaufbau können Sie Probleme damit haben. Vor dem Merge des [entsprechenden Fixes](https://github.com/kitodo/kitodo-production/pull/3201) schlägt die Datenbankmigration fehl, wenn kein Benutzer einen gespeicherten Filter hat.
-
-Gehen Sie zur Vorgangsliste. Wenn die Filterliste leer ist, speichern Sie einen Filter.
 
 
 ## Update des Systems
