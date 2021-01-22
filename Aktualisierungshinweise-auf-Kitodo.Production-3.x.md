@@ -3,7 +3,7 @@
 * [Voraussetzungen](#voraussetzungen)
 * [Vorbereitende Schritte](#vorbereitende-schritte)
     * [XStream-Dateien konvertieren](#xstream-dateien-konvertieren)
-    * [Metadaten in Zeitungsvorgängen verschieben](#metadaten-in-zeitungsvorg%C3%A4ngen-verschieben}
+    * [Metadaten in Zeitungsvorgängen verschieben](#metadaten-in-zeitungsvorgängen-verschieben)
     * [Filter anlegen](#filter-anlegen)
 * [Update des Systems](#update-des-systems)
     * [Regelsätze erstellen](#regelsätze-erstellen)
