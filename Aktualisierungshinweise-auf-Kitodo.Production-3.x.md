@@ -3,6 +3,7 @@
 * [Voraussetzungen](#voraussetzungen)
 * [Vorbereitende Schritte](#vorbereitende-schritte)
     * [XStream-Dateien konvertieren](#xstream-dateien-konvertieren)
+    * [Metadaten in Zeitungsvorgängen verschieben](#metadaten-in-zeitungsvorg%C3%A4ngen-verschieben}
     * [Filter anlegen](#filter-anlegen)
 * [Update des Systems](#update-des-systems)
     * [Regelsätze erstellen](#regelsätze-erstellen)
@@ -42,6 +43,11 @@ Diese Anleitung setzt voraus, dass Sie Ihr System zuerst auf [Version 2.3](../re
 Die Production-Version 2.3 unterstützte zwei verschiedene interne Dateiformate: METS und XStream. Version 3.2 unterstützt nur METS. Daher müssen Sie Ihre Version 2.3 verwenden, um zuvor alle internen XStream-Dateien in METS-Dateien zu konvertieren.
 
 Gehen Sie dazu zu den Projekteinstellungen und ändern Sie die interne Formateinstellung in METS. Wählen Sie dann alle Vorgänge dieses Projekts aus und führen Sie KitodoScript `action:rewriteProcessMetadata` aus.
+
+
+### Metadaten in Zeitungsvorgängen verschieben
+
+In mehreren Einrichtungen wurden beim Anlegen von Zeitungsvorgängen in Production 2 Metadaten, die für die Ausgaben relevant sind, auf der obersten Ebene (im `topstruct`, z.B. `Newspaper`) oder auf der ersten Unterebene (im `firstchild`, also auf der Jahresebene, z.B. `NewspaperYear`) abgelegt und werden beim Export der Vorgänge mittels copyData-Ausdrücken an die richtige Stelle kopiert. copyData-Ausdrücke stehen in Production 3 in dieser Form nicht mehr zur Verfügung. Daher müssen Sie, wenn Sie betroffen sind, die Metadaten noch in Production 2 vor der Migration mit der KitodoScript `action:copyData` an die gewünschte Stelle innerhalb der Zeitungsvorgänge verschieben.
 
 
 ### Filter anlegen
