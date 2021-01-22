@@ -49,6 +49,10 @@ Gehen Sie dazu zu den Projekteinstellungen und ändern Sie die interne Formatein
 
 In mehreren Einrichtungen wurden beim Anlegen von Zeitungsvorgängen in Production 2 Metadaten, die für die Ausgaben relevant sind, auf der obersten Ebene (im `topstruct`, z.B. `Newspaper`) oder auf der ersten Unterebene (im `firstchild`, also auf der Jahresebene, z.B. `NewspaperYear`) abgelegt und werden beim Export der Vorgänge mittels copyData-Ausdrücken an die richtige Stelle kopiert. copyData-Ausdrücke stehen in Production 3 in dieser Form nicht mehr zur Verfügung. Daher müssen Sie, wenn Sie betroffen sind, die Metadaten noch in Production 2 vor der Migration mit der KitodoScript `action:copyData` an die gewünschte Stelle innerhalb der Zeitungsvorgänge verschieben.
 
+Die Systax der `action:copyData` unterscheidet sich leicht von den anderen KitodoScript-Aktionen. Die Regeln werden direkt hinter dem Kommando ohne ein Präfix und ohne umschließende Anführungszeichen angegeben. Beispiel:
+
+    action:copyData /PublicationYear[0]/PublicationMonth[*]/PublicationDay[*]/Issue@DatePublished \=format "%1$04d-%2$02d-%3$02d" #1@TitleDocMain #2@TitleDocMainShort #3@TitleDocMainShort
+
 
 ### Filter anlegen
 
