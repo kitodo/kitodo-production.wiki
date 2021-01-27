@@ -1,4 +1,4 @@
-ℹ️ As of January 7, 2021. Issues recorded up to № 4,130. ✓ = linked branch awaiting merge.
+ℹ️ As of January 27, 2021. Issues recorded up to № 4,168. ✓ = linked branch awaiting merge.
 
 ⚠️ This classification is highly subjective.
 
@@ -27,7 +27,7 @@ _An essential functionality of the application is not given. There is no work-ar
 
 
 ### 8 Faulty
-_A target functionality is not given._
+_A target functionality is not given or behaves wrong._
 
 * [Edit metadata in the task being performed (#3156)](/kitodo/kitodo-production/issues/3156) <kbd>tasks</kbd>
 * [Allow configuration of acquisition stage per workflow step (#3155)](/kitodo/kitodo-production/issues/3154) <kbd>tasks</kbd>
@@ -55,15 +55,19 @@ _A target functionality is not given._
 * [There is no possibility to choose a teaser image (#4017)](/kitodo/kitodo-production/issues/4017) <kbd>metadata editor</kbd>
 * [Limitation of processes in the excel file (#4099)](/kitodo/kitodo-production/issues/4099) <kbd>statistics</kbd>
 * [Difficult to tell if someone is active (#4129)](/kitodo/kitodo-production/issues/4129) <kbd>session management</kbd>
+* [When saving a copied project, additional production templates are linked (#4150)](/kitodo/kitodo-production/issues/4150) <kbd>business objects</kbd>
+* [Production templates deleted from a project cannot be added again (#4152)](/kitodo/kitodo-production/issues/4152) <kbd>business objects</kbd>
+* [The same page can only be linked to two chapters (#4155)](/kitodo/kitodo-production/issues/4155) <kbd>metadata editor</kbd>
 
 
 ### 7 Fragile
-_An error is badly intercepted. A tiny incorrect operation leads to bad things._
+_An error is badly intercepted. A tiny incorrect operation leads to incredibly bad things._
 
 * [Remove switch to create unreachable production templates (#3311)](/kitodo/kitodo-production/issues/3311) <kbd>business objects</kbd>
 * [Folder labels are not validated (#3546)](/kitodo/kitodo-production/issues/3546) <kbd>business objects</kbd>
 * [Calendar editor missing confirmation when deleting blocks (#3864)](/kitodo/kitodo-production/issues/3864) <kbd>calendar hierarchies</kbd>
 * [Support setting type of the physical structure tree root (#4097)](/kitodo/kitodo-production/issues/4097) <kbd>metadata editor</kbd>
+* [Inconsistent creation of processes in the event of errors (#4154)](/kitodo/kitodo-production/issues/4154) <kbd>process creation</kbd>
 
 
 ### 6 Unsightly
@@ -71,7 +75,7 @@ _Slipped layout, typographical errors, …_
 
 * [Keep the menu in place when the display gets small (#3309)](/kitodo/kitodo-production/issues/3309) <kbd>layout</kbd>
 * [Pages twice in create structure element dialog (#3394)](/kitodo/kitodo-production/issues/3394) <kbd>metadata editor</kbd>
-* [Duplicate notification when generating images (#3420)](/kitodo/kitodo-production/issues/3420) <kbd>usability</kbd>
+* [Duplicate notification when generating images (#3420)](/kitodo/kitodo-production/issues/3420)
 * [Misnomer: Permissions referred to as authorities (#3500)](/kitodo/kitodo-production/issues/3500) <kbd>text</kbd>
 * [Improve reaction speed of pages with a table (#3533)](/kitodo/kitodo-production/issues/3533) <kbd>list view</kbd> <kbd>performance</kbd>
 * [Deleting last list element of a page does not navigate to the previous page (#3641)](/kitodo/kitodo-production/issues/3641) <kbd>list view</kbd>
@@ -79,10 +83,12 @@ _Slipped layout, typographical errors, …_
 * [Wrong header in "Permissions" tab of Workflow editor (#3704)](/kitodo/kitodo-production/issues/3704) <kbd>workflow editor</kbd>
 * [Days of the week in the calendar are cut off in English (#3721)](/kitodo/kitodo-production/issues/3721) <kbd>layout</kbd>
 * [Size of metadata field does not adjust to content (#3882)](/kitodo/kitodo-production/issues/3882) <kbd>layout</kbd>
-* [Wrong and alien warning message when starting export (#4019)](/kitodo/kitodo-production/issues/4019) <kbd>usability</kbd>
+* [Wrong and alien warning message when starting export (#4019)](/kitodo/kitodo-production/issues/4019)
 * [Metadata with multiple options not saved without preset (#4061)](/kitodo/kitodo-production/issues/4061) <kbd>editor</kbd>
 * [Too long texts in ReadTheDocs (#4080)](/kitodo/kitodo-production/issues/4080) <kbd>documentation</kbd>
-* [Make folder settings a page (#4088)](/kitodo/kitodo-production/issues/4088) <kbd>usability</kbd>
+* [Make folder settings a page (#4088)](/kitodo/kitodo-production/issues/4088)
+* [Misnomer: Tenants referred to as clients (#4139)](/kitodo/kitodo-production/issues/4139)
+* [Deleted projects showing greyed-out in production template settings (#4153)](/kitodo/kitodo-production/issues/4139) <kbd>business objects</kbd>
 
 
 ### 5 Inconvenient
@@ -93,37 +99,37 @@ _A target functionality is not available, but there is a work-around. Likewise: 
 * [Remember sort order of the process list (#3293)](/kitodo/kitodo-production/issues/3293) <kbd>list view</kbd>
 * [Optimize the performance of series migration (#3300)](/kitodo/kitodo-production/issues/3300) <kbd>migration</kbd> <kbd>performance</kbd>
 * [Make calendar editor change year on 'enter' press (#3305)](/kitodo/kitodo-production/issues/3305) <kbd>calendar hierarchies</kbd>
-* [Reports successful export only once (#3316)](/kitodo/kitodo-production/issues/3316) <kbd>usability</kbd>
+* [Reports successful export only once (#3316)](/kitodo/kitodo-production/issues/3316)
 * [Kitodo script for adding images to the meta file (#3333)](/kitodo/kitodo-production/issues/3333) <kbd>workflow engine</kbd>
-* [Allow to save changes to the project immediately (#3346)](/kitodo/kitodo-production/issues/3346) <kbd>usability</kbd>
-* [Folder properties not visible when locked for changes (#3384)](/kitodo/kitodo-production/issues/3384) <kbd>usability</kbd>
+* [Allow to save changes to the project immediately (#3346)](/kitodo/kitodo-production/issues/3346)
+* [Folder properties not visible when locked for changes (#3384)](/kitodo/kitodo-production/issues/3384)
 * [Metadata editor is small after many mistakes (#3392)](/kitodo/kitodo-production/issues/3392) <kbd>layout</kbd>
 * [Automatic recognition of multivolume works (#3407)](/kitodo/kitodo-production/issues/3407) <kbd>import</kbd>
 * [Order of structure elements by adding a new docstruct (#3413)](/kitodo/kitodo-production/issues/3413) <kbd>metadata editor</kbd>
 * [Missing TSL/ATS in parent process of multivolume work (#3463)](/kitodo/kitodo-production/issues/3463) <kbd>import</kbd>
-* [Focused PF components block other PF components (#3472)](/kitodo/kitodo-production/issues/3472) <kbd>usability</kbd>
+* [Focused PF components block other PF components (#3472)](/kitodo/kitodo-production/issues/3472)
 * [Leaving pages unstructured needs always a retry of the moving action in the structure tree (#3476)](/kitodo/kitodo-production/issues/3476) <kbd>metadata editor</kbd>
 * [Title metadata not updated on change/blur (#3501)](/kitodo/kitodo-production/issues/3501) <kbd>metadata editor</kbd>
-* [Make "Extended Search" more visible (#3519)](/kitodo/kitodo-production/issues/3519) <kbd>usability</kbd>
+* [Make "Extended Search" more visible (#3519)](/kitodo/kitodo-production/issues/3519)
 * [Combination of "process data" and "process metadata" for creation of a new process (#3529)](/kitodo/kitodo-production/issues/3529) <kbd>process creation</kbd>
 * [Default values in kitodo_opac.xml (#3561)](/kitodo/kitodo-production/issues/3561) <kbd>import</kbd>
 * [Pagination popup impedes pagination (#3572)](/kitodo/kitodo-production/issues/3572) <kbd>metadata editor</kbd>
-* [Cumbersome to view workflow details (#3576)](/kitodo/kitodo-production/issues/3576) <kbd>usability</kbd>
-* [Process title cannot be selected to copy it (#3578)](/kitodo/kitodo-production/issues/3578) <kbd>usability</kbd>
+* [Cumbersome to view workflow details (#3576)](/kitodo/kitodo-production/issues/3576)
+* [Process title cannot be selected to copy it (#3578)](/kitodo/kitodo-production/issues/3578)
 * [Selection list missing by adding matadata for newspaper issues (#3593)](/kitodo/kitodo-production/issues/3593) <kbd>calendar hierarchies</kbd>
 * [TSL/ATS is formed too late (#3600)](/kitodo/kitodo-production/issues/3600) <kbd>import</kbd>
-* [Missing search button on the process list (#3606)](/kitodo/kitodo-production/issues/3606) <kbd>usability</kbd>
+* [Missing search button on the process list (#3606)](/kitodo/kitodo-production/issues/3606)
 * [Use rulesets automatically (#3658)](/kitodo/kitodo-production/issues/3658) <kbd>business objects</kbd>
 * [Allow to duplicate project across clients (#3661)](/kitodo/kitodo-production/issues/3661) <kbd>multitenancy</kbd>
 * [Date is lost in the calendar editor (#3674)](/kitodo/kitodo-production/issues/3674) <kbd>calendar hierarchies</kbd>
 * [Application restart cannot occur during bulk process creation (#3677)](/kitodo/kitodo-production/issues/3677) <kbd>administrability</kbd>
-* [Update display for other users on changes (#3702)](/kitodo/kitodo-production/issues/3702) <kbd>usability</kbd>
-* [Also attach the option to change to the next page above (#3703)](/kitodo/kitodo-production/issues/3703) <kbd>usability</kbd>
-* [Role selection ignores client changes (#3723)](/kitodo/kitodo-production/issues/3723) <kbd>usability</kbd>
+* [Update display for other users on changes (#3702)](/kitodo/kitodo-production/issues/3702)
+* [Also attach the option to change to the next page above (#3703)](/kitodo/kitodo-production/issues/3703)
+* [Role selection ignores client changes (#3723)](/kitodo/kitodo-production/issues/3723)
 * [Processes selection rises from the dead (#3727)](/kitodo/kitodo-production/issues/3727) <kbd>list view</kbd>
 * [ID column to short for big IDs (#3738)](/kitodo/kitodo-production/issues/3738) <kbd>layout</kbd>
-* [All processes selection should be possible for one or all table pages (#3747)](/kitodo/kitodo-production/issues/3747) <kbd>usability</kbd>
-* [Automatic meta data creation (linkage of files) (#3817)](/kitodo/kitodo-production/issues/3817) <kbd>usability</kbd>
+* [All processes selection should be possible for one or all table pages (#3747)](/kitodo/kitodo-production/issues/3747)
+* [Automatic meta data creation (linkage of files) (#3817)](/kitodo/kitodo-production/issues/3817)
 * [Meta data editor: At first time need to press the Save-Button twice (#3821)](/kitodo/kitodo-production/issues/3821)
 * [MetadataLock not updated when user leaves metadata editor via menu (#3860)](/kitodo/kitodo-production/issues/3860)
 * [Automatic date completion causes input problems (#3868)](/kitodo/kitodo-production/issues/3868)
@@ -137,6 +143,12 @@ _A target functionality is not available, but there is a work-around. Likewise: 
 * [Default sorting in list should be alphabetical by first column (#4101)](/kitodo/kitodo-production/issues/4101)
 * [Error displaying images with filenames containing non-ascii characters in MetdataEditor (#4123)](/kitodo/kitodo-production/issues/4123)
 * [When filtering lists, their "FirstRow" is not reset (#4132)](/kitodo/kitodo-production/issues/4132)
+* [User list: No distinction between enabled and disabled users (#4140)](/kitodo/kitodo-production/issues/4140)
+* [Folder usage is lost when copying a project (#4149)](/kitodo/kitodo-production/issues/4149)
+* [The text disappears when the correction message is switched on (#4156)](/kitodo/kitodo-production/issues/4156)
+* [Export to DMS should show validation errors immediately (#4164)](/kitodo/kitodo-production/issues/4164)
+* [Compact individual metadata entries in the newspaper editor (#4165)](/kitodo/kitodo-production/issues/4165)
+* [Export fails when using XSLT 2.0 (#4167)](/kitodo/kitodo-production/issues/4165) ✓ <kbd>administrability</kbd>
 
 
 ### 4 At a loss
@@ -199,6 +211,10 @@ _Poor operator guidance, the meaning of input elements is not revealed, nothing 
 * [Not filled DialogBox in Metadata-Editor "Validate" (#4081)](/kitodo/kitodo-production/issues/4081)
 * [Not filled dialog box when pressing "Import to DMS" (#4082)](/kitodo/kitodo-production/issues/4082)
 * [UI crashes when loading ruleset fails (#4131)](/kitodo/kitodo-production/issues/4131)
+* [Show task list after correction step (#4158)](/kitodo/kitodo-production/issues/4158)
+* [In the pagination dialog, set value of the first selected page (#4160)](/kitodo/kitodo-production/issues/4160)
+* [Page list in the pagination dialog is not updated (#4161)](/kitodo/kitodo-production/issues/4161)
+* [Added image appears in an unexpected position in the structure tree (#4162)](/kitodo/kitodo-production/issues/4162)
 
 
 ### 3 Opaque
@@ -222,6 +238,7 @@ _Confusing program code, cleaning up necessary._
 * [Misnomer: Rename ConfigCore and ParameterCore (#4032)](/kitodo/kitodo-production/issues/4032)
 * [Use primitives for null checks (#4087)](/kitodo/kitodo-production/issues/4087)
 * [Change all table names to consist of lowercase letters only (#4130)](/kitodo/kitodo-production/issues/4130)
+* [Dead code: org.kitodo.production.editor.XMLEditor (#4168)](/kitodo/kitodo-production/issues/4168)
 
 
 ### 2 Non-interoperable
@@ -243,6 +260,7 @@ _A completely new type of functionality is desired._
 * [Support mets:area (#3837)](/kitodo/kitodo-production/issues/3837)
 * [Missing issue title in the METS-files of issues (#3932)](/kitodo/kitodo-production/issues/3932)
 * [Enable individual users are authenticated against database even when LDAP is on (#4014)](/kitodo/kitodo-production/issues/4014)
+* [Add filter to show only correction steps (#4159)](/kitodo/kitodo-production/issues/4159)
 
 
 ### 0 Conception
@@ -253,3 +271,5 @@ _Discussion with an open outcome, no clear goal yet._
 * [Indexing issue: illegal character in path (#3694)](/kitodo/kitodo-production/issues/3694)
 * [Desktop sometimes appears incomplete in Vivaldi (#3745)](/kitodo/kitodo-production/issues/3745)
 * [Shouldn't the "unstructured media" be labeled with the doctype? (#4039)](/kitodo/kitodo-production/issues/4039)
+* [Why the drop-down with the current task in the correction message? (#4157)](/kitodo/kitodo-production/issues/4157)
+* [Function to insert pictures does not work (#4163)](/kitodo/kitodo-production/issues/4163)
