@@ -143,7 +143,7 @@ Ermitteln Sie die höchste vergebene Benutzendennummer. Betrachten Sie dazu die 
 
 Jede Zeile entspricht einem Benutzendenkonto. Die Benutzendennummer steht zwischen dem zweiten und dritten Doppelpunkt (die erste der beiden Zahlen). Alle Benutzenden, die keine Systemkonten sind, haben eine Benutzendennummer ab 1000 aufsteigend. Suchen Sie die erste Zahl größer 1000, die _nicht mehr_ vorkommt. Dies ist die nächste _freie_ Benutzendennummer. Die Anzeige beenden Sie mit einem Druck auf die Taste <kbd>Q</kbd>.
 
-Erstellen Sie eine Datei `nextfreeunixid.ldap` mit folgendem Inhalt. Setzen Sie dabei die ermittelten Angaben ein:
+Erstellen Sie eine Datei `nextfreeunixid.ldif` mit folgendem Inhalt. Setzen Sie dabei die ermittelten Angaben ein:
 ```ldif
 dn: cn=NextFreeUnixId,dc=nodomain
 objectClass: inetOrgPerson
