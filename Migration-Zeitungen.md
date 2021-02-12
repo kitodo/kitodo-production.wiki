@@ -20,7 +20,7 @@ Im Folgenden werden die häufigsten Metadaten der Titel- und Jahresebene benannt
 | Metadatum | Aktion | Bemerkungen |
 | ------ | ------ | ------ |
 | **_Titelebene_** | ------ | ------ |
-| Sprache | kopieren nach Ausgabe | - |
+| Sprache | kopieren nach Ausgabe | Element kann mehrfach vorhanden sein |
 | **_Jahresebene_** | ------ | ------ |
 | Digitale Sammlung (=Kollektion) | verschieben nach Ausgabe | Element kann mehrfach vorhanden sein |
 | Förderer | verschieben nach Ausgabe | - |
@@ -41,9 +41,9 @@ Im Folgenden werden die häufigsten Metadaten benannt, die in Kitodo.Production 
 | ------ | ------ | ------ |
 | **_Titelebene_** | ------ | ------ |
 | CatalogIDDigital | keine Aktion | - |
-| Digitale Sammlung (Kollektion) | keine Aktion | - |
+| Digitale Sammlung (Kollektion) | keine Aktion | Element kann mehrfach vorhanden sein |
 | PPN | keine Aktion | - |
-| Sprache | keine Aktion | - |
+| Sprache | keine Aktion | Element kann mehrfach vorhanden sein |
 | Titel | keine Aktion | - |
 | ZDB-ID | keine Aktion | - |
 | **_Jahresebene_** | ------ | ------ |
@@ -51,12 +51,12 @@ Im Folgenden werden die häufigsten Metadaten benannt, die in Kitodo.Production 
 | **_Ausgabenebene_** | ------ | ------ |
 | Ausgabebezeichnung | keine Aktion | - |
 | Bemerkung | keine Aktion | - |
-| Digitale Sammlung (Kollektion) | keine Aktion | - |
+| Digitale Sammlung (Kollektion) | keine Aktion | Element kann mehrfach vorhanden sein |
 | Förderer | keine Aktion | - |
 | Fußleiste | keine Aktion | - |
 | Mit-Herausgeber des Digitalisats | keine Aktion | - |
 | Rechtehinweis / Nutzungshinweis | keine Aktion | - |
-| Sprache | keine Aktion | - |
+| Sprache | keine Aktion | Element kann mehrfach vorhanden sein |
 | Schriftyp | keine Aktion | - |
 | Vorgangstitel | keine Aktion | - |
 
