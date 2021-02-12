@@ -134,5 +134,5 @@ Dazu muss der Regelsatz entsprechend konfiguriert werden:
 </key>
 ````
 
-Während der Migration muss der Vorgangstitel nach dem Schema `ATS/TSL_PPN-YYYYMMTTIS_IS` in die Vorgänge der Jahres- und Ausgabenebene eingetragen werden. Ansonsten kann keine CatalogIDDigital gebildet werden. 
+Während der Migration muss der Vorgangstitel nach dem Schema `ATS/TSL_PPN-YYYYMMTTIS_IS` in die Vorgänge der Jahres- und Ausgabenebene eingetragen werden. Ansonsten kann in Kitodo.Production 3.x keine CatalogIDDigital gebildet werden. 
 
