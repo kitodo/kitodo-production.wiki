@@ -1,0 +1,89 @@
+# Problembeschreibung
+In Kitodo.Production 2.x können Metadaten beim Anlegen der Vorgänge nicht auf Ausgabenebene eingetragen werden. Einige Anwender tragen deshalb die Metadaten der Ausgabe in die Titel- und/oder Jahr-Ebene ein. Von dort werden sie werden sie während des Exports zum Beispiel mit copyOnExport-Regeln auf die Ausgabeebene kopiert. 
+Zudem wird beim Anlegen der Zeitungsvorgänge der Jahres- und Ausgabeebene keine CatalogIDDigital erzeugt, sondern sie wird erst während des Exports, zum Beispiel mit copyOnExport-Regeln erzeugt. 
+
+In Kitodo.Production 3.x werden für Zeitungen Vorgänge für die Titel-, Jahr und die Ausgabeebene angelegt. Metadaten, wie zum Beispiel Schrifttyp, Rechteinformation, … werden beim Anlegen der Vorgänge direkt in den Vorgang der Ausgabe eingetragen. 
+Zudem wird bei Zeitungsvorgängen die CatalogIDDigital nicht wie in 2.x erzeugt, weil die notwendigen Informationen in unterschiedlichen Vorgängen enthalten sind. Beim Anlegen der Zeitungsvorgänge der Jahres- und Ausgabeebene wird der Vorgangstitel in die Vorgänge eingetragen, aus dem die CatalogIDDigital abgeleitet wird. 
+
+# Ziele
+Durch die Migration sollen folgende Ziele erreicht werden: 
+1.  Die Metadaten der Zeitungsvorgänge (migrierte und neue) sollen nach der Migration auf allen Ebenen einheitlich eingetragen sein. 
+2.  Die Anwendung der copyOnExport-Regeln oder anderer externer Skripte zur Korrektur der Metadaten der Kitodo-Vorgänge soll vermieden werden. Alle Anpassungen der Metadaten sollen in der Export XSLT erfolgen. 
+3.  Der Vorgangstitel muss in den Vorgang der Ausgabe und des Jahres eingetragen werden, um die CatalogIDDigital ohne copyOnExport-Regeln erstellen zu können. Dies muss bei der Migration der Vorgänge aus Kitodo.Production 2.x berücksichtigt werden. 
+
+# Beispiel SLUB
+## Metadaten
+### Kitodo.Production 2.x
+
+Im Folgenden werden die häufigsten Metadaten der Titel- und Jahresebene benannt, die auf die Ausgabenebene kopiert oder verschoben werden müssen. Außerdem werden Metadaten benannt, die bereits auf Ausgabenebene eingetragen werden. 
+
+| Metadatum | Aktion | Bemerkungen |
+| ------ | ------ | ------ |
+| **_Titelebene_** | ------ | ------ |
+| Sprache | kopieren nach Ausgabe | - |
+| **_Jahresebene_** | ------ | ------ |
+| Digitale Sammlung (=Kollektion) | verschieben nach Ausgabe | Element kann mehrfach vorhanden sein |
+| Förderer | verschieben nach Ausgabe | - |
+| Fußleiste | verschieben nach Ausgabe | - |
+| Rechtehinweis / Nutzungshinweis | verschieben nach Ausgabe | - |
+| Mit-Herausgeber des Digitalisats | verschieben nach Ausgabe | - |
+| Schriftyp | verschieben nach Ausgabe | - |
+| **_Ausgabenebene_** | ------ | ------ |
+| Bemerkung | keine Aktion | - |
+| Ausgabebezeichnung | keine Aktion | - |
+| Metadatum | keine Aktion | - |
+
+### Kitodo.Production 3.x
+
+Im Folgenden werden die häufigsten Metadaten benannt, die in Kitodo.Production 3.x in die unterschiedlichen Ebenen eingetragen werden.
+
+| Metadatum | Aktion | Bemerkungen |
+| ------ | ------ | ------ |
+| **_Titelebene_** | ------ | ------ |
+| CatalogIDDigital | keine Aktion | - |
+| Digitale Sammlung (Kollektion) | keine Aktion | - |
+| PPN | keine Aktion | - |
+| Sprache | keine Aktion | - |
+| Titel | keine Aktion | - |
+| ZDB-ID | keine Aktion | - |
+| **_Jahresebene_** | ------ | ------ |
+| Vorgangstitel | keine Aktion | - |
+| **_Ausgabenebene_** | ------ | ------ |
+| Ausgabebezeichnung | keine Aktion | - |
+| Bemerkung | keine Aktion | - |
+| Digitale Sammlung (Kollektion) | keine Aktion | - |
+| Förderer | keine Aktion | - |
+| Fußleiste | keine Aktion | - |
+| Mit-Herausgeber des Digitalisats | keine Aktion | - |
+| Rechtehinweis / Nutzungshinweis | keine Aktion | - |
+| Sprache | keine Aktion | - |
+| Schriftyp | keine Aktion | - |
+| Vorgangstitel | keine Aktion | - |
+
+## CatalogIDDigital
+### Kitodo.Production 2.x
+
+In Kitodo.Production 2.x wird in der SLUB die CatalogIDDigital nach dem folgendem Schema erstellt: PPN-YYYYMMTTIS (PPN, Jahr, Monat, Tag, Ausgabe). Die CatalogIDDigital wird mit den copyOnExport-Regeln aus den Metadaten der unterschiedlichen Ebenen erstellt. Zum Beispiel: 
+
+- 501434038-1929010301
+- 501434038-1929010302
+
+### Kitodo.Production 3.x
+
+In Kitodo.Production 3.x wird in der SLUB der Vorgangstitel in den Vorgang der Ausgabe und des Jahres  nach folgendem Schema eingetragen: `ATS/TSL_PPN-YYYYMMTTIS_IS`. Aus dem  Vorgangstitel wird in dem Export-XSLT die CatalogIDDigital nach dem Schema `PPN-YYYYMMTTIS` extrahiert. Zum Beispiel:
+
+- 501434038-1929010301
+- 501434038-1929010302
+
+Vergleiche: [https://github.com/kitodo/kitodo-production/issues/3634](https://github.com/kitodo/kitodo-production/issues/3634)
+
+Dazu muss der Regelsatz entsprechend konfiguriert werden: 
+````
+<key id="processTitle" use="processTitle">
+  <label>process title</label>
+  <label lang="de">Vorgangstitel</label>
+</key>
+````
+
+Während der Migration muss der Vorgangstitel nach dem Schema `ATS/TSL_PPN-YYYYMMTTIS_IS` in die Vorgänge der Jahres- und Ausgabenebene eingetragen werden. Ansonsten kann keine CatalogIDDigital gebildet werden. 
+
