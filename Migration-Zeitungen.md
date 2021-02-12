@@ -31,7 +31,7 @@ Im Folgenden werden die häufigsten Metadaten der Titel- und Jahresebene benannt
 | **_Ausgabenebene_** | ------ | ------ |
 | Bemerkung | keine Aktion | - |
 | Ausgabebezeichnung | keine Aktion | - |
-| Metadatum | keine Aktion | - |
+| Titel | keine Aktion | - |
 
 ### Kitodo.Production 3.x
 
