@@ -112,14 +112,18 @@ copyData.onExport=/@ProcessID \=format "%1$s" $process.id;\
 ## CatalogIDDigital
 ### Kitodo.Production 2.x
 
-In Kitodo.Production 2.x wird in der SLUB die CatalogIDDigital nach dem folgendem Schema erstellt: `PPN-YYYYMMTTIS` (PPN, Jahr, Monat, Tag, Ausgabe). Die CatalogIDDigital wird mit den copyData.onExport-Regeln aus den Metadaten der unterschiedlichen Ebenen erstellt. Zum Beispiel: 
+In Kitodo.Production 2.x wird in der SLUB die CatalogIDDigital nach dem folgendem Schema erstellt: `PPN-YYYYMMTTIS` (PPN, Jahr, Monat, Tag, Ausgabe). Die CatalogIDDigital für die Jahres- und Ausgabenebene wird mit den copyData.onExport-Regeln aus den Metadaten der unterschiedlichen Ebenen erstellt. Zum Beispiel: 
 
 - 501434038-1929010301
 - 501434038-1929010302
 
 ### Kitodo.Production 3.x
 
-In Kitodo.Production 3.x wird in der SLUB der Vorgangstitel in den Vorgang der Ausgabe und des Jahres  nach folgendem Schema eingetragen: `ATS/TSL_PPN-YYYYMMTTIS_IS`. Aus dem  Vorgangstitel wird in dem Export-XSLT die CatalogIDDigital nach dem Schema `PPN-YYYYMMTTIS` extrahiert. Zum Beispiel:
+In Kitodo.Production 3.x wird in der SLUB der Vorgangstitel in den Vorgang der Ausgabe und des Jahres nach folgendem Schema eingetragen: `ATS/TSL_PPN-YYYYMMTTIS_IS`. Zum Beispiel: 
+
+- DresNa_501434038-1929010301_01-f
+
+Aus dem  Vorgangstitel wird in dem Export-XSLT die CatalogIDDigital nach dem Schema `PPN-YYYYMMTTIS` extrahiert. Zum Beispiel:
 
 - 501434038-1929010301
 - 501434038-1929010302
