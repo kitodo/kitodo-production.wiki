@@ -140,3 +140,14 @@ Dazu muss der Regelsatz entsprechend konfiguriert werden:
 
 Während der Migration muss der Vorgangstitel nach dem Schema `ATS/TSL_PPN-YYYYMMTTIS_IS` in die Vorgänge der Jahres- und Ausgabenebene eingetragen werden. Ansonsten kann in Kitodo.Production 3.x keine CatalogIDDigital gebildet werden. 
 
+## Datum-Werte in Zeitungs-Vorgängen
+In Kitodo.Production 2.x wurden die Datumwerte für Monat und Tag anfangs mit ganzen Zahlen beschrieben. Dies wurde durch ISO 8601-Werte abgelöst
+
+| Ebene | Wert Alt | Wert Neu |
+| ------ | ------ | ------ |
+| Jahr | 1929 | 1929 |
+| Monat | 3 | 1929-03 |
+| Tag | 9 | 1929-01-09 |
+
+Wenn in Kitodo.Production 2.x die Datumwerte nach dem alten Muster enthalten sind, muss vor der Migration geprüft werden, ob angewendete Korrekturverfahren auch in Kitodo.Production 3.x vorhanden sind. 
+
