@@ -21,13 +21,13 @@ Im Folgenden werden die häufigsten Metadaten der Titel- und Jahresebene benannt
 | ------ | ------ | ------ |
 | **_Titelebene_** | ------ | ------ |
 | Sprache | kopieren nach Ausgabe | Element kann mehrfach vorhanden sein |
+| Schriftyp | verschieben nach Ausgabe | - |
 | **_Jahresebene_** | ------ | ------ |
 | Digitale Sammlung (=Kollektion) | verschieben nach Ausgabe | Element kann mehrfach vorhanden sein |
 | Förderer | verschieben nach Ausgabe | - |
 | Fußleiste | verschieben nach Ausgabe | - |
 | Rechtehinweis / Nutzungshinweis | verschieben nach Ausgabe | - |
 | Mit-Herausgeber des Digitalisats | verschieben nach Ausgabe | - |
-| Schriftyp | verschieben nach Ausgabe | - |
 | **_Ausgabenebene_** | ------ | ------ |
 | Bemerkung | keine Aktion | - |
 | Ausgabebezeichnung | keine Aktion | - |
