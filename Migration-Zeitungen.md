@@ -151,3 +151,6 @@ In Kitodo.Production 2.x wurden die Datumwerte für Monat und Tag anfangs mit ga
 
 Wenn in Kitodo.Production 2.x die Datumwerte nach dem alten Muster enthalten sind, muss vor der Migration geprüft werden, ob angewendete Korrekturverfahren auch in Kitodo.Production 3.x vorhanden sind. 
 
+Die Daten können in Kitodo.Production 2.x angepasst werden: [Kitodo.Production 2.2 - TS-1257](https://github.com/kitodo/kitodo-production/wiki/Zeutschel_Doku/TS-1257_BA_Erweiterung-Spielzeiten_D.pdf) 
+
+Siehe: [Zeutschel Dokumentation](https://github.com/kitodo/kitodo-production/wiki/Zeutschel-Dokumentation)
