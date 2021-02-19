@@ -217,7 +217,7 @@ sudo mv metadata /mnt/data
 sudo ln -s /mnt/data/metadata
 sudo mkdir logs temp
 sudo chown -R workshop:users config messages rulesets xslt
-sudo chown -R tomcat8:tomcat8 diagrams logs metadata temp users
+sudo chown -R tomcat8:tomcat8 diagram logs metadata temp users
 ```
 
 ## 10. Skripte konfigurieren
