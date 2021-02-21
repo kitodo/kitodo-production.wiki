@@ -140,6 +140,12 @@ Dazu muss der Regelsatz entsprechend konfiguriert werden:
 
 Während der Migration muss der Vorgangstitel nach dem Schema `ATS/TSL_PPN-YYYYMMTTIS_IS` in die Vorgänge der Jahres- und Ausgabenebene eingetragen werden. Ansonsten kann in Kitodo.Production 3.x keine CatalogIDDigital gebildet werden. 
 
+# Weitere Unterschiede oder Anpassungen
+Im folgenden werden weitere Unterschiede oder Anpassungen benannt, die in den Vorbereitungen der Migration auffallen. 
+
+## METS-Attribute @LABEL, @ORDERLABEL
+In Kitodo.Production 2.x werden die Werte der METS-Attribute @LABEL, @ORDERLABEL aus den MODS-Elementen Haupttitel und Haupttitel (Sortierung) entnommen. In Kitodo.Production 3.x werden die METS-Attribute @LABEL, @ORDERLABEL als zusätzliche Metadaten im Regelsatz konfiguriert. Während der Migration muss darauf geachtet werden, dass die korrekten Werte in die METS-Attribute eingetragen werden. Dies kann entweder durch die Anpassung des XSLT für die Metadatenkonversion oder durch eine individuelle nachträgliche Korrektur erfolgen. 
+
 ## Datum-Werte in Zeitungs-Vorgängen
 In Kitodo.Production 2.x wurden die Datumwerte für Monat und Tag anfangs mit ganzen Zahlen beschrieben. Dies wurde durch ISO 8601-Werte abgelöst
 
