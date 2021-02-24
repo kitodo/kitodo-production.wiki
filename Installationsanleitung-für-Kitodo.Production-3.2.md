@@ -105,10 +105,17 @@ wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-produc
 mysql -u kitodo -pkitodo -D kitodo < kitodo_3-2.sql
 ```
 
-Melden Sie sich an der Datenbank an. Wandeln Sie alle Benutzernamen in Kleinbuchstaben um:
+Melden Sie sich an der Datenbank an. Einige Tabellen müssen umbenannt werden. Wandeln Sie außerdem alle Benutzernamen in Kleinbuchstaben um:
 
 ```sql
 mysql -u kitodo -pkitodo -D kitodo
+
+ALTER TABLE client_x_listcolumn RENAME TO client_x_listColumn;
+ALTER TABLE ldapgroup RENAME TO ldapGroup;
+ALTER TABLE ldapserver RENAME TO ldapServer;
+ALTER TABLE listcolumn RENAME TO listColumn;
+ALTER TABLE workflowcondition RENAME TO workflowCondition;
+
 update user set login = lower(login);
 exit;
 ```
@@ -209,14 +216,15 @@ Laden Sie die Software, die Module und die Konfigurationsdateien herunter, erste
 wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.2/kitodo-3.2.war
 wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.2/kitodo_3-2_config_modules.zip
 
-sudo unzip kitodo_3-2_config_modules.zip 'kitodo_3-2/*' -x kitodo_3-2/scripts/*.bat -d /usr/local/kitodo
+sudo unzip kitodo_3-2_config_modules.zip -x kitodo_3-2/scripts/*.bat -d /usr/local
+sudo mv /usr/local/kitodo_3-2 /usr/local/kitodo
 sudo mkdir /usr/local/kitodo/messages
 sudo unzip -j kitodo-3.2.war 'WEB-INF/classes/messages/*' -d /usr/local/kitodo/messages
 cd /usr/local/kitodo
 sudo mv metadata /mnt/data
 sudo ln -s /mnt/data/metadata
 sudo mkdir logs temp
-sudo chown -R workshop:users config messages rulesets xslt
+# sudo chown -R ‹Admin-Benutzer›:users config messages rulesets xslt #optional
 sudo chown -R tomcat8:tomcat8 diagram logs metadata temp users
 ```
 
@@ -237,6 +245,7 @@ Home="$2"
 /bin/mkdir "$Home"
 /bin/chmod g+w "$Home"
 sudo /bin/chown $User "$Home"
+sudo /bin/chgrp tomcat8 "$Home"
 ```
 
 Ändern Sie die Datei `sudo nano /usr/local/kitodo/scripts/script_createSymLink.sh` wie folgt:
@@ -256,8 +265,9 @@ User_Alias TOMCAT_USER = tomcat8
 
 Cmnd_Alias CHOWN_METADATA = /bin/chown -R * /usr/local/kitodo/metadata/*
 Cmnd_Alias CHOWN_USERS = /bin/chown * /usr/local/kitodo/users/*
+Cmnd_Alias CHGRP_USERS = /bin/chgrp tomcat8 /usr/local/kitodo/users/*
 
-TOMCAT_USER ALL=NOPASSWD: CHOWN_METADATA, CHOWN_USERS
+TOMCAT_USER ALL=NOPASSWD: CHOWN_METADATA, CHOWN_USERS, CHGRP_USERS
 ```
 
 ## 11. Tomcat konfigurieren
