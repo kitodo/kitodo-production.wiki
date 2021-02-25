@@ -8,7 +8,7 @@ Diese Seite enthält Informationen für Benutzer, die in Kitodo.Production Digit
 
 Diese Seite enthält Links zu den Anwenderdokumentationen einzelner Bibliotheken. 
 
-[Installationsanleitung](https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung): 
+[Installationsanleitungen](https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung): 
 
 Diese Seite enthält Informationen für Benutzer, die Kitodo.Production installieren wollen. 
 
