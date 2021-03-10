@@ -219,6 +219,7 @@ wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-produc
 sudo unzip kitodo_3-2_config_modules.zip -x kitodo_3-2/scripts/*.bat -d /usr/local
 sudo mv /usr/local/kitodo_3-2 /usr/local/kitodo
 sudo mkdir /usr/local/kitodo/messages
+sudo mv diagram diagrams
 sudo unzip -j kitodo-3.2.war 'WEB-INF/classes/messages/*' -d /usr/local/kitodo/messages
 cd /usr/local/kitodo
 sudo mv metadata /mnt/data
