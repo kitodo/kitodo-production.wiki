@@ -206,7 +206,7 @@ ALTER TABLE batches ENGINE=innodb;
 ```
 </details>
 
-Wenn Ihr System diesen Inkonsistenzen nicht unterliegt, sollten die Skripte keine Änderungen vornehmen. Im Anschluss können Sie das Migrations-SQL-Skript ausführen.
+Wenn Ihr System diesen Inkonsistenzen nicht unterliegt, sollten die Skripte keine Änderungen vornehmen. Im Anschluss können Sie das Migrations-SQL-Skript ausführen. Das Migrations-SQL-Skript funktioniert teilweise nicht, [diese Fehler sollen jedoch nicht behoben werden](https://github.com/kitodo/kitodo-production/pull/4049#issuecomment-795161923). Sie können die Migration jedoch lokal wie [hier angegeben](https://github.com/kitodo/kitodo-production/pull/4049/files) anpassen.
 
 
 ### ElasticSearch installieren
