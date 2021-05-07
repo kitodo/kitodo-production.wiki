@@ -107,7 +107,7 @@ mysql -u kitodo -pkitodo -D kitodo < kitodo_3-3.sql
 
 Folgende Fehler müssen zurzeit bei einer Installation manuell behoben werden:
 
-Schema-validation: missing table [client_x_listColumn] #3998
+Schema-validation: missing table [client_x_listColumn] #3998    
 Flyway migration is failing #3810
 
 ## 7. LDAP für Samba vorbereiten
