@@ -204,13 +204,13 @@ wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-produc
 sudo unzip kitodo_3-3_config_modules.zip -x kitodo_3-3/scripts/*.bat -d /usr/local
 sudo mv /usr/local/kitodo_3-3 /usr/local/kitodo
 sudo mkdir /usr/local/kitodo/messages
-sudo unzip -j kitodo-3.2.war 'WEB-INF/classes/messages/*' -d /usr/local/kitodo/messages
+sudo unzip -j kitodo-3.3.war 'WEB-INF/classes/messages/*' -d /usr/local/kitodo/messages
 cd /usr/local/kitodo
 sudo mv metadata /mnt/data
 sudo ln -s /mnt/data/metadata
 sudo mkdir logs temp
 # sudo chown -R ‹Admin-Benutzer›:users config messages rulesets xslt #optional
-sudo chown -R tomcat8:tomcat8 diagram logs metadata temp users
+sudo chown -R tomcat8:tomcat8 diagrams logs metadata temp users
 ```
 
 ## 10. Skripte konfigurieren
