@@ -94,7 +94,7 @@ Kompliziertere Paginierungen lassen sich mit der Menüfunktion _Für Fortgeschri
 | Spaltenzählung, teils fikitiv | `[4] [5] 6` | [4] [5] 6, [7] [8] 9, [10] [11] 12, … |
 | Doppelseitenpaginierung rechts-nach-links | `3 2` | 3 2, 5 4, 7 6, … |
 | Zahlen überspringen | `3 6` | 3 6, 9 12, 15 18, … |
-| Gemischte Zahlentypen | `[ii] 3` | [ii] 3, [iv] 5, [vi] 6, … |
+| Gemischte Zahlentypen | `[ii] 3` | [ii] 3, [iv] 5, [vi] 7, … |
 
 Die Schrittweite des Zählers lässt sich auch explizit durch anhängen einer hochgestellten Ziffer bestimmen. Diese lassen sich durch Buttons oder, je nach Betriebssystem und Tastatureinstellungen durch Tastenkombinationen eingeben:
 
