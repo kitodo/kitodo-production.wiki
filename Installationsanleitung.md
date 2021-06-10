@@ -2,13 +2,16 @@
 
 - [[Installationsanleitung für Kitodo.Production 3.3]]<sup>U,2,3</sup> 🇩🇪
 - [[Installation instructions for Kitodo.Production 2.3.1]]<sup>U,2,3</sup> 🇬🇧
-- [[Installationsanleitung für Kitodo.Production 3.2]]<sup>U,2,3</sup> 🇩🇪
 
 -----
 # Installationsanleitungen für ältere Versionen von Kitodo.Production:
 
+- [[Installationsanleitung für Kitodo.Production 3.2]]<sup>U,2,3</sup> 🇩🇪
 - [[Installationsanleitung für Kitodo.Production 3.1]]<sup>U,2,3</sup> 🇩🇪
 - [[Installationsanleitung für Kitodo.Production 3.0]]<sup>D,1,2,3</sup> 🇩🇪
+
+----
+
 - [[Installation instructions for Kitodo.Production 2.3.1]]<sup>U</sup> 🇬🇧
 - [[Installationsanleitung für Kitodo.Production 2.1]]<sup>D,1,2,3</sup> 🇩🇪
 - [[Installationsanleitung für Kitodo.Production 2.0]]<sup>D,1,2,3</sup> 🇩🇪
