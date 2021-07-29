@@ -45,7 +45,6 @@ Ab Ubuntu 20.04
 ```sh
 sudo apt-get update
 sudo apt-get install tomcat9 mysql-server imagemagick slapd ldap-utils samba apt-transport-https unzip dos2unix
-```
 
 ## 3. Root Distinguished Name ermitteln
 
