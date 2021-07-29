@@ -33,12 +33,18 @@ Wie der Datenspeicher bereitgestellt wird, hängt stark von der verwendeten Hard
 
 ## 2. Softwarepakete installieren
 
-Installieren Sie mit der Paketverwaltung Tomcat 8, MySQL, ImageMagick, LDAP incl. Utils, Samba, den Apache Webserver und den Jakarta Connector. Für die Installation benötigen wir außerdem HTTPS-Unterstützung für Apt, Unzip und das Tool dos2unix. Während der Installation werden Sie nach dem Passwort für den LDAP-Server gefragt. Das Passwort wird von Production unverschlüsselt in der Datenbank gespeichert. Wählen Sie kein wertvolles Passwort.
+Installieren Sie mit der Paketverwaltung Tomcat 8 (ab Ubuntu 20.04 Tomcat 9), MySQL, ImageMagick, LDAP incl. Utils, Samba, den Apache Webserver und den Jakarta Connector. Für die Installation benötigen wir außerdem HTTPS-Unterstützung für Apt, Unzip und das Tool dos2unix. Während der Installation werden Sie nach dem Passwort für den LDAP-Server gefragt. Das Passwort wird von Production unverschlüsselt in der Datenbank gespeichert. Wählen Sie kein wertvolles Passwort.
 
 ```sh
 sudo apt-get update
 sudo apt-get install tomcat8 mysql-server imagemagick slapd ldap-utils samba apt-transport-https unzip dos2unix
 ```
+
+Ab Ubuntu 20.04
+
+```sh
+sudo apt-get update
+sudo apt-get install tomcat9 mysql-server imagemagick slapd ldap-utils samba apt-transport-https unzip dos2unix
 
 ## 3. Root Distinguished Name ermitteln
 
@@ -107,7 +113,8 @@ mysql -u kitodo -pkitodo -D kitodo < kitodo_3-3.sql
 
 Folgende Fehler müssen zurzeit bei einer Installation manuell behoben werden:
 
-Schema-validation: missing table [client_x_listColumn] https://github.com/kitodo/kitodo-production/issues/3998    
+Schema-validation: missing table [client_x_listColumn] https://github.com/kitodo/kitodo-production/issues/3998
+    
 Flyway migration is failing https://github.com/kitodo/kitodo-production/issues/3810
 
 ## 7. LDAP für Samba vorbereiten
@@ -138,7 +145,7 @@ Ermitteln Sie die höchste vergebene Benutzendennummer. Betrachten Sie dazu die 
 
     less /etc/passwd
 
-Jede Zeile entspricht einem Benutzendenkonto. Die Benutzendennummer steht zwischen dem zweiten und dritten Doppelpunkt (die erste der beiden Zahlen). Alle Benutzenden, die keine Systemkonten sind, haben eine Benutzendennummer ab 1000 aufsteigend. Suchen Sie die erste Zahl größer 1000, die _nicht mehr_ vorkommt. Dies ist die nächste _freie_ Benutzendennummer. Die Anzeige beenden Sie mit einem Druck auf die Taste <kbd>Q</kbd>.
+Jede Zeile entspricht einem Benutzendenkonto. Die Benutzendennummer steht zwischen dem zweiten und dritten Doppelpunkt (die erste der beiden Zahlen). Alle Benutzenden, die keine Systemkonten sind, haben eine Benutzendennummer ab 1000 aufsteigend. Suchen Sie die erste Zahl größer als 1000, die _nicht mehr_ vorkommt. Dies ist die nächste _freie_ Benutzendennummer. Die Anzeige beenden Sie mit einem Druck auf die Taste <kbd>Q</kbd>.
 
 Erstellen Sie eine Datei `nextfreeunixid.ldif` mit folgendem Inhalt. Setzen Sie dabei die ermittelten Angaben ein:
 ```ldif
@@ -215,13 +222,15 @@ sudo mv metadata /mnt/data
 sudo ln -s /mnt/data/metadata
 sudo mkdir logs temp
 # sudo chown -R ‹Admin-Benutzer›:users config messages rulesets xslt #optional
-sudo chown -R tomcat8:tomcat8 diagrams logs metadata temp users
+sudo chown -R tomcat8:tomcat8 diagrams logs metadata temp users 
+# ab Ubuntu 20.04: sudo chown -R tomcat:tomcat diagrams logs metadata temp users # 
 ```
 
 ## 10. Skripte konfigurieren
 ```
 sudo dos2unix scripts/*.sh
 sudo chown tomcat8 scripts/*.sh
+# Ab Ubuntu 20.04: sudo chown tomcat scripts/*.sh
 sudo chmod 544 scripts/*.sh
 cd
 ```
@@ -236,6 +245,7 @@ Home="$2"
 /bin/chmod g+w "$Home"
 sudo /bin/chown $User "$Home"
 sudo /bin/chgrp tomcat8 "$Home"
+# ab Ubuntu 20.04 sudo /bin/chgrp tomcat "$Home" #
 ```
 
 Ändern Sie die Datei `sudo nano /usr/local/kitodo/scripts/script_createSymLink.sh` wie folgt:
@@ -252,17 +262,19 @@ sudo /bin/chown -R $User "$Source"
 Erstellen Sie mit dem Kommando `sudo visudo -f /etc/sudoers.d/kitodo` eine Datei mit folgendem Inhalt:
 ```sudoers
 User_Alias TOMCAT_USER = tomcat8
+# Ab Ubuntu 20.04 User_Alias TOMCAT_USER = tomcat
 
 Cmnd_Alias CHOWN_METADATA = /bin/chown -R * /usr/local/kitodo/metadata/*
 Cmnd_Alias CHOWN_USERS = /bin/chown * /usr/local/kitodo/users/*
 Cmnd_Alias CHGRP_USERS = /bin/chgrp tomcat8 /usr/local/kitodo/users/*
+# Ab Ubuntu 20.04 Cmnd_Alias CHGRP_USERS = /bin/chgrp tomcat /usr/local/kitodo/users/*
 
 TOMCAT_USER ALL=NOPASSWD: CHOWN_METADATA, CHOWN_USERS, CHGRP_USERS
 ```
 
 ## 11. Tomcat konfigurieren
 
-Passen Sie die Default-Einstellungen des Tomcat, `/etc/default/tomcat8` an:
+Passen Sie die Default-Einstellungen des Tomcat, `/etc/default/tomcat8` (Ab Ubuntu 20.04 `/etc/default/tomcat9`) an:
 Ergänzen Sie die Zeile `JAVA_OPTS`, um dem Tomcat mehr Arbeitsspeicher (4G, davon 256m für den Programmcode) zu geben:
 
     JAVA_OPTS="-Djava.awt.headless=true -XX:+UseConcMarkSweepGC -Xmx4G -XX:MaxPermSize=256m"
@@ -273,6 +285,7 @@ Starten Sie danach den Tomcat neu:
 
     sudo systemctl daemon-reload
     sudo service tomcat8 restart
+    # Ab Ubuntu 20.04 sudo service tomcat9 restart
 
 Installieren Sie die Webanwendung:
 
