@@ -169,6 +169,11 @@ load printers = no
 security = user
 invalid users = root
 encrypt passwords = yes
+
+ntlm auth = yes
+lanman auth = no
+client ntlmv2 auth = yes
+
 passdb backend = ldapsam:ldap://127.0.0.1
 ldap suffix = dc=nodomain
 ldap user suffix = ou=users
