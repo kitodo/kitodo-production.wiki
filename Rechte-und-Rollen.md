@@ -1,127 +1,126 @@
 ## Initiale Zuordnung
 
-| Berechtigung | Zuordnung | Admini- stration | Client Mgmt. | Conf. Col. | Datab. Stat. | Metadata | Process Mgmt. | Project Mgmt. | Role Mgmt. | Scanning | User Mgmt. | Workflow Mgmt. |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| Berechtigung | Zuordn. | Ad- min. | Cli. Mg. | Cfg. Col. | DB Stat. | Meta- data | Proc. Mg. | Proj. Mg. | Role Mg. | Scan- ning | User Mg. | W.flow Mg. |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Berechtigung hinzufügen | global | ✓  |  |  |  |  |  |  |  |  |  |  |
-| Batch hinzufügen | Mandant |  |  |  |  |  |  |  |  |  |  |  |
+| Batch hinzufügen | Mand. |  |  |  |  |  |  |  |  |  |  |  |
 | Mandanten hinzufügen | global | ✓  | ✓  |  |  |  |  |  |  |  |  |  |
-| Laufzettel hinzufügen | Mandant |  |  |  |  |  |  |  |  |  |  | ✓  |
+| Laufzettel hinzufügen | Mand. |  |  |  |  |  |  |  |  |  |  | ✓  |
 | LDAP-Gruppe hinzufügen | global | ✓  |  |  |  |  |  |  |  |  |  |  |
 | LDAP-Server hinzufügen | global | ✓  |  |  |  |  |  |  |  |  |  |  |
-| Vorgang hinzufügen | Mandant |  |  |  |  |  | ✓  |  |  |  |  |  |
-| Projekt hinzufügen | Mandant |  |  |  |  |  |  | ✓  |  |  |  |  |
-| Rolle hinzufügen | Mandant |  |  |  |  |  |  |  | ✓  |  |  |  |
+| Vorgang hinzufügen | Mand. |  |  |  |  |  | ✓  |  |  |  |  |  |
+| Projekt hinzufügen | Mand. |  |  |  |  |  |  | ✓  |  |  |  |  |
+| Rolle hinzufügen | Mand. |  |  |  |  |  |  |  | ✓  |  |  |  |
 | Rolle hinzufügen | global | ✓  | ✓  |  |  |  |  |  |  |  |  |  |
-| Regelsatz hinzufügen | Mandant |  |  |  |  |  |  |  |  |  |  | ✓  |
-| Aufgabe hinzufügen | Mandant |  |  |  |  |  |  |  |  |  |  |  |
+| Regelsatz hinzufügen | Mand. |  |  |  |  |  |  |  |  |  |  | ✓  |
+| Aufgabe hinzufügen | Mand. |  |  |  |  |  |  |  |  |  |  |  |
 | Aufgabe hinzufügen | global | ✓  |  |  |  |  |  |  |  |  |  |  |
-| Produktionsvorlage hinzufügen | Mandant |  |  |  |  |  |  |  |  |  |  | ✓  |
-| Benutzer hinzufügen | Mandant |  |  |  |  |  |  |  |  |  | ✓  |  |
+| Produktionsvorlage hinzufügen | Mand. |  |  |  |  |  |  |  |  |  |  | ✓  |
+| Benutzer hinzufügen | Mand. |  |  |  |  |  |  |  |  |  | ✓  |  |
 | Benutzer hinzufügen | global |  | ✓  |  |  |  |  |  |  |  |  |  |
-| Workflow hinzufügen | Mandant |  |  |  |  |  |  |  |  |  |  | ✓  |
-| Aufgaben zuweisen | Mandant |  |  |  |  |  |  |  |  |  |  |  |
+| Workflow hinzufügen | Mand. |  |  |  |  |  |  |  |  |  |  | ✓  |
+| Aufgaben zuweisen | Mand. |  |  |  |  |  |  |  |  |  |  |  |
 | Aufgaben zuweisen | global |  |  |  |  |  |  |  |  |  |  |  |
-| Spalten konfigurieren | Mandant |  |  | ✓  |  |  |  |  |  |  |  |  |
+| Spalten konfigurieren | Mand. |  |  | ✓  |  |  |  |  |  |  |  |  |
 | Spalten konfigurieren | global |  |  | ✓  |  |  |  |  |  |  |  |  |
 | Berechtigung löschen | global | ✓  |  |  |  |  |  |  |  |  |  |  |
-| Batch löschen | Mandant |  |  |  |  |  |  |  |  |  |  |  |
+| Batch löschen | Mand. |  |  |  |  |  |  |  |  |  |  |  |
 | Mandanten löschen | global | ✓  | ✓  |  |  |  |  |  |  |  |  |  |
-| Laufzettel löschen | Mandant |  |  |  |  |  |  |  |  |  |  | ✓  |
+| Laufzettel löschen | Mand. |  |  |  |  |  |  |  |  |  |  | ✓  |
 | LDAP-Gruppe löschen | global | ✓  |  |  |  |  |  |  |  |  |  |  |
 | LDAP-Server löschen | global | ✓  |  |  |  |  |  |  |  |  |  |  |
-| Vorgang löschen | Mandant |  |  |  |  |  | ✓  |  |  |  |  |  |
-| Projekt löschen | Mandant |  |  |  |  |  |  | ✓  |  |  |  |  |
-| Rolle löschen | Mandant |  |  |  |  |  |  |  | ✓  |  |  |  |
+| Vorgang löschen | Mand. |  |  |  |  |  | ✓  |  |  |  |  |  |
+| Projekt löschen | Mand. |  |  |  |  |  |  | ✓  |  |  |  |  |
+| Rolle löschen | Mand. |  |  |  |  |  |  |  | ✓  |  |  |  |
 | Rolle löschen | global | ✓  | ✓  |  |  |  |  |  |  |  |  |  |
-| Regelsatz löschen | Mandant |  |  |  |  |  |  |  |  |  |  | ✓  |
-| Aufgabe löschen | Mandant |  |  |  |  |  |  |  |  |  |  |  |
+| Regelsatz löschen | Mand. |  |  |  |  |  |  |  |  |  |  | ✓  |
+| Aufgabe löschen | Mand. |  |  |  |  |  |  |  |  |  |  |  |
 | Aufgabe löschen | global |  |  |  |  |  |  |  |  |  |  |  |
-| Produktionsvorlage löschen | Mandant |  |  |  |  |  |  |  |  |  |  | ✓  |
-| Benutzer löschen | Mandant |  |  |  |  |  |  |  |  |  | ✓  |  |
+| Produktionsvorlage löschen | Mand. |  |  |  |  |  |  |  |  |  |  | ✓  |
+| Benutzer löschen | Mand. |  |  |  |  |  |  |  |  |  | ✓  |  |
 | Benutzer löschen | global |  | ✓  |  |  |  |  |  |  |  |  |  |
-| Workflow löschen | Mandant |  |  |  |  |  |  |  |  |  |  | ✓  |
+| Workflow löschen | Mand. |  |  |  |  |  |  |  |  |  |  | ✓  |
 | Berechtigung bearbeiten | global | ✓  |  |  |  |  |  |  |  |  |  |  |
-| Batch bearbeiten | Mandant |  |  |  |  |  |  |  |  |  |  |  |
-| Mandant bearbeiten | Mandant |  |  |  |  |  |  |  |  |  |  |  |
+| Batch bearbeiten | Mand. |  |  |  |  |  |  |  |  |  |  |  |
+| Mandant bearbeiten | Mand. |  |  |  |  |  |  |  |  |  |  |  |
 | Mandant bearbeiten | global | ✓  | ✓  |  |  |  |  |  |  |  |  |  |
-| Laufzettel bearbeiten | Mandant |  |  |  |  |  |  |  |  |  |  | ✓  |
+| Laufzettel bearbeiten | Mand. |  |  |  |  |  |  |  |  |  |  | ✓  |
 | editIndex | global | ✓  |  |  |  |  |  |  |  |  |  |  |
 | LDAP-Gruppe bearbeiten | global | ✓  |  |  |  |  |  |  |  |  |  |  |
 | LDAP-Server bearbeiten | global | ✓  |  |  |  |  |  |  |  |  |  |  |
-| Vorgang bearbeiten | Mandant |  |  |  |  |  | ✓  |  |  |  |  |  |
-| Images des Vorgangs bearbeiten | Mandant |  |  |  |  |  |  |  |  | ✓  |  |  |
+| Vorgang bearbeiten | Mand. |  |  |  |  |  | ✓  |  |  |  |  |  |
+| Images des Vorgangs bearbeiten | Mand. |  |  |  |  |  |  |  |  | ✓  |  |  |
 | Images des Vorgangs bearbeiten | global |  |  |  |  |  |  |  |  |  |  |  |
-| Metadaten des Vorgangs bearbeiten | Mandant |  |  |  |  | ✓  |  |  |  |  |  |  |
+| Metadaten des Vorgangs bearbeiten | Mand. |  |  |  |  | ✓  |  |  |  |  |  |  |
 | Metadaten des Vorgangs bearbeiten | global |  |  |  |  |  |  |  |  |  |  |  |
-| Paginierung des Vorgangs bearbeiten | Mandant |  |  |  |  | ✓  |  |  |  |  |  |  |
+| Paginierung des Vorgangs bearbeiten | Mand. |  |  |  |  | ✓  |  |  |  |  |  |  |
 | Paginierung des Vorgangs bearbeiten | global |  |  |  |  |  |  |  |  |  |  |  |
-| Strukturdaten des Vorgangs bearbeiten | Mandant |  |  |  |  |  |  |  |  |  |  |  |
+| Strukturdaten des Vorgangs bearbeiten | Mand. |  |  |  |  |  |  |  |  |  |  |  |
 | Strukturdaten des Vorgangs bearbeiten | global |  |  |  |  |  |  |  |  |  |  |  |
-| Projekt bearbeiten | Mandant |  |  |  |  |  |  | ✓  |  |  |  |  |
-| Rolle bearbeiten | Mandant |  |  |  |  |  |  |  | ✓  |  |  |  |
+| Projekt bearbeiten | Mand. |  |  |  |  |  |  | ✓  |  |  |  |  |
+| Rolle bearbeiten | Mand. |  |  |  |  |  |  |  | ✓  |  |  |  |
 | Rolle bearbeiten | global | ✓  | ✓  |  |  |  |  |  |  |  |  |  |
-| Regelsatz bearbeiten | Mandant |  |  |  |  |  |  |  |  |  |  | ✓  |
-| Aufgabe bearbeiten | Mandant |  |  |  |  |  |  |  |  |  |  |  |
+| Regelsatz bearbeiten | Mand. |  |  |  |  |  |  |  |  |  |  | ✓  |
+| Aufgabe bearbeiten | Mand. |  |  |  |  |  |  |  |  |  |  |  |
 | Aufgabe bearbeiten | global | ✓  |  |  |  |  |  |  |  |  |  |  |
-| Produktionsvorlage bearbeiten | Mandant |  |  |  |  |  |  |  |  |  |  | ✓  |
-| Benutzer bearbeiten | Mandant |  |  |  |  |  |  |  |  |  | ✓  |  |
+| Produktionsvorlage bearbeiten | Mand. |  |  |  |  |  |  |  |  |  |  | ✓  |
+| Benutzer bearbeiten | Mand. |  |  |  |  |  |  |  |  |  | ✓  |  |
 | Benutzer bearbeiten | global |  | ✓  |  |  |  |  |  |  |  |  |  |
-| Workflow bearbeiten | Mandant |  |  |  |  |  |  |  |  |  |  | ✓  |
-| Vorgang exportieren | Mandant |  |  |  |  |  |  |  |  |  |  |  |
-| Aufgaben überschreiben | Mandant |  |  |  |  |  |  |  |  |  |  |  |
+| Workflow bearbeiten | Mand. |  |  |  |  |  |  |  |  |  |  | ✓  |
+| Vorgang exportieren | Mand. |  |  |  |  |  |  |  |  |  |  |  |
+| Aufgaben überschreiben | Mand. |  |  |  |  |  |  |  |  |  |  |  |
 | Aufgaben überschreiben | global |  |  |  |  |  |  |  |  |  |  |  |
-| Aufgabe durchführen | Mandant |  |  |  |  |  |  |  |  |  |  |  |
+| Aufgabe durchführen | Mand. |  |  |  |  |  |  |  |  |  |  |  |
 | Aufgabe durchführen | global |  |  |  |  |  |  |  |  |  |  |  |
-| Aufgaben überwachen | Mandant |  |  |  |  |  |  |  |  |  |  |  |
+| Aufgaben überwachen | Mand. |  |  |  |  |  |  |  |  |  |  |  |
 | Aufgaben überwachen | global |  |  |  |  |  |  |  |  |  |  |  |
-| Aufgaben zurücksetzen | Mandant | ✓  |  |  |  |  |  |  |  |  |  |  |
+| Aufgaben zurücksetzen | Mand. | ✓  |  |  |  |  |  |  |  |  |  |  |
 | Aufgaben zurücksetzen | global | ✓  |  |  |  |  |  |  |  |  |  |  |
 | Alle Berechtigungen anzeigen | global | ✓  |  |  |  |  |  |  |  |  |  |  |
-| Alle Batches anzeigen | Mandant |  |  |  |  |  |  |  |  |  |  |  |
+| Alle Batches anzeigen | Mand. |  |  |  |  |  |  |  |  |  |  |  |
 | Alle Mandanten anzeigen | global | ✓  | ✓  |  |  |  |  |  |  |  |  |  |
-| Alle Laufzetteln anzeigen | Mandant |  |  |  |  |  |  | ✓  |  |  |  | ✓  |
+| Alle Laufzetteln anzeigen | Mand. |  |  |  |  |  |  | ✓  |  |  |  | ✓  |
 | Alle LDAP-Gruppen anzeigen | global | ✓  |  |  |  |  |  |  |  |  |  |  |
 | Alle LDAP-Server anzeigen | global | ✓  |  |  |  |  |  |  |  |  |  |  |
-| Alle Vorgänge anzeigen | Mandant |  |  |  |  | ✓  | ✓  |  |  | ✓  |  |  |
-| Alle Projekte anzeigen | Mandant |  |  |  |  |  | ✓  | ✓  |  |  |  |  |
-| Alle Rollen anzeigen | Mandant |  |  |  |  |  |  |  | ✓  |  | ✓  |  |
+| Alle Vorgänge anzeigen | Mand. |  |  |  |  | ✓  | ✓  |  |  | ✓  |  |  |
+| Alle Projekte anzeigen | Mand. |  |  |  |  |  | ✓  | ✓  |  |  |  |  |
+| Alle Rollen anzeigen | Mand. |  |  |  |  |  |  |  | ✓  |  | ✓  |  |
 | Alle Rollen anzeigen | global | ✓  | ✓  |  |  |  |  |  |  |  |  |  |
-| Alle Regelsätze anzeigen | Mandant |  |  |  |  |  |  | ✓  |  |  |  | ✓  |
-| Alle Aufgaben anzeigen | Mandant |  |  |  |  |  |  |  |  |  |  |  |
+| Alle Regelsätze anzeigen | Mand. |  |  |  |  |  |  | ✓  |  |  |  | ✓  |
+| Alle Aufgaben anzeigen | Mand. |  |  |  |  |  |  |  |  |  |  |  |
 | Alle Aufgaben anzeigen | global | ✓  |  |  |  |  |  |  |  |  |  |  |
-| Alle Produktionsvorlagen anzeigen | Mandant |  |  |  |  |  | ✓  | ✓  |  |  |  | ✓  |
-| Alle Benutzer anzeigen | Mandant |  |  |  |  |  |  |  |  |  | ✓  |  |
+| Alle Produktionsvorlagen anzeigen | Mand. |  |  |  |  |  | ✓  | ✓  |  |  |  | ✓  |
+| Alle Benutzer anzeigen | Mand. |  |  |  |  |  |  |  |  |  | ✓  |  |
 | Alle Benutzer anzeigen | global |  | ✓  |  |  |  |  |  |  |  |  |  |
-| Alle Workflows anzeigen | Mandant |  |  |  |  |  |  | ✓  |  |  |  | ✓  |
+| Alle Workflows anzeigen | Mand. |  |  |  |  |  |  | ✓  |  |  |  | ✓  |
 | Berechtigung anzeigen | global | ✓  |  |  |  |  |  |  |  |  |  |  |
-| Batch anzeigen | Mandant |  |  |  |  |  |  |  |  |  |  |  |
-| Mandant anzeigen | Mandant |  |  |  |  |  |  |  |  |  |  |  |
+| Batch anzeigen | Mand. |  |  |  |  |  |  |  |  |  |  |  |
+| Mandant anzeigen | Mand. |  |  |  |  |  |  |  |  |  |  |  |
 | Mandant anzeigen | global | ✓  | ✓  |  |  |  |  |  |  |  |  |  |
 | Datenbankstatistik anzeigen | global |  |  |  | ✓  |  |  |  |  |  |  |  |
-| Laufzettel anzeigen | Mandant |  |  |  |  |  |  | ✓  |  |  |  | ✓  |
+| Laufzettel anzeigen | Mand. |  |  |  |  |  |  | ✓  |  |  |  | ✓  |
 | Index einsehen | global |  |  |  |  |  |  |  |  |  |  |  |
 | LDAP-Gruppe anzeigen | global | ✓  |  |  |  |  |  |  |  |  |  |  |
 | LDAP-Server anzeigen | global | ✓  |  |  |  |  |  |  |  |  |  |  |
 | Migrationsseite anzeigen | global | ✓  |  |  |  |  |  |  |  |  |  |  |
-| Vorgang anzeigen | Mandant |  |  |  |  | ✓  | ✓  |  |  | ✓  |  |  |
-| Images des Vorgangs anzeigen | Mandant |  |  |  |  | ✓  |  |  |  | ✓  |  |  |
+| Vorgang anzeigen | Mand. |  |  |  |  | ✓  | ✓  |  |  | ✓  |  |  |
+| Images des Vorgangs anzeigen | Mand. |  |  |  |  | ✓  |  |  |  | ✓  |  |  |
 | Images des Vorgangs anzeigen | global |  |  |  |  |  |  |  |  |  |  |  |
-| Metadaten des Vorgangs anzeigen | Mandant |  |  |  |  | ✓  |  |  |  |  |  |  |
+| Metadaten des Vorgangs anzeigen | Mand. |  |  |  |  | ✓  |  |  |  |  |  |  |
 | Metadaten des Vorgangs anzeigen | global |  |  |  |  |  |  |  |  |  |  |  |
-| Paginierung des Vorgangs anzeigen | Mandant |  |  |  |  | ✓  |  |  |  |  |  |  |
+| Paginierung des Vorgangs anzeigen | Mand. |  |  |  |  | ✓  |  |  |  |  |  |  |
 | Paginierung des Vorgangs anzeigen | global |  |  |  |  |  |  |  |  |  |  |  |
-| Strukturdaten des Vorgangs anzeigen | Mandant |  |  |  |  |  |  |  |  |  |  |  |
+| Strukturdaten des Vorgangs anzeigen | Mand. |  |  |  |  |  |  |  |  |  |  |  |
 | Strukturdaten des Vorgangs anzeigen | global |  |  |  |  |  |  |  |  |  |  |  |
-| Projekt anzeigen | Mandant |  |  |  |  |  |  | ✓  |  |  |  |  |
-| Rolle anzeigen | Mandant |  |  |  |  |  |  |  | ✓  |  | ✓  |  |
+| Projekt anzeigen | Mand. |  |  |  |  |  |  | ✓  |  |  |  |  |
+| Rolle anzeigen | Mand. |  |  |  |  |  |  |  | ✓  |  | ✓  |  |
 | Rolle anzeigen | global | ✓  | ✓  |  |  |  |  |  |  |  |  |  |
-| Regelsatz anzeigen | Mandant |  |  |  |  |  |  | ✓  |  |  |  | ✓  |
-| Aufgabe anzeigen | Mandant |  |  |  |  |  |  |  |  |  |  |  |
+| Regelsatz anzeigen | Mand. |  |  |  |  |  |  | ✓  |  |  |  | ✓  |
+| Aufgabe anzeigen | Mand. |  |  |  |  |  |  |  |  |  |  |  |
 | Aufgabe anzeigen | global | ✓  |  |  |  |  |  |  |  |  |  |  |
 | Taskmanager anzeigen | global | ✓  |  |  |  |  |  |  |  |  |  |  |
-| Produktionsvorlage anzeigen | Mandant |  |  |  |  |  |  | ✓  |  |  |  | ✓  |
+| Produktionsvorlage anzeigen | Mand. |  |  |  |  |  |  | ✓  |  |  |  | ✓  |
 | Rechtliches anzeigen | global | ✓  |  |  |  |  |  |  |  |  |  |  |
-| Benutzer anzeigen | Mandant |  |  |  |  |  |  |  |  |  | ✓  |  |
+| Benutzer anzeigen | Mand. |  |  |  |  |  |  |  |  |  | ✓  |  |
 | Benutzer anzeigen | global |  | ✓  |  |  |  |  |  |  |  |  |  |
-| Workflow anzeigen | Mandant |  |  |  |  |  |  | ✓  |  |  |  | ✓  |
-|  |
+| Workflow anzeigen | Mand. |  |  |  |  |  |  | ✓  |  |  |  | ✓  |
