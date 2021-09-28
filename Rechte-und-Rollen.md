@@ -1,6 +1,6 @@
 ## Initiale Zuordnung
 
-| Berechtigung | Zuordn. | Ad- min. | Cli. Mg. | Cfg. Col. | DB Stat. | Meta- data | Proc. Mg. | Proj. Mg. | Role Mg. | Scan- ning | User Mg. | W.flow Mg. |
+| Berechtigung | Zuord. | Ad- min. | Cli. Mg. | Cfg. Col. | DB Stat. | Meta- data | Proc. Mg. | Proj. Mg. | Role Mg. | Scan- ning | User Mg. | Wfl. Mg. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Berechtigung hinzufügen | global | ✓  |  |  |  |  |  |  |  |  |  |  |
 | Batch hinzufügen | Mand. |  |  |  |  |  |  |  |  |  |  |  |
