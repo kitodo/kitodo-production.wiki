@@ -2,7 +2,7 @@ In Production werden Berechtigungen durch Rollen verwaltet. Jeder Benutzer kann 
 
 ## Was sind die Berechtigungen und was bedeuten sie?
 
-_Die folgende Liste ist ein bester Versuch, die Berechtigungen zu verbalisieren. Es kann sich um Fehler handeln, oder vielleicht ist die Berechtigung nicht wie hier beschrieben implementiert, ich versuche es nur. Bitte melden Sie alle Unstimmigkeiten._
+_Die folgende Liste ist ein bester Versuch, die Berechtigungen zu verbalisieren. Sie kann noch Fehler beinhalten, oder vielleicht ist die Berechtigung nicht wie hier beschrieben implementiert. Bitte melden Sie alle Unstimmigkeiten._
 
 **Berechtigung hinzufügen** Dies ist eine globale (mandantenübergreifende) Befugnis. Der Benutzer darf dem Website-System neue Berechtigungen hinzufügen. Bitte beachten Sie, dass durch das Hinzufügen/Definieren neuer Berechtigungen keine Funktionalität hinzugefügt wird, da die Funktionalität dahinter implementiert werden muss. Das Hinzufügen einer Berechtigung wie „darf Medien im Zusammenhang mit dem Zweiten Weltkrieg anzeigen und bearbeiten“ hat also keine Auswirkungen, solange sich kein Programmcode dahinter befindet, der jede Aktion im Zusammenhang mit dieser neuen Berechtigung überwacht. Das Hinzufügen neuer Berechtigungen ist nicht sinnvoll, außer beim Hinzufügen neuer Module, was noch nicht unterstützt wird.
 
