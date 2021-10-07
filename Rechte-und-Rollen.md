@@ -4,249 +4,254 @@ In Production werden Berechtigungen durch Rollen verwaltet. Jeder Benutzer kann 
 
 _Die folgende Liste ist ein bester Versuch, die Berechtigungen zu verbalisieren. Sie kann noch Fehler beinhalten, oder vielleicht ist die Berechtigung nicht wie hier beschrieben implementiert. Bitte melden Sie alle Unstimmigkeiten._
 
-**Berechtigung hinzufügen** Dies ist eine globale (mandantenübergreifende) Befugnis. Der Benutzer darf dem Website-System neue Berechtigungen hinzufügen. Bitte beachten Sie, dass durch das Hinzufügen/Definieren neuer Berechtigungen keine Funktionalität hinzugefügt wird, da die Funktionalität dahinter implementiert werden muss. Das Hinzufügen einer Berechtigung wie „darf Medien im Zusammenhang mit dem Zweiten Weltkrieg anzeigen und bearbeiten“ hat also keine Auswirkungen, solange sich kein Programmcode dahinter befindet, der jede Aktion im Zusammenhang mit dieser neuen Berechtigung überwacht. Das Hinzufügen neuer Berechtigungen ist nicht sinnvoll, außer beim Hinzufügen neuer Module, was noch nicht unterstützt wird.
+    Legende:
+      
+      🔴  Dies ist eine globale (mandantenübergreifende) Befugnis.
+      ⭕  Dies ist eine Berechtigung auf Mandanten-Ebene.
 
-**Batch hinzufügen** Dies ist eine Berechtigung auf Mandanten-Ebene. Der Benutzer darf einen neuen Batch erstellen. Ein Batch ist eine Art Container, der mehrere Prozesse zur gemeinsamen Verarbeitung zusammenfasst.
+**Berechtigung hinzufügen** 🔴 Der Benutzer darf dem Website-System neue Berechtigungen hinzufügen. Bitte beachten Sie, dass durch das Hinzufügen/Definieren neuer Berechtigungen keine Funktionalität hinzugefügt wird, da die Funktionalität dahinter implementiert werden muss. Das Hinzufügen einer Berechtigung wie „darf Medien im Zusammenhang mit dem Zweiten Weltkrieg anzeigen und bearbeiten“ hat also keine Auswirkungen, solange sich kein Programmcode dahinter befindet, der jede Aktion im Zusammenhang mit dieser neuen Berechtigung überwacht. Das Hinzufügen neuer Berechtigungen ist nicht sinnvoll, außer beim Hinzufügen neuer Module, was noch nicht unterstützt wird.
 
-**Mandanten hinzufügen** Dies ist eine globale (mandantenübergreifende) Befugnis. Der Benutzer darf einen neuen Mandanten hinzufügen.
+**Batch hinzufügen** ⭕ Der Benutzer darf einen neuen Batch erstellen. Ein Batch ist eine Art Container, der mehrere Prozesse zur gemeinsamen Verarbeitung zusammenfasst.
 
-**Laufzettel hinzufügen** Dies ist eine Berechtigung auf Mandanten-Ebene. Der Benutzer kann einen neuen Laufzettel hinzufügen. Dies bedeutet nur, dass der Benutzer einen neuen Laufzettel-Datensatz in der Laufzettel-Liste der Projekteinstellungen hinzufügen kann. Um jedoch etwas Wertvolles hinzuzufügen, muss der Benutzer zuerst eine neue XSLT-Datei für diesen Laufzettel zum XSLT-Ordner von Production hinzufügen. Daher benötigt er Schreibzugriff auf das Verzeichnis. All dies spiegelt sich noch nicht in der Berechtigung selbst wider.
+**Mandanten hinzufügen** 🔴 Der Benutzer darf einen neuen Mandanten hinzufügen.
 
-**LDAP-Gruppe hinzufügen** Dies ist eine globale (mandantenübergreifende) Befugnis. Der Benutzer darf eine neue LDAP-Gruppe hinzufügen. Eine LDAP-Gruppe verweist auf eine Verzeichnisebene im LDAP-Server, die als Gruppe für Benutzer (objectClass: organizationalUnit) dient. Die LDAP-Gruppe muss zuerst dem LDAP-Server hinzugefügt werden, bevor sie hier referenziert werden kann.
+**Laufzettel hinzufügen** ⭕ Der Benutzer kann einen neuen Laufzettel hinzufügen. Dies bedeutet nur, dass der Benutzer einen neuen Laufzettel-Datensatz in der Laufzettel-Liste der Projekteinstellungen hinzufügen kann. Um jedoch etwas Wertvolles hinzuzufügen, muss der Benutzer zuerst eine neue XSLT-Datei für diesen Laufzettel zum XSLT-Ordner von Production hinzufügen. Daher benötigt er Schreibzugriff auf das Verzeichnis. All dies spiegelt sich noch nicht in der Berechtigung selbst wider.
 
-**LDAP-Server hinzufügen** Dies ist eine globale (mandantenübergreifende) Befugnis. Der Benutzer darf einen neuen LDAP-Server hinzufügen. Dadurch wird eine Netzwerkverbindung zu einem vorhandenen LDAP-Server hinzugefügt. Es wird kein LδAP-Server erstellt.
+**LDAP-Gruppe hinzufügen** 🔴 Der Benutzer darf eine neue LDAP-Gruppe hinzufügen. Eine LDAP-Gruppe verweist auf eine Verzeichnisebene im LDAP-Server, die als Gruppe für Benutzer (objectClass: organizationalUnit) dient. Die LDAP-Gruppe muss zuerst dem LDAP-Server hinzugefügt werden, bevor sie hier referenziert werden kann.
 
-**Vorgang hinzufügen** Dies ist eine Berechtigung auf Mandanten-Ebene. Der Benutzer darf einen neuen Vorgang hinzufügen. Dies ist eine typische Aktion eines Projektmanagers, der einem Projekt Medien hinzufügt, die in Production digital aufbereitet werden sollen. Dies bedeutet normalerweise das Importieren der Vorgangsmetadaten von einem Remote-System, kann aber auch bedeuten, dass sie manuell eingegeben werden.
+**LDAP-Server hinzufügen** 🔴 Der Benutzer darf einen neuen LDAP-Server hinzufügen. Dadurch wird eine Netzwerkverbindung zu einem vorhandenen LDAP-Server hinzugefügt. Es wird kein LδAP-Server erstellt.
 
-**Projekt hinzufügen** Dies ist eine Berechtigung auf Mandanten-Ebene. Der Benutzer darf ein neues Projekt erstellen. Dies kann die Aufgabe eines übergeordneten Administrators sein, der neue Projekte des Mandanten anlegen darf.
+**Vorgang hinzufügen** ⭕ Der Benutzer darf einen neuen Vorgang hinzufügen. Dies ist eine typische Aktion eines Projektmanagers, der einem Projekt Medien hinzufügt, die in Production digital aufbereitet werden sollen. Dies bedeutet normalerweise das Importieren der Vorgangsmetadaten von einem Remote-System, kann aber auch bedeuten, dass sie manuell eingegeben werden.
 
-**Rolle hinzufügen** Dies ist eine Berechtigung auf Mandanten-Ebene. Der Benutzer darf eine neue Rolle erstellen. Das Hinzufügen zusätzlicher Rollen wird notwendig sein, um den Workflow oder das Wer-macht-Was eines Mandanten besser zu definieren.
+**Projekt hinzufügen** ⭕ Der Benutzer darf ein neues Projekt erstellen. Dies kann die Aufgabe eines übergeordneten Administrators sein, der neue Projekte des Mandanten anlegen darf.
 
-**Rolle hinzufügen** Dies ist eine globale (mandantenübergreifende) Befugnis. Der Benutzer darf eine neue Rolle erstellen. Der Benutzer darf auch allen Mandanten Rollen hinzufügen.
+**Rolle hinzufügen** ⭕ Der Benutzer darf eine neue Rolle erstellen. Das Hinzufügen zusätzlicher Rollen wird notwendig sein, um den Workflow oder das Wer-macht-Was eines Mandanten besser zu definieren.
 
-**Regelsatz hinzufügen** Dies ist eine Berechtigung auf Mandanten-Ebene. Der Benutzer darf einen neuen Regelsatz hinzufügen. Wie bei Laufzettel wird hier nur der Regelsatz registriert, der in die Datenbank aufgenommen werden soll. Um tatsächlich einen neuen Regelsatz hinzuzufügen, muss der Benutzer den neuen Regelsatz zusammen mit einem Export von XSLT in das XSLT-Verzeichnis im Regelsätze-Verzeichnis der Anwendung speichern. Der Benutzer benötigt also Schreibzugriff auf den Anwendungsbereich des Dateisystems, der von dieser Berechtigung noch nicht abgedeckt ist, aber separat realisiert werden muss.
+**Rolle hinzufügen** 🔴 Der Benutzer darf eine neue Rolle erstellen. Der Benutzer darf auch allen Mandanten Rollen hinzufügen.
 
-**Aufgabe hinzufügen** Dies ist eine Berechtigung auf Mandanten-Ebene. Der Benutzer darf eine neue Aufgabe hinzufügen. Es ist jedoch nicht möglich, einfach neue Aufgaben zu einem bestehenden Vorang hinzuzufügen, sondern Sie müssen einen neuen Workflow erstellen, um Aufgaben hinzuzufügen, die nur für neue Vorgänge gelten.
+**Regelsatz hinzufügen** ⭕ Der Benutzer darf einen neuen Regelsatz hinzufügen. Wie bei Laufzettel wird hier nur der Regelsatz registriert, der in die Datenbank aufgenommen werden soll. Um tatsächlich einen neuen Regelsatz hinzuzufügen, muss der Benutzer den neuen Regelsatz zusammen mit einem Export von XSLT in das XSLT-Verzeichnis im Regelsätze-Verzeichnis der Anwendung speichern. Der Benutzer benötigt also Schreibzugriff auf den Anwendungsbereich des Dateisystems, der von dieser Berechtigung noch nicht abgedeckt ist, aber separat realisiert werden muss.
 
-**Aufgabe hinzufügen** Dies ist eine globale (mandantenübergreifende) Befugnis. Der Benutzer darf allen Mandanten neue Aufgaben hinzufügen. Es ist jedoch nicht möglich, einfach neue Aufgaben zu einem bestehenden Vorang hinzuzufügen, sondern Sie müssen einen neuen Workflow erstellen, um Aufgaben hinzuzufügen, die nur für neue Vorgänge gelten.
+**Aufgabe hinzufügen** ⭕ Der Benutzer darf eine neue Aufgabe hinzufügen. Es ist jedoch nicht möglich, einfach neue Aufgaben zu einem bestehenden Vorang hinzuzufügen, sondern Sie müssen einen neuen Workflow erstellen, um Aufgaben hinzuzufügen, die nur für neue Vorgänge gelten.
 
-**Produktionsvorlage hinzufügen** Dies ist eine Berechtigung auf Mandanten-Ebene. Der Benutzer darf eine neue Produktionsvorlage hinzufügen. Eine Produktionsvorlage ist ein Tripel aus Workflow, Regelsatz und Laufzettel.
+**Aufgabe hinzufügen** 🔴 Der Benutzer darf allen Mandanten neue Aufgaben hinzufügen. Es ist jedoch nicht möglich, einfach neue Aufgaben zu einem bestehenden Vorang hinzuzufügen, sondern Sie müssen einen neuen Workflow erstellen, um Aufgaben hinzuzufügen, die nur für neue Vorgänge gelten.
 
-**Benutzer hinzufügen** Dies ist eine Berechtigung auf Mandanten-Ebene. Der Benutzer darf neue Benutzer hinzufügen. Er darf die neuen Benutzer nur zum aktuellen Mandanten hinzufügen.
+**Produktionsvorlage hinzufügen** ⭕ Der Benutzer darf eine neue Produktionsvorlage hinzufügen. Eine Produktionsvorlage ist ein Tripel aus Workflow, Regelsatz und Laufzettel.
 
-**Benutzer hinzufügen** Dies ist eine globale (mandantenübergreifende) Befugnis. Der Benutzer darf neue Benutzer hinzufügen. Er kann den neuen Benutzer beliebigen Mandanten zuordnen.
+**Benutzer hinzufügen** ⭕ Der Benutzer darf neue Benutzer hinzufügen. Er darf die neuen Benutzer nur zum aktuellen Mandanten hinzufügen.
 
-**Workflow hinzufügen** Dies ist eine Berechtigung auf Mandanten-Ebene. Der Benutzer darf einen neuen Workflow hinzufügen.
+**Benutzer hinzufügen** 🔴 Der Benutzer darf neue Benutzer hinzufügen. Er kann den neuen Benutzer beliebigen Mandanten zuordnen.
 
-**Aufgaben zuweisen** Dies ist eine Berechtigung auf Mandanten-Ebene. Der Benutzer darf anderen Benutzern Aufgaben zuweisen. Er darf die Aufgabe nur Benutzern zuweisen, die Mitglieder des aktuell ausgewählten Mandant sind. 
+**Workflow hinzufügen** ⭕ Der Benutzer darf einen neuen Workflow hinzufügen.
 
-**Aufgaben zuweisen** Dies ist eine globale (mandantenübergreifende) Befugnis. Der Benutzer darf anderen Benutzern Aufgaben zuweisen. Er kann die Aufgabe jedem Nutzer zuweisen, auch wenn dieser ein anderer Mandant ist als die Aufgabe.
+**Aufgaben zuweisen** ⭕ Der Benutzer darf anderen Benutzern Aufgaben zuweisen. Er darf die Aufgabe nur Benutzern zuweisen, die Mitglieder des aktuell ausgewählten Mandant sind. 
 
-**Spalten konfigurieren** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Aufgaben zuweisen** 🔴 Der Benutzer darf anderen Benutzern Aufgaben zuweisen. Er kann die Aufgabe jedem Nutzer zuweisen, auch wenn dieser ein anderer Mandant ist als die Aufgabe.
 
-**Spalten konfigurieren** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Spalten konfigurieren** ⭕ 
 
-**Berechtigung löschen** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Spalten konfigurieren** 🔴 
 
-**Batch löschen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Berechtigung löschen** 🔴
 
-**Mandanten löschen** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Batch löschen** ⭕
 
-**Laufzettel löschen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Mandanten löschen** 🔴
 
-**LDAP-Gruppe löschen** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Laufzettel löschen** ⭕
 
-**LDAP-Server löschen** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**LDAP-Gruppe löschen** 🔴
 
-**Vorgang löschen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**LDAP-Server löschen** 🔴
 
-**Projekt löschen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Vorgang löschen** ⭕
 
-**Rolle löschen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Projekt löschen** ⭕
 
-**Rolle löschen** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Rolle löschen** ⭕
 
-**Regelsatz löschen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Rolle löschen** 🔴
 
-**Aufgabe löschen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Regelsatz löschen** ⭕
 
-**Aufgabe löschen** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Aufgabe löschen** ⭕
 
-**Produktionsvorlage löschen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Aufgabe löschen** 🔴
 
-**Benutzer löschen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Produktionsvorlage löschen** ⭕
 
-**Benutzer löschen** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Benutzer löschen** ⭕
 
-**Workflow löschen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Benutzer löschen** 🔴
 
-**Berechtigung bearbeiten** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Workflow löschen** ⭕
 
-**Batch bearbeiten** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Berechtigung bearbeiten** 🔴
 
-**Mandant bearbeiten** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Batch bearbeiten** ⭕
 
-**Mandant bearbeiten** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Mandant bearbeiten** ⭕
 
-**Laufzettel bearbeiten** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Mandant bearbeiten** 🔴
 
-**editIndex** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Laufzettel bearbeiten** ⭕
 
-**LDAP-Gruppe bearbeiten** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**editIndex** 🔴
 
-**LDAP-Server bearbeiten** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**LDAP-Gruppe bearbeiten** 🔴
 
-**Vorgang bearbeiten** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**LDAP-Server bearbeiten** 🔴
 
-**Images des Vorgangs bearbeiten** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Vorgang bearbeiten** ⭕
 
-**Images des Vorgangs bearbeiten** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Images des Vorgangs bearbeiten** ⭕
 
-**Metadaten des Vorgangs bearbeiten** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Images des Vorgangs bearbeiten** 🔴
 
-**Metadaten des Vorgangs bearbeiten** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Metadaten des Vorgangs bearbeiten** ⭕
 
-**Paginierung des Vorgangs bearbeiten** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Metadaten des Vorgangs bearbeiten** 🔴
 
-**Paginierung des Vorgangs bearbeiten** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Paginierung des Vorgangs bearbeiten** ⭕
 
-**Strukturdaten des Vorgangs bearbeiten** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Paginierung des Vorgangs bearbeiten** 🔴
 
-**Strukturdaten des Vorgangs bearbeiten** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Strukturdaten des Vorgangs bearbeiten** ⭕
 
-**Projekt bearbeiten** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Strukturdaten des Vorgangs bearbeiten** 🔴
 
-**Rolle bearbeiten** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Projekt bearbeiten** ⭕
 
-**Rolle bearbeiten** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Rolle bearbeiten** ⭕
 
-**Regelsatz bearbeiten** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Rolle bearbeiten** 🔴
 
-**Aufgabe bearbeiten** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Regelsatz bearbeiten** ⭕
 
-**Aufgabe bearbeiten** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Aufgabe bearbeiten** ⭕
 
-**Produktionsvorlage bearbeiten** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Aufgabe bearbeiten** 🔴
 
-**Benutzer bearbeiten** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Produktionsvorlage bearbeiten** ⭕
 
-**Benutzer bearbeiten** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Benutzer bearbeiten** ⭕
 
-**Workflow bearbeiten** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Benutzer bearbeiten** 🔴
 
-**Vorgang exportieren** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Workflow bearbeiten** ⭕
 
-**Aufgaben überschreiben** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Vorgang exportieren** ⭕
 
-**Aufgaben überschreiben** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Aufgaben überschreiben** ⭕
 
-**Aufgabe durchführen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Aufgaben überschreiben** 🔴
 
-**Aufgabe durchführen** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Aufgabe durchführen** ⭕
 
-**Aufgaben überwachen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Aufgabe durchführen** 🔴
 
-**Aufgaben überwachen** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Aufgaben überwachen** ⭕
 
-**Aufgaben zurücksetzen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Aufgaben überwachen** 🔴
 
-**Aufgaben zurücksetzen** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Aufgaben zurücksetzen** ⭕
 
-**Alle Berechtigungen anzeigen** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Aufgaben zurücksetzen** 🔴
 
-**Alle Batches anzeigen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Alle Berechtigungen anzeigen** 🔴
 
-**Alle Mandanten anzeigen** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Alle Batches anzeigen** ⭕
 
-**Alle Laufzetteln anzeigen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Alle Mandanten anzeigen** 🔴
 
-**Alle LDAP-Gruppen anzeigen** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Alle Laufzetteln anzeigen** ⭕
 
-**Alle LDAP-Server anzeigen** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Alle LDAP-Gruppen anzeigen** 🔴
 
-**Alle Vorgänge anzeigen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Alle LDAP-Server anzeigen** 🔴
 
-**Alle Projekte anzeigen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Alle Vorgänge anzeigen** ⭕
 
-**Alle Rollen anzeigen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Alle Projekte anzeigen** ⭕
 
-**Alle Rollen anzeigen** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Alle Rollen anzeigen** ⭕
 
-**Alle Regelsätze anzeigen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Alle Rollen anzeigen** 🔴
 
-**Alle Aufgaben anzeigen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Alle Regelsätze anzeigen** ⭕
 
-**Alle Aufgaben anzeigen** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Alle Aufgaben anzeigen** ⭕
 
-**Alle Produktionsvorlagen anzeigen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Alle Aufgaben anzeigen** 🔴
 
-**Alle Benutzer anzeigen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Alle Produktionsvorlagen anzeigen** ⭕
 
-**Alle Benutzer anzeigen** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Alle Benutzer anzeigen** ⭕
 
-**Alle Workflows anzeigen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Alle Benutzer anzeigen** 🔴
 
-**Berechtigung anzeigen** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Alle Workflows anzeigen** ⭕
 
-**Batch anzeigen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Berechtigung anzeigen** 🔴
 
-**Mandant anzeigen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Batch anzeigen** ⭕
 
-**Mandant anzeigen** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Mandant anzeigen** ⭕
 
-**Datenbankstatistik anzeigen** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Mandant anzeigen** 🔴
 
-**Laufzettel anzeigen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Datenbankstatistik anzeigen** 🔴
 
-**Index einsehen** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Laufzettel anzeigen** ⭕
 
-**LDAP-Gruppe anzeigen** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Index einsehen** 🔴
 
-**LDAP-Server anzeigen** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**LDAP-Gruppe anzeigen** 🔴
 
-**Migrationsseite anzeigen** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**LDAP-Server anzeigen** 🔴
 
-**Vorgang anzeigen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Migrationsseite anzeigen** 🔴
 
-**Images des Vorgangs anzeigen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Vorgang anzeigen** ⭕
 
-**Images des Vorgangs anzeigen** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Images des Vorgangs anzeigen** ⭕
 
-**Metadaten des Vorgangs anzeigen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Images des Vorgangs anzeigen** 🔴
 
-**Metadaten des Vorgangs anzeigen** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Metadaten des Vorgangs anzeigen** ⭕
 
-**Paginierung des Vorgangs anzeigen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Metadaten des Vorgangs anzeigen** 🔴
 
-**Paginierung des Vorgangs anzeigen** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Paginierung des Vorgangs anzeigen** ⭕
 
-**Strukturdaten des Vorgangs anzeigen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Paginierung des Vorgangs anzeigen** 🔴
 
-**Strukturdaten des Vorgangs anzeigen** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Strukturdaten des Vorgangs anzeigen** ⭕
 
-**Projekt anzeigen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Strukturdaten des Vorgangs anzeigen** 🔴
 
-**Rolle anzeigen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Projekt anzeigen** ⭕
 
-**Rolle anzeigen** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Rolle anzeigen** ⭕
 
-**Regelsatz anzeigen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Rolle anzeigen** 🔴
 
-**Aufgabe anzeigen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Regelsatz anzeigen** ⭕
 
-**Aufgabe anzeigen** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Aufgabe anzeigen** ⭕
 
-**Taskmanager anzeigen** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Aufgabe anzeigen** 🔴
 
-**Produktionsvorlage anzeigen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Taskmanager anzeigen** 🔴
 
-**Rechtliches anzeigen** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Produktionsvorlage anzeigen** ⭕
 
-**Benutzer anzeigen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Rechtliches anzeigen** 🔴
 
-**Benutzer anzeigen** Dies ist eine globale (mandantenübergreifende) Befugnis.
+**Benutzer anzeigen** ⭕
 
-**Workflow anzeigen** Dies ist eine Berechtigung auf Mandanten-Ebene.
+**Benutzer anzeigen** 🔴
+
+**Workflow anzeigen** ⭕
 
 
 ## Initiale Zuordnung
