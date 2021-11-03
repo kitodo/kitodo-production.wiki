@@ -20,7 +20,7 @@
 
 **<a name="bildgenerierung">Bildgenerierung<a>** &nbsp; Mit Production werden digitalisierte Bilder verwaltet. Bei diesen Bildern handelt es sich normalerweise um Scans in hoher Auflösung und Qualität mit großen Dateien, bis zu Gigabytes, und in Geschäftsdformaten wie TIFF. Wenn Sie alle Bilder eines Vorgangs im Metadaten-Editor anzeigen möchten, benötigen Sie kleine Bilder in einem webkompatiblen Format. Um sie zu erhalten, kann Production ImageMagick ausführen, um diese zu generieren.
 
-**Bug** &nbsp; Bug (_engl._ Wanze) ist ein Fehler in einer Software. Der Name geht auf die Zeit der ersten elektischen Rechenmaschinen zurück, als tatsächlich eine Wanze in ein Relais kletterte und eine Unterbrechung des Stromkreises verursachte, die zu einem falschen Ergebnis der Berechnung führte.
+**Bug** &nbsp; Bug (_engl._ Wanze) ist ein Fehler in einer Software. Der Name geht auf die Zeit der ersten elektrischen Rechenmaschinen zurück, als tatsächlich eine Wanze in ein Relais kletterte und eine Unterbrechung des Stromkreises verursachte, die zu einem falschen Ergebnis der Berechnung führte.
 
 **Bulk-Import** &nbsp; siehe [Massenimport](#massenimport).
 
@@ -178,6 +178,8 @@
 
 **Pipeline** &nbsp; Entwicklungsprojekte, die in der Pipeline stehen, sind anstehende Projekte zur Erweiterung der Software, die wir planen.
 
+**Pull Request** &nbsp; Im Zuge der Entwicklung von Production schlagen Entwickler in Pull Requests, wörtlich in etwa „Einzugsanforderungen“, Sätze von Änderungen an der Software vor, die ein bestimmtes Problem adressieren. Diese werden nach dem Vier-Augen-Prinzip geprüft und anschließend vom Release-Management in die Codebasis gemerged (integriert).
+
 **Preset** &nbsp; Mit dem Regelsatz können Sie eine Wertevoreinstellung für einen Metadatenschlüssel definieren, sodass der häufigste Wert nicht jedes Mal manuell eingegeben oder ausgewählt werden muss.
 
 **Projekt** &nbsp; Ein Projekt definiert den Organisationsrahmen für die Digitalisierung einer größeren Anzahl von Medien. In der Regel sind Kriterien außerhalb von Production, wie z.B. die Finanzierung, für die Durchführung eines Projekts relevant. Es kann Projekte mit einem geschlossenen Umfang geben (z.B. alle Schallplatten eines bestimmten Genres in einem bestimmten Jahrzehnt), oder Projekte mit einem offenen Umfang, wie ein „Dokumentlieferdienst“. Mit Production können Mitarbeiter bestimmten Projekten zugewiesen werden, um sie nicht mit Aufgaben zu belästigen, für die sie nicht verantwortlich sind.
@@ -185,6 +187,8 @@
 **Proof of concept** &nbsp; Ein Proof of Concept ist eine erste Implementierung einer Funktionalität, um zu zeigen, dass dies überhaupt möglich ist. In der Regel sind nicht alle Funktionen verfügbar, und die Verwendung ist unhandlich. Möglicherweise sind hohe Berechtigungen und detailliertes Fachwissen erforderlich, damit es überhaupt funktioniert, aber Sie können sich vorstellen, wohin die Geschichte führen könnte.
 
 **Quellcode** &nbsp; Der Quellcode ist ein Kompromiss zwischen den Anweisungen, die ein Computerkern verarbeiten kann, und dem, worüber Menschen nachdenken können. Dies ist, was der Programmierer schreibt, und die Programmiersprache gibt dem Programmierer z.B. die Möglichkeit, die Funktionen mit lesbaren Namen zu benennen (obwohl diese Namen für den Computer, auf dem das Programm später ausgeführt wird, bedeutungslos sind), damit sie für Menschen einen Sinn ergeben, während sie in einem Stil gehalten werden, den ein Computer ausführen kann.
+
+**Rebase** &nbsp; Im Zuge der Entwicklung von Production schlagen Entwickler in Pull Requests Sätze von Änderungen an der Software vor, die ein bestimmtes Problem adressieren. Diese werden nach dem Vier-Augen-Prinzip geprüft und anschließend vom Release-Management in die Codebasis integriert. Wenn zwei Änderungssätze Änderungen an derselben Programmzeile vorschlagen, wird die zuerst übernommene ohne Probleme integriert, die zweite jedoch automatisiert abgelehnt, um die erste Änderung vor dem Überschreiben zu schützen. Der Programmierer des zweiten Änderungsvorschlags muss das Problem manuell prüfen und intellektuell beheben, indem er seine Änderungen auf die neue Codebasis aufsetzt. Daher wird dieser Vorgang mit dem englischen Wort Rebase bezeichnet.
 
 **<a name="xslt">Regelsatz</a>** &nbsp; Der Regelsatz ist eine Datei, die im Entwicklungsprozess ausdrücklich erforderlich war. Darin sind Definitionen von Abteilungen zur hierarchischen Strukturierung der digitalen Inhalte (wie Buch, Inhaltsverzeichnis, Kapitel, Index) und Schlüssel für Metadaten zur Beschreibung dieser enthalten. Es können Regeln definiert werden, welche Abteilungen in welche anderen Abteilungen eingeschlossen werden können und welche Metadatenschlüssel zur Beschreibung dieser oder jener Abteilung verwendet werden können. Dies ist eine sehr komplexe Angelegenheit.
 
