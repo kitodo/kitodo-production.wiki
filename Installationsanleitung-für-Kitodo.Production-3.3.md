@@ -37,7 +37,7 @@ Installieren Sie mit der Paketverwaltung Tomcat 8, MySQL, ImageMagick, LDAP incl
 
 ```sh
 sudo apt-get update
-sudo apt-get install tomcat8 mysql-server imagemagick slapd ldap-utils samba apt-transport-https unzip dos2unix
+sudo apt-get install tomcat9 mysql-server imagemagick slapd ldap-utils samba apt-transport-https unzip dos2unix
 ```
 
 ## 3. Root Distinguished Name ermitteln
