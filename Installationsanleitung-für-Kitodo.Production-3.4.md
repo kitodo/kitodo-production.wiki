@@ -240,7 +240,7 @@ Home="$2"
 /bin/mkdir "$Home"
 /bin/chmod g+w "$Home"
 sudo /bin/chown $User "$Home"
-sudo /bin/chgrp tomcat8 "$Home"
+sudo /bin/chgrp tomcat9 "$Home"
 ```
 
 Ändern Sie die Datei `sudo nano /usr/local/kitodo/scripts/script_createSymLink.sh` wie folgt:
@@ -256,18 +256,18 @@ sudo /bin/chown -R $User "$Source"
 
 Erstellen Sie mit dem Kommando `sudo visudo -f /etc/sudoers.d/kitodo` eine Datei mit folgendem Inhalt:
 ```sudoers
-User_Alias TOMCAT_USER = tomcat8
+User_Alias TOMCAT_USER = tomcat9
 
 Cmnd_Alias CHOWN_METADATA = /bin/chown -R * /usr/local/kitodo/metadata/*
 Cmnd_Alias CHOWN_USERS = /bin/chown * /usr/local/kitodo/users/*
-Cmnd_Alias CHGRP_USERS = /bin/chgrp tomcat8 /usr/local/kitodo/users/*
+Cmnd_Alias CHGRP_USERS = /bin/chgrp tomcat9 /usr/local/kitodo/users/*
 
 TOMCAT_USER ALL=NOPASSWD: CHOWN_METADATA, CHOWN_USERS, CHGRP_USERS
 ```
 
 ## 11. Tomcat konfigurieren
 
-Passen Sie die Default-Einstellungen des Tomcat, `/etc/default/tomcat8` an:
+Passen Sie die Default-Einstellungen des Tomcat, `/etc/default/tomcat9` an:
 Ergänzen Sie die Zeile `JAVA_OPTS`, um dem Tomcat mehr Arbeitsspeicher (4G, davon 256m für den Programmcode) zu geben:
 
     JAVA_OPTS="-Djava.awt.headless=true -XX:+UseConcMarkSweepGC -Xmx4G -XX:MaxPermSize=256m"
