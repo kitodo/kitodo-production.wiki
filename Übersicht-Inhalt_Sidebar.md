@@ -2,6 +2,8 @@
 
 [Anwenderdokumentation Kitodo.Production 1.11](https://github.com/kitodo/kitodo-production/wiki/Anwenderdokumentation-Kitodo.Production-1.11)
 
+[Anwenderdokumentation Kitodo.Production 3.X](https://github.com/kitodo/kitodo-production/wiki/Anwenderdokumentation-Kitodo.Production-3.X)
+
 [Dokumentationen der Anwenderbibliotheken](https://github.com/kitodo/kitodo-production/wiki/Dokumentationen-der-Anwenderbibliotheken)
 
 [Installationsanleitung](https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung)
