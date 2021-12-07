@@ -211,7 +211,9 @@ Wenn Ihr System diesen Inkonsistenzen nicht unterliegt, sollten die Skripte kein
 
 ### ElasticSearch installieren
 
-In Version 3.2 wird Production erneut durch einen Suchmaschinenindex unterstützt. Da die Suchmaschinenintegration in Production 3.2 auf [einem Missverständnis bei der Verwendung des Suchmaschinenindex](https://www.elastic.co/guide/en/elasticsearch/reference/current/removal-of-types.html#_why_are_mapping_types_being_removed) beruht, der in ElasticSearch-Version 6 entfernt wurde, können Sie keine neueren Versionen der Software verwenden. Stellen Sie sicher, dass Sie **die neueste Veröffentlichung von Version 5** installieren. Sie können dazu den Paketmanager verwenden:
+In Version 3 wird Production erneut durch einen Suchmaschinenindex unterstützt. ~~Da die Suchmaschinenintegration in Production 3.2 auf [einem Missverständnis bei der Verwendung des Suchmaschinenindex](https://www.elastic.co/guide/en/elasticsearch/reference/current/removal-of-types.html#_why_are_mapping_types_being_removed) beruht, der in ElasticSearch-Version 6 entfernt wurde, können Sie keine neueren Versionen der Software verwenden. Stellen Sie sicher, dass Sie **die neueste Veröffentlichung von Version 5** installieren. Sie können dazu den Paketmanager verwenden:~~
+
+<details><summary>Nicht mehr aktuell: Kommandos zum Installieren von ElasticSearch v. 5</summary>
 
 ```sh
 export JAVA_HOME=/usr/lib/jvm/default-java
@@ -222,6 +224,9 @@ sudo apt-get install elasticsearch
 sudo systemctl enable elasticsearch
 sudo systemctl start elasticsearch
 ```
+</details>
+
+⚠️ Ab Production v. 3.4 wird ElasticSearch v. 7 benötigt. Hinweise zur Installation [hier](/kitodo/kitodo-production/issues/4839).
 
 ### ImageMagick installieren
 
