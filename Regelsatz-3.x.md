@@ -806,9 +806,18 @@ Zeitungsvorgänge können vereinfacht und klar konfiguriert werden. Zu diesem Zw
         <label>Newspaper</label>
         <label lang="de">Zeitung</label>
         <subdivisionByDate>
-            <division id="NewspaperYear" dates="LABEL" scheme="yyyy"/>
+            <division id="NewspaperYear" dates="LABEL" scheme="yyyy">
+                <label>Newspaper year</label>
+                <label lang="de">Zeitungsjahrgang</label>
+            </division>
             <division id="NewspaperMonth" dates="ORDERLABEL" scheme="M"/>
+                <label>Newspaper month</label>
+                <label lang="de">Monat (Zeitung)</label>
+            </division>
             <division id="NewspaperDay" dates="ORDERLABEL" scheme="d"/>
+                <label>Newspaper day</label>
+                <label lang="de">Kalendertag (Zeitung)</label>
+            </division>
         </subdivisionByDate>
     </division>
 ```
@@ -823,8 +832,17 @@ Darstellung periodisch veröffentlichter Veröffentlichungen nach Geschäftsjahr
         <label lang="de">Theaterprogramm</label>
         <subdivisionByDate yearBegin="--08-01">
             <division id="PlaybillYear" dates="ORDERLABEL" scheme="yyyy/yyyy"/>
+                <label>Playbill year</label>
+                <label lang="de">Theaterprogrammjahrgang</label>
+            </division>
             <division id="PlaybillMonth" dates="ORDERLABEL" scheme="yyyy-MM"/>
+                <label>Playbill month</label>
+                <label lang="de">Monat (Theaterprogramm)</label>
+            </division>
             <division id="PlaybillDay" dates="ORDERLABEL" scheme="yyyy-MM-dd"/>
+                <label>Playbill day</label>
+                <label lang="de">Kalendertag (Theaterprogramm)</label>
+            </division>
         </subdivisionByDate>
     </division>
 ```
