@@ -1,3 +1,5 @@
+(gerne ergänzen oder korrigieren)
+
 Ein Erfahrungsbericht/Log der UB Erlangen-Nürnberg
 
 Der Versionssprung 3.3.1 zu 3.4.1 ist relativ umfangreich, da viele Abhängigkeiten ebenfalls auf eine neuere Version geupdatet werden müssen.
