@@ -130,7 +130,7 @@
 
 **LDAP** &nbsp; LDAP ist ein IT-Service, der in den 1980er Jahren erfunden wurde, um Karteikästen zu ersetzen. In Production kann es verwendet werden, um Production-Benutzer auf serverweiter Ebene zu verwalten. Dies ist eine Möglichkeit, jedem Benutzer ein Netzwerklaufwerk zum Hoch- und Herunterladen von Medien mithilfe anderer Serverdienste wie Samba bereitzustellen. Oder es kann verwendet werden, um Benutzerkennwörter mit einem institutionellen LDAP zu vergleichen (hauptsächlich, damit Benutzer überall dasselbe Kennwort haben). Es ist nicht möglich, beide gleichzeitig zu verwenden.
 
-**Letter of Intend** &nbsp; Eine Letter of Intend ist eine schriftliche Äußerung eines Unternehmens oder einer Institution, in dem diese ihre Absicht erklärt, zu einem Projekt beizutragen.
+**Letter of Intent** &nbsp; Ein Letter of Intent ist eine schriftliche Äußerung eines Unternehmens oder einer Institution, in dem diese formal (aber unverbindlich) ihre Absicht erklärt, zu einem Projekt beizutragen.
 
 **Link** &nbsp; Ein Link ist ein Text, der häufig in Farbe und unterstrichen angezeigt wird und auf eine andere Quelle im Internet verweist. Das Wort kann auch eine der beiden Funktionen bedeuten, einen Text, auf den Sie klicken können (für was auch immer), oder einen Verweis auf eine andere Ressource im Internet (auch wenn diese nicht für die Anzeige bestimmt ist).
 
