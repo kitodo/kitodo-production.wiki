@@ -13,13 +13,19 @@ Ausgeführt auf einem Ubuntu 18.04
 - Tomcat 8 deinstallieren
 - Java 8 deinstallieren
 - Elasticsearch deinstallieren
-- Elasticsearch 7 nach Anleitung installieren: https://www.elastic.co/guide/en/elasticsearch/reference/current/targz.html
+  - den alten Index löschen unter /var/lib/elasticsearch/nodes
+- Elasticsearch 7 nach Anleitung installieren: https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung-f%C3%BCr-Kitodo.Production-3.4#5-elasticsearch-installieren
 - Java 11 installieren (headless jre genügt.)
 - Tomcat 9 installieren 
   - Sofern SSL/HTTPS erwünscht:
     - User tomcat9 der gruppe ssl-certs hinzufügen (für Zugriff auf /etc/ssl/private)
     - Port-Freigaben/Blocks überprüfen: `sudo iptables -L -n -v`
     - In /var/lib/tomcat9/conf/server.xml Abschnitt für https hinzufügen
+  - Tomcat erlauben, auf `/usr/local/kitodo` zuzugreifen. Dazu `sudo systemctl edit tomcat9.service` und eintragen:
+    ```
+    [Service]
+    ReadWritePaths=/usr/local/kitodo
+    ```
 			
 - Mysql-Updates einspielen
   - Liste der DB-Updates unter https://github.com/kitodo/kitodo-production/blob/kitodo-production-3.4.1/Kitodo-DataManagement/src/main/resources /db/migration/ mit in Kitodo vorhandenen Updates vergleichen
@@ -37,6 +43,12 @@ Ausgeführt auf einem Ubuntu 18.04
 - Die Kitodo-Module müssen extra geupdatet werden:
   - Die entsprechende *config_modules.zip-Datei des Releases downloaden, extrahieren und die Jars im Verzeichnis modules in das Verzeichnis /usr/local/kitodo/modules kopieren.
   - Die Alten jars ggf. löschen
+
+- Unter /usr/local/kitodo müssen Verzeichnisse und Dateien evtl. neuem User/Group zugeordnet werden: Tomcat 8 hatte User/Group tomcat8/tomcat8, Tomcat9 hingegen tomcat/tomcat.
+  - Betrifft insbesondere metadata-Verzeichnis nud alle Verzeichnisse und Dateien darin.
+  - Befehl `sudo chown -R tomcat:tomcat metadata` o.ä.
 			
 - Elasticsearch Index neu bauen
+  - ggf. jeden Index einzeln aufbauen
   - Troubleshoot: Wenn die Indexierung von Vorgängen hängen bleibt, dann zunächst einen Vorgang anlegen und danach für Vorgänge die "Komplette Indexierung starten" (s. Mail von Frau Huber in Kitodo-Mailingliste vom 21.01.2022)
+  - ggf. Tomcat neu starten
