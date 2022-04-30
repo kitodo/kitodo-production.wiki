@@ -1,4 +1,5 @@
 - [[Aktualisierungshinweise auf Kitodo.Production 3.x]]
+ - [[Migrationsanleitung auf Kitodo.Production 3.x der UB Braunschweig]]
 - [[Aktualisierungshinweise auf Kitodo.Production 2.3.0]]
 - [[Aktualisierungshinweise auf Kitodo.Production 2.2.0]]
 - [[Aktualisierungshinweise auf Kitodo.Production 2.1.0]]
