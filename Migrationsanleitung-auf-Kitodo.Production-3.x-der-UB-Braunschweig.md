@@ -2,6 +2,20 @@
 
 Die Migration besteht im Wesentlichen aus den Schritten: Vorbereitung, Durchführung, Nachbereitung. Für die Migration an der UBBS wurden u.a. die Aktualisierungshinweise auf GitHub (konkret Kitodo 3.x) verwendet. Zu erwähnen sei hier allerdings, das die Aktualisierungshinweise auf GitHub mittlerweile nicht mehr ganz aktuell sind (Stand 2022.04.30). Daraus folgt für die Migration hier, dass Anleitungsschritte zur Vor- und Nachbereitung der Datenbankintegrität (seien es SQL-Skripte oder direkte Datenbankmanipulationen) obsolet sind und im bereitgestellten Migrations-Skript migration_3-3.sql aufgenommen wurden. (Das Erstellen von min. einem benutzerdefinierten Filter muss jedoch weiter durchgeführt werden: Siehe Migration → Vorbereitung → Datenvorbereitung → Punkt 2.)
 
+## Übersicht
+* [Vorbereitung](#vorbereitung)
+    * [Datenvorbereitung](#datenvorbereitung)
+    * [Datensicherung](#Datensicherung)
+    * [Regelsatz konvertieren und anpassen](#regelsatz-konvertieren-und-anpasen)
+* [Durchführung](#durchführung)
+    * [Server Upgrade](#server-upgrade)
+    * [Datenbank Konvertierung](#datenbank-konvertierung)
+    * [Kitodo Software Installation](#kitodo-software-installation)
+    * [Anpassen der Nutzerrechte](#anpassen-der-nutzerrechte)
+    * [Metadaten Konvertierung und Projekt Indexierung](#metadaten-konvertierung-und-projekt-indexierung)
+    * [Erstellen der Workflows](#erstellen-der-workflows)
+
+
 ## Vorbereitung
 
 Die Vorbereitung dient der Datenvorbereitung sowie der Prüfung und Sicherung der (Meta-)Daten und Systemeinstellungen, um einen möglichst reibungslosen Übergang zu ermöglichen. Eine zusätzliche Möglichkeit bietet das Klonen des Produktivsystems um auch nach erfolgreicher Migration für eine begrenzte Zeit Einsicht auf die alten Vorgänge mit dem Vorgängersystem nehmen zu können. Dabei gilt es jedoch zu vermeiden, dass das geklonte System noch immer auf die Daten des (neuen) Produktivsystems zugreift. Wie bereits erwähnt, sollten vor der Datensicherung bestimmte Voraussetzungen geprüft bzw. hergestellt werden. Zu den Details:
