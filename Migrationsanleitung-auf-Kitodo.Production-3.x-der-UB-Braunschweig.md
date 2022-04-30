@@ -203,3 +203,39 @@ Dazu sollte erst "ElasticSearch Mapping erzeugen" angewendet werden. Die Erzeugu
 
 ℹ️ Das Indexieren kann ggf. länger dauern. Sollte über einen längeren Zeitraum scheinbar kein Fortschritt mehr zu verzeichnen sein, hilft ein Aktualisieren der Seite (F5).
 
+### Erstellen der Workflows
+In K3.X ist jedem (neuen) Vorgang auch ein Workflow zugeordnet, der die Aufgabenliste zur Digitalisierung abbildet. Um nun auch allen Vorgängen aus K2.X so einen Workflow zuordnen zu können, müssen diese erst erstellt werden. Dies ist eine anspruchsvolle Arbeit, die unbedingt mit dem jeweiligen bibliothekarischen Fachbereich abgesprochen werden sollte. K3.X bietet bei der Migration verschiedene Workflow-Vorschläge an, eine Vereinheitlichung dieser, ggf. über verschiedene Projekte hinweg, ist ebenfalls möglich.
+
+Mit dem Button "Workflow erstellen" (Dashboard → System → Reiter Migrieren) werden die zu migrierenden Projekte gelistet und für die getätigte Auswahl von Projekten mit dem Button "Nach Vorgängen suchen" können dann alle Vorgänge gelistet werden, die noch keinen Workflow zugeschrieben bekommen haben. 
+
+ℹ️ Hier gelistete Vorgänge ohne WorkfIow haben in der Datenbank noch den Wert `null` gesetzt.
+
+Besitzen Vorgänge (eines Projektes) eine identische Aufgabenliste (gleiche Namensgebung und Aufgabeneigenschaften), werden diese zusammengefasst dargestellt (siehe Screenshot).
+
+![image2021-7-26_9-6-23](https://user-images.githubusercontent.com/66619864/166103328-91727921-8858-4bf0-9a59-bb71e9b54b99.png)
+
+Das Erstellen und Zuweisen der Workflows zu den "alten" Vorgängen kann vor der Migration vorbereitet werden. Dafür empfiehlt es sich, eine Kopie der Datenbank des zu migrierenden Systems in ein Kitodo 3.X Test-System zu laden (bspw. in einer VM) und die Migration der Workflows zu simulieren. So können alle zur Verfügung stehenden (vorgeschlagenen) Workflows im Detail angesehen, testweise angepasst und ggf. vereinheitlicht werden. An der UBBS konnte aus allen Vorschlägen ein Minimal-Set von 7 "prototypischen" Workflows identifiziert werden, die bei der Migration eingesetzt wurden. 
+
+Nach dem Drücken auf das Doppelpfeilsymbol ![image2021-7-28_8-39-55](https://user-images.githubusercontent.com/66619864/166103587-8bc13f0b-fafb-48a8-985a-f1487622018b.png) erscheint die eigentliche Zuweisung der Vorgänge zu den Workflows und anschließend zu Produktionsvorlagen. Es gibt die Option, einen neuen oder bereits vorhandenen Workflow anzulegen. Wenn ein bereits existierender Workflow gewählt wurde, kann anschließend entschieden werden, ob die zu migrierenden Vorgänge (mit dem gewählten Workflow) zu einer neuen oder bereits vorhandenen Produktionsvorlage verknüpft werden sollen. Wurde ein neuer (oder angepasster alter bzw. prototypischer) Workflow erstellt, muss auch eine neue Produktionsvorlage dazu erstellt werden.
+
+![image2021-7-26_9-11-45](https://user-images.githubusercontent.com/66619864/166103636-c9ce538b-8a8e-4701-9a74-ed11659175c5.png
+
+ℹ️ Bei der Erstellung bzw. Anpassung der Workflows ist zu beachten, dass der Bearbeitungsstatus jeder Aufgabe nicht auf "Abgeschlossen", sondern auf "Gesperrt" gesetzt ist.
+ℹ️ Wenn ein prototypischer Workflow (der ggf. bei der Migration auch angepasst wurde) mit seiner neuen Produktionsvorlage P eines Projektes A bei der Migration auch für Vorgänge eines anderen Projektes B (im Rahmen einer Vereinheitlichung) ausgewählt wird, funktioniert dies während der Workflowerstellung problemlos. Das Projekt B (und ggf. weitere Projekte C, D, ...) werden dabei aber nicht mit der Produktionsvorlage P verknüpft. Daher muss im Anschluss der Migration in den jeweiligen Projekteinstellungen noch die Produktionsvorlage P zum Projekt B (C, D, ...) hinzugefügt werden.
+
+### Serielle Publikationen migrieren
+Übergeordnete Vorgänge, d.h. (Vogänge zu) Mehrbändigkeiten, können nach der Metadaten-Konvertierung und Workflow-Erstellung in der Kitodo Webapp unter: Dashboard → System → Reiter Migrieren generiert werden. Im Rahmen der Datenvorbereitung (Vgl.: Migration → Vorbereitung → Datenvorbereitung) sollten daher zuvor (im K2.X Produktiv-System) die PNNs bereinigt worden sein. Weiterhin kann im Regelsatz (für die Migration) angegeben werden, wie die Titel der übergeordneten Vorgänge generiert werden sollen (Vgl.: Migration → Vorbereitung → Regelsatz konvertieren und anpassen).
+
+## Nachbereitung
+Sämtliche Vorgänge wurden nun migriert. Abschießend müssen noch die Projekte im Hinblick auf Ordnerstruktur und Bild-Derivate angepasst werden:
+
+* Im Projekt die Einstellungen für METS-Dateigruppen und Ordnerverwendung prüfen
+  * Dateigruppe MAX/THUMBS entstehen bei der Migration
+  * Dateigruppe LOCAL muss auf die Quelldateien zeigen und unter Ordnerverwendung als Quelle angegeben sein
+* KitodoScript `action:createFolders` auf (z.B. nach Projekt) gefilterte Vorgangsliste ausführen
+* KitodoScript `action:generateImages folders:jpgs/max,jpgs/thumbs images:all` auf (z.B. nach Projekt) gefilterte Vorgangsliste ausführen
+
+ℹ️ Das Erstellen der Ordner für die Vorgänge eines Projektes erfordert, dass die entsprechenden Vorgänge in der Filter-Ansicht erst ausgewählt werden (die Checkbox muss angehakt werden), um anschließend das KitodoScript zum Ordner erstellen ausführen zu können. Hat ein Projekt sehr viele Vorgänge, ist das Auswählen aller Vorgänge aktuell noch etwas umständlich, da die Checkbox am Tabellenkopf lediglich dafür sorgt, dass die Vorgänge der sichtbaren Seite ausgewählt werden. Eine Erleichterung besteht darin, zuvor die Tabellengröße in den "Benutzerdaten & Einstellungen" (ganz oben rechts) von 10 auf z.B. 100 zu setzen, da dann die Anzahl der angezeigten Vorgänge größer wird und damit mehr auf einmal ausgewählt werden können.
+
+### Einzelne Projekte nach- bzw. erneut Migrieren
+Sollte es Probleme mit den (migrierten) Metadaten eines Projektes geben, ist es möglich (aber nicht empfehlenswert), einzelne Projekte erneut zu migrieren. Das Vorgehen besteht dabei im Wesentlichen im Ersetzen der zu migrierenden Daten (`meta.xml`) in den Vorgangsordnern des betreffenden Projektes durch die ursprünglichen Daten und einem anschließenden (erneuten) Konvertieren der Metadaten im Migrieren-Reiter.
