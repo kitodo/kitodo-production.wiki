@@ -158,12 +158,12 @@ Mit dem neuen (kopierten) Hauptverzeichnis `/usr/local/kitodo/` wird nun wie fol
 * Tomcat als Owner des  Hauptverzeichnis setzen: `chown -R tomcatX:tomcatX /usr/local/kitodo/ (Wenn tomcat7 im Rahmen des Server Upgrades deinstalliert wurde, sollte hier die gleiche Owner-Number wie in `/usr/local/goobi/` verwendet werden, z.B: 107:115)
 * Ggf. tomcat8 installieren und testen
 * Ordner `diagrams` und `modules` erstellen und Rechte/Owner zuweisen:  `mkdir /usr/local/kitodo/diagrams; mkdir /usr/local/kitodo/modules; chown tomcat8:tomcant8 /usr/local/kitodo/diagrams`
-  * in `diagrams` die beiden Beispieldateien `Example_Workflow.bpmn20.xml`(LINK) und `Example_Workflow.svg`(LINK) kopieren
-  * in `modules` die mitgelieferten Module kopieren: `modules.zip`
-* Ordner `config` umbenennen (als Backup behalten) und in neuen Ordner `config` die Dateien kopieren: config.zip (LINK)
-* Ordner `ruleset` umbenennen (als Backup behalten) und in neuen Ordner `ruleset` die Dateien kopieren: rulesets.zip (LINK)
-* Ordner `scripts` umbenennen (als Backup behalten) und in neuen Ordner `scripts` die Dateien kopieren: scripts.zip (LINK)
-* Ordner `xslt` umbenennen (als Backup behalten) und in neuen Ordner `xslt` die Dateien kopieren: xslt.zip (LINK)
+  * in `diagrams` die beiden Beispieldateien `Example_Workflow.bpmn20.xml` und `Example_Workflow.svg` kopieren
+  * in `modules` die mitgelieferten Module kopieren: [modules.zip](https://github.com/kitodo/kitodo-production/files/8629368/modules.zip)
+* Ordner `config` umbenennen (als Backup behalten) und in neuen Ordner `config` die Dateien kopieren: [config.zip](https://github.com/kitodo/kitodo-production/files/8629378/config.zip)
+* Ordner `ruleset` umbenennen (als Backup behalten) und in neuen Ordner `ruleset` die Dateien kopieren: [rulesets.zip](https://github.com/kitodo/kitodo-production/files/8629380/rulesets.zip)
+* Ordner `scripts` umbenennen (als Backup behalten) und in neuen Ordner `scripts` die Dateien kopieren: [scripts.zip](https://github.com/kitodo/kitodo-production/files/8629385/scripts.zip)
+* Ordner `xslt` umbenennen (als Backup behalten) und in neuen Ordner `xslt` die Dateien kopieren: [xslt.zip](https://github.com/kitodo/kitodo-production/files/8629387/xslt.zip)
 
 Analog zur Installation eines neuen Kitodo 3.X sollte die Installation folgender Programme geprüft und ggf. nachgeholt werden:
 
