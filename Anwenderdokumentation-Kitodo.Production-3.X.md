@@ -71,15 +71,15 @@ Diese Anleitung beschreibt die Abläufe in Kitodo.Production, die durchgeführt 
 
 [LZA Validierung](https://github.com/kitodo/kitodo-production/wiki/LZA-Validierung_3x)
 
-[Erfassen der Meta und Strukturdaten](https://github.com/kitodo/kitodo-production/wiki/Erfassen-der-Meta--und-Strukturdaten_3x)
+## Erfassen der Meta- und Strukturdaten
 
-* [Metadateneditor Allgemeines](https://github.com/kitodo/kitodo-production/wiki/Metadateneditor---Allgemeines_3x)
+* [Metadateneditor Allgemeines](https://github.com/kitodo/kitodo-production/wiki/Metadateneditor-Allgemeines)
 
-* [Paginieren](https://github.com/kitodo/kitodo-production/wiki/Paginieren_3x)
+* [Paginieren](https://github.com/kitodo/kitodo-production/wiki/Paginieren)
 
-* [Strukturdaten bearbeiten](https://github.com/kitodo/kitodo-production/wiki/Strukturdaten-bearbeiten_3x)
+* [Strukturdaten anlegen](https://github.com/kitodo/kitodo-production/wiki/Strukturdaten-anlegen)
 
-* [Metadaten bearbeiten](https://github.com/kitodo/kitodo-production/wiki/Metadaten-bearbeiten_3x)
+* [Metadaten eintragen](https://github.com/kitodo/kitodo-production/wiki/Metadaten-eintragen)
 
 [OCR](https://github.com/kitodo/kitodo-production/wiki/OCR_3x)
 
