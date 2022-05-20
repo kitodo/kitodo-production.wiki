@@ -30,5 +30,46 @@ Im folgenden wird gezeigt, wie der Block für die Ausgaben einer Zeitung bestimm
 
 ![AnlegenZeitungMehrereAusgaben](https://user-images.githubusercontent.com/66619864/169501737-3ed9aa70-5dce-441c-8383-1b97d72f8391.gif)
 
+### Löschen der Ausgabenblöcke
 
+Im folgenden wird gezeigt, wie die Blöcke für die Ausgaben einer Zeitung gelöscht werden.
+
+![AnlegenZeitungBlockLöschen](https://user-images.githubusercontent.com/66619864/169502083-ec260633-ef36-467f-9430-9866b139ff12.gif)
+
+### Anpassung der Ausgaben
+
+In der Regel weichen einzelne Ausgaben einer Zeitung von der grundlegenden Erscheinungsweise ab. Im Folgenden wird gezeigt, wie die Ausgaben eines Tages entfernt oder hinzugefügt werden. 
+
+![AnlegenZeitungAnpassungAusgaben](https://user-images.githubusercontent.com/66619864/169502313-84a2755a-5fff-4c45-a2cc-dbcfbf03bd6b.gif)
+
+### Erfassen der Metadaten der Ausgaben
+
+Den Ausgaben müssen die individuellen Metadaten (siehe Beispiele - Metadaten unten) zugewiesen werden. Die Bearbeitung bei einer Ausgabe und mehreren Ausgaben unterscheidet sich. 
+
+**Zuweisung der Metadaten bei einer Ausgabe**
+
+Zuweisung der Metadaten bei einer Ausgabe über "Metadatum hinzufügen". 
+
+![ZeitungMetadatenAusgabe01](https://user-images.githubusercontent.com/66619864/169502701-445578dc-87ce-4b6b-b2cd-62f66174ad4c.gif)
+
+**Zuweisung gleicher Metadaten für mehrere Ausgaben**
+
+Zuweisung gleicher Metadaten für mehreren Ausgaben über "Metadatum allen Ausgaben hinzufügen". 
+
+![ZeitungMetadatenAusgabe02](https://user-images.githubusercontent.com/66619864/169502943-bb42e266-e777-4655-a789-9b90c196cbec.gif)
+
+**Zuweisung unterschiedlicher Metadaten für mehrere Ausgaben**
+
+Wird erstellt, wenn folgendes Problem behoben ist: https://github.com/kitodo/kitodo-production/issues/5106
+
+**Verpflichtende Metadaten**
+
+| Metadatum | Wert | Verpflichtungsgrad | Bemerkung |
+| Dokumenttyp | Ausgabe | Pflicht - immer | Neu in 3.x |
+| Besitzer der Vorlage<br />(Körperschaft) | individuell | Pflicht - immer | Neu in 3.x |
+| Besitzer des Digitalisats<br />(Körperschaft) | individuell | Pflicht - immer | Neu in 3.x |
+| Digitale Sammlung | individuell | Pflicht - immer | Pflichtfeld schon in 2.x |
+| Schrifttyp | individuell | Pflicht - immer | Pflichtfeld schon in 2.x |
+| Sprache | individuell | Pflicht - immer | Pflichtfeld schon in 2.x |
+| Rechtehinweis/<br />Nutzungshinweis | individuell | Pflicht - immer | Pflichtfeld schon in 2.x |
 
