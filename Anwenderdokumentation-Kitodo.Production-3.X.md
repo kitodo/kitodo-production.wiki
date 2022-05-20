@@ -61,9 +61,9 @@ Diese Anleitung beschreibt die Abläufe in Kitodo.Production, die durchgeführt 
 
 ## Neuen Vorgang anlegen
 
-* [Projektauswahl und Katalogsuche](https://github.com/kitodo/kitodo-production/wiki/Projektauswahl und Katalogsuche)
+* [Projektauswahl und Katalogsuche](https://github.com/kitodo/kitodo-production/wiki/Projektauswahl-und-Katalogsuche)
 * [Monografien](https://github.com/kitodo/kitodo-production/wiki/Monografien)
-* [Mehrbändige Werke](https://github.com/kitodo/kitodo-production/wiki/Mehrbaendige Werke)
+* [Mehrbändige Werke](https://github.com/kitodo/kitodo-production/wiki/Mehrbaendige-Werke)
 * [Zeitschriften](https://github.com/kitodo/kitodo-production/wiki/Zeitschriften_3x)
 * [Zeitungen](https://github.com/kitodo/kitodo-production/wiki/Zeitungen_3x)
 
