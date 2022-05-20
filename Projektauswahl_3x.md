@@ -21,12 +21,12 @@ Der Vorgang kann über die Projektliste angelegt werden, wenn das Symbol ![image
 Das Fenster "Katalogsuche" mit den folgenden Inhalten wird geöffnet.  
 
 1. Katalog = Auswahl des Katalogs, in dem ein Datensatz gesucht wird
-* *In der kitodo_opac.xml kann ein Default-Katalog festgelegt werden, der immer angezeigt wird
+   * In der kitodo_opac.xml kann ein Default-Katalog festgelegt werden, der immer angezeigt wird
 2. Feld = Auswahl des Feldes, in dem Wert gesucht wird
-* *In der kitodo_opac.xml kann ein Default-Feld festgelegt werden, das immer angezeigt wird
+   * In der kitodo_opac.xml kann ein Default-Feld festgelegt werden, das immer angezeigt wird
 3. Wert = Suchkriterium, wie zum Beispiel ein Identifier
 4. Importtiefe = Anzahl der Hierarchie-Ebenen, die importiert werden
-* *Dies ist hauptsächlich für mehrbändige Werke relevant 
+   * Dies ist hauptsächlich für mehrbändige Werke relevant 
 
 ![image](https://user-images.githubusercontent.com/66619864/169487624-f12f82bf-164c-4b7f-a5ca-fb31ae877011.png)
 
