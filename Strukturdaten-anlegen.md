@@ -40,9 +40,23 @@ Strukturelemente können auch über die Galerie erstellt werden. Die Auswahl der
 
 ## Beispiele
 
+ℹ️ **Hinweis**: Die Dateigröße der nachfolgenden zwei Beispiele musste auf Grund von Limitierungen durch Github verkleinert werden, dadurch kommt es zu Artefakten und Unschärfen. Wir bitten dies zu entschuldigen. 
+
 ### Strukturierung in der Galerie
+
+![Strukturierung-Galerie](https://user-images.githubusercontent.com/66619864/169524367-60f9f2a9-e41c-4ac8-a39c-e7747030453b.gif)
 
 ### Strukturierung im Strukturbaum
 
 ![Strukturierung-Strukturbaum](https://user-images.githubusercontent.com/66619864/169522905-992d0e29-0d1d-4b11-b73e-63d57b916b12.gif)
+
+## Verknüpfung eines Images an zwei Strukturelemente
+
+Ein Image kann nur einem Strukturelement zugewiesen werden. Wenn auf einem Image ein Strukturelement endet und ein neues Strukturelement beginnt, kann eine Verknüpfung erstellt werden. Dies erfolgt in folgenden Schritten: 
+
+1. Das Strukturelement mit dem "geteilten" Image anlegen
+2. Das folgende Strukturelement ohne das "geteilte" Image anlegen (ansonsten wird es nur dem zweiten Strukturelement zugewiesen)
+3. Mit rechter Maustaste das "geteilte" Image im Strukturbaum auswählen und Verknüpfung einfügen
+
+![Strukturierung-Mehrfach-Elemente](https://user-images.githubusercontent.com/66619864/169525018-822ec620-a2e2-4d0b-aa40-85acff757218.gif)
 
