@@ -65,6 +65,7 @@ Wird erstellt, wenn folgendes Problem behoben ist: https://github.com/kitodo/kit
 **Verpflichtende Metadaten**
 
 | Metadatum | Wert | Verpflichtungsgrad | Bemerkung |
+| :-: | :-: | :-: | :-: |
 | Dokumenttyp | Ausgabe | Pflicht - immer | Neu in 3.x |
 | Besitzer der Vorlage<br />(Körperschaft) | individuell | Pflicht - immer | Neu in 3.x |
 | Besitzer des Digitalisats<br />(Körperschaft) | individuell | Pflicht - immer | Neu in 3.x |
