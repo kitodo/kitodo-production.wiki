@@ -15,6 +15,7 @@ Beiden Gruppen dürften die beiden ersten Abschnitte dabei helfen, den grundsät
 # 1. Grundlegende Eigenschaften
 Kitodo.Production dient der Workflowgestaltung und -steuerung von Digitalisierungsprozessen und der Nutzeradministration aller beteiligten registrierten Anwender. Bevor in späteren Abschnitten die Arbeitsabläufe und administrative Aufgaben erläutert werden, sollen in diesem Abschnitt einige grundlegende Bestandteile und Benennungen erläutert werden.
 
+<!--
 [Aktionen](https://github.com/kitodo/kitodo-production/wiki/Aktionen_3x)
 
 [Aufgaben](https://github.com/kitodo/kitodo-production/wiki/Aufgaben_3x)
@@ -50,11 +51,12 @@ Kitodo.Production dient der Workflowgestaltung und -steuerung von Digitalisierun
 [Vorgangsdetails Physische Vorlagen](https://github.com/kitodo/kitodo-production/wiki/Vorgangsdetails---Physische-Vorlagen_3x)
 
 [Vorgangsdetails Werkstückeigenschaft](https://github.com/kitodo/kitodo-production/wiki/Vorgangsdetails---Werkst%C3%BCckeigenschaft_3x)
+-->
 
 # 2. Projektorganisation
 Bevor die produktive Arbeit in Kitodo.Production beginnt, müssen einige grundsätzliche Entscheidungen getroffen werden, um die Aufgaben und Benutzer zu organisieren. Dies sollte gut überlegt werden, da nachträgliche Änderungen in Kitodo.Production in der Regel nur unter hohem Aufwand möglich sind. Im Folgenden werden die wichtigsten Bestandteile erläutert, die hier bedacht werden müssen. 
 
-[Projektorganisation](https://github.com/kitodo/kitodo-production/wiki/Projektorganisation_3x)
+<!--[Projektorganisation](https://github.com/kitodo/kitodo-production/wiki/Projektorganisation_3x)-->
 
 # 3. Anleitung
 Diese Anleitung beschreibt die Abläufe in Kitodo.Production, die durchgeführt werden müssen, um ein Digitalisat zu erstellen. Die einzelnen Bestandteile werden hier in der Reihenfolge ihrer Bearbeitung benannt. Durch die flexible Gestaltung von Arbeitsabläufen können nicht alle möglichen Schritte benannt und erläutert werden. Es werden hier nur die grundlegenden Schritte beschrieben. Administrative Aufgaben werden im nächsten Abschnitt beschrieben. 
@@ -67,9 +69,9 @@ Diese Anleitung beschreibt die Abläufe in Kitodo.Production, die durchgeführt 
 * [Zeitschriften](https://github.com/kitodo/kitodo-production/wiki/Zeitschriften)
 * [Zeitungen](https://github.com/kitodo/kitodo-production/wiki/Zeitungen)
 
-[Scannen oder Images einfügen](https://github.com/kitodo/kitodo-production/wiki/Scannen-oder-Images-einf%C3%BCgen_3x)
+<!--[Scannen oder Images einfügen](https://github.com/kitodo/kitodo-production/wiki/Scannen-oder-Images-einf%C3%BCgen_3x)-->
 
-[LZA Validierung](https://github.com/kitodo/kitodo-production/wiki/LZA-Validierung_3x)
+<!--[LZA Validierung](https://github.com/kitodo/kitodo-production/wiki/LZA-Validierung_3x)-->
 
 ## Erfassen der Meta- und Strukturdaten
 
@@ -78,15 +80,16 @@ Diese Anleitung beschreibt die Abläufe in Kitodo.Production, die durchgeführt 
 * [Strukturdaten anlegen](https://github.com/kitodo/kitodo-production/wiki/Strukturdaten-anlegen)
 * [Metadaten eintragen](https://github.com/kitodo/kitodo-production/wiki/Metadaten-eintragen)
 
-[OCR](https://github.com/kitodo/kitodo-production/wiki/OCR_3x)
+<!--[OCR](https://github.com/kitodo/kitodo-production/wiki/OCR_3x)-->
 
-[Export](https://github.com/kitodo/kitodo-production/wiki/Export_3x)
+<!--[Export](https://github.com/kitodo/kitodo-production/wiki/Export_3x)-->
 
-[Korrekturmeldungen](https://github.com/kitodo/kitodo-production/wiki/Korrekturmeldungen_3x)
+<!--[Korrekturmeldungen](https://github.com/kitodo/kitodo-production/wiki/Korrekturmeldungen_3x)-->
 
 # 4. Administrative Aufgaben
 In diesem Abschnitt werden Informationen zu administrativen Aufgaben verzeichnet. Dies betrifft Funktionen, die über die reinen Anwenderfunktionen wie das Anlegen der Vorgänge und das Bearbeiten der Metadaten hinausgehen, jedoch nicht unbedingt von der IT betreut werden müssen. Es kann sogar von Vorteil sein, wenn eine Person aus dem Anwenderbereich einige dieser Aufgaben übernimmt. Dazu zählen zum Beispiel die Nutzeradministration und das Ausführen einiger Scripte. Die Aufgabenzuweisung obliegt natürlich jeder Einrichtung. Hier werden auch Hinweise aufgeführt, die durch die praktische Arbeit mit Kitodo.Production entstanden sind.
 
+<!--
 [Bearbeitung Aufgabe](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Aufgabe_3x)
 
 [Bearbeitung Benutzer](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Benutzer_3x)
@@ -106,3 +109,4 @@ In diesem Abschnitt werden Informationen zu administrativen Aufgaben verzeichnet
 [Regelsatz](https://github.com/kitodo/kitodo-production/wiki/Regelsatz_3x)
 
 [Scriptschritte](https://github.com/kitodo/kitodo-production/wiki/Scriptschritte_3x)
+-->
