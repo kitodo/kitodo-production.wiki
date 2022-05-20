@@ -73,7 +73,7 @@ Diese Anleitung beschreibt die Abläufe in Kitodo.Production, die durchgeführt 
 
 ## Erfassen der Meta- und Strukturdaten
 
-* [Metadateneditor Allgemeines](https://github.com/kitodo/kitodo-production/wiki/Metadateneditor-Allgemeines)
+* [Metadateneditor öffnen](https://github.com/kitodo/kitodo-production/wiki/Metadateneditor-öffnen)
 
 * [Paginieren](https://github.com/kitodo/kitodo-production/wiki/Paginieren)
 
