@@ -69,7 +69,7 @@ Diese Anleitung beschreibt die Abläufe in Kitodo.Production, die durchgeführt 
 * [Zeitschriften](https://github.com/kitodo/kitodo-production/wiki/Zeitschriften)
 * [Zeitungen](https://github.com/kitodo/kitodo-production/wiki/Zeitungen)
 
-<!--[Scannen oder Images einfügen](https://github.com/kitodo/kitodo-production/wiki/Scannen-oder-Images-einf%C3%BCgen_3x)-->
+[Images einfügen](https://github.com/kitodo/kitodo-production/wiki/Images-einfügen)
 
 <!--[LZA Validierung](https://github.com/kitodo/kitodo-production/wiki/LZA-Validierung_3x)-->
 
