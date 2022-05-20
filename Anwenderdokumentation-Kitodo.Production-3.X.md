@@ -59,7 +59,13 @@ Bevor die produktive Arbeit in Kitodo.Production beginnt, müssen einige grunds�
 # 3. Anleitung
 Diese Anleitung beschreibt die Abläufe in Kitodo.Production, die durchgeführt werden müssen, um ein Digitalisat zu erstellen. Die einzelnen Bestandteile werden hier in der Reihenfolge ihrer Bearbeitung benannt. Durch die flexible Gestaltung von Arbeitsabläufen können nicht alle möglichen Schritte benannt und erläutert werden. Es werden hier nur die grundlegenden Schritte beschrieben. Administrative Aufgaben werden im nächsten Abschnitt beschrieben. 
 
-[Neuen Vorgang anlegen](https://github.com/kitodo/kitodo-production/wiki/Neuen-Vorgang-anlegen_3x)
+## Neuen Vorgang anlegen
+
+* [Projektauswahl und Katalogsuche]
+* [Monografien]
+* [Mehrbändige Werke]
+* [Zeitschriften]
+* [Zeitungen]
 
 [Scannen oder Images einfügen](https://github.com/kitodo/kitodo-production/wiki/Scannen-oder-Images-einf%C3%BCgen_3x)
 
