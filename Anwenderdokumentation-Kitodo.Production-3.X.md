@@ -76,7 +76,7 @@ Diese Anleitung beschreibt die Abläufe in Kitodo.Production, die durchgeführt 
 ## Erfassen der Meta- und Strukturdaten
 
 * [Metadateneditor öffnen](https://github.com/kitodo/kitodo-production/wiki/Metadateneditor-öffnen)
-* [Paginieren](https://github.com/kitodo/kitodo-production/wiki/Paginieren)
+* [Paginierung](https://github.com/kitodo/kitodo-production/wiki/Paginierung)
 * [Strukturdaten anlegen](https://github.com/kitodo/kitodo-production/wiki/Strukturdaten-anlegen)
 * [Metadaten eintragen](https://github.com/kitodo/kitodo-production/wiki/Metadaten-eintragen)
 
