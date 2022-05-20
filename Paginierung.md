@@ -18,7 +18,7 @@ In diesem Beispiel wird die Paginierung von vereinzelten ungezählten Seiten unt
 
 In diesem Beispiel wird die Mehrfachauswahl der Seiten genutzt.
 
-[Mehrfachauswahl.gif] (File muss noch verkleinert werden)
+![Paginierung_Mehrfachauswahl](https://user-images.githubusercontent.com/66619864/169549850-92b0cf9b-8412-42d4-9ba4-ccdcc7d50703.gif)
 
 ### Paginierung mit arabischer und römischer Seitenzählung
 
