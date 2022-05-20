@@ -1,0 +1,33 @@
+## Allgemeines
+
+Um Vorgänge für Ausgaben für eine Zeitung anzulegen, muss zuerst ein Vorgang für die Zeitung angelegt werden.
+
+## Überordnung
+
+Das Anlegen des Vorgangs einer Überordnung gleicht dem [Anlegen eines Vorgangs einer Monografie](https://github.com/kitodo/kitodo-production/wiki/Monografien). Es können Metadaten hinzugefügt werden und es muss der Vorgangstitel gebildet werden.
+
+![image](https://user-images.githubusercontent.com/66619864/169500438-08c7deaa-7312-4d65-a891-4f84cd39bac9.png)
+
+Unter dem Reiter "Vorgangsmetadaten" werden die importierten Metadaten angezeigt und können bei Bedarf korrigiert oder ergänzt werden. Zum Beispiel kann die Kollektion hinzugefügt werden. Unter dem Reiter "Vorgangsdaten" wird das Symbol angeklickt, um die Werte für die Felder "Vorgangstitel", "Tif-Header Documentname" und "Tif-Header Image-Beschreibung" zu generieren. 
+
+## Ausgaben
+
+### Auswahl Zeitung
+
+Die Vorgänge für die Ausgaben werden in der Vorgangsliste durch Anklicken des Icon "Vorgänge mit dem Kalender anlegen" ![image](https://user-images.githubusercontent.com/66619864/169500646-255215a0-d01e-4b17-bfd8-d5e5ba6c980b.png) bei dem Vorgang der jeweiligen Zeitung angelegt.
+
+![image](https://user-images.githubusercontent.com/66619864/169500735-58470047-c2b4-48c7-94ec-ba639bb60337.png)
+
+Danach wird der Kalender zum Anlegen der Ausgaben angezeigt. 
+
+![image](https://user-images.githubusercontent.com/66619864/169500806-3592cd05-0ee6-4147-a172-084c8cf1bb9f.png)
+
+### Anlegen einer Ausgabe am Tag
+
+Im folgenden wird gezeigt, wie der Block für die Ausgaben einer Zeitung bestimmt werden.
+
+ℹ️ Das Anlegen der Vorgänge ist damit nicht beendet! Es müssen immer Metadaten eingetragen werden.
+
+![image](https://user-images.githubusercontent.com/66619864/169501128-1c3b754f-b479-48e7-b594-6f1a80b35acf.png)
+
+
