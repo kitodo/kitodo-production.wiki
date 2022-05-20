@@ -13,5 +13,5 @@ Beim Metadatenimport mehrbändiger Werke muss berücksichtigt werden, ob die Üb
 
 Es wird empfohlen, zuerst den Vorgang der Überordnung anzulegen, um die Kollektionen oder andere Metadaten zu ergänzen oder zu bearbeiten.
 
-Das Anlegen des Vorgangs einer Überordnung gleicht dem [Anlegen eines Vorgangs einer Mongrafie](https://github.com/kitodo/kitodo-production/wiki/Monografien_3x). Es können Metadaten hinzugefügt oder geändert werden.
+Das Anlegen des Vorgangs einer Überordnung gleicht dem [Anlegen eines Vorgangs einer Monografie](https://github.com/kitodo/kitodo-production/wiki/Monografien). Es können Metadaten hinzugefügt oder geändert werden.
 
