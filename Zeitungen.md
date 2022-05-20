@@ -28,6 +28,7 @@ Im folgenden wird gezeigt, wie der Block für die Ausgaben einer Zeitung bestimm
 
 ℹ️ Das Anlegen der Vorgänge ist damit nicht beendet! Es müssen immer Metadaten eingetragen werden.
 
-![image](https://user-images.githubusercontent.com/66619864/169501128-1c3b754f-b479-48e7-b594-6f1a80b35acf.png)
+![AnlegenZeitungMehrereAusgaben](https://user-images.githubusercontent.com/66619864/169501737-3ed9aa70-5dce-441c-8383-1b97d72f8391.gif)
+
 
 
