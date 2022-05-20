@@ -64,8 +64,8 @@ Diese Anleitung beschreibt die Abläufe in Kitodo.Production, die durchgeführt 
 * [Projektauswahl und Katalogsuche](https://github.com/kitodo/kitodo-production/wiki/Projektauswahl-und-Katalogsuche)
 * [Monografien](https://github.com/kitodo/kitodo-production/wiki/Monografien)
 * [Mehrbändige Werke](https://github.com/kitodo/kitodo-production/wiki/Mehrbändige-Werke)
-* [Zeitschriften](https://github.com/kitodo/kitodo-production/wiki/Zeitschriften_3x)
-* [Zeitungen](https://github.com/kitodo/kitodo-production/wiki/Zeitungen_3x)
+* [Zeitschriften](https://github.com/kitodo/kitodo-production/wiki/Zeitschriften)
+* [Zeitungen](https://github.com/kitodo/kitodo-production/wiki/Zeitungen)
 
 [Scannen oder Images einfügen](https://github.com/kitodo/kitodo-production/wiki/Scannen-oder-Images-einf%C3%BCgen_3x)
 
