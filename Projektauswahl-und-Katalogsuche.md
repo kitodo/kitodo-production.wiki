@@ -1,5 +1,3 @@
-# Projektauswahl und Katalogsuche
-
 ## Auswahl des Projekts
 
 ℹ️ **Änderungen zu Kitodo.Production 2.x**: Um einen neuen Vorgang anzulegen, muss das entsprechende Projekt ausgewählt werden. Danach wird durch Anklicken des Icon ![image](https://user-images.githubusercontent.com/66619864/169486715-b7ea4a68-26eb-470e-b4b5-c24bc2192c33.png) ein Vorgang angelegt. Produktionsvorlagen werden in Kitodo.Production 3.x nur indirekt beim Anlegen von Vorgängen verwendet.
