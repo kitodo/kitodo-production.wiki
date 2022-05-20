@@ -93,6 +93,7 @@ In dem Reiter "Titelsatzverknüpfung" wird die Position bestimmt, an der der neu
 In den Vorgangsmetadaten werden die Werte angepasst. 
 
 ℹ️ **Hinweis**: In den Vorgangsmetadaten müssen alle individuellen Werte, wie zum Beispiel "PPN (Digitalisat)", "Erscheinungsjahr", "BandNr-Sortierung", "Signatur" ... angepasst werden
+
 ℹ️ **Tipp**: Andere Werte "Digitale Kollektionen", "Rechtehinweis / Nutzungshinweis", "Schrifttyp", ... können übernommen werden.
 
 ![image](https://user-images.githubusercontent.com/66619864/169496196-ccde43ae-9155-4888-a027-b36eadc0147d.png)
