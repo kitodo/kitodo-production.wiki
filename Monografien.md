@@ -16,7 +16,7 @@ Ansicht Metadaten
 
 ![image](https://user-images.githubusercontent.com/66619864/169489361-9f4ed594-fae9-49e5-a830-70baa7359df3.png)
 
-Die Werte in den Feldern "Vorgangstitel", "Tif-Header Documentname", "Tif-Header Image-Beschreibung" und "TSL/ATS" werden maschinell beim Import generiert. Mit dem Symbol ![zahnrad](https://user-images.githubusercontent.com/66619864/169490363-f09f5aec-eb5f-473f-9072-c61707275312.png) können die Werte für die Felder "Vorgangstitel" und "Tif-Header Documentname" und "Tif-Header Image-Beschreibung" aktualisert werden, falls der "TSL/ATS" oder eine Zählung nach dem Import der Metadaten angepasst wurden. 
+Die Werte in den Feldern "Vorgangstitel", "Tif-Header Documentname", "Tif-Header Image-Beschreibung" und "TSL/ATS" werden maschinell beim Import generiert. Mit dem Symbol "Zahnrad" <img src="https://user-images.githubusercontent.com/66619864/169490363-f09f5aec-eb5f-473f-9072-c61707275312.png" width="25" height="25" /> können die Werte für die Felder "Vorgangstitel" und "Tif-Header Documentname" und "Tif-Header Image-Beschreibung" aktualisert werden, falls der "TSL/ATS" oder eine Zählung nach dem Import der Metadaten angepasst wurden. 
 
 ![image](https://user-images.githubusercontent.com/66619864/169489520-409081a8-35b7-47a9-a821-dc36dd37911b.png)
 
