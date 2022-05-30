@@ -20,11 +20,11 @@ Sobald das Verschieben der Images beendet ist, kann die Aufgabe abgegeben (Verli
 
 ## Vorgangsliste
 
-In der Vorgangsliste kann jeder angezeigt Vorgang durch das Symbol ![image](https://user-images.githubusercontent.com/66619864/169526738-873edca3-f071-440c-9009-5bbc715b2dd6.png) in das Homeverzeichnis verlinkt werden. 
+In der Vorgangsliste kann jeder angezeigte Vorgang durch das Symbol <img src="https://user-images.githubusercontent.com/66619864/169526738-873edca3-f071-440c-9009-5bbc715b2dd6.png" width="20" height="20" /> in das Homeverzeichnis verlinkt werden.
 
 ![image](https://user-images.githubusercontent.com/66619864/169526817-fbdb7522-ca6c-40ad-b906-33e6af13ba62.png)
 
-Die Verlinkung in das Homeverzeichnis wird durch das gleiche Symbol entfernt.
+Die Verlinkung in das Homeverzeichnis wird durch das gleiche Symbol ![HomeverzeichnisEntfernen01](https://user-images.githubusercontent.com/14835770/170929983-741e25e7-8498-4c04-882d-5afefac2fcca.jpg) entfernt.
 
 ![image](https://user-images.githubusercontent.com/66619864/169526898-af4fcda6-23c3-4285-8efb-c8c9d7931580.png)
 
