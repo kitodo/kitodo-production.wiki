@@ -64,24 +64,24 @@ Diese Anleitung beschreibt die Abläufe in Kitodo.Production, die durchgeführt 
 
 ## Neuen Vorgang anlegen
 
-* [Projektauswahl und Katalogsuche](https://github.com/kitodo/kitodo-production/wiki/Projektauswahl-und-Katalogsuche)
-* [Monografien](https://github.com/kitodo/kitodo-production/wiki/Monografien)
-* [Mehrbändige Werke](https://github.com/kitodo/kitodo-production/wiki/Mehrbändige-Werke)
-* [Zeitschriften](https://github.com/kitodo/kitodo-production/wiki/Zeitschriften)
-* [Zeitungen](https://github.com/kitodo/kitodo-production/wiki/Zeitungen)
+[Projektauswahl und Katalogsuche](https://github.com/kitodo/kitodo-production/wiki/Projektauswahl-und-Katalogsuche)
+[Monografien](https://github.com/kitodo/kitodo-production/wiki/Monografien)
+[Mehrbändige Werke](https://github.com/kitodo/kitodo-production/wiki/Mehrbändige-Werke)
+[Zeitschriften](https://github.com/kitodo/kitodo-production/wiki/Zeitschriften)
+[Zeitungen](https://github.com/kitodo/kitodo-production/wiki/Zeitungen)
 
 ## Images einfügen
 
-* [Images einfügen](https://github.com/kitodo/kitodo-production/wiki/Images-einfügen)
+[Images einfügen](https://github.com/kitodo/kitodo-production/wiki/Images-einfügen)
 
 <!--[LZA Validierung](https://github.com/kitodo/kitodo-production/wiki/LZA-Validierung_3x)-->
 
 ## Erfassen der Meta- und Strukturdaten
 
-* [Metadateneditor öffnen](https://github.com/kitodo/kitodo-production/wiki/Metadateneditor-öffnen)
-* [Paginierung](https://github.com/kitodo/kitodo-production/wiki/Paginierung)
-* [Strukturdaten anlegen](https://github.com/kitodo/kitodo-production/wiki/Strukturdaten-anlegen)
-* [Metadaten eintragen](https://github.com/kitodo/kitodo-production/wiki/Metadaten-eintragen)
+[Metadateneditor öffnen](https://github.com/kitodo/kitodo-production/wiki/Metadateneditor-öffnen)
+[Paginierung](https://github.com/kitodo/kitodo-production/wiki/Paginierung)
+[Strukturdaten anlegen](https://github.com/kitodo/kitodo-production/wiki/Strukturdaten-anlegen)
+[Metadaten eintragen](https://github.com/kitodo/kitodo-production/wiki/Metadaten-eintragen)
 
 <!--[OCR](https://github.com/kitodo/kitodo-production/wiki/OCR_3x)-->
 
@@ -89,7 +89,7 @@ Diese Anleitung beschreibt die Abläufe in Kitodo.Production, die durchgeführt 
 
 ## Korrekturmeldungen
 
-* [Korrekturmeldungen (aus)lösen](https://github.com/kitodo/kitodo-production/wiki/Korrekturmeldungen-auslösen)
+[Korrekturmeldungen (aus)lösen](https://github.com/kitodo/kitodo-production/wiki/Korrekturmeldungen-auslösen)
 
 # 4. Administrative Aufgaben
 In diesem Abschnitt werden Informationen zu administrativen Aufgaben verzeichnet. Dies betrifft Funktionen, die über die reinen Anwenderfunktionen wie das Anlegen der Vorgänge und das Bearbeiten der Metadaten hinausgehen, jedoch nicht unbedingt von der IT betreut werden müssen. Es kann sogar von Vorteil sein, wenn eine Person aus dem Anwenderbereich einige dieser Aufgaben übernimmt. Dazu zählen zum Beispiel die Nutzeradministration und das Ausführen einiger Scripte. Die Aufgabenzuweisung obliegt natürlich jeder Einrichtung. Hier werden auch Hinweise aufgeführt, die durch die praktische Arbeit mit Kitodo.Production entstanden sind.
