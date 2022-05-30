@@ -1,6 +1,6 @@
 ## Allgemeines
 
-Das Verschieben der Images in den entsprechenden Vorgang folgt fast dem Verfahren in Kitodo.Production 2.x. Die Images werden verschoben, sobald der Nutzende den Vorgang in das Homeverzeichnis verlinkt. Allein einzelne Icons in der Oberfläche von Kitodo.Production wurden etwas verändert. 
+Das Verschieben der Images in den entsprechenden Vorgang entspricht fast dem Verfahren in Kitodo.Production 2.x. Die Images werden verschoben, sobald der Nutzende den Vorgang in das Homeverzeichnis verlinkt. Allein einzelne Icons in der Oberfläche von Kitodo.Production wurden etwas verändert. 
 
 ## Aufgabenliste
 
