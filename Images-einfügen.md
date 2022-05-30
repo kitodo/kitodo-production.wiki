@@ -8,13 +8,13 @@ In der Aufgabenliste wird der jeweilige Vorgang mit der PPN oder dem Vorgangstit
 
 ![image](https://user-images.githubusercontent.com/66619864/169526425-a234ecfa-441a-404c-b092-17545c3f85e8.png)
 
-Wird der korrekte Vorgang in der Aufgabenliste angezeigt, wird auf das Symbol ![IconAufgabe](https://user-images.githubusercontent.com/14835770/170943152-9707b4e5-2c77-43cd-84ca-3dd61b126285.jpg) geklickt. 
+Wird der korrekte Vorgang in der Aufgabenliste angezeigt, wird auf das Symbol <img src="https://user-images.githubusercontent.com/14835770/170943152-9707b4e5-2c77-43cd-84ca-3dd61b126285.jpg" width="20" height="20" /> geklickt. 
 
 
 
 Während die Aufgabe angenommen ist, wird die Verlinkung ins Homeverzeichnis erstellt - wie in Kitodo.Production 2.x - und die Images können nach Kitodo verschoben werden. 
 
-Sobald das Verschieben der Images beendet ist, kann die Aufgabe abgegeben (Verlinkung in Homeverzeichnis wird entfernt; Aufgabe bleibt auf Scannen) oder abgeschlossen werden (Verlinkung ins Homeverzeichnis wird entfernt; Die Aufgabe Scannen wird abgeschlossen und die nächste Aufgabe wird geöffnet).
+Sobald das Verschieben der Images beendet ist, kann die Aufgabe abgegeben (Verlinkung in Homeverzeichnis wird entfernt; die Aufgabe bleibt auf Scannen) oder abgeschlossen werden (Verlinkung ins Homeverzeichnis wird entfernt; die Aufgabe Scannen wird abgeschlossen und die nächste Aufgabe wird geöffnet).
 
 ![image](https://user-images.githubusercontent.com/66619864/169526648-f7f9fe87-8443-426d-b915-d755d2cd8cd9.png)
 
