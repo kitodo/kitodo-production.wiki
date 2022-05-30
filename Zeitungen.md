@@ -14,7 +14,7 @@ Unter dem Reiter "Vorgangsmetadaten" werden die importierten Metadaten angezeigt
 
 ### Auswahl Zeitung
 
-Die Vorgänge für die Ausgaben werden in der Vorgangsliste durch Anklicken des Icon "Vorgänge mit dem Kalender anlegen" ![image](https://user-images.githubusercontent.com/66619864/169500646-255215a0-d01e-4b17-bfd8-d5e5ba6c980b.png) bei dem Vorgang der jeweiligen Zeitung angelegt.
+Die Vorgänge für die Ausgaben werden in der Vorgangsliste durch Anklicken des Icon "Vorgänge mit dem Kalender anlegen" ![IconKalender](https://user-images.githubusercontent.com/66619864/170942348-5dfbe517-e160-4449-8d5e-82a2852e0e9f.jpg) bei dem Vorgang der jeweiligen Zeitung angelegt.
 
 ![image](https://user-images.githubusercontent.com/66619864/169500735-58470047-c2b4-48c7-94ec-ba639bb60337.png)
 
