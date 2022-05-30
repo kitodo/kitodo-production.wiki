@@ -11,7 +11,7 @@ Strukturdaten können auf unterschiedliche Weise angelegt werden:
 
 ## Anlegen im Strukturbaum
 
-Mit Rechts-Klick auf des Strukturelement, von dem aus ein neues Strukturelement angelegt werden soll wird das Menü aufgerufen. 
+Mit Rechts-Klick auf des Strukturelement, von dem aus ein neues Strukturelement angelegt werden soll, wird das Menü aufgerufen. 
 
 ![image](https://user-images.githubusercontent.com/66619864/169521728-e52f3d11-502c-40a2-b0c7-acaf6bf37597.png)
 
