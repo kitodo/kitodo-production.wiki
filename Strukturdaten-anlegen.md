@@ -58,5 +58,5 @@ Ein Image kann nur einem Strukturelement zugewiesen werden. Wenn auf einem Image
 2. Das folgende Strukturelement ohne das "geteilte" Image anlegen (ansonsten wird es nur dem zweiten Strukturelement zugewiesen)
 3. Mit rechter Maustaste das "geteilte" Image im Strukturbaum auswählen und Verknüpfung einfügen
 
-![Strukturierung-Mehrfach-Elemente](https://user-images.githubusercontent.com/66619864/169525018-822ec620-a2e2-4d0b-aa40-85acff757218.gif)
+![Strukturierung-Mehrfach-Elemente](https://user-images.githubusercontent.com/66619864/170945404-a6ca60b1-e965-4cb0-9d99-678ad545ccff.gif)
 
