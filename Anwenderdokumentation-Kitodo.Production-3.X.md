@@ -42,7 +42,7 @@ Kitodo.Production dient der Workflowgestaltung und -steuerung von Digitalisierun
 
 [Status der Aufgaben](https://github.com/kitodo/kitodo-production/wiki/Status-der-Aufgaben_3x)-->
 
-[Suche und Filtern](https://github.com/kitodo/kitodo-production/wiki/Suche-und-Filtern)
+[Suche und Filter](https://github.com/kitodo/kitodo-production/wiki/Suche-und-Filter)
 
 <!--[Vorgang](https://github.com/kitodo/kitodo-production/wiki/Vorgang_3x)
 
