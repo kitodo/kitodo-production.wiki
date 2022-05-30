@@ -1,12 +1,12 @@
 ## Vorgangsliste
 
-In der Vorgangsliste wird der Vorgang im Metadateneditor geöffnet, wenn in der Spalte "Aktion" das Blatt-Symbol (Metadaten bearbeiten) geklickt wird. 
+In der Vorgangsliste wird der Vorgang im Metadateneditor geöffnet, wenn in der Spalte "Aktion" das Symbol <img src="https://user-images.githubusercontent.com/14835770/170944960-e81155bd-4975-462a-a487-f394b4da3fb9.jpg" width="20" height="20" /> (Metadaten bearbeiten) geklickt wird. 
 
 ![image](https://user-images.githubusercontent.com/66619864/169505890-70ecde41-9473-44c3-ad69-e1e59ded9a36.png)
 
 ## Aufgabenliste 
 
-In der Aufgabenliste wird der Vorgang im Metadateneditor geöffnet, wenn in der Spalte "Aktion" das Glocken-Symbol (Die Bearbeitung dieser Aufgabe übernehmen) geklickt wird. 
+In der Aufgabenliste wird der Vorgang im Metadateneditor geöffnet, wenn in der Spalte "Aktion" das Symbol <img src="https://user-images.githubusercontent.com/14835770/170945259-fe10ba19-18cf-459d-9f37-bcbbb873edfe.jpg" width="20" height="20" /> (Die Bearbeitung dieser Aufgabe übernehmen) geklickt wird. 
 
 ![image](https://user-images.githubusercontent.com/66619864/169505985-fecc857d-08a6-4306-86f6-2a2a0760a2d5.png)
 
