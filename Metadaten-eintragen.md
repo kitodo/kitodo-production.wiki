@@ -4,7 +4,6 @@ Metadaten können eingetragen werden, wenn das jeweilige Strukturelement ausgew�
 
 ℹ️ **Hinweis**: Im Strukturbaum muss unter Umständen viel gescrollt werden, um die unteren Strukturelemente zu erreichen. Dies wird umgangen, wenn die Strukturelemente "eingeklappt" und die zugehörigen Seiten nicht mehr angezeigt werden. 
 
-ℹ️ **Tipp**: In der Galerie werden die eingetragenen Metadaten im Haupttitel neben dem Strukturelement angezeigt.
 
 ## Beispiel
 
