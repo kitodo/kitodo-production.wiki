@@ -104,11 +104,11 @@ In diesem Abschnitt werden Informationen zu administrativen Aufgaben verzeichnet
 
 [Benutzerkonfiguration](https://github.com/kitodo/kitodo-production/wiki/Benutzerkonfiguration_3x)
 
-[KitodoScript](https://github.com/kitodo/kitodo-production/wiki/KitodoScript_3x)
+[KitodoScript](https://github.com/kitodo/kitodo-production/wiki/KitodoScript_3x)-->
 
-[Löschen von Vorgängen](https://github.com/kitodo/kitodo-production/wiki/L%C3%B6schen-von-Vorg%C3%A4ngen_3x)
+[Vorgänge löschen](https://github.com/kitodo/kitodo-production/wiki/Vorgänge-löschen)
 
-[Regelsatz](https://github.com/kitodo/kitodo-production/wiki/Regelsatz_3x)
+<!--[Regelsatz](https://github.com/kitodo/kitodo-production/wiki/Regelsatz_3x)
 
 [Scriptschritte](https://github.com/kitodo/kitodo-production/wiki/Scriptschritte_3x)
 -->
