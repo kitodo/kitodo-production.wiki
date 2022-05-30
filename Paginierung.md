@@ -3,8 +3,6 @@
 Die Paginierung wird mit den gleichen Elementen und Werten durchgeführt wie in Kitodo.Production 2.x. Folgende Neuerungen müssen beachtet werden: 
 
 1. Das Paginierungsfenster wird angezeigt, wenn der blaue Kreis mit der weißen Spitze bei "Paginierung" ausgewählt wird und danach das Fenster "Metadaten" hochgeklappt wird
-2. Der Button "Übernehmen" ist versteckt und ist nur durch Scrollen auffindbar: https://github.com/kitodo/kitodo-production/issues/4563
-3. Nach Zuweisung der Paginierung wird in dem Fenster mit der Paginierungsansicht immer das Image 1 angezeigt: https://github.com/kitodo/kitodo-production/issues/4562
 
 ## Beispiele
 
