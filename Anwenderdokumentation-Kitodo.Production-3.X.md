@@ -15,6 +15,7 @@ Beiden Gruppen dürften die beiden ersten Abschnitte dabei helfen, den grundsät
 # 1. Grundlegende Eigenschaften
 Kitodo.Production dient der Workflowgestaltung und -steuerung von Digitalisierungsprozessen und der Nutzeradministration aller beteiligten registrierten Anwender. Bevor in späteren Abschnitten die Arbeitsabläufe und administrative Aufgaben erläutert werden, sollen in diesem Abschnitt einige grundlegende Bestandteile und Benennungen erläutert werden.
 
+[Hinweise zu Änderungen](https://github.com/kitodo/kitodo-production/wiki/Hinweise-zu-Änderungen)
 <!--
 [Aktionen](https://github.com/kitodo/kitodo-production/wiki/Aktionen_3x)
 
