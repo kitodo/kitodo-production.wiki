@@ -1,14 +1,12 @@
 ## Anlegen der Vorgänge - Projektabhängige Werte
 
-### Allgemeines
-
 In Kitodo.Production 3.x sind keine projektspezifischen Anpassungen beim Anlegen der Vorgänge mehr möglich. Dies betrifft unter anderem die Felder:
 
 * Digitale Kollektionen
 * Fußleiste
 * Mit-Herausgeber des Digitalisats 
 
-Dies führt unter Umständen zu langen Listen der jeweiligen Werte. In der Import-XSLT können jedoch PICA-Felder relativ einfach ausgewertet werden, um die Werte dieser Felder beim Import maschinell zu übernehmen.
+Dies führt unter Umständen zu langen Listen der jeweiligen Werte. In der Import-XSLT können jedoch PICA-Felder relativ einfach ausgewertet werden, um die Werte dieser Felder beim Import maschinell zu übertragen.
 
 ## Vorgangsliste - Überordnungen erhalten eigene Vorgänge
 
