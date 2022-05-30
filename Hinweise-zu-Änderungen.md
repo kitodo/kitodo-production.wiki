@@ -8,13 +8,7 @@ In Kitodo.Production 3.x sind keine projektspezifischen Anpassungen beim Anlegen
 * Fußleiste
 * Mit-Herausgeber des Digitalisats 
 
-Dafür werden beim Import einige PICA-Felder ausgewertet, um diese Felder beim Import zu belegen.
-
-### Digitale Kollektionen
-
-Im Feld "Digitale Kollektionen" werden die ausgewählten Kollektionen - unabhängig ob maschinell beim Import oder manuell beim Ergänzen der Metadaten - mit einem grünem Haken und einer grauen Hintergrundfarbe gekennzeichnet
-
-![Kollektionen01](https://user-images.githubusercontent.com/66619864/170958108-5f657776-4e6b-4987-a238-f9fd32fa5929.jpg)
+Dies führt unter Umständen zu langen Listen der jeweiligen Werte. In der Import-XSLT können jedoch PICA-Felder relativ einfach ausgewertet werden, um die Werte dieser Felder beim Import maschinell zu übernehmen.
 
 ## Vorgangsliste - Überordnungen erhalten eigene Vorgänge
 
@@ -28,7 +22,7 @@ Im Feld "Digitale Kollektionen" werden die ausgewählten Kollektionen - unabhän
 
 ![Überordnung01](https://user-images.githubusercontent.com/66619864/170958598-165f00e0-1a86-4f46-96ad-1907ceffc7ef.jpg)
 
-Bände in der Vorgangsliste - ohne weitere Informationen.
+Bände in der Vorgangsliste - ohne weitere Informationen zu den verknüpften Bänden.
 
 ![Überordnung03](https://user-images.githubusercontent.com/66619864/170958723-2c3c3798-9eef-4abf-be0d-48a482342e88.jpg)
 
