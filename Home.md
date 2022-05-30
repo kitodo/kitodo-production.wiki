@@ -4,6 +4,10 @@
 
 Diese Seite enthält Informationen für Benutzer, die in Kitodo.Production Digitalisate erstellen und bearbeiten wollen. 
 
+[Anwenderdokumentation Kitodo.Production 3.x](https://github.com/kitodo/kitodo-production/wiki/Anwenderdokumentation-Kitodo.Production-3.X):
+
+Hier entsteht die Benutzer-Dokumentation für die Version 3.x von Kitodo.Production
+
 [Dokumentationen der Anwenderbibliotheken](https://github.com/kitodo/kitodo-production/wiki/Dokumentationen-der-Anwenderbibliotheken): 
 
 Diese Seite enthält Links zu den Anwenderdokumentationen einzelner Bibliotheken. 
