@@ -8,9 +8,9 @@ In der Aufgabenliste wird der jeweilige Vorgang mit der PPN oder dem Vorgangstit
 
 ![image](https://user-images.githubusercontent.com/66619864/169526425-a234ecfa-441a-404c-b092-17545c3f85e8.png)
 
-Wird der korrekte Vorgang in der Aufgabenliste angezeigt, wird auf das Glocken-Symbol geklickt. 
+Wird der korrekte Vorgang in der Aufgabenliste angezeigt, wird auf das Symbol ![IconAufgabe](https://user-images.githubusercontent.com/14835770/170943152-9707b4e5-2c77-43cd-84ca-3dd61b126285.jpg) geklickt. 
 
-![image](https://user-images.githubusercontent.com/66619864/169526471-222b74e1-d23e-438c-9121-390b19e4b2ab.png)
+
 
 Während die Aufgabe angenommen ist, wird die Verlinkung ins Homeverzeichnis erstellt - wie in Kitodo.Production 2.x - und die Images können nach Kitodo verschoben werden. 
 
