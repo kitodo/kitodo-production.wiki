@@ -1,6 +1,6 @@
 ## Filter
 
-Der Filter ist nur unter "Vorgänge" und "Aufgaben" verfügbar.
+Der Filter ist unter "Vorgänge" und "Aufgaben" oben rechts verfügbar.
 
 ## Einfache Suche
 
