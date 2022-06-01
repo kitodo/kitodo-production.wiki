@@ -62,15 +62,4 @@ Zuweisung gleicher Metadaten für mehreren Ausgaben über "Metadatum allen Ausga
 
 Wird erstellt, wenn folgendes Problem behoben ist: https://github.com/kitodo/kitodo-production/issues/5106
 
-**Verpflichtende Metadaten**
-
-| Metadatum | Wert | Verpflichtungsgrad | Bemerkung |
-| :-: | :-: | :-: | :-: |
-| Dokumenttyp | Ausgabe | Pflicht - immer | Neu in 3.x |
-| Besitzer der Vorlage<br />(Körperschaft) | individuell | Pflicht - immer | Neu in 3.x |
-| Besitzer des Digitalisats<br />(Körperschaft) | individuell | Pflicht - immer | Neu in 3.x |
-| Digitale Sammlung | individuell | Pflicht - immer | Pflichtfeld schon in 2.x |
-| Schrifttyp | individuell | Pflicht - immer | Pflichtfeld schon in 2.x |
-| Sprache | individuell | Pflicht - immer | Pflichtfeld schon in 2.x |
-| Rechtehinweis/<br />Nutzungshinweis | individuell | Pflicht - immer | Pflichtfeld schon in 2.x |
 
