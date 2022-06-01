@@ -15,10 +15,10 @@ Auf der Trefferseite wird/werden
 
 * oben der Suchterm angezeigt
 * in der rechten Spalte je nach Berechtigungen Aktionen angeboten, wie die Verlinkung ins Homeverzeichnis oder das Öffnen des Metadateneditors
-* unter der Liste weitere Filter angeboten
+* unter der Liste Aktionen, Statistische Auswertungen und weitere Filter angeboten
 
 ## Erweiterte Suche
 
-Die Erweiterte Suche ist bisher nur unter "Vorgänge" und "Aufgaben" verfügbar. 
+Die Schaltfläche zur Erweiterten Suche ist unter "Vorgänge" und "Aufgaben" rechts neben dem Filter verfügbar. 
 
 
