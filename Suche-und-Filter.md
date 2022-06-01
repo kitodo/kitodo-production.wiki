@@ -4,7 +4,7 @@ Der Filter ist unter "Vorgänge" und "Aufgaben" oben rechts verfügbar.
 
 ## Einfache Suche
 
-Die Einfache Suche ist immer verfügbar. Es können Vorgangstitel (vollständig und teilweise), Metadaten und IDs gesucht werden.
+Die Einfache Suche befindet sich neben dem Kitodo-Logo und ist immer verfügbar. Es können Vorgangstitel (vollständig und teilweise), Metadaten und IDs gesucht werden.
 
 ℹ️ **Hinweise**: 
 
