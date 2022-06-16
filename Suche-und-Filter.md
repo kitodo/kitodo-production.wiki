@@ -27,4 +27,7 @@ Auf der Trefferseite wird/werden
 
 Die Schaltfläche zur Erweiterten Suche ist unter "Vorgänge" und "Aufgaben" rechts neben dem Filter verfügbar. 
 
+![kitodo_suche_erweitert](https://user-images.githubusercontent.com/66619864/174081226-87f09dad-96bb-4286-89cd-e9faa084c5c6.jpg)
+
+![kitodo_suche_erweitert2](https://user-images.githubusercontent.com/66619864/174081380-23efdc5c-c1da-4212-bac5-78e989496e2b.jpg)
 
