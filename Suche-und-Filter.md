@@ -21,6 +21,8 @@ Auf der Trefferseite wird/werden
 * in der rechten Spalte je nach Berechtigungen Aktionen angeboten, wie die Verlinkung ins Homeverzeichnis oder das Öffnen des Metadateneditors
 * unter der Liste Aktionen, Statistische Auswertungen und weitere Filter angeboten
 
+![kitodo_suche_filter](https://user-images.githubusercontent.com/66619864/174027156-2baabebf-eade-4ba1-bc05-96c1b2c194a3.jpg)
+
 ## Erweiterte Suche
 
 Die Schaltfläche zur Erweiterten Suche ist unter "Vorgänge" und "Aufgaben" rechts neben dem Filter verfügbar. 
