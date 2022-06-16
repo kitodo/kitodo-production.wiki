@@ -2,6 +2,10 @@
 
 Der Filter ist unter "Vorgänge" und "Aufgaben" oben rechts verfügbar.
 
+![kitodo_filter](https://user-images.githubusercontent.com/66619864/174022513-2448b6ba-90f4-40f5-8f7c-0908c1478252.jpg)
+
+![kitodo_filter_aufgabe](https://user-images.githubusercontent.com/66619864/174023054-539e9324-00f1-49ed-929b-fd471b5310fb.jpg)
+
 ## Einfache Suche
 
 Die Einfache Suche befindet sich neben dem Kitodo-Logo und ist immer verfügbar. Es können Vorgangstitel (vollständig und teilweise), Metadaten und IDs gesucht werden.
