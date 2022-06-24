@@ -14,6 +14,45 @@ Der Vorgang kann über die Projektliste angelegt werden, wenn das Symbol <img sr
 
 ![image](https://user-images.githubusercontent.com/66619864/169487295-888be941-5620-4a6c-9148-2217db58d2f8.png)
 
+## Import-Konfigurationen
+
+In Kitodo.Production können nun sogenannte "Import-Konfigurationen" als eigentständige Objekte direkt über die UI des Systems erzeugt werden. Diese entsprechen den Katalog- bzw. OPAC-Konfigurationen, die bisher über die Datei `kitodo_opac.xml` definiert wurden. 
+
+![Bildschirmfoto 2022-06-24 um 13 57 15](https://user-images.githubusercontent.com/19183925/175529595-221ec5ec-ec69-465f-9b38-6f2c56f6d587.png)
+
+Für jede Import-Konfiguration kann einer der folgenden drei Konfigurationstypen ausgewählt werden:
+- `Katalogsuche`: dies entspricht den bisherigen Katalogimporten, bei denen öffentlich zugängliche Suchschnittstellen zur Abfrage von Metadaten angesprochen werden; entspricht `<catalog>`-Einträgen in der `kitodo_opac.xml` _ohne_ `<fileUpload>true</fileUpload>`.
+- `Dateiupload`: hierbei handelt es sich um Katalogkonfigurationen, bei denen Metadaten nicht durch das Abfragen von Suchschnittstellen, sondern über vom lokalen Rechner hochgeladene XML-Dateien importiert werden. Dies entspricht `<catalogue>`-Einträgen in der `kitodo_opac.xml` _mit_ `<fileUpload>true</fileUpload>`
+- `Vorlagenvorgang`: Import-Konfigurationen von diesem Typ erlauben es dem Benutzer, einen bestehenden Vorgang als Vorlage zur Übernahme von Metadaten für das Anlegen neuer Vorgänge festzulegen
+
+### Suchfelder
+
+Import-Konfigurationen vom Typ `Katalogsuche` benötigen Suchfelder, die bei der Anfrage an die Suchschnittstelle verwendet werden. Diese können über die Liste "Suchfelder" hinzugefügt werden.
+
+<img width="1435" alt="Bildschirmfoto 2022-06-24 um 15 36 45" src="https://user-images.githubusercontent.com/19183925/175547280-e39b3fca-8936-41a6-9893-f13310f44d38.png">
+
+Mindestens eines dieser Suchfelder muss als `ID`-Feld festgelegt werden, damit Kitodo beim Metadaten-Import einzelne Datensätze über Anfragen an die Suchschnittstelle eindeutig referenzieren kann.
+
+Über die Konfiguration eines `Default-Suchfeld` kann außerdem festgelegt werden, welches Suchfeld beim Anlegen eines neuen Vorgangs über die Importmaske vorausgewählt sein soll.
+
+Die restlichen Eingabefelder in der Bearbeitungsmaske von Import-Konfigurationen entsprechen den XML-Kindelementen, mit denen Katalog-Konfigurationen früher in der Datei `kitodo_opac.xml` konfiguriert wurden (Suchschnittstellenart, Metadatenformat, Default-Importtiefe etc.)
+
+### Abbildungsdateien
+
+Alle Import-Konfigurationen vom Typ `Katalogsuche` oder `Dateiupload` benötigen Regeln, um die importierten Metadaten aus dem Original-Format in das interne Kitodo-Metadatenformat umzuwandeln. Diese Regeln werden in XSL-Transformationsdateien definiert und anschließend in der UI als Objekt vom Typ "Abbildungsdatei" angelegt. Für jede "Abbildungsdatei" wird neben dem Namen und einer optionen Beschreibung ein Ein- und ein Ausgabe-Metadatenformat gewählt.
+
+<img width="1431" alt="Bildschirmfoto 2022-06-24 um 15 17 09" src="https://user-images.githubusercontent.com/19183925/175543940-7b889e29-7e81-4c44-b8c5-2bcf71dac775.png">
+
+Diese Abbildungsdateien werden anschließend den `Katalogsuche`- und `Dateiupload`-Import-Konfigurationen zugeordnet. Dies entspricht den bisherigen `<mappingFiles>`-Elementen der Datei `kitodo_opac.xml`.
+
+Über das explizite Festlegen von Ein- und Ausgabemetadatenformate kann gewährleistet werden, dass beim Anlegen einer Import-Konfiguration Metadaten in das interne Metadatenformat von Kitodo gewandelt werden und dass bei der Anwendung von mehreren Abbildungen bzw. Transformationen hintereinander das Ausgabe-Metadatenformat einer Abbildungsdatei mit dem Eingabemetadatenformat der folgenden Abbildungsdatei übereinstimmt.
+
+<img width="1434" alt="Bildschirmfoto 2022-06-24 um 15 28 38" src="https://user-images.githubusercontent.com/19183925/175545879-07cbe05c-2a57-44ca-981d-2627b755baa2.png">
+
+Alle Import-Konfigurationen stehen dem Benutzer über die Schaltfläche "Datenübernahme" in der Importmaske zur Verfügung, gruppiert nach den oben beschriebenen Konfigurationstypen `Katalogsuche`, `Dateiupload` und `Vorlagenvorgang`. 
+
+Darüberhinaus kann jedem Projekt eine eigene Default-Import-Konfiguration zugeordnet werden, die kontrolliert, welcher Popup-Dialog beim Anlegen eines neuen Vorgangs für das Projekt standardmäßig eingeblendet wird.
+
 ## Katalogsuche und Import Metadaten
 
 Das Fenster "Katalogsuche" mit den folgenden Inhalten wird geöffnet.  
