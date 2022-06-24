@@ -58,9 +58,9 @@ Darüberhinaus kann jedem Projekt eine eigene Default-Import-Konfiguration zugeo
 Das Fenster "Katalogsuche" mit den folgenden Inhalten wird geöffnet.  
 
 1. Katalog = Auswahl des Katalogs, in dem ein Datensatz gesucht wird
-   * In der kitodo_opac.xml kann ein Default-Katalog festgelegt werden, der immer angezeigt wird
+   * Für jedes Projekt kann ein Default-Katalog bzw. eine Default-Import-Konfiguration konfiguriert werden (siehe oben)
 2. Feld = Auswahl des Feldes, in dem Wert gesucht wird
-   * In der kitodo_opac.xml kann ein Default-Feld festgelegt werden, das immer angezeigt wird
+   * Für jeden Katalog bzw. jede Import-Konfiguration kann ein Default-Suchfeld konfiguriert werden (siehe oben)
 3. Wert = Suchkriterium, wie zum Beispiel ein Identifier
 4. Importtiefe = Anzahl der Hierarchie-Ebenen, die importiert werden
    * Dies ist hauptsächlich für mehrbändige Werke relevant 
