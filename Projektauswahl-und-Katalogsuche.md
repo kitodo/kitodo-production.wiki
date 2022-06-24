@@ -51,7 +51,7 @@ Diese Abbildungsdateien werden anschließend den `Katalogsuche`- und `Dateiuploa
 
 Alle Import-Konfigurationen stehen dem Benutzer über die Schaltfläche "Datenübernahme" in der Importmaske zur Verfügung, gruppiert nach den oben beschriebenen Konfigurationstypen `Katalogsuche`, `Dateiupload` und `Vorlagenvorgang`. 
 
-Darüberhinaus kann jedem Projekt eine eigene Default-Import-Konfiguration zugeordnet werden, die kontrolliert, welcher Popup-Dialog beim Anlegen eines neuen Vorgangs für das Projekt standardmäßig eingeblendet wird.
+Darüberhinaus kann jedem Projekt eine eigene **Default-Import-Konfiguration** zugeordnet werden, die kontrolliert, welcher Popup-Dialog beim Anlegen eines neuen Vorgangs für das Projekt standardmäßig eingeblendet wird.
 
 ## Katalogsuche und Import Metadaten
 
