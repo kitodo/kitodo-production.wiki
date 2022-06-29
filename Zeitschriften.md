@@ -17,7 +17,7 @@ Das Anlegen des Vorgangs einer Überordnung gleicht dem [Anlegen eines Vorgangs 
 
 ## Band - ohne Vorlage
 
-Der Vorgang für den Zeitschriftenband wird in der Vorgangsliste durch Anklicken des Symbols ![plus](https://user-images.githubusercontent.com/66619864/170940508-ee46ba76-dc81-42a3-921a-07ff695a46be.png) bei dem Vorgang der jeweiligen Zeitschrift angelegt.
+Der Vorgang für einen Zeitschriftenband wird in der Vorgangsliste durch das Symbol "Plus" ![plus](https://user-images.githubusercontent.com/66619864/170940508-ee46ba76-dc81-42a3-921a-07ff695a46be.png) des Vorgangs der jeweiligen Zeitschrift angelegt.
 
 ![image](https://user-images.githubusercontent.com/66619864/169494701-b69cf3c0-93f6-4e4a-9c3f-1e84f706cabf.png)
 
