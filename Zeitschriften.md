@@ -50,7 +50,7 @@ Unter dem Reiter "Vorgangsdaten" werden die Metadatenfelder angezeigt, die manue
 
 ![image](https://user-images.githubusercontent.com/66619864/169495089-93759831-27c5-4980-b53c-9da3c98f5cdb.png)
 
-Mit dem Symbol ![zahnrad](https://user-images.githubusercontent.com/66619864/170941590-efcbe117-48d9-485e-932b-418b5894a1b2.png) werden die Werte für die Felder "Vorgangstitel", "Tif-Header Documentname" und "Tif-Header Image-Beschreibung" generiert. 
+Mit dem Symbol "Zahnrad" <img src="https://user-images.githubusercontent.com/66619864/169490363-f09f5aec-eb5f-473f-9072-c61707275312.png" width="25" height="25" /> werden die Werte für die Felder "Vorgangstitel", "Tif-Header Documentname" und "Tif-Header Image-Beschreibung" generiert. 
 
 ![image](https://user-images.githubusercontent.com/66619864/169495241-7e01e59f-d778-461e-acab-6c19eb3693e2.png)
 
