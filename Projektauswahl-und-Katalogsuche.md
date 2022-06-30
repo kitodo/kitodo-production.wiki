@@ -65,7 +65,7 @@ Das Fenster "Katalogsuche" mit den folgenden Inhalten wird geöffnet.
 4. Importtiefe = Anzahl der Hierarchie-Ebenen, die importiert werden
    * Dies ist hauptsächlich für mehrbändige Werke relevant 
 
-![image](https://user-images.githubusercontent.com/66619864/169487624-f12f82bf-164c-4b7f-a5ca-fb31ae877011.png)
+<img width="1432" alt="Bildschirmfoto 2022-06-30 um 11 45 13" src="https://user-images.githubusercontent.com/19183925/176646846-6df831ac-f72d-4454-8937-7a44754f1889.png">
 
 Das Anlegen der Vorgänge unterscheidet sich nach Dokumenttypen. Die Abläufe werden deshalb in gesonderten Abschnitten beschrieben. 
 
