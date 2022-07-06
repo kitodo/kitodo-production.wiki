@@ -45,7 +45,7 @@ Ausgeführt auf einem Ubuntu 18.04
   - Die Alten jars ggf. löschen
 
 - Unter /usr/local/kitodo müssen Verzeichnisse und Dateien evtl. neuem User/Group zugeordnet werden: Tomcat 8 hatte User/Group tomcat8/tomcat8, Tomcat9 hingegen tomcat/tomcat.
-  - Betrifft insbesondere metadata-Verzeichnis nud alle Verzeichnisse und Dateien darin.
+  - Betrifft insbesondere metadata-Verzeichnis und alle Verzeichnisse und Dateien darin.
   - Befehl `sudo chown -R tomcat:tomcat metadata` o.ä.
 			
 - Elasticsearch Index neu bauen
