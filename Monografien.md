@@ -19,10 +19,4 @@ Die Werte in den Feldern "Vorgangstitel", "Tif-Header Documentname", "Tif-Header
 
 Der jeweilige Wert wurde in das Feld "TSL/ATS" eingetragen. Mit der Schaltfläche "Speichern" wird das Anlegen des Vorgangs abgeschlossen.
 
-***
-
-**HINWEIS (2022-06-29):** Der TSL/ATS wird nicht mehr maschinell eingetragen, sondern muss manuell hinzugefügt werden. Der Wert kann aus dem Feld `Vorgagnstitel` kopiert und eingefügt werden. 
-Siehe: [5207 - TSL/ATS is not created and validated anymore during metadata import](https://github.com/kitodo/kitodo-production/issues/5207)
-
-***
 ![image](https://user-images.githubusercontent.com/14835770/176441500-e1fb7b1b-d06d-4709-affc-439b6e3790cc.jpg)
