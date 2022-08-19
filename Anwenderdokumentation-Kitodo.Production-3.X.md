@@ -120,7 +120,9 @@ In diesem Abschnitt werden Informationen zu administrativen Aufgaben verzeichnet
 
 [Regelsatz 3.x](https://github.com/kitodo/kitodo-production/wiki/Regelsatz-3.x)
 
-<!-- [Scriptschritte](https://github.com/kitodo/kitodo-production/wiki/Scriptschritte_3x)
+[Metadaten Skripte](https://github.com/kitodo/kitodo-production/wiki/Regelsatz-3.x)
+
+<!-- [Scriptschritte](https://github.com/kitodo/kitodo-production/wiki/Metadaten-Skripte)
 -->
 
 # 5. Weitere Wiki-Seiten mit Bezug zu Kitodo.Production 3.x
