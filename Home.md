@@ -12,6 +12,10 @@ Hier entsteht die Benutzer-Dokumentation für die Version 3.x von Kitodo.Product
 
 Diese Seite enthält Links zu den Anwenderdokumentationen einzelner Bibliotheken. 
 
+[Informationen zu Kitodo.Production 3.x](https://github.com/kitodo/kitodo-production/wiki/Informationen-zu-Kitodo.Production-3.x): 
+
+Diese Seite enthält Informationen über Kitodo.Production, die sich in diesem Wiki befinden. 
+
 [Installationsanleitungen](https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung): 
 
 Diese Seite enthält Informationen für Benutzer, die Kitodo.Production installieren wollen. 
