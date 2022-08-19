@@ -6,6 +6,8 @@
 
 [Dokumentationen der Anwenderbibliotheken](https://github.com/kitodo/kitodo-production/wiki/Dokumentationen-der-Anwenderbibliotheken)
 
+[Informationen zu Kitodo.Production 3.x](https://github.com/kitodo/kitodo-production/wiki/Informationen-zu-Kitodo.Production-3.x)
+
 [Installationsanleitung](https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung)
 
 [Hinweise für Aktualisierungen](https://github.com/kitodo/kitodo-production/wiki/Aktualisierungshinweise)
