@@ -51,7 +51,7 @@ Mit dem Skript `action:copyDataToChildren` werden Metadaten mit den jeweiligen W
 
 # action:addData type:PeriodicalIssue + action:deleteData type:PeriodicalIssue
 Mit den Skripten `action:addData type:PeriodicalIssue` und ``action:deleteData type:PeriodicalIssue`` werden Metadaten mit den jeweiligen Werten in die Vorgänge von Zeitungsausgaben hinzugefügt oder entfernt. 
-Dieses Skript ist notwendig, weil mit dem Skript `action:copyDataToChildren` die Werte nicht in das Strukturelement "PeriodicalIssue" sondern in das erste Element "Aufteilung ohne Typ" eingetragen werden. 
+Dieses Skript ist notwendig, weil mit den anderen Skripten die Werte nicht in das Strukturelement "PeriodicalIssue" sondern in das erste Element "Aufteilung ohne Typ" eingetragen werden. 
 
 `action:addData key:singleDigCollection "value:Saxonica" type:PeriodicalIssue`
 * fügt in das Element "PeriodicalIssue" das Metadatum hinzu mit dem key "singleDigCollection" der Wert "Saxonica"
