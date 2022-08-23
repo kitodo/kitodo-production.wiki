@@ -25,6 +25,6 @@ Auf dieser Seite werden die für den Metadaten-Import in der SLUB Dresden angewe
 
 ## Beispiele 
 
-
+* DE-611-BF-33989 (85 Kindelemente)
 
 
