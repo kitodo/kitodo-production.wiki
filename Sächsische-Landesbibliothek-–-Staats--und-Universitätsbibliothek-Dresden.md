@@ -47,6 +47,15 @@ Siehe auch: [Bearbeitung Benutzergruppen](https://github.com/kitodo/kitodo-produ
 
 ---
 
+##### _[Katalogimport](https://github.com/kitodo/kitodo-production/wiki/SLUB-Dresden---Katalogimport)_ 
+
+Auf dieser Seite werden die in der SLUB genutzten Kataloge für den Metadaten-Import beschrieben. 
+
+Siehe auch: [Projektauswahl und Katalogsuche](https://github.com/kitodo/kitodo-production/wiki/Projektauswahl-und-Katalogsuche). 
+
+
+---
+
 ##### _Laufzettel_ 
 
 Institutionsspezifische Angaben zum Laufzettel finden sich unter [Laufzettel / SLUB](https://github.com/kitodo/kitodo-production/wiki/Laufzettel#slub). 
