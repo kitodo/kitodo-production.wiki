@@ -8,7 +8,7 @@ Der Workflow entspricht zum Großteil der [[Anwenderdokumentation Kitodo.Product
 
 - Kitodo.Production 2.3.0 seit August 2019 im Einsatz
 - Digitalisierung von Druckschriften (Monographien, Mehrbändige Werke, Zeitschriften, Zeitungen), Handschriften und Autographen 
-- Anzahl Vorgänge (November 2019): 408.000
+- Anzahl Vorgänge (August 2022): 614.277
 - Präsentation: Kitodo.Presentation 2.3.1 ([https://github.com/kitodo/kitodo-presentation](https://github.com/kitodo/kitodo-presentation))
 - URL der Digitalisierten Sammlungen: [http://digital.slub-dresden.de](http://digital.slub-dresden.de)
 - OAI-Schnittstelle: [http://digital.slub-dresden.de/oai](http://digital.slub-dresden.de/oai)
