@@ -1,5 +1,5 @@
 # Einleitung
-Auf dieser Seite werden die für den Kitodo-Import in der SLUB Dresden angewendeten Kataloge beschrieben und Beispiele genannt. 
+Auf dieser Seite werden die für den Metadaten-Import in der SLUB Dresden angewendeten Kataloge beschrieben und Beispiele genannt. 
 
 # K10plus
 ## SRU-Schnittstelle
