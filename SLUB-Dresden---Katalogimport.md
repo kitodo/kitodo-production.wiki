@@ -1,7 +1,7 @@
 # Einleitung
 Auf dieser Seite werden die für den Metadaten-Import in der SLUB Dresden angewendeten Kataloge beschrieben und Beispiele genannt. 
 
-# K10plus
+# K10plus (SWB)
 ## SRU-Schnittstelle
 
 * Basis-URL: `https://sru.k10plus.de/opac-de-627`
