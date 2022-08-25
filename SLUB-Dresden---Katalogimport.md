@@ -4,8 +4,8 @@ Auf dieser Seite werden die für den Metadaten-Import in der SLUB Dresden angewe
 # K10plus (SWB)
 ## SRU-Schnittstelle
 
-* Basis-URL: `https://sru.k10plus.de/opac-de-627`
-* Beispiel Anfrage: `https://sru.k10plus.de/opac-de-627?version=1.1&operation=searchRetrieve&maximumRecords=10&recordSchema=picaxml&query=pica.ppn%3d1755428529`
+* Basis-URL: https://sru.k10plus.de/opac-de-627
+* Beispiel Anfrage: https://sru.k10plus.de/opac-de-627?version=1.1&operation=searchRetrieve&maximumRecords=10&recordSchema=picaxml&query=pica.ppn%3d1755428529
 
 ## Beispiele 
 
@@ -20,8 +20,8 @@ Auf dieser Seite werden die für den Metadaten-Import in der SLUB Dresden angewe
 # Kalliope
 ## SRU-Schnittstelle
 
-* Basis-URL: `https://kalliope-verbund.info/sru`
-* Beispiel Anfrage: `https://kalliope-verbund.info/sru?version=1.2&operation=searchRetrieve&recordSchema=mods&query=ead.id=DE-611-HS-3634955`
+* Basis-URL: https://kalliope-verbund.info/sru
+* Beispiel Anfrage: https://kalliope-verbund.info/sru?version=1.2&operation=searchRetrieve&recordSchema=mods&query=ead.id=DE-611-HS-3634955
 
 ## Beispiele
 
