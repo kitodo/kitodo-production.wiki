@@ -11,7 +11,7 @@ Auf dieser Seite werden die für den Metadaten-Import in der SLUB Dresden angewe
 
 * 1755428529 Handschrift
 * 1449010784 Band (Mehrbändiges Werk) - ohne Titel
-* 142865559X Band (Mehrbändiges Werk) - mit titel
+* 142865559X Band (Mehrbändiges Werk) - mit Titel
 * 1468113976 Band (Mehrbändiges Werk) - ohne Titel
 * 1454349158 Band (Mehrbändiges Werk) - ohne Titel
 * 741170620 Zeitschrift
