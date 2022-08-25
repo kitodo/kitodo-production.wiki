@@ -23,6 +23,38 @@ Auf dieser Seite werden die für den Metadaten-Import in der SLUB Dresden angewe
 * Basis-URL: `https://kalliope-verbund.info/sru`
 * Beispiel Anfrage: `https://kalliope-verbund.info/sru?version=1.2&operation=searchRetrieve&recordSchema=mods&query=ead.id=DE-611-HS-3634955`
 
+## Konfiguration
+
+Feld | Wert | Bemerkung
+-------- | -------- | --------
+Konfigurationstyp   | Katalogsuche   | -
+-------- | -------- | --------
+Art der Suchschnittstelle   | SRU   | -
+URL   | _http_ kalliope-verbund.info _Port_ /sru  | -
+-------- | -------- | --------
+SRU-Version   | 1.2   | -
+SRU-Record-Schema   | mods36   | -
+-------- | -------- | --------
+Dateiformat   | XML   | -
+Metadatenformat   | MODS   | -
+XPath für Katalog-ID einzelner Datensätze   | .//*[local-name()='recordInfo']/*[local-name()='recordIdentifier']/text()   | -
+XPath für Titelinformationen einzelner Datensätze   | .//*[local-name()='titleInfo']/*[local-name()='title']/text()   | -
+-------- | -------- | --------
+ID-Parameter   | Identifier   | -
+Default-Suchfeld   | Identifier   | -
+ID-Parameter der Überordnung   | ParentID   | -
+Metadatum für Katalog-ID   | CatalogIDDigital   | -
+-------- | -------- | --------
+
+Suchfelder
+
+Label | Wert | Sichtbar
+-------- | -------- | --------
+Identifier   | ead.id   | Haken
+Title   | ead.title   | Haken
+ParentID   | context.ead.id   | Haken
+
+
 ## Beispiele 
 
 * DE-611-BF-33989 = Bestand (Bestand - 85 Kindelemente)
