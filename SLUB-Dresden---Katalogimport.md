@@ -23,7 +23,13 @@ Auf dieser Seite werden die für den Metadaten-Import in der SLUB Dresden angewe
 * Basis-URL: `https://kalliope-verbund.info/sru`
 * Beispiel Anfrage: `https://kalliope-verbund.info/sru?version=1.2&operation=searchRetrieve&recordSchema=mods&query=ead.id=DE-611-HS-3634955`
 
-## Konfiguration
+## Beispiele
+
+* DE-611-BF-33989 = Bestand (Bestand - 85 Kindelemente)
+* DE-611-BF-87031 = Bestand (Bestand - 175 Kindelemente)
+* DE-611-BF-82384 = Unterbestand 2 (Bestand - Unterbestand 1 - Unterbestand 2 - 22 Kindvorgänge)
+
+## Konfiguration in Kitodo.Production 3.x (Projekte)
 
 Stand: 2022-05-25 - Version 3.4.4-SNAPSHOT
 
@@ -80,11 +86,4 @@ ParentID   | context.ead.id   | Haken
 Kalliope-Kitodo (MODS -> KITODO)
 
 </details>
-
-## Beispiele 
-
-* DE-611-BF-33989 = Bestand (Bestand - 85 Kindelemente)
-* DE-611-BF-87031 = Bestand (Bestand - 175 Kindelemente)
-* DE-611-BF-82384 = Unterbestand 2 (Bestand - Unterbestand 1 - Unterbestand 2 - 22 Kindvorgänge)
-
 
