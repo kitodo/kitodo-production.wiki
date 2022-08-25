@@ -25,6 +25,27 @@ Auf dieser Seite werden die für den Metadaten-Import in der SLUB Dresden angewe
 
 ## Konfiguration
 
+Stand: 2022-05-25 - Version 3.4.4-SNAPSHOT
+
+### Abbildungsdateien
+
+<details>
+
+Feld | Wert | Bemerkung
+-------- | -------- | --------
+Titel   | Kalliope-Kitodo   | -
+Metadateneingabeformat | MODS | -
+Datei   | kalliope_slub2kitodo.xsl   | -
+Metadatenausgabeformat   | KITODO  | -
+
+</details>
+
+### Importkonfiguration
+
+<details>
+
+#### Details
+
 Feld | Wert | Bemerkung
 -------- | -------- | --------
 Konfigurationstyp   | Katalogsuche   | -
@@ -54,6 +75,11 @@ Identifier   | ead.id   | Haken
 Title   | ead.title   | Haken
 ParentID   | context.ead.id   | Haken
 
+#### Abbildungsdateien
+
+Kalliope-Kitodo (MODS -> KITODO)
+
+</details>
 
 ## Beispiele 
 
