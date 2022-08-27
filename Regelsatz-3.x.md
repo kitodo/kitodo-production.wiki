@@ -11,6 +11,7 @@
 * [Bearbeitungseinstellungen](#bearbeitungseinstellungen)
     * [Erfassungsstufen verwenden](#erfassungsstufen-verwenden)
 * [Zeitungsvorgänge konfigurieren](#zeitungsvorg%C3%A4nge-konfigurieren)
+* [Weitere Informationen](weitere-informationen)
 
 ## Hinweis zur Verwendung von XML-Editoren
 
@@ -846,3 +847,6 @@ Darstellung periodisch veröffentlichter Veröffentlichungen nach Geschäftsjahr
         </subdivisionByDate>
     </division>
 ```
+## Weitere Informationen
+
+Einen guten Einblick in den neuen Regelsatz von Kitodo.Production 3.x erhalten Sie auf dem Youtube-Kanal des Kitodo-Vereins: https://youtu.be/NCg6PeFti8I?t=2395
