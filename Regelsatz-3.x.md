@@ -849,4 +849,4 @@ Darstellung periodisch veröffentlichter Veröffentlichungen nach Geschäftsjahr
 ```
 ## Weitere Informationen
 
-Einen guten Einblick in den neuen Regelsatz von Kitodo.Production 3.x erhalten Sie auf dem Youtube-Kanal des Kitodo-Vereins: https://youtu.be/NCg6PeFti8I?t=2395
+Einen guten ersten Überblick über den neuen Regelsatz von Kitodo.Production 3.x erhalten Sie auch auf dem Youtube-Kanal des Kitodo-Vereins: https://youtu.be/NCg6PeFti8I?t=2395
