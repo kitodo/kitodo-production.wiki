@@ -120,7 +120,7 @@ In diesem Abschnitt werden Informationen zu administrativen Aufgaben verzeichnet
 
 [Vorgänge löschen](https://github.com/kitodo/kitodo-production/wiki/Vorgänge-löschen)
 
-[Regelsatz 3.x](https://github.com/kitodo/kitodo-production/wiki/Regelsatz-3.x)
+[Regelsatz 3.X](https://github.com/kitodo/kitodo-production/wiki/Regelsatz-3.x)
 
 [Metadaten Skripte](https://github.com/kitodo/kitodo-production/wiki/Metadaten-Skripte)
 
