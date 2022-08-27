@@ -1,7 +1,7 @@
 Auf dieser Seite werden Wiki-Seiten mit Informationen über Kitodo.Production 3.x eingetragen. 
 
 
-[Anwenderdokumentation Kitodo.Production 3.X](https://github.com/kitodo/kitodo-production/wiki/Anwenderdokumentation-Kitodo.Production-3.X)
+[Anwenderdokumentation Kitodo.Production 3.x](https://github.com/kitodo/kitodo-production/wiki/Anwenderdokumentation-Kitodo.Production-3.X)
 
 [Aktualisierungshinweise auf Kitodo.Production 3.x](https://github.com/kitodo/kitodo-production/wiki/Aktualisierungshinweise-auf-Kitodo.Production-3.x)
 
@@ -9,6 +9,6 @@ Auf dieser Seite werden Wiki-Seiten mit Informationen über Kitodo.Production 3.
 
 [Regelsatz 3.x](https://github.com/kitodo/kitodo-production/wiki/Regelsatz-3.x)
 
-[Update einspielen für Kitodo 3.X am Beispiel 3.3.1 auf 3.4.1](https://github.com/kitodo/kitodo-production/wiki/Update-einspielen-f%C3%BCr-Kitodo-3.X-am-Beispiel-3.3.1-auf-3.4.1)
+[Update einspielen für Kitodo 3.x am Beispiel 3.3.1 auf 3.4.1](https://github.com/kitodo/kitodo-production/wiki/Update-einspielen-f%C3%BCr-Kitodo-3.X-am-Beispiel-3.3.1-auf-3.4.1)
 
 [Update notes on Kitodo.Production 3.x](https://github.com/kitodo/kitodo-production/wiki/Update-notes-on-Kitodo.Production-3.x)
