@@ -49,7 +49,7 @@ The web service infrastructure is providet by an Active MQ server (see http://ac
 The “activeMQ.hostURL” must be set in goobi_config.properties to point to this server. The “activeMQ.createNewProcess.queue” must be set to point to a queue of your choice where Kitodo.Production shall pick up orders to create new processes.
 
 Orders must be javax.jms.MapMessage objects with the following key-value-pairs provided:
-
+```
 String template
     name of the process template to use
 String opac
@@ -64,19 +64,20 @@ List<String> collections
     Collections to be selected
 Map<String, String> userFields (optional)
     May be used to populates AdditionalField entries
+```
 Here is a sample java client to do the job. It expects to be passed from the command line the Active MQ host (e.g. tcp://localhost:61616), the queue name and the parameters as listed above.
 
 To run this application, the following JARs from the ActiveMQ server’s /lib folder are required on the classpath:
 
-activemq-core
-geronimo-j2ee-management_1.1_spec
-genonimo-jms_1.1_spec
-log4j2
-slf4j-api
-slf4j-log4j12
+* activemq-core
+* geronimo-j2ee-management_1.1_spec
+* genonimo-jms_1.1_spec
+* log4j2
+* slf4j-api
+* slf4j-log4j12
 
 ### Main.java
-
+```
 import java.util.*;
 import javax.jms.*;
 import org.apache.activemq.ActiveMQConnectionFactory;
@@ -130,7 +131,7 @@ public class Main {
     } catch (Exception e) { e.printStackTrace(); return 2; }
     return 0;
 }   }
-
+```
 ## Service to finalize steps
 
 Kitodo.Production is equipped with a web service interface to automatically finalize steps. This allows external software contributing to a workflow to report their success from outside the application. Additionally, properties can be populated and a message can be added to the processes’ log (in former versions of Kitodo known as “wiki field”).
@@ -140,10 +141,11 @@ The web service infrastructure is provided by an Active MQ server (see http://ac
 The “activeMQ.hostURL” must be set in goobi_config.properties to point to this server. The “activeMQ.finaliseStep.queue” must be set to point to a queue of your choice where Kitodo.Production shall pick up orders to finalize steps.
 
 Orders must be javax.jms.MapMessage objects with the following key-value-pairs provided:
-
+```
 String id
     ID of the step to close (do not mix up with the process ID)
 Map<String, String> properties (optional)
     May be used to populates properties
 String message
     Message to be added to the processes’ log.
+```
