@@ -6,7 +6,7 @@ Hier entsteht die Anwenderdokumentation für Kitodo.Production 3.X. Da sich durc
 1. **Anleitung für Kitodo.Production 3.X**: In diesem Abschnitt werden die Arbeitsschritte beschrieben, die nötig sind, um ein Digitalisat zu erstellen.
 1. **Administrative Aufgaben in Kitodo.Production 3.X**: In diesem Abschnitt werden die wichtigsten administrativen Aufgaben beschrieben.
 
-Weitere Informationen zu Kitodo.Production 3.x finden sich auf der Seite [Informationen zu Kitodo.Production 3.x](https://github.com/kitodo/kitodo-production/wiki/Informationen-zu-Kitodo.Production-3.x)
+Weitere Informationen zu Kitodo.Production 3.x finden sich auf der Seite [Informationen zu Kitodo.Production 3.X](https://github.com/kitodo/kitodo-production/wiki/Informationen-zu-Kitodo.Production-3.x)
 
 # Ziele und Zielgruppen
 Die Hauptfunktion von Kitodo.Production 3.X ist die Bearbeitung der Digitalisate, so dass Images und Metadaten zusammengeführt werden, um eine sinnvolle Präsentation zu ermöglichen. Um diese Bearbeitung effektiv zu gestalten, sind administrative Funktionen wie zum Beispiel Nutzerverwaltung notwendig.
