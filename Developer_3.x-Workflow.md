@@ -1,14 +1,14 @@
 # Workflow
 
-[Modeler](https://kitodo-production.readthedocs.io/en/latest/developer/architecture/workflow/Modeler/README/)
+[Modeler](https://github.com/kitodo/kitodo-production/wiki/Developer_3.x-Workflow-Modeler)
 
-[Diagram template processing](https://kitodo-production.readthedocs.io/en/latest/developer/architecture/workflow/Diagram_template_processing/README/)
+[Diagram template processing](https://github.com/kitodo/kitodo-production/wiki/Developer_3.x-Workflow-Diagram)
 
-[Create process out of template](https://kitodo-production.readthedocs.io/en/latest/developer/architecture/workflow/Template_process_creation/README/)
+[Create process out of template](https://github.com/kitodo/kitodo-production/wiki/Developer_3.x-Workflow-Process)
 
 ## Example diagram
 
-Diagram.png
+//TODO: insert Diagram.png
 
 XML file which represents above displayed image:
 
