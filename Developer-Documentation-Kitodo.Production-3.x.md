@@ -1,0 +1,1 @@
+[Getting started]https://github.com/kitodo/kitodo-production/wiki/Developer-Documentation-Kitodo.Production-3.x/Getting-started)
