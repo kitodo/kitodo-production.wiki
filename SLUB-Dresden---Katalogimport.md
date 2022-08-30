@@ -66,8 +66,8 @@ SRU-Record-Schema   | mods36   | -
 -------- | -------- | --------
 Dateiformat   | XML   | -
 Metadatenformat   | MODS   | -
-XPath für Katalog-ID einzelner Datensätze   | .//*[local-name()='recordInfo']/*[local-name()='recordIdentifier']/text()   | -
-XPath für Titelinformationen einzelner Datensätze   | .//*[local-name()='titleInfo']/*[local-name()='title']/text()   | -
+XPath für Katalog-ID einzelner Datensätze   | `.//*[local-name()='recordInfo']/*[local-name()='recordIdentifier']/text()`  | -
+XPath für Titelinformationen einzelner Datensätze   | `.//*[local-name()='titleInfo']/*[local-name()='title']/text()`  | -
 -------- | -------- | --------
 ID-Parameter   | Identifier   | -
 Default-Suchfeld   | Identifier   | -
