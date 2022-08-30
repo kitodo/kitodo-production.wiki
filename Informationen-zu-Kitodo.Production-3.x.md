@@ -5,6 +5,8 @@ Auf dieser Seite werden Wiki-Seiten mit Informationen über Kitodo.Production 3.
 
 [Aktualisierungshinweise auf Kitodo.Production 3.x](https://github.com/kitodo/kitodo-production/wiki/Aktualisierungshinweise-auf-Kitodo.Production-3.x)
 
+[Developer Documentation Kitodo.Production 3.x](https://github.com/kitodo/kitodo-production/wiki/Developer-Documentation-Kitodo.Production-3.x)
+
 [Migrationsanleitung auf Kitodo.Production 3.x der UB Braunschweig](https://github.com/kitodo/kitodo-production/wiki/Migrationsanleitung-auf-Kitodo.Production-3.x-der-UB-Braunschweig)
 
 [Regelsatz 3.x](https://github.com/kitodo/kitodo-production/wiki/Regelsatz-3.x)
@@ -13,4 +15,4 @@ Auf dieser Seite werden Wiki-Seiten mit Informationen über Kitodo.Production 3.
 
 [Update notes on Kitodo.Production 3.x](https://github.com/kitodo/kitodo-production/wiki/Update-notes-on-Kitodo.Production-3.x)
 
-[Developer Documentation Kitodo.Production 3.x](https://github.com/kitodo/kitodo-production/wiki/Developer-Documentation-Kitodo.Production-3.x)
+[Installationsanleitung](https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung)
