@@ -1,9 +1,9 @@
 Auf dieser Seite werden Wiki-Seiten mit Informationen über Kitodo.Production 3.x eingetragen. 
 
 
-[Anwenderdokumentation Kitodo.Production 3.x](https://github.com/kitodo/kitodo-production/wiki/Anwenderdokumentation-Kitodo.Production-3.X)
-
 [Aktualisierungshinweise auf Kitodo.Production 3.x](https://github.com/kitodo/kitodo-production/wiki/Aktualisierungshinweise-auf-Kitodo.Production-3.x)
+
+[Anwenderdokumentation Kitodo.Production 3.x](https://github.com/kitodo/kitodo-production/wiki/Anwenderdokumentation-Kitodo.Production-3.X)
 
 [Developer Documentation Kitodo.Production 3.x](https://github.com/kitodo/kitodo-production/wiki/Developer-Documentation-Kitodo.Production-3.x)
 
