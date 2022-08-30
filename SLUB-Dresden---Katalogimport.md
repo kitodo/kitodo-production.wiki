@@ -59,7 +59,7 @@ Feld | Wert | Bemerkung
 Konfigurationstyp   | Katalogsuche   | -
 -------- | -------- | --------
 Art der Suchschnittstelle   | SRU   | -
-URL   | _http_ kalliope-verbund.info _Port_ /sru  | -
+URL   | `_http_ kalliope-verbund.info _Port_ /sru`  | -
 -------- | -------- | --------
 SRU-Version   | 1.2   | -
 SRU-Record-Schema   | mods36   | -
