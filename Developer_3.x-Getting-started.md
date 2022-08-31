@@ -7,3 +7,7 @@
 [Eclipse Windows](https://github.com/kitodo/kitodo-production/wiki/Developer_3.x-Getting-started-Eclipse-Windows)
 
 [Virtualbox](https://github.com/kitodo/kitodo-production/wiki/Developer_3.x-Getting-started-Virtualbox)
+
+[Use of MariaDB](https://github.com/kitodo/kitodo-production/wiki/Developer_3.x-Getting-started-MariaDB)
+
+[Secure ActiveMQ](https://github.com/kitodo/kitodo-production/wiki/Developer_3.x-Getting-started-ActiveMQ)
