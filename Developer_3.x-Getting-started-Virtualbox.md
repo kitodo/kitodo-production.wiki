@@ -52,7 +52,7 @@ su -c 'echo "deb http://ftp.debian.org/debian stretch-backports main contrib" > 
 
 ## Install Kitodo
 
-Follow the installation instructions in https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung-f%C3%BCr-Kitodo.Production-3.x
+Follow the installation instructions in https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung-für-Kitodo.Production-3.x
 
 Make sure to install Java 11 when using Kitodo.Production v3.4 and above, see [instructions](https://github.com/kitodo/kitodo-production/wiki/Developer_3.x-Getting-started-Development-version).
 
