@@ -35,11 +35,11 @@ Mit Hilfe des Formulars zur Erweiterten Suche können einfache Kriterien angegeb
 
 ![kitodo_suche_erweitert2](https://user-images.githubusercontent.com/66619864/174081380-23efdc5c-c1da-4212-bac5-78e989496e2b.jpg)
 
-Folgende Merkmale können einzeln oder in Kombination zum Filtern alle Aufgaben oder Vorgänge genutzt werden.
+Folgende Merkmale können einzeln oder in Kombination zum Filtern aller Aufgaben oder Vorgänge genutzt werden.
 
 | Merkmal | Beschreibung |
 | ------- | ------------ |
-| Vorgangstitel | In diesem Feld kann nach Bestandteilen des Vorgangstitels gesucht werden. So kann der Titel `chemad_349699747-1936000  auch mit der Eingabe `chemad 1936` gefunden werden. |
+| Vorgangstitel | In diesem Feld kann nach Bestandteilen des Vorgangstitels gesucht werden. So kann der Titel `chemad_349699747-1936000`  auch mit der Eingabe `chemad 1936` gefunden werden. |
 | Projekt | In dieser Dropdown-Liste kann ein Projekt ausgewählt werden, auf das die Suche beschränkt wird. |
 | Vorgangseigenschaft | In der Dropdown-Liste kann eine Vorgangseigenschaft ausgewählt werden, die nach dem Wert durchsucht wird, der in das Eingabefeld rechts daneben eingegeben wird. |
 | Aufgabenstatus | In der ersten Dropdown-Liste kann der Status ausgewählt werden, den die Aufgabe haben soll, welche in der zweiten Dropdown-Liste ausgewählt wird. |
