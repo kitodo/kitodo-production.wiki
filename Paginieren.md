@@ -124,7 +124,7 @@ Von _Accent Graves_ umschlossener Text (z.B. `` `mil.` ``, die römische Zahl MI
 * ([26] - 10 11)
 * 27
 
-Während die Zeile `([26] - [1])` am einfachsten durch Freitexteingabe erstellt wird, wäre es schön, die folgenden Zeilen automatisch erzeugen zu lassen. Dies kann durch eingabe des folgenden Textes in das Feld erreicht werden: ``([`26` - 2 3)``. 
+Während die Zeile `([26] - [1])` am einfachsten durch Freitexteingabe erstellt wird, wäre es schön, die folgenden Zeilen automatisch erzeugen zu lassen. Dies kann durch Eingabe des folgenden Textes in das Feld erreicht werden: ``([`26` - 2 3)``. 
 
 Die Paginierung für Fortgeschrittene kann über den Konfigurationsparameter `advancedPaginationEnabled=false` ausgeschaltet werden, falls dieses erforderlich ist.
 
