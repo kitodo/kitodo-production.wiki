@@ -114,7 +114,8 @@ Flyway migration is failing https://github.com/kitodo/kitodo-production/issues/3
 
 Laden Sie das Samba-Schema in LDAP:
 
-    zcat /usr/share/doc/samba/examples/LDAP/samba.ldif.gz | sudo ldapadd -Q -Y EXTERNAL -H  ldapi:///
+    wget https://raw.githubusercontent.com/zentyal/samba/master/examples/LDAP/samba.ldif
+    cat samba.ldif | sudo ldapadd -Q -Y EXTERNAL -H  ldapi:///
 
 Erstellen Sie im LDAP einen Eintrag für die Gruppe der Production-Benutzenden. Erstellen Sie dazu eine Datei `users.ldif` mit folgendem Inhalt:
 
