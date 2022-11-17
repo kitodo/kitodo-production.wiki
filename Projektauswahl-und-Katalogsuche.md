@@ -53,6 +53,21 @@ Alle Import-Konfigurationen stehen dem Benutzer über die Schaltfläche "Datenü
 
 Darüberhinaus kann jedem Projekt eine eigene **Default-Import-Konfiguration** zugeordnet werden, die kontrolliert, welcher Popup-Dialog beim Anlegen eines neuen Vorgangs für das Projekt standardmäßig eingeblendet wird.
 
+### Import von Katalogkonfigurationen bestehender `kitodo_opac.xml`-Dateien
+
+Zur Umwandlung bestehender Katalogkonfigurationen aus der `kitodo_opac.xml` bietet Kitodo einen Konverter an. Dieser kann über den Button "Katalogkonfigurationen importieren" auf dem Tab "Importkonfigurationen" der Projekteseite 
+
+<img width="1428" alt="katalogkonfigurationen_konvertieren" src="https://user-images.githubusercontent.com/19183925/202459403-95583d25-7d0f-4baf-93a3-9c8c30d7078d.png">
+
+Dieser Button öffnet ein Popup-Dialog, der alle in der `kitodo_opac.xml` gefundenen Katalogkonfigurationen auflistet.
+
+![Bildschirmfoto 2022-11-17 um 14 32 50](https://user-images.githubusercontent.com/19183925/202459934-8bf961a9-8e5e-4d5c-89a0-126b2020e6e7.png)
+
+Der Benutzer kann nun die Katalogkonfigurationen auswählen, die er in Importkonfigurationen umwandeln möchte. Nach einem Klick auf "Start" wird die Konvertierung teilautomatisch durchgeführt. Hierbei werden auch die in den einzelnen Katalogkonfigurationen hinterlegten XSL-Abbildungsdateien in Instanzen der neuen "Abbildungsdatei"-Klasse in Kitodo umgewandelt. Da diese explizite Ein- und Ausgabemetadatenformate enthalten, muss der Benutzer für jede noch nicht umgewandelte Abbildungsdatei angeben, welches Eingabemetadatenformat in welches Ausgabemetadatenformat umgewandelt wird:
+
+![Bildschirmfoto 2022-11-17 um 14 37 58](https://user-images.githubusercontent.com/19183925/202461345-32a7a5c8-b8a9-40c7-a277-b5c0983b3d9a.png)
+
+
 ## Katalogsuche und Import Metadaten
 
 Das Fenster "Katalogsuche" mit den folgenden Inhalten wird geöffnet.  
