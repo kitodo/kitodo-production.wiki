@@ -55,7 +55,7 @@ Darüberhinaus kann jedem Projekt eine eigene **Default-Import-Konfiguration** z
 
 ### Import von Katalogkonfigurationen bestehender `kitodo_opac.xml`-Dateien
 
-Zur Umwandlung bestehender Katalogkonfigurationen aus der `kitodo_opac.xml` bietet Kitodo einen Konverter an. Dieser kann über den Button "Katalogkonfigurationen importieren" auf dem Tab "Importkonfigurationen" der Projekteseite 
+Zur Umwandlung bestehender Katalogkonfigurationen aus der `kitodo_opac.xml` bietet Kitodo einen Konverter an. Dieser kann über den Button "Katalogkonfigurationen importieren" auf dem Tab "Importkonfigurationen" der Projekteseite aufgerufen werden
 
 <img width="1428" alt="katalogkonfigurationen_konvertieren" src="https://user-images.githubusercontent.com/19183925/202459403-95583d25-7d0f-4baf-93a3-9c8c30d7078d.png">
 
