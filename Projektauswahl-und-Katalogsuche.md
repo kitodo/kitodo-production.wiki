@@ -67,6 +67,7 @@ Der Benutzer kann nun die Katalogkonfigurationen auswählen, die er in Importkon
 
 ![Bildschirmfoto 2022-11-17 um 14 37 58](https://user-images.githubusercontent.com/19183925/202461345-32a7a5c8-b8a9-40c7-a277-b5c0983b3d9a.png)
 
+Über die Option "Vorstrukturierter Import" wird markiert, ob Abbildungsdateien auch die METS-Struktur eines Digitalisierungsvorgangs aus bereits existierenden Strukturen im importierten Datensatz erzeugen oder nur für die Abbildung der Metadaten in das Kitodo-Format verantwortlich sind.
 
 ## Katalogsuche und Import Metadaten
 
