@@ -80,6 +80,8 @@ Das Fenster "Katalogsuche" mit den folgenden Inhalten wird geöffnet.
 3. Wert = Suchkriterium, wie zum Beispiel ein Identifier
 4. Importtiefe = Anzahl der Hierarchie-Ebenen, die importiert werden
    * Dies ist hauptsächlich für mehrbändige Werke relevant 
+5. Zusätzlicher Import = Hinzufügen von Metadaten
+   * Wenn diese Option aktiviert ist, dann werden die Metadaten des vorangegangenen Imports beibehalten und die Metadaten aus dem aktuellen Import ergänzt. Bestehende Metadaten werden dabei nicht überschrieben. (Die Importierung prüft aktuell nur, ob der Metadatenschlüssel vorhanden ist. Aus diesem Grund ist das Importieren von mehrfach vorkommenden Metadaten und/oder die Unterscheidung von verschachtelte Metadaten z.B. zu einer Person aktuell nicht implementiert.)
 
 ![image](https://user-images.githubusercontent.com/3832618/205084776-55e4c505-9230-4398-8924-cdb68bcc2bd4.png)
 
