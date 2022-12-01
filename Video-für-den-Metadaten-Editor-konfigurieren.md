@@ -25,7 +25,7 @@ Falls für die Vorschau des Videos der Unterordner mit dem Videotypen gewählt w
 ## Ansichten im Metadataeditor
 
 ### Listenansicht
-![image](https://user-images.githubusercontent.com/3832618/205124249-f76a4027-ee7f-4f29-aa93-da74fa0f3302.png)
+![image](https://user-images.githubusercontent.com/3832618/205124634-883550d0-99d1-4345-afb5-7d64b426670d.png)
 
 ### Detailansicht
 ![image](https://user-images.githubusercontent.com/3832618/205123670-211b71a3-78a3-4031-9ed8-25c4deae2959.png)
