@@ -16,3 +16,5 @@ Auf dieser Seite werden Wiki-Seiten mit Informationen über Kitodo.Production 3.
 [Update einspielen für Kitodo 3.x am Beispiel 3.3.1 auf 3.4.1](https://github.com/kitodo/kitodo-production/wiki/Update-einspielen-f%C3%BCr-Kitodo-3.X-am-Beispiel-3.3.1-auf-3.4.1)
 
 [Update notes on Kitodo.Production 3.x](https://github.com/kitodo/kitodo-production/wiki/Update-notes-on-Kitodo.Production-3.x)
+
+[Neue Seite](https://github.com/kitodo/kitodo-production/wiki/Neue-Seite)
