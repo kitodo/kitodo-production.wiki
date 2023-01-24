@@ -59,4 +59,4 @@ After that the [Maven Failsafe Plugin](https://maven.apache.org/surefire/maven-f
 
 `[INFO] Listening for transport dt_socket at address: 5005`
 
-Once your debugger is connected, the execution will continue. Please do not set the breakpoint beforehand. :wink:
+Once your debugger is connected, the execution will continue. Please do not forget to set the breakpoint beforehand. :wink:
