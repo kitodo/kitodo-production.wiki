@@ -48,9 +48,11 @@ To debug a selenium the Selenium profile of Maven must be started in debug mode.
 _It may be necessary to make a `mvn clean` beforehand. However, this is not necessary if the command is called several times._
 
 **class**
+
 `mvn install -Pselenium -D"it.test=**/TestST" -D"maven.failsafe.debug" verify`
 
 **method**
+
 `mvn install -Pselenium -D"it.test=**/TestST#testMethod" -D"maven.failsafe.debug" verify`
 
 After that the [Maven Failsafe Plugin](https://maven.apache.org/surefire/maven-failsafe-plugin/examples/debugging.html) listen at port `5005` for the connection to your debugger.
