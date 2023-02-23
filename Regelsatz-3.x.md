@@ -143,7 +143,7 @@ Die zulässigen Werte für Metadatenschlüssel, können auf verschiedene Arten f
 
 ℹ️ Hinweis für Umsteiger von Production 2: In Production 2 wurden die Wertebereiche in den Dateien digitalCollections.xml, metadataDisplayRules.xml, processProperties.xml und projects.xml definiert, wobei unterschiedliche Funktionalitäten zur Verfügung standen, und die XML-Syntax in jeder Datei war anders. Die Funktionalität wurde in Production 3 im Regelsatz zusammengefasst und vereinheitlicht.
 
-① Das `codomain`-Tag kann verwendet werden, um einen der programmierten Wertebereiche auszuwählen: Wahrheitswert (`boolean`), Datum (̀ date`), Ganzzahl (`integer`) und URI (`anyURI`).
+① Das `codomain`-Tag kann verwendet werden, um einen der programmierten Wertebereiche auszuwählen: Wahrheitswert (`boolean`), Datum (`date`), Ganzzahl (`integer`) und URI (`anyURI`).
 
 Ein Wahrheitswert ist ein Metadateneintrag, der geschrieben wird, wenn er wahr ist, andernfalls nicht. Für einen Metadatenschlüssel vom Typ Wahrheitswert muss der Wert mittels einer option angegeben werden. Ein Metadateneintrag für einen Wahrheitswert wird im Metadateneditor als ein An-/Aus-Schalter dargestellt. Wird der Schalter eingeschaltet, wird der Wert der option in die Metadaten geschrieben, wird er ausgeschaltet, wird kein Wert geschrieben.
 
