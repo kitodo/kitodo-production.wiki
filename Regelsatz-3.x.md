@@ -7,6 +7,7 @@
     * [Definieren des Wertebereichs von Metadatenschlüsseln](#definieren-des-wertebereichs-von-metadatenschl%C3%BCsseln)
     * [Voreingestellte Werte für Metadatenschlüssel](#voreingestellte-werte-f%C3%BCr-metadatenschl%C3%BCssel)
     * [Gruppierte Metadatenschlüssel](#gruppierte-metadatenschl%C3%BCssel)
+    * [Schlüssel mit besonderer Verwendung](#schl%C3%BCssel-mit-besonderer-verwendung)
     * [Verwenden mehrerer Metadatendomänen](#verwenden-mehrerer-metadatendom%C3%A4nen)
 * [Beziehungen definieren](#beziehungen-definieren)
 * [Bearbeitungseinstellungen](#bearbeitungseinstellungen)
@@ -311,6 +312,19 @@ Sie können gruppierte Schlüssel erstellen, die wiederum Schlüssel enthalten. 
         </key>
     </key>
 ```
+
+### Schlüssel mit besonderer Verwendung
+
+Schlüssel können in der Anwendung eine speziellen Verwendung (engl. „use“) haben. Diese wird mit dem Attribut `use="…"` in der Definition vermerkt. Derzeit gibt es folgende Schlüsselwörter:
+
+ * `use="authorLastName"` Der Wert wird als Nachname des Autors verwendet, um den Autortitelschlüssel zu bilden.
+ * `use="childCount"` setzt die (1-basierte) untergeordnete Nummer, wenn untergeordnete Dokumente erstellt werden.
+ * `use="dataSource"` Interne Kennung der Datenquelle, um später die importierten Metadateneinträge aus der Datenquelle aktualisieren zu können.
+ * `use="displaySummary"` wird beim Anlegen eines neuen Prozesses als Zusammenfassung auf der Registerkarte Title Record Link angezeigt.
+ * `use="higherlevelIdentifier"` muss beim Holen eines Datensatzes aus einer Datenquelle vorhanden sein, um auch einen übergeordneten Datensatz zu holen.
+ * `use="processTitle"` In dieses Feld wird der generierte Autor-Titel-Schlüssel geschrieben.
+ * `use="recordIdentifier"` Identifier des aus einer externen Datenquelle geholten Datensatzes, damit die importierten Metadateneinträge aus der Datenquelle später aktualisiert werden können.
+ * `use="title"` Dieses Feld wird als Titel zur Bildung des Autor-Titel-Schlüssels verwendet.
 
 ### Verwenden mehrerer Metadatendomänen
 
