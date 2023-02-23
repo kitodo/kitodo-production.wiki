@@ -1,6 +1,7 @@
 ## Übersicht
 * [Hinweis zur Verwendung von XML-Editoren](#hinweis-zur-verwendung-von-xml-editoren)
 * [Gliederungselemente definieren](#gliederungselemente-definieren)
+    * [Einteilungen mit besonderer Verwendung](#einteilungen-mit-besonderer-verwendung)
 * [Mehrsprachige Regelsätze](#mehrsprachige-regels%C3%A4tze)
 * [Metadatenschlüssel definieren](#metadatenschl%C3%BCssel-definieren)
     * [Definieren des Wertebereichs von Metadatenschlüsseln](#definieren-des-wertebereichs-von-metadatenschl%C3%BCsseln)
@@ -73,6 +74,15 @@ Mit obigem Regelsatz können Sie Gliederungen erstellen, die folgendermaßen aus
   * Section
 
 Production bietet die Möglichkeit, die Metadatendatei beim Exportieren über XSLT zu konvertieren. Sie können dies jedoch erheblich vereinfachen, wenn Sie die Namen, die Sie für den Export verwenden möchten, bereits für die internen Referenzkennungen (`id=`) der Strukturelemente verwenden. Wenn Sie Exportdateien erstellen möchten, die mit dem DFG-Viewer kompatibel sind, verwenden Sie die [Referenzkennungen aus dem DFG Viewer-Strukturdatensatz](https://dfg-viewer.de/strukturdatenset/). (Spalte „XML“).
+
+### Einteilungen mit besonderer Verwendung
+
+Einteilungen können in der Anwendung eine speziellen Verwendung (engl. „use“) haben. Diese wird meist mit dem Attribut `use="…"` in der Definition vermerkt. Derzeit gibt es folgende Schlüsselwörter:
+
+ * `processTitle="…"` Eine Einteilung gilt als mögliche Wurzel der logischen Beschreibung, wenn sie ein Attribut „processTitle“ hat. Der Wert des Attributs besteht aus festem Text in einfachen Anführungszeichen (`'`) und Metadatenschlüsseln, deren Werte eingefügt werden sollen, getrennt durch Pluszeichen (`+`). Es kann auch leer sein, wenn der Vorgangstitel manuell eingetragen werden soll.
+ * `use="createChildrenFromParent"` Diese Einteilung ist eine übergeordnete Einheit, zu der direkt untergeordnete Vorgänge angelegt werden können. Sinnvoll ist dies bei einem hierarchisch übergeordneten Typus, wie zB einer fortlaufenden Publikation (fortlaufendes, mehrbändiges Werk).
+ * `use="createChildrenWithCalendar"` Diese Einteilung ist eine übergeordnete Einheit, zu der untergeordnete Vorgänge mit einer Kalenderstruktur angelegt werden können. Dieses Attribut kann nur für eine Einteilung festgelegt werden, die eine Unterteilung nach Datum (`<subdivisionByDate>`) hat.
+ * `withWorkflow="false"` Ein Werk hat in der Regel einen Workflow, dieser kann aber für eine übergeordnete Einheit, beispielsweise eine Serie, abgeschaltet werden.
 
 ## Mehrsprachige Regelsätze
 
