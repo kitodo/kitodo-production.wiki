@@ -16,16 +16,17 @@ Eine [Übersicht an die technischen Anforderung an die Digitalisate](https://slu
 
 Die Informationen wurden dem Thread *[Goobi]  Meta.xml , Daten aus Goobi-Production und Langzeitarchivierung* der Goobi-Mailingliste entnommen. 
 
-## Archiviertes Material 
+## Archivierte Daten 
 Welche Daten werden archiviert? 
 
 - TIFF-Masterdaten 
-- METS/MODS-Datei des Vorgangs 
-- METS/DC-Datei, die für Rosetta erstellt wird 
+- ~~METS/MODS-Datei des Vorgangs~~ (Mit der Einführung von [https://slubarchiv.slub-dresden.de/fileadmin/groups/slubsite/slubarchiv/SLUBArchiv_Produzenten_SIP_Spezifikation_v2.0.2.pdf](BagIt), werden die Dateien nicht mehr erstellt/archiviert)
+- ~~METS/DC-Datei, die für Rosetta erstellt wird~~ (Mit der Einführung von [https://slubarchiv.slub-dresden.de/fileadmin/groups/slubsite/slubarchiv/SLUBArchiv_Produzenten_SIP_Spezifikation_v2.0.2.pdf](BagIt), werden die Dateien nicht mehr erstellt/archiviert)
 
 Welche zusätzlichen Daten werden archiviert? 
 
-- Volltexte (ALTO-XML-Dateien), weil OCR geld- und zeitaufwändig ist, werden diese Dateien nicht wie Bildderivate behandelt 
+- Volltexte (ALTO-XML-Dateien), weil OCR geld- und zeitaufwändig ist, werden diese Dateien nicht wie Bildderivate behandelt
+- Informationen in den [https://slubarchiv.slub-dresden.de/fileadmin/groups/slubsite/slubarchiv/SLUBArchiv_Produzenten_SIP_Spezifikation_v2.0.2.pdf](BagIt)-Dateien
 
 Welche Informationen werden NICHT archiviert? 
 
