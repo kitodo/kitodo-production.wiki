@@ -35,10 +35,8 @@ Welche Informationen werden NICHT archiviert?
 
 ## Workflow (Skizze) 
 - Bearbeitung der der Digitalisate in Kitodo.Production 
-- Wenn alle Arbeitsschritte erfolgreich abgeschlossen sind, werden die TIFF-Masterdaten, die METS/MODS-Dateien sowie die ALTO-Dateien an die LZA gegeben 
-- Die Images werden in Kitodo.Production gelöscht und können bei Bedarf aus dem Langzeitarchiv wiederhergestellt werden 
-- Nur wenn Korrekturen an den Images durchgeführt werden müssen, werden die Images wieder nach Kitodo.Production kopiert 
-- Änderungen an Bild- und Metadaten-Dateien werden als neue Revision des Vorgangs angelegt 
-
-
-
+- Wenn alle Arbeitsschritte erfolgreich abgeschlossen sind, werden die TIFF-Masterdaten, sowie die ALTO-Dateien  mit den erstellten die BagIt-Dateien an die LZA gegeben
+- Die TIFF-Masterdaten werden in Kitodo.Production gelöscht und können bei Bedarf aus dem Langzeitarchiv wiederhergestellt werden 
+- Nur wenn Korrekturen an den Bilddaten durchgeführt werden müssen, werden die Bilddaten wieder nach Kitodo.Production kopiert
+- Korrekturen an Paginierung- Struktur- oder Metadaten werden ohne Bilddaten durchgeführt
+- Änderungen an Bild- und Metadaten-Dateien werden als neue Version des Vorgangs angelegt
