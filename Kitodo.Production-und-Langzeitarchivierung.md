@@ -14,14 +14,11 @@ Die SLUB führt die [Content Preservation](http://www.slub-dresden.de/ueber-uns/
 
 Eine [Übersicht an die technischen Anforderung an die Digitalisate](https://slubarchiv.slub-dresden.de/technische-standards-fuer-die-ablieferung-von-digitalen-dokumenten/) für die LZA finden Sie auf den Webseiten des SLUBArchivs.
 
-Die Informationen wurden dem Thread *[Goobi]  Meta.xml , Daten aus Goobi-Production und Langzeitarchivierung* der Goobi-Mailingliste entnommen. 
-
 ## Archivierte Daten 
 Welche Daten werden archiviert? 
 
 - TIFF-Masterdaten 
 - ~~METS/MODS-Datei des Vorgangs~~ Mit der Einführung von [BagIt](https://slubarchiv.slub-dresden.de/fileadmin/groups/slubsite/slubarchiv/SLUBArchiv_Produzenten_SIP_Spezifikation_v2.0.2.pdf), werden die Dateien nicht mehr erstellt/archiviert
-- ~~METS/DC-Datei, die für Rosetta erstellt wird~~ (Mit der Einführung von [BagIt](https://slubarchiv.slub-dresden.de/fileadmin/groups/slubsite/slubarchiv/SLUBArchiv_Produzenten_SIP_Spezifikation_v2.0.2.pdf), werden die Dateien nicht mehr erstellt/archiviert)
 
 Welche zusätzlichen Daten werden archiviert? 
 
