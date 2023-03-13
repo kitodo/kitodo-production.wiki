@@ -20,13 +20,13 @@ Die Informationen wurden dem Thread *[Goobi]  Meta.xml , Daten aus Goobi-Product
 Welche Daten werden archiviert? 
 
 - TIFF-Masterdaten 
-- ~~METS/MODS-Datei des Vorgangs~~ (Mit der Einführung von [https://slubarchiv.slub-dresden.de/fileadmin/groups/slubsite/slubarchiv/SLUBArchiv_Produzenten_SIP_Spezifikation_v2.0.2.pdf](BagIt), werden die Dateien nicht mehr erstellt/archiviert)
-- ~~METS/DC-Datei, die für Rosetta erstellt wird~~ (Mit der Einführung von [https://slubarchiv.slub-dresden.de/fileadmin/groups/slubsite/slubarchiv/SLUBArchiv_Produzenten_SIP_Spezifikation_v2.0.2.pdf](BagIt), werden die Dateien nicht mehr erstellt/archiviert)
+- ~~METS/MODS-Datei des Vorgangs~~ Mit der Einführung von [BagIt](https://slubarchiv.slub-dresden.de/fileadmin/groups/slubsite/slubarchiv/SLUBArchiv_Produzenten_SIP_Spezifikation_v2.0.2.pdf), werden die Dateien nicht mehr erstellt/archiviert
+- ~~METS/DC-Datei, die für Rosetta erstellt wird~~ (Mit der Einführung von [BagIt](https://slubarchiv.slub-dresden.de/fileadmin/groups/slubsite/slubarchiv/SLUBArchiv_Produzenten_SIP_Spezifikation_v2.0.2.pdf), werden die Dateien nicht mehr erstellt/archiviert)
 
 Welche zusätzlichen Daten werden archiviert? 
 
 - Volltexte (ALTO-XML-Dateien), weil OCR geld- und zeitaufwändig ist, werden diese Dateien nicht wie Bildderivate behandelt
-- Informationen in den [https://slubarchiv.slub-dresden.de/fileadmin/groups/slubsite/slubarchiv/SLUBArchiv_Produzenten_SIP_Spezifikation_v2.0.2.pdf](BagIt)-Dateien
+- Informationen in den [BagIt](https://slubarchiv.slub-dresden.de/fileadmin/groups/slubsite/slubarchiv/SLUBArchiv_Produzenten_SIP_Spezifikation_v2.0.2.pdf)-Dateien
 
 Welche Informationen werden NICHT archiviert? 
 
