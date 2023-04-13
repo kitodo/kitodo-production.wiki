@@ -11,14 +11,14 @@
 * Im Bereich Paginierung
 
 ### Allgemeine Funktionen
-Die Paginierung wird ansonsten mit den gleichen Elementen und Werten durchgeführt wie in Kitodo.Production 2.x. 
+Die Paginierung wird ansonsten mit den gleichen Elementen und Werten durchgeführt wie in [Kitodo.Production 2.x](https://github.com/kitodo/kitodo-production/wiki/Paginieren). 
 
 Paginierung
 * _arabisch_
 * _römisch_
 * _unnummeriert_
 * _Freitext_
-* _Für Fortgeschrittene_
+* _[Für Fortgeschrittene](https://github.com/kitodo/kitodo-production/wiki/Paginieren#paginierung-f%C3%BCr-fortgeschrittene)_
 
 Paginierungsstartwert
 * _Wenn eine Seitenzählung erst mit 5 beginnt, kann hier 5 eingetragen werden_
