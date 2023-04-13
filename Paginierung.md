@@ -1,14 +1,44 @@
 ## Allgemeines
 
-Die Paginierung wird mit den gleichen Elementen und Werten durchgeführt wie in Kitodo.Production 2.x. Folgende Neuerungen müssen beachtet werden: 
+### Neu in Kitodo.Production 3.x
 
-1. Das Paginierungsfenster wird angezeigt, wenn der blaue Kreis mit der weißen Spitze bei "Paginierung" ausgewählt wird und danach das Fenster "Metadaten" hochgeklappt wird
+1 - Das Paginierungsfenster wird angezeigt, wenn der blaue Kreis mit der weißen Spitze bei "Paginierung" ausgewählt wird und danach das Fenster "Metadaten" hochgeklappt wird
 
-Es stehen mehrere Möglichkeiten zur Auswahl des ersten zu paginierenden Images zur Verfügung:
+2 - Es stehen mehrere Möglichkeiten zur Auswahl des ersten zu paginierenden Images zur Verfügung:
 
-1. Im Bereich Strukturbaum
-2. Im Bereich Vorschaubilder/Detailansicht 
-3. Im Bereich Paginierung
+* Im Bereich Strukturbaum
+* Im Bereich Vorschaubilder/Detailansicht 
+* Im Bereich Paginierung
+
+### Allgemeine Funktionen
+Die Paginierung wird ansonsten mit den gleichen Elementen und Werten durchgeführt wie in Kitodo.Production 2.x. 
+
+Paginierung
+* _arabisch_
+* _römisch_
+* _unnummeriert_
+* _Freitext_
+* _Für Fortgeschrittene_
+
+Paginierungsstartwert
+* _Wenn eine Seitenzählung erst mit 5 beginnt, kann hier 5 eingetragen werden_
+
+Paginierungsumfang
+* _Nur die markierten Seiten: Zuweisung der ausgewählten Zählung auf bestimmte Images_
+* _Ab der ersten markierten Seite: Zuweisung der ausgewählten Zählung auf alle Images ab einem bestimmten Image_
+
+Zählung
+* _Seitenzählung_
+* _Spaltenzählung_
+* _Blattzählung_
+* _Blattzählung recto-verso_
+* _Seitenzählung recto-verso_
+* _Seitenzählung Doppelseiten_
+
+Fingierte Paginierung
+* _die ausgewählte Zählung wird in eckigen Klammern dargestellt_
+
+
 
 ## Beispiele
 
