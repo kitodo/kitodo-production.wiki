@@ -24,8 +24,8 @@ Paginierungsstartwert
 * _Wenn eine Seitenzählung erst mit 5 beginnt, kann hier 5 eingetragen werden_
 
 Paginierungsumfang
-* _Nur die markierten Seiten: Zuweisung der ausgewählten Zählung auf bestimmte Images_
-* _Ab der ersten markierten Seite: Zuweisung der ausgewählten Zählung auf alle Images ab einem bestimmten Image_
+* _Nur die markierten Seiten_: Zuweisung der ausgewählten Zählung auf bestimmte Images
+* _Ab der ersten markierten Seite_: Zuweisung der ausgewählten Zählung auf alle Images ab einem bestimmten Image
 
 Zählung
 * _Seitenzählung_
