@@ -69,8 +69,8 @@ Mandant anzeigen | -
 Mandant bearbeiten | - 
 Mandanten hinzufügen | - 
 Mandanten löschen | - 
-Medien hochladen | - 
-Medien löschen | - 
+Medien hochladen | bewirkt bei Auswahl einer Datei und rechter Maustaste Menuoption "Medien hochladen" in Galerie/Strukturbaum: Schritt 1 - Position festlegen (vor/hinter gewählter Datei) und Auswahl von Datei(en) im Explorer; Schritt 2 - "Hochladen" bewirkt das tatsächliche Uploaden samt der automatischen Generierung aller konfigurierten Arbeitsdateien (Metadateneditor) und ggf. sonstiger Derivate
+Medien löschen | bewirkt bei Auswahl einer Datei und rechter Maustaste Menuoption "Element entfernen" in Galerie/Strukturbaum: Datei(en) wird/werden im Filesystem unwiederbringlich gelöscht nach dem Auslösen des Speicherns - es finden keine Anpassungen in der Benennung der Folgedateien statt; die ausgewählte(n) Datei(en) wird/werden in allen im Projekt konfigurierten Unterordnern für die Bilder gelöscht 
 Metadaten des Vorgangs anzeigen | Editiermodus im Metadateneditor 
 Metadaten des Vorgangs bearbeiten | "viewMode" im Metadateneditor 
 Migrationsseite anzeigen | - 
