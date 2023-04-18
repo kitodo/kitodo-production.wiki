@@ -1,4 +1,4 @@
-
+In der folgenden Tabelle werden die in Kitodo.Production 3 verfügbaren Berechtigungen aufgelistet und erläutert. 
 
 Berechtigung | Beschreibung
 -------- | --------
