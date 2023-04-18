@@ -5,6 +5,8 @@ Siehe auch: [Berechtigungen](https://github.com/kitodo/kitodo-production/wiki/Be
 
 # Rollen
 ## Metadaten
+Aufgaben: 
+Bearbeitung der Paginierung, Strukturdaten und Metadaten im Metadateneditor über die Aufgabenliste. 
 
 Mandantberechtigungen:
 * Alle Aufgaben anzeigen
@@ -19,16 +21,18 @@ Mandantberechtigungen:
 * Strukturdaten des Vorgangs bearbeiten
 
 ## Scanner 
+Aufgaben: 
+Verlinkung ins Homeverzeichnis und Verschieben der Bilddaten. 
+
 Mandantberechtigungen:
 * Alle Aufgaben anzeigen
 * Images des Vorgangs bearbeiten
 * Spalten konfigurieren
 
-## Import DMS (Automatische Aufgabe)
-Mandantberechtigungen:
-* Alle Aufgaben anzeigen
-
 ## Prozessverwaltung
+Aufgaben: 
+Bearbeitung abgeschlossener Vorgänge. Administrativer Export oder Löschen von Vorgängen. 
+
 Mandantberechtigungen:
 * Alle Aufgaben anzeigen
 * Alle Projekte anzeigen
@@ -44,6 +48,9 @@ Mandantberechtigungen:
 * Vorgang löschen
 
 ## Vorgang anlegen
+Aufgaben: 
+Anlegen von Vorgängen. Erzeugung der Laufzettel. 
+
 Mandantberechtigungen:
 * Alle Projekte anzeigen
 * Alle Vorgänge anzeigen
@@ -51,4 +58,11 @@ Mandantberechtigungen:
 * Spalten konfigurieren
 * Vorgang bearbeiten
 * Vorgang hinzufügen
+
+## Import DMS (Automatische Aufgabe)
+Aufgaben: 
+bei Bedarf manuelles Ausführen der Aufgabe. 
+
+Mandantberechtigungen:
+* Alle Aufgaben anzeigen
 
