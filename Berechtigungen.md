@@ -99,7 +99,7 @@ Strukturdaten des Vorgangs bearbeiten | Editiermodus im Metadateneditor, Struktu
 Taskmanager anzeigen | - 
 Vorgang anzeigen | "viewMode" beim Vorgang bearbeiten
 Vorgang bearbeiten | Die Vorgangseigenschaften können bearbeitet werden. Es wird zum Anlegen von Vorgängen benötigt, da ansonsten die Katalogsuche nicht angezeigt wird, nachdem auf + geklickt wurde. 
-Vorgang exportieren | Das Icon Icon zum Exportieren von Vorgängen wird in der Vorgangsliste angezeigt.
+Vorgang exportieren | Das Icon zum Exportieren von Vorgängen wird in der Vorgangsliste angezeigt.
 Vorgang hinzufügen | Das Icon zum Anlegen von Vorgängen wird in der Vorgangsliste angezeigt. 
 Vorgang löschen | Das Icon zum Löschen von Vorgängen wird in der Vorgangsliste angezeigt. 
 Workflow anzeigen | - 
