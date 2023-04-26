@@ -31,7 +31,7 @@ Mandantberechtigungen:
 
 ## Prozessverwaltung
 Aufgaben: 
-* Bearbeitung abgeschlossener Vorgänge. Administrativer Export oder Löschen von Vorgängen. 
+* Anlegen von Vorgängen. Bearbeitung abgeschlossener Vorgänge. Administrativer Export oder Löschen von Vorgängen. 
 
 Mandantberechtigungen:
 * Alle Aufgaben anzeigen
