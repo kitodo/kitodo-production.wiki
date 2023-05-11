@@ -132,15 +132,20 @@ public class Main {
     return 0;
 }   }
 ```
-## Service to finalize steps
+
+## Processors
 
 Kitodo.Production is equipped with a web service interface to automatically finalize steps. This allows external software contributing to a workflow to report their success from outside the application. Additionally, properties can be populated and a message can be added to the processes’ log (in former versions of Kitodo known as “wiki field”).
 
+The "activeMQ.hostURL" must be set in `kitodo_config.properties` to point to this server. 
+point to a queue of your choice where Kitodo.Production shall pick up orders to finalize steps.
 The web service infrastructure is provided by an Active MQ server (see http://activemq.apache.org/ for details) which needs to be downloaded and started. Without further configuration, it provides everything necessary on port 61616 of the machine in question.
 
-The “activeMQ.hostURL” must be set in goobi_config.properties to point to this server. The “activeMQ.finaliseStep.queue” must be set to point to a queue of your choice where Kitodo.Production shall pick up orders to finalize steps.
+### FinalizeStepProcessor
 
-Orders must be javax.jms.MapMessage objects with the following key-value-pairs provided:
+The `activeMQ.finaliseStep.queue` parameter must be commented out in `kitodo_config.properties` or added with value `KitodoProduction.FinalizeStep.Queue`.
+
+Message must be javax.jms.MapMessage objects with the following key-value-pairs provided:
 ```
 String id
     ID of the step to close (do not mix up with the process ID)
@@ -150,24 +155,27 @@ String message
     Message to be added to the processes’ log.
 ```
 
-## TaskActionProcessor
+### TaskActionProcessor
+
+The `activeMQ.taskAction.queue` parameter must be commented out in `kitodo_config.properties` or added with value `KitodoProduction.TaskAction.Queue`.
+
+Message must be javax.jms.MapMessage objects with the following key-value-pairs provided:
 
 ```
 Integer id
    Identifier of the task
 String action
-    The task action to process
+    The task action to process 
 String message
     Message to be added as comment
 Integer correctionTaskId
     Identifier of the correction task
 ```
 
+#### Task Action
 
-### Task Action
 
-
-#### COMMENT
+##### COMMENT
 
 This action adds a comment to a task.
 
@@ -177,7 +185,7 @@ This action adds a comment to a task.
 | message | yes | the message for comment as string |
 | action | yes | the task action as string `"COMMENT"` |
 
-#### PROCESS
+##### PROCESS
 
 This action set the processing status of a task to `INWORK`. The task must be in the processing state `OPEN` to run this action.
 
@@ -187,7 +195,7 @@ This action set the processing status of a task to `INWORK`. The task must be in
 | message | no | the message for comment as string |
 | action | yes | the task action as string `"PROCESS"` |
 
-#### ERROR_OPEN
+##### ERROR_OPEN
 
 This action set the processing status of a task to `LOCKED` and a error comment is created. The task must be in the processing state `OPEN` or `INWORK` to run this action. When `correctionTaskId` is set the correction task is set to `OPEN`.
 
@@ -198,7 +206,7 @@ This action set the processing status of a task to `LOCKED` and a error comment 
 | action | yes | the task action as string `"ERROR_OPEN"` |
 | correctionTaskId | no | the identifier of correction task as integer |
 
-#### ERROR_CLOSE
+##### ERROR_CLOSE
 
 This action set the processing status of a task to `OPEN`. The task must be in the processing state `LOCKED` to run this action. When `correctionTaskId` is set the correction task is set to `DONE`.
 
@@ -209,7 +217,7 @@ This action set the processing status of a task to `OPEN`. The task must be in t
 | action | yes | the task action as string `"ERROR_CLOSE"` |
 | correctionTaskId | no | the identifier of correction task as integer |
 
-#### CLOSE
+##### CLOSE
 
 This action set the processing status of a task to `DONE`.
 
