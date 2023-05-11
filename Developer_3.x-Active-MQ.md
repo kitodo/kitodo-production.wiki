@@ -135,13 +135,15 @@ public class Main {
 
 ## Processors
 
-Kitodo.Production is equipped with a web service interface to automatically finalize steps. This allows external software contributing to a workflow to report their success from outside the application. Additionally, properties can be populated and a message can be added to the processes’ log (in former versions of Kitodo known as “wiki field”).
+Kitodo.Production is equipped with a web service interface to for example automatically finalize steps. This allows external software contributing to a workflow to report their success from outside the application. Additionally, properties can be populated and a message can be added to the processes’ log (in former versions of Kitodo known as “wiki field”).
 
-The "activeMQ.hostURL" must be set in `kitodo_config.properties` to point to this server. 
-point to a queue of your choice where Kitodo.Production shall pick up orders to finalize steps.
+The `activeMQ.hostURL` must be set in `kitodo_config.properties` to point to this server. In addition, the corresponding queue must be commented out or added. 
+
 The web service infrastructure is provided by an Active MQ server (see http://activemq.apache.org/ for details) which needs to be downloaded and started. Without further configuration, it provides everything necessary on port 61616 of the machine in question.
 
-### FinalizeStepProcessor
+For simplified use of ActiveMQ, a Docker image and a Java client are available here. (see https://github.com/slub/kitodo-production-activemq)
+
+### FinalizeStep Queue
 
 The `activeMQ.finaliseStep.queue` parameter must be commented out in `kitodo_config.properties` or added with value `KitodoProduction.FinalizeStep.Queue`.
 
@@ -155,7 +157,7 @@ String message
     Message to be added to the processes’ log.
 ```
 
-### TaskActionProcessor
+### TaskAction Queue
 
 The `activeMQ.taskAction.queue` parameter must be commented out in `kitodo_config.properties` or added with value `KitodoProduction.TaskAction.Queue`.
 
@@ -165,7 +167,7 @@ Message must be javax.jms.MapMessage objects with the following key-value-pairs 
 Integer id
    Identifier of the task
 String action
-    The task action to process 
+    The task action to process (see )
 String message
     Message to be added as comment
 Integer correctionTaskId
