@@ -167,15 +167,18 @@ Message must be javax.jms.MapMessage objects with the following key-value-pairs 
 Integer id
    Identifier of the task
 String action
-    The task action to process (see )
+    The task action to process (see [Task Action](#task-action))
 String message
     Message to be added as comment
 Integer correctionTaskId
     Identifier of the correction task
 ```
 
+Please consider the next [Task Action](#task-action) point cause some of the keys are requiered for some actions and for some not.
+
 #### Task Action
 
+There are followings action with different behavior of the parameters. 
 
 ##### COMMENT
 
