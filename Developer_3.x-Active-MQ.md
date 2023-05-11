@@ -149,3 +149,77 @@ Map<String, String> properties (optional)
 String message
     Message to be added to the processes’ log.
 ```
+
+## TaskActionProcessor
+
+```
+Integer id
+   Identifier of the task
+String action
+    The task action to process
+String message
+    Message to be added as comment
+Integer correctionTaskId
+    Identifier of the correction task
+```
+
+
+### Task Action
+
+
+#### COMMENT
+
+This action adds a comment to a task.
+
+| Parameter | Required | Description |
+| --- | --- | --- |
+| id | yes | the task identifier as integer |
+| message | yes | the message for comment as string |
+| action | yes | the task action as string `"COMMENT"` |
+
+#### PROCESS
+
+This action set the processing status of a task to `INWORK`. The task must be in the processing state `OPEN` to run this action.
+
+| Parameter | Required | Description |
+| --- | --- | --- |
+| id | yes | the task identifier as integer |
+| message | no | the message for comment as string |
+| action | yes | the task action as string `"PROCESS"` |
+
+#### ERROR_OPEN
+
+This action set the processing status of a task to `LOCKED` and a error comment is created. The task must be in the processing state `OPEN` or `INWORK` to run this action. When `correctionTaskId` is set the correction task is set to `OPEN`.
+
+| Parameter | Required | Description |
+| --- | --- | --- |
+| id | yes | the task identifier as integer |
+| message | yes | the message for comment as string |
+| action | yes | the task action as string `"ERROR_OPEN"` |
+| correctionTaskId | no | the identifier of correction task as integer |
+
+#### ERROR_CLOSE
+
+This action set the processing status of a task to `OPEN`. The task must be in the processing state `LOCKED` to run this action. When `correctionTaskId` is set the correction task is set to `DONE`.
+
+| Parameter | Required | Description |
+| --- | --- | --- |
+| id | yes | the task identifier as integer |
+| message | no | the message for comment as string |
+| action | yes | the task action as string `"ERROR_CLOSE"` |
+| correctionTaskId | no | the identifier of correction task as integer |
+
+#### CLOSE
+
+This action set the processing status of a task to `DONE`.
+
+| Parameter | Required | Description |
+| --- | --- | --- |
+| id | yes | the task identifier as integer |
+| message | no | the message for comment as string |
+| action | yes | the task action as string `"CLOSE"` |
+
+
+
+
+
