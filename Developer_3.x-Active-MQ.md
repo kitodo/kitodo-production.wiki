@@ -169,7 +169,7 @@ Integer id
 String message
     Message to be added as comment
 String action
-    The task action to process (see [Task Action](#task-action))
+    The task action to process
 Integer correctionTaskId
     Identifier of the correction task
 ```
