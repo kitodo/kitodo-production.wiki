@@ -1,5 +1,8 @@
 In der folgenden Tabelle werden die in Kitodo.Production 3 verfügbaren Berechtigungen aufgelistet und erläutert. 
 
+Siehe auch: [SLUB Dresden Rollen](https://github.com/kitodo/kitodo-production/wiki/SLUB-Dresden-Rollen). 
+
+
 Berechtigung | Beschreibung
 -------- | --------
 Abbildungsdatei anzeigen | Es werden die Abbildungsdateien (Import) angezeigt. 
