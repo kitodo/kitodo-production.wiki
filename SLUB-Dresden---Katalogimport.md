@@ -72,7 +72,6 @@ XPath für Titelinformationen einzelner Datensätze   | `.//*[local-name()='titl
 ID-Parameter   | Identifier   | -
 Default-Suchfeld   | Identifier   | -
 ID-Parameter der Überordnung   | ParentID   | -
-Metadatum für Katalog-ID   | CatalogIDDigital   | -
 -------- | -------- | --------
 
 Suchfelder
