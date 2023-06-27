@@ -174,7 +174,7 @@ Integer correctionTaskId
     Identifier of the correction task
 ```
 
-_Correction Task is a task to jump back when correction is triggered. Processing state of task between current task and correction task are set to `LOCKED` and state of correction task is set to open. When correction is made, the correction task is set to `DONE` and the current task to `OPEN`._
+_Correction Task is a task to jump back when correction is triggered. Processing state of tasks between current task and correction task are set to `LOCKED` and state of correction task is set to open. When correction is made, the correction task is set to `DONE` and the current task to `OPEN`._
 
 Please consider the next point [Task Action](#task-action) cause some of the keys are required for some actions and for some not.
 
