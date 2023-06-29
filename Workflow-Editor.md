@@ -2,7 +2,7 @@
 
 ## Skript Aufgabe
 
-![Aufgabetyp in Skriptaufgabe ändern](https://github.com/kitodo/kitodo-production/assets/3832618/a7eff2fd-a631-40ca-a212-ead5fe6ec90c =x500)
+![Aufgabetyp in Skriptaufgabe ändern](https://github.com/kitodo/kitodo-production/assets/3832618/a7eff2fd-a631-40ca-a212-ead5fe6ec90c)
 
 Die Aufgabe wird dann mit einem kleinen Icon markiert und im Reiter Eigenschaften zur Konfiguration der Aufgabe erscheinen weitere Felder unter `Skript Eigenschaften`. Im Feld `Skript` kann der Name des Skripts eingetragen werden und unter `Skript Pfad` der absolute Pfad zum Skript. Dem Pfad können Platzhalter als Parameter für das Skript übergeben werden.
 
