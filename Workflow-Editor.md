@@ -2,7 +2,7 @@
 
 ## Skript Aufgabe
 
-Die Aufgabe wird dann mit einem kleinen Icon markiert und im Reiter Eigenschaften zur Konfiguration der Aufgabe erscheinen weitere Felder unter `Skript Eigenschaften`. Im Feld `Skript` kann der Name des Skripts eingetragen werden und unter `Skript Pfad` der absolute Pfad zum Skript. Dem Pfad können Platzhalter als Parameter übergeben werden.
+Die Aufgabe wird dann mit einem kleinen Icon markiert und im Reiter Eigenschaften zur Konfiguration der Aufgabe erscheinen weitere Felder unter `Skript Eigenschaften`. Im Feld `Skript` kann der Name des Skripts eingetragen werden und unter `Skript Pfad` der absolute Pfad zum Skript. Dem Pfad können Platzhalter als Parameter für das Skript übergeben werden.
 
 ### Platzhalter
 
