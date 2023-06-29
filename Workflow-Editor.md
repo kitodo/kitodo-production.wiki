@@ -17,8 +17,8 @@ Die Aufgabe wird dann mit einem kleinen Icon markiert und im Reiter Eigenschafte
 | generatorsource |  |   |
 | generatorsourcepath |  |   |
 | ocrprofile |  |   |
-| meta.topstruct |  |   |
-| meta.firstchild |  |   |
+| meta.topstruct |  | `$(meta.topstruct.<key>)` |
+| meta.firstchild |  | `$(meta.firstchild.<key>)` |
 | process.topstruct |  |   |
 | process.firstchild |  |   |
 | product.topstruct |  |   |
