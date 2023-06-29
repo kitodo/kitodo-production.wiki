@@ -20,7 +20,7 @@ Die Aufgabe wird dann mit einem kleinen Icon in der linken oberen Ecke als Skrip
 | stepname | Name der Aufgabe | `{stepname}` |
 | generatorsource |  |   |
 | generatorsourcepath |  |   |
-| ocrprofilefile | Name der Datei aus dem OCR Profil, welches dem Vorgang der Aufgabe direkt oder indirekt (über die Produktionsvorlage) zugeordnet ist ( Aktuell noch Bestandteil des #5697)  | `{ocrprofilefile}` |
+| ocrprofilefile | Name der Datei aus dem OCR Profil, welches dem Vorgang der Aufgabe direkt oder indirekt (über die Produktionsvorlage) zugeordnet ist ( Aktuell noch Bestandteil des [PR #5697](https://github.com/kitodo/kitodo-production/pull/5697))  | `{ocrprofilefile}` |
 | meta.topstruct.`<key>` | Wert eines Metadatums des obersten Strukturelements mit dem Schlüssel `<key>` | `$(meta.topstruct.<key>)` |
 | meta.firstchild.`<key>` | Wert eines Metadatums des ersten Kindstrukturelements mit dem Schlüssel `<key>` | `$(meta.firstchild.<key>)` |
 | process.topstruct |  |   |
