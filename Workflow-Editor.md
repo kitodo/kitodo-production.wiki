@@ -9,11 +9,11 @@ Die Aufgabe wird dann mit einem kleinen Icon markiert und im Reiter Eigenschafte
 | Variablenname | Beschreibung | Verwendung
 | --- | --- | --- |
 | prefs |  |   |
-| processid |  |   |
-| processtitle |  |   |
-| projectid |  |   |
-| stepid |  |   |
-| stepname |  |   |
+| processid | ID des Vorgangs | `{processid}` |
+| processtitle | Titel des Vorgangs | `{processtitle}` |
+| projectid | ID des Projekt | `{projectid}` |
+| stepid | ID der Aufgabe | `{stepid}` |
+| stepname | Name der Aufgabe | `{stepname}` |
 | generatorsource |  |   |
 | generatorsourcepath |  |   |
 | ocrprofile |  |   |
