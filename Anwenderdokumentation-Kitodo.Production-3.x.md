@@ -126,5 +126,7 @@ In diesem Abschnitt werden Informationen zu administrativen Aufgaben verzeichnet
 
 [Metadaten Skripte](https://github.com/kitodo/kitodo-production/wiki/Metadaten-Skripte)
 
+[Workflow-Editor](https://github.com/kitodo/kitodo-production/wiki/Workflow-Editor)
+
 <!-- [Scriptschritte](https://github.com/kitodo/kitodo-production/wiki/Metadaten-Skripte)
 -->
