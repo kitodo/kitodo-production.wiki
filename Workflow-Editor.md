@@ -17,8 +17,8 @@ Die Aufgabe wird dann mit einem kleinen Icon markiert und im Reiter Eigenschafte
 | generatorsource |  |   |
 | generatorsourcepath |  |   |
 | ocrprofile |  |   |
-| meta.topstruct |  | `$(meta.topstruct.<key>)` |
-| meta.firstchild |  | `$(meta.firstchild.<key>)` |
+| meta.topstruct.<key> | Wert eines Metadatums des obersten Strukturelements mit dem Schlüssel `<key>` | `$(meta.topstruct.<key>)` |
+| meta.firstchild.<key> | Wert eines Metadatums des ersten Kindstrukturelements mit dem Schlüssel `<key>` | `$(meta.firstchild.<key>)` |
 | process.topstruct |  |   |
 | process.firstchild |  |   |
 | product.topstruct |  |   |
