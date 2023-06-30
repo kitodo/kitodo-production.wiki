@@ -43,6 +43,8 @@ Als Arbeitsschritt kann in der Workflowsteuerung von Kitodo.Production auch eine
 
 Zusätzlich wird noch ein Dienst benötigt, der zwischen Kitodo.Production und der OCR-Software kommuniziert. Dieser Dienst wird in der Regel *Taskmanager* genannt. 
 
+## Kommunikationsschnittstellen
+
 Als Kommunikationsschnittstellen sind bisher folgende bekannt:
 
 * OCR-Webservice des GBV ⇒ OCR-Service der VZG
@@ -50,7 +52,8 @@ Als Kommunikationsschnittstellen sind bisher folgende bekannt:
 * Intranda TaskManager ⇒ Intranda ABBYY OCR Server
 * zedOCR ⇒ OCR-Dienstleister
 
-## OCR-Service der VZG
+
+### OCR-Service der VZG
 
 * http://www.gbv.de/Verbundzentrale/serviceangebote/ocr-service-der-vzg
 
@@ -62,7 +65,7 @@ Dort ist zu lesen: Der OCR-Service wird über eine WebDav-Schnittstelle zur Verf
 * SLUB Dresden : Die SLUB Dresden verwendet den Zeutschel OCR-Manager in Kombination mit dem OCR-Webservice des GBV.
 * Intranda GmbH
 
-## Intranda TaskManager
+### Intranda TaskManager
 
 Eine Softwarelösung im Bereich Digitalisierung für die Steuerung von OCR-Prozessen durch einen OCR-Dienstleister.
 
@@ -82,7 +85,7 @@ Taskmanager: Das Werk geht in eine Warteschlange. Nach Fertigstellung wird der V
 
 Man kann den Arbeitsschritt OCR später jederzeit nochmal bzw. erstmalig pro Trefferset über GoobiScript starten.
 
-## Intranda ABBYY OCR Server
+### Intranda ABBYY OCR Server
 
 Wird angesteuert durch den Intranda TaskManager.
 
@@ -93,8 +96,10 @@ Wird genutzt u. a. von
 
 Einige Einrichtungen setzen statt des ABBYY Servers von der Intranda GmbH deren Tesseract Server ein, allerdings zunehmend weniger, seitdem die Preise für ABBYY-OCR durch die direkte Zusammenarbeit von Intranda mit ABBYY deutlich sinken konnten. (20131105)
 
-## ZedOCR
+### ZedOCR
 
 zedOCR im ZED-Server von Zeutschel GmbH ist eine weitere Schnittstelle zwischen OCR-Dienstleister/OCR-Engine und Kitodo.Production
+
+## OCR Profil
 
  
