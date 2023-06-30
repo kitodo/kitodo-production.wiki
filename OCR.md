@@ -38,7 +38,7 @@ Es wird empfohlen diese Möglichkeit nicht zu nutzen.
 
 # Technische Realisierung der OCR
 
-## OCR Profil
+## OCR
 Als Arbeitsschritt kann in der Workflowsteuerung von Kitodo.Production auch einen OCR-Prozess einbezogen werden. Die OCR an sich wird nicht von Kitodo.Production ausgeführt, sondern stets an ein System außerhalb der Kitodo.Production-Installation weitergereicht. 
 
 Zusätzlich wird noch ein Dienst benötigt, der zwischen Kitodo.Production und der OCR-Software kommuniziert. Dieser Dienst wird in der Regel *Taskmanager* genannt. 
