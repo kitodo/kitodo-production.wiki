@@ -18,8 +18,8 @@ Die Aufgabe wird dann mit einem kleinen Icon in der linken oberen Ecke als Skrip
 | projectid | ID des Projekt | `{projectid}` |
 | stepid | ID der Aufgabe | `{stepid}` |
 | stepname | Name der Aufgabe | `{stepname}` |
-| generatorsource | Relativer Pfad vom Unterverzeichnis des Vorgangs, welches als Quelle zum Generieren von Inhalten verwendet wird | {generatorsource} |
-| generatorsourcepath | Absoluter Pfad vom Unterverzeichnis des Vorgangs, welches als Quelle zum Generieren von Inhalten verwendet wird | {generatorsourcepath} |
+| generatorsource | Relativer Pfad vom Unterverzeichnis des Vorgangs, welches als Quelle zum Generieren von Inhalten verwendet wird | `{generatorsource}` |
+| generatorsourcepath | Absoluter Pfad vom Unterverzeichnis des Vorgangs, welches als Quelle zum Generieren von Inhalten verwendet wird | `{generatorsourcepath}` |
 | ocrprofilefile | Relativer Pfad der Datei aus dem OCR Profil, welches dem Vorgang der Aufgabe direkt oder indirekt (über die Produktionsvorlage) zugeordnet ist ( :warning: _Aktuell noch Bestandteil des [PR #5697](https://github.com/kitodo/kitodo-production/pull/5697)_)  | `{ocrprofilefile}` |
 | meta.topstruct.`<key>` | Wert eines Metadatums des obersten Strukturelements mit dem Schlüssel `<key>` | `$(meta.topstruct.<key>)` |
 | meta.firstchild.`<key>` | Wert eines Metadatums des ersten Kindstrukturelements mit dem Schlüssel `<key>` | `$(meta.firstchild.<key>)` |
