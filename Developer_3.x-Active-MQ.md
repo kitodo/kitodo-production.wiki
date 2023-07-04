@@ -204,7 +204,11 @@ This action set the processing status of a task to `INWORK`. The task must be in
 
 ##### ERROR_OPEN
 
-This action set the processing status of a task to `LOCKED` when `correctionTaskId` is set and creates an error comment. If no `correctionTaskId` is set only an error comment is created and the task remains in processing status `INWORK`. The task must be in the processing state `INWORK` to run this action. When `correctionTaskId` is set the correction task is set to `OPEN`.
+This action is used to report an error. The task must be in the processing state `INWORK` to run this action. The behaviour of this action depends on the `correctionTaskId`.
+
+If the `correctionTaskId` is available, the processing state of the task is set to `LOCKED`, an error comment will be created and the processing state of correction task is set to `OPEN`.
+
+If no `correctionTaskId` is set only an error comment is created and the task remains in processing status `INWORK`.
 
 | Parameter | Required | Description |
 | --- | --- | --- |
@@ -215,7 +219,13 @@ This action set the processing status of a task to `LOCKED` when `correctionTask
 
 ##### ERROR_CLOSE
 
-This action set the processing status of a task to `OPEN`. The task must be in the processing state `LOCKED`, when `correctionTaskId` is set or in the processing state processing state `INWORK` when `correctionTaskId` is not set. When `correctionTaskId` is set the correction task is set to `DONE`.
+This action is used to solve an error. The execution and behaviour of this action depends on the `correctionTaskId`.
+
+If `correctionTaskId` is available the task must be in the processing state `LOCKED` and the processing state of the correction task will be set to `DONE`.
+
+If no `correctionTaskId` is set the task must be in the processing state `INWORK`
+
+In both behaviours, the processing status of the task is set to `OPEN`.
 
 | Parameter | Required | Description |
 | --- | --- | --- |
