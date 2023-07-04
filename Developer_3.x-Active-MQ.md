@@ -208,7 +208,7 @@ This action is used to report an error. The task must be in the processing state
 
 If the `correctionTaskId` is available, the processing state of the task is set to `LOCKED`, an error comment will be created and the processing state of correction task is set to `OPEN`.
 
-If no `correctionTaskId` is set only an error comment is created and the task remains in processing status `INWORK`.
+If no `correctionTaskId` is set, only an error comment is created and the task remains in processing status `INWORK`.
 
 | Parameter | Required | Description |
 | --- | --- | --- |
@@ -223,7 +223,7 @@ This action is used to solve an error. The execution and behaviour of this actio
 
 If `correctionTaskId` is available the task must be in the processing state `LOCKED` and the processing state of the correction task will be set to `DONE`.
 
-If no `correctionTaskId` is set the task must be in the processing state `INWORK`
+If no `correctionTaskId` is set, the task must be in the processing state `INWORK`
 
 In both behaviours, the processing status of the task is set to `OPEN`.
 
