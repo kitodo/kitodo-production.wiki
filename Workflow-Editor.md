@@ -16,6 +16,7 @@ Die Aufgabe wird dann mit einem kleinen Icon in der linken oberen Ecke als Skrip
 | processid | ID des Vorgangs | `{processid}` |
 | processtitle | Titel des Vorgangs | `{processtitle}` |
 | projectid | ID des Projekt | `{projectid}` |
+| projectdmsexportpath | METS Exportpfad des Projektes vom Vorgang | `{projectdmsexportpath}` |
 | stepid | ID der Aufgabe | `{stepid}` |
 | stepname | Name der Aufgabe | `{stepname}` |
 | generatorsource | Relativer Pfad vom Unterverzeichnis des Vorgangs, welches als Quelle zum Generieren von Inhalten verwendet wird | `{generatorsource}` |
