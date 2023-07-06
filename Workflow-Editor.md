@@ -30,6 +30,6 @@ Die Aufgabe wird dann mit einem kleinen Icon in der linken oberen Ecke als Skrip
 | product.firstchild |  |   |
 | template.topstruct |  |   |
 | template.firstchild |  |   |
-| filename |  |   |
+| filename | Absoluter Pfad einer Mediendatei ( :warning: _Momentan nur in der Konfiguration von Mets-Pfaden und nicht als Skript-Parameter verfügbar_)   |   |
 | basename |  |   |
 | relativepath |  |   |
