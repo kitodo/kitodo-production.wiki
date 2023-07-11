@@ -50,4 +50,4 @@ Zur Kommunikation innerhalb der Community wurde eine Mailingliste eingerichtet, 
 
 Wie funktioniert's?
 
-Mails an die Mailingliste richten Sie einfach an die Adresse kitodo-community@kitodo.org. Beachten Sie jedoch, dass Antworten von den Community-Mitgliedern in aller Regel wiederum an die Liste geschickt werden. Damit die Antwort Sie erreicht, müssen Sie die Liste deshalb [abonnieren](https://maillist.slub-dresden.de/cgi-bin/mailman/listinfo/kitodo-community). Als Abonnent haben Sie dann auch Zugriff auf das [Listenarchiv](http://maillist.slub-dresden.de/pipermail/kitodo-community/).
+Mails an die Mailingliste richten Sie einfach an die Adresse kitodo-community@kitodo.org. Beachten Sie jedoch, dass Antworten von den Community-Mitgliedern in aller Regel wiederum an die Liste geschickt werden. Damit die Antwort Sie erreicht, müssen Sie die Liste deshalb [abonnieren](https://maillist.slub-dresden.de/mailman3/postorius/lists/kitodo-community@kitodo.org/). 
