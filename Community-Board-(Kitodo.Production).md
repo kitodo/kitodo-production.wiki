@@ -1,0 +1,19 @@
+Das Community Board für Kitodo.Production besteht aus Kitodo-Anwender:innen unterschiedlicher Einrichtungen. Es soll die Abstimmung zwischen Softwareentwicklung und der Anwendung von Kitodo verbessern sowie den kontinuierlichen Austausch der Anwender:innen stärken. Das Community Board organisiert unter anderem ein regelmäßiges virtuelles Community-Treffen.
+
+**Community Board** - Organisation und Ziele:
+* Treffen: monatlich
+* Teilnehmer:innen: Christoph Bartmann, André Hohmann, Matthias Kissler, Anja Piller, Nils Reichert, Kerstin Wendt, Lole Westedt
+* Beratung aktueller Themen aus der Softwareentwicklung (GitHub-[Issues](https://github.com/kitodo/kitodo-production/issues) und [Pull requests](https://github.com/kitodo/kitodo-production/pulls))
+* Beratung aktueller Diskussionen (GitHub-[Issues](https://github.com/kitodo/kitodo-production/issues) und [Diskussionen](https://github.com/kitodo/kitodo-production/discussions))
+* Verbesserung der Dokumentation
+* Einflussnahme auf die Trennung von inhaltlicher [Diskussion](https://github.com/kitodo/kitodo-production/discussions) und [Fehlermeldung](https://github.com/kitodo/kitodo-production/issues), um die Anzahl der “toten” Issues zu begrenzen/reduzieren und Entwicklungswünsche transparenter zu beschreiben
+* Planung und Vorbereitung von virtuellen Community-Treffen für alle interessierten Anwender:innen
+
+**Community-Treffen** - Themen und Ziele:
+* Durchführung: circa alle zwei Monate
+* Vorstellung aktueller Diskussionen bezüglich der Softwareentwicklung
+* Einholen von Feedback (Usability, Funktionalität, …)
+* Ermittlung und Reflektion möglicher Migrations-Blocker aus den Einrichtungen
+* Abstimmung über die strategische Weiterentwicklung von Kitodo (Feature-Wünsche)
+* gegebenenfalls Abstimmung für gemeinsame Beauftragungen
+* Impulse zur gemeinsamen Verbesserung der Dokumentation
