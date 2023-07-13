@@ -1,5 +1,5 @@
 # Themen zur Diskussion
-Ziel des Treffens ist, konkrete Themen zu benennen und zu beschreiben, die in den folgenden Treffen im Community Board diskutiert und der Community vorgestellt werden sollten. Nach der Besprechung einiger Themen wurden diese Schwerpunkte identifiziert: 
+Ziel des Treffens ist, konkrete Themen zu benennen und zu beschreiben, die in den folgenden Treffen im [Community Board](https://github.com/kitodo/kitodo-production/wiki/Community-Board-(Kitodo.Production)) diskutiert und der Community vorgestellt werden sollten. Nach der Besprechung einiger Themen wurden diese Schwerpunkte identifiziert: 
 * Re-Import Metadaten
 * Zeitungen
 
