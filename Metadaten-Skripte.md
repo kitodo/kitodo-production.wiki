@@ -1,5 +1,8 @@
 # Allgemeine Informationen
-In Kitodo.Production 3.x sind sogenannte Metadaten-Skripte verfügbar, mit denen die Metadaten mehrerer Vorgänge einer Trefferliste angepasst werden können. Sie entsprechen im Wesentlichen der CopyData-Funktion in Kitodo.Production 2.x, wobei jetzt auch Werte mit Leerzeichen eingetragen werden können und weitere Werte eines Metadatums hinzugefügt werden (Vergleiche [#2239](https://github.com/kitodo/kitodo-production/issues/2239)). Zum Beispiel können weitere Kollektion/en hinzugefügt werden, auch wenn schon eine Kollektion vorhanden ist. Im Folgenden werden die Metadaten-Skripte erläutert.  
+In Kitodo.Production 3.x sind sogenannte Metadaten-Skripte verfügbar, mit denen die Metadaten mehrerer Vorgänge einer Trefferliste angepasst werden können. Sie entsprechen im Wesentlichen der CopyData-Funktion in Kitodo.Production 2.x, wobei jetzt auch Werte mit Leerzeichen eingetragen werden können und weitere Werte eines Metadatums hinzugefügt werden (Vergleiche [#2239](https://github.com/kitodo/kitodo-production/issues/2239)). Zum Beispiel können weitere Kollektion/en hinzugefügt werden, auch wenn schon eine Kollektion vorhanden ist. Im Folgenden werden die Metadaten-Skripte erläutert.
+
+ℹ️ **Hinweis**: Die Skripte können nur auf Treffermengen bis 10.000 Vorgängen angewendet werden. Vergleiche: 
+- [#4331 - Limitation of processes in result lists](https://github.com/kitodo/kitodo-production/issues/4331)
 
 # action:addData
 Mit dem Skript `action:addData` werden Metadaten mit den jeweiligen Werten hinzugefügt. 
