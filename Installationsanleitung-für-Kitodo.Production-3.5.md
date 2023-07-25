@@ -332,7 +332,4 @@ sambaSID | _SID_`-{uidnumber*2+1001}` | `S-1-5-21-123456789-1234567890-123456789
 LDAP-Server | _den soeben erstellten Server auswählen_ | Lokaler LDAP-Server
 loginShell | `/bin/false` | `/bin/false`
 sambaPrimaryGruopSID | _SID_`-1000` | `S-1-5-21-123456789-1234567890-1234567890-1000`
-
-Aktivieren Sie auf dem Tab “LDAP-Gruppen” unten die LDAP-Authentifizierung. Wechseln Sie dann zur Seite Benutzer – Benutzer und bearbeiten der Reihe nach die Benutzenden. Schreiben Sie bei jedem Benutzenden die LDAP-Konfiguration.
-
-Passen Sie die Konfiguration der Webanwendung unter `/var/lib/tomcat9/webapps/kitodo##3.2/WEB-INF/classes/kitodo_config.properties` an: Ändern Sie die Zeile `ldap_use` auf den Wert `true`.
+sambaLogonHours | `FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF` | `FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF`
