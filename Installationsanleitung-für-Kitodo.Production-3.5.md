@@ -203,25 +203,32 @@ Starten Sie die Samba-Dienste neu:
 
 Laden Sie die Software, die Module und die Konfigurationsdateien herunter, erstellen Sie einen Programmordner, entpacken Sie die Module und Konfigurationsdateien. Den metadata-Ordner legen Sie auf die Datenpartition. Vergeben Sie die notwendigen Berechtigungen:
 ```sh
-wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.4.0/kitodo-3.4.0.war
-wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.4.0/kitodo_3-4-0_config_modules.zip
+wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.5.0/kitodo-3.5.0.war
+wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.5.0/kitodo_3-5-0_config_modules.zip
 
-sudo unzip kitodo_3-4-0_config_modules.zip -x kitodo_3-4-0/scripts/*.bat -d /usr/local
-sudo mv /usr/local/kitodo_3-4-0 /usr/local/kitodo
+sudo mkdir /usr/local/kitodo
+sudo unzip kitodo_3-5-0_config_modules.zip -x scripts/*.bat -d /usr/local/kitodo
+```
+Wenn Sie die Übersetzungstexte der grafischen Oberfläche lokal verändern wollen, führen Sie die beiden folgenden Kommandos aus. Dies hat den Nachteil, dass bei künftigen Updates neu hinzugekommene Beschriftungen nicht automatisch zur Verfügung stehen. Daher ist dieser Schritt optional. (Wichtig: Wenn Sie die Übersetzungstexte nicht anpassen wollen, darf auch der Ordner `/usr/local/kitodo/messages` nicht erstellt werden.)
+```sh
 sudo mkdir /usr/local/kitodo/messages
-sudo unzip -j kitodo-3.4-0.war 'WEB-INF/classes/messages/*' -d /usr/local/kitodo/messages
+sudo unzip -j kitodo-3.5.0.war 'WEB-INF/classes/messages/*' -d /usr/local/kitodo/messages
+```
+
+Anschließend geht es in jedem Fall so weiter:
+```sh
 cd /usr/local/kitodo
 sudo mv metadata /mnt/data
 sudo ln -s /mnt/data/metadata
 sudo mkdir logs temp
 # sudo chown -R ‹Admin-Benutzer›:users config messages rulesets xslt #optional
-sudo chown -R tomcat9:tomcat9 diagrams logs metadata temp users 
+sudo chown -R tomcat:tomcat diagrams logs metadata temp users 
 ```
 
 ## 10. Skripte konfigurieren
 ```
 sudo dos2unix scripts/*.sh
-sudo chown tomcat9 scripts/*.sh
+sudo chown tomcat scripts/*.sh
 sudo chmod 544 scripts/*.sh
 cd
 ```
@@ -235,10 +242,10 @@ Home="$2"
 /bin/mkdir "$Home"
 /bin/chmod g+w "$Home"
 sudo /bin/chown $User "$Home"
-sudo /bin/chgrp tomcat9 "$Home"
+sudo /bin/chgrp tomcat "$Home"
 ```
 
-Ändern Sie die Datei `sudo nano /usr/local/kitodo/scripts/script_createSymLink.sh` wie folgt:
+Ändern Sie die Datei `/usr/local/kitodo/scripts/script_createSymLink.sh` wie folgt:
 ```sh
 #!/bin/sh
 Source="$1"
@@ -251,7 +258,7 @@ sudo /bin/chown -R $User "$Source"
 
 Erstellen Sie mit dem Kommando `sudo visudo -f /etc/sudoers.d/kitodo` eine Datei mit folgendem Inhalt:
 ```sudoers
-User_Alias TOMCAT_USER = tomcat9
+User_Alias TOMCAT_USER = tomcat
 
 Cmnd_Alias CHOWN_METADATA = /bin/chown -R * /usr/local/kitodo/metadata/*
 Cmnd_Alias CHOWN_USERS = /bin/chown * /usr/local/kitodo/users/*
@@ -267,7 +274,7 @@ Ergänzen Sie die Zeile `JAVA_OPTS`, um dem Tomcat mehr Arbeitsspeicher (4G, dav
 
     JAVA_OPTS="-Djava.awt.headless=true -XX:+UseConcMarkSweepGC -Xmx4G -XX:MaxPermSize=256m"
 
-Wenn `systemd` im `ProtectSystem`-Modus `full` oder `strict` läuft (neuere Linux-Distributionen), muss der Schreibzugriff auf die Verzeichnishierarchie unter `/usr/local/kitodo/` freigegeben werden, indem in der Datei `/lib/systemd/system/tomcat9.service` im Abschnitt `[Service]` die Zeile `ReadWritePaths=/usr/local/kitodo/` hinzugefügt wird. (Die Zeile `ReadWritePaths=` wird für jeden freizugebenden Pfad wiederholt.)
+Bearbeiten Sie die Datei `/lib/systemd/system/tomcat9.service`: Fügen Sie im Abschnitt `[Service]` die Zeile `ReadWritePaths=/usr/local/kitodo/` hinzu. (Die Zeile `ReadWritePaths=` darf wiederholt werden.) Ändern Sie den Wert von `NoNewPrivileges` auf `false`.
 
 Starten Sie danach den Tomcat neu:
 
@@ -276,7 +283,7 @@ Starten Sie danach den Tomcat neu:
 
 Installieren Sie die Webanwendung:
 
-    sudo cp kitodo-3.4.0.war /var/lib/tomcat9/webapps/kitodo##3.4.0.war
+    sudo cp kitodo-3.5.0.war /var/lib/tomcat9/webapps/kitodo##3.5.0.war
 
 ## 12. Logrotation konfigurieren
 
