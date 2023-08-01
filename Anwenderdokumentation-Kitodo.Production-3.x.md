@@ -124,6 +124,7 @@ In diesem Abschnitt werden Informationen zu administrativen Aufgaben verzeichnet
 
 [KitodoScript](https://github.com/kitodo/kitodo-production/wiki/KitodoScript_3x)-->
 
+
 [Anzeige der Aufgabeneigenschaften](https://github.com/kitodo/kitodo-production/wiki/Anzeige-der-Aufgabeneigenschaften)
 
 [Metadaten Skripte](https://github.com/kitodo/kitodo-production/wiki/Metadaten-Skripte)
