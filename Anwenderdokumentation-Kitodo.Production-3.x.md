@@ -127,6 +127,8 @@ In diesem Abschnitt werden Informationen zu administrativen Aufgaben verzeichnet
 
 [Anzeige der Aufgabeneigenschaften](https://github.com/kitodo/kitodo-production/wiki/Anzeige-der-Aufgabeneigenschaften)
 
+[Basisdaten und Metadaten](https://github.com/kitodo/kitodo-production/wiki/Basisdaten-und-Metadaten)
+
 [Metadaten Skripte](https://github.com/kitodo/kitodo-production/wiki/Metadaten-Skripte)
 
 [Regelsatz 3.x](https://github.com/kitodo/kitodo-production/wiki/Regelsatz-3.x)
