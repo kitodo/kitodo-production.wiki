@@ -91,12 +91,16 @@ Metadateneditor Allgemein
 [Paginierung](https://github.com/kitodo/kitodo-production/wiki/Paginierung)
 
 [Strukturdaten anlegen](https://github.com/kitodo/kitodo-production/wiki/Strukturdaten-anlegen)
+* [Bearbeitung von Vorgang‐Verknüpfungen im Metadateneditor](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-von-Vorgang%E2%80%90Verkn%C3%BCpfungen-im-Metadateneditor)
 
 [Metadaten eintragen](https://github.com/kitodo/kitodo-production/wiki/Metadaten-eintragen)
+
 
 <!--[OCR](https://github.com/kitodo/kitodo-production/wiki/OCR_3x)-->
 
 <!--[Export](https://github.com/kitodo/kitodo-production/wiki/Export_3x)-->
+
+
 
 ## Korrekturmeldungen
 
