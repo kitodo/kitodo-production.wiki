@@ -8,7 +8,7 @@ In den Vorgangseigenschaften bestehen grob folgende Beziehungen:
 * Metadaten -> Vorlageneigenschaften/Werkstückeigenschaften
 
 # Basisdaten
-Basisdaten werden funktional erstellt und werden von der Anwendung immer benötigt - zum Beispiel, um den Vorgangstitel zu erzeugen. Die Bildung des Vorgangstitels erfolgt zwar im Regelsatz, aber die Daten müssen für die Recherche auch in die Datenbank eingetragen werden. 
+Basisdaten werden funktional erstellt und werden von der Anwendung immer benötigt - zum Beispiel, um den Vorgangstitel zu erzeugen. Die Regeln zur Bildung des Vorgangstitels erfolgt zwar je Dokumenttyp im Regelsatz, aber die Werte müssen für die Recherche auch in die Datenbank eingetragen werden. 
 
 # Metadaten
 Metadaten werden im Regelsatz konfiguriert und werden in Regel durch Import (Katalog, Upload, Massenimport) hinzugefügt und können im Metadateneditor bearbeitet werden.
