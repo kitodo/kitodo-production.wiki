@@ -4,6 +4,8 @@
 
 [Anwenderdokumentation Kitodo.Production 3.X](https://github.com/kitodo/kitodo-production/wiki/Anwenderdokumentation-Kitodo.Production-3.X)
 
+[Community Board (Kitodo.Production)](https://github.com/kitodo/kitodo-production/wiki/Community-Board-(Kitodo.Production))
+
 [Dokumentationen der Anwenderbibliotheken](https://github.com/kitodo/kitodo-production/wiki/Dokumentationen-der-Anwenderbibliotheken)
 
 [Informationen zu Kitodo.Production 3.x](https://github.com/kitodo/kitodo-production/wiki/Informationen-zu-Kitodo.Production-3.x)
