@@ -8,7 +8,7 @@ Diese Seite enthält Informationen für Benutzer, die in Kitodo.Production Digit
 
 Hier entsteht die Benutzer-Dokumentation für die Version 3.x von Kitodo.Production.
 
-[Community Board (Kitodo.Production)](https://github.com/kitodo/kitodo-production/wiki/Community-Board-(Kitodo.Production))
+[Community Board (Kitodo.Production)](https://github.com/kitodo/kitodo-production/wiki/Community-Board-(Kitodo.Production)):
 
 Diese Seite enthält Informationen über das Community Board für Kitodo.Production sowie über die Community Treffen. 
 
