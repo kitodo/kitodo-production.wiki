@@ -2,7 +2,7 @@ In der folgenden Tabelle werden die in Kitodo.Production 3 verfügbaren Berechti
 
 Siehe auch: 
 * [SLUB Dresden Rollen](https://github.com/kitodo/kitodo-production/wiki/SLUB-Dresden-Rollen)
-* [Rechte und Rollen](https://github.com/kitodo/kitodo-production/wiki/Rechte-und-Rollen)
+* [Rechte (Berechtigungen) und Rollen](https://github.com/kitodo/kitodo-production/wiki/Rechte-(Berechtigungen)-und-Rollen)
 
 
 Berechtigung | Beschreibung
