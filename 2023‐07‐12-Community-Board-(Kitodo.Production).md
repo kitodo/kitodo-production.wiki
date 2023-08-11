@@ -24,8 +24,8 @@ Anwesend: Christoph Bartmann, André Hohmann, Matthias Kissler, Anja Piller, Ker
 * Metadaten Reimport als Einstiegsthema für das erste Community-Treffen
 # TOP 4 Sonstige Diskussionen
 * Nachfrage zur Doku der Rollen
-* 	Hierarchische Vorgänge in verschiedenen Projekten
-* 	Releasedatum für Kitodo 3.6. – Planung der Migration
+* Hierarchische Vorgänge in verschiedenen Projekten
+* Releasedatum für Kitodo 3.6. – Planung der Migration
 # Termine 
 * CB: nächstes Treffen. 08.08.23 13.30 Uhr digital
 * Community-Treffen: 16.10.23 9.30 Uhr-11.30 Uhr: „Kitodo am Montag“
