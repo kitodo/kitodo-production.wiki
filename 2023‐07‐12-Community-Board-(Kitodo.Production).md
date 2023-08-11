@@ -36,6 +36,8 @@ Anwesend: Christoph Bartmann, André Hohmann, Matthias Kissler, Anja Piller, Ker
 # TOP 4 Sonstige Diskussionen
 * Nachfrage zur Dokumentation der Rollen
   * Vergleiche: [Rechte und Rollen](https://github.com/kitodo/kitodo-production/wiki/Rechte-und-Rollen)
+  * Vergleiche: [Berechtigungen](https://github.com/kitodo/kitodo-production/wiki/Berechtigungen)
+  * Vergleiche: [SLUB Dresden Rollen](https://github.com/kitodo/kitodo-production/wiki/SLUB-Dresden-Rollen)
 * Hierarchische Vorgänge in verschiedenen Projekten
   * Vergleiche: [Anlegen von Kind-Vorgängen in unterschiedlichen Projekten #5635](https://github.com/kitodo/kitodo-production/discussions/5635)
 * Release-Datum für Kitodo 3.6. – Planung der Migration
