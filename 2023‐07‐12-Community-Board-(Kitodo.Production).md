@@ -7,11 +7,11 @@ Anwesend: Christoph Bartmann, André Hohmann, Matthias Kissler, Anja Piller, Ker
 -	für das Archiv eher als Skript für Trefferlisten nötig in der Bibliothek eher Einzelfälle
 -	Skript müsste an eine spez. Berechtigung geknüpft werden
 # TOP 2 aktuelle Fragen im git
-	Einstellbarkeit der Spalten in der Vorgangsliste
+## Einstellbarkeit der Spalten in der Vorgangsliste
 -	Derzeit mandantenbasiert, d.h. für alle Nutzer des Mandanten gleich
 -	Nachfrage Solth: ist nutzerweite Einstellung ausreichend oder muss die mandantenweite Einstellung erhalten bleiben
 -	Konsens: nutzerweite Einstellung ausreichend, auch auf Aufgabenliste anwendbar
-Warnung beim Schließen des Metadateneditors ohne Speichern
+## Warnung beim Schließen des Metadateneditors ohne Speichern
 -	Derzeit gibt es beim Schließen des Metadateneditors ohne Speichern keinen Hinweis, dass die ungespeicherten Änderungen verloren gehen
 -	Rückmeldung der 5 Einrichtungen: kein Bedarf für Hinweismeldung
 # TOP 3 Organisatorisches
