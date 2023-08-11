@@ -3,7 +3,7 @@ Auf dieser Seite werden einige Rollen vorgestellt, die in der SLUB Dresden für 
 
 Siehe auch: 
 * [Berechtigungen](https://github.com/kitodo/kitodo-production/wiki/Berechtigungen)
-* [Rechte und Rollen](https://github.com/kitodo/kitodo-production/wiki/Rechte-und-Rollen)
+* [Rechte (Berechtigungen) und Rollen](https://github.com/kitodo/kitodo-production/wiki/Rechte-(Berechtigungen)-und-Rollen)
 
 # Rollen
 ## Metadaten
