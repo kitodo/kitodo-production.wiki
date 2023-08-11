@@ -1,7 +1,9 @@
 # Einleitung
 Auf dieser Seite werden einige Rollen vorgestellt, die in der SLUB Dresden für die Nutzerverwaltung erstellt wurden. Die Konfiguration entspricht den Anforderungen in der SLUB Dresden und sollte vor der Anwendung in anderen Einrichtungen geprüft werden. 
 
-Siehe auch: [Berechtigungen](https://github.com/kitodo/kitodo-production/wiki/Berechtigungen)
+Siehe auch: 
+* [Berechtigungen](https://github.com/kitodo/kitodo-production/wiki/Berechtigungen)
+* [Rechte und Rollen](https://github.com/kitodo/kitodo-production/wiki/Rechte-und-Rollen)
 
 # Rollen
 ## Metadaten
