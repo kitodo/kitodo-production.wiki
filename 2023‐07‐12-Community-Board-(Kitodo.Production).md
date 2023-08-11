@@ -15,12 +15,12 @@ Anwesend: Christoph Bartmann, André Hohmann, Matthias Kissler, Anja Piller, Ker
 -	Derzeit gibt es beim Schließen des Metadateneditors ohne Speichern keinen Hinweis, dass die ungespeicherten Änderungen verloren gehen
 -	Rückmeldung der 5 Einrichtungen: kein Bedarf für Hinweismeldung
 # TOP 3 Organisatorisches
-	Art des Protokolls
+## Art des Protokolls
 -	Konsens: Wiki-Seite inkl. Verlinkung der Diskussionen
 -	Verabschiedung des letzten Protokolls 
- Bewertung „Entwurf Wiki-Seite Community Board“ 
+##  Bewertung „Entwurf Wiki-Seite Community Board“ 
 -	Kompetenz des CB: Vorbereitung einer Diskussion zw. Entwicklern, Vorstand und Community – Auswirkungen auf die einzelnen Einrichtungen bzw. deren Workflows
-Community-Treffen
+## Community-Treffen
 -	Metadaten Reimport als Einstiegsthema für das erste Community-Treffen
 # TOP 4 Sonstige Diskussionen
 	Nachfrage zur Doku der Rollen
