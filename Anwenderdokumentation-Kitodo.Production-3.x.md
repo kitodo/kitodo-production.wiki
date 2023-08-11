@@ -131,6 +131,12 @@ In diesem Abschnitt werden Informationen zu administrativen Aufgaben verzeichnet
 
 [Metadaten Skripte](https://github.com/kitodo/kitodo-production/wiki/Metadaten-Skripte)
 
+Berechtigungen und Rollen
+
+* [Berechtigungen](https://github.com/kitodo/kitodo-production/wiki/Berechtigungen)
+* [Rechte (Berechtigungen) und Rollen](https://github.com/kitodo/kitodo-production/wiki/Rechte-(Berechtigungen)-und-Rollen)
+* [SLUB Dresden Rollen](https://github.com/kitodo/kitodo-production/wiki/SLUB-Dresden-Rollen)
+
 [Regelsatz 3.x](https://github.com/kitodo/kitodo-production/wiki/Regelsatz-3.x)
 
 [Vorgänge löschen](https://github.com/kitodo/kitodo-production/wiki/Vorgänge-löschen)
