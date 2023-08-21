@@ -1,4 +1,4 @@
-# Themen zur Diskussion
+# TOP 1 Themen zur Diskussion
 Ziel des Treffens ist, konkrete Themen zu benennen und zu beschreiben, die in den folgenden Treffen im [Community Board](https://github.com/kitodo/kitodo-production/wiki/Community-Board-(Kitodo.Production)) diskutiert und der Community vorgestellt werden sollten. Nach der Besprechung einiger Themen wurden diese Schwerpunkte identifiziert: 
 * Re-Import Metadaten
 * Zeitungen
@@ -120,11 +120,11 @@ Insgesamt wurden folgende Themen vorgeschlagen und diskutiert:
 * Ziel
   * Bessere Einarbeitung / Nutzung des neuen Berechtigungskonzeptes ermöglichen
 
-# Wiki-Seite
+# TOP 2 Wiki-Seite
 * Die Wiki-Seite zur Beschreibung des [Community Board](https://github.com/kitodo/kitodo-production/wiki/Community-Board-(Kitodo.Production)) wird von André Hohmann erstellt.
 * Protokolle werden jeweils als eigene Seite erstellt und entsprechend verknüpft.
 
-# Organisatorisches
+# TOP 3 Organisatorisches
 
 Nächstes Treffen Community Board
 * Das nächste Treffen des Community Board findet am 12.07.2023 statt
