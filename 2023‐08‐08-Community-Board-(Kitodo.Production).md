@@ -9,6 +9,8 @@ Protokollführer: Armin Möller
 * Konfigurationsmöglichkeiten sind ab Version 3.6 im Regelsatz gegeben
   * Diskurs zum PR [5613 - Make behaviour of repeated import configurable](https://github.com/kitodo/kitodo-production/pull/5613)
   * Verschiedene Funktionalitäten der Aktualisierung je Metadatum: Add, Keep, Replace
+  * Es ist nicht eindeutig Beschrieben, ob das Löschen von Metadaten durch "Replace" realisiert wird. 
+  * André Hohmann fragt Matthias Ronge, ob die neuen Einstellungen in der Dokumentation [Regelsatz 3.x](https://github.com/kitodo/kitodo-production/wiki/Regelsatz-3.x) integriert werden kann. 
 * Diskussion der weiteren Funktionalität
   * Im jetzigen Stadium soll zunächst nur der Reimport der Metadaten einzelner Vorgänge berücksichtigt werden (kein Massenimport)
   * Offen ist die Frage, ob es nicht auch ein „delete“ geben müsste
