@@ -15,7 +15,7 @@ Protokollführer: Armin Möller
   * Im jetzigen Stadium soll zunächst nur der Reimport der Metadaten einzelner Vorgänge berücksichtigt werden (kein Massenimport)
   * Offen ist die Frage, ob es nicht auch ein „delete“ geben müsste
   * Es sollte im Metadateneditor ein Knopf implementiert werden, durch den die Daten des jeweiligen Vorgangs erneut aus dem Katalog importieren kann
-    * Wie ein solcher Knopf aussehen kann, werden sich Frau Wendt und Herr Hohmann skizzenhaft überlegen
+    * Wie ein solcher Knopf aussehen kann, wird sich Herr Hohmann skizzenhaft überlegen
   * Es sollen keine Hierarchien berücksichtigt werden 
     * Beispiel: Wird eine f-Stufe reimportiert, werden auch nur die Daten eben jener f-Stufe überschrieben
     * Der Reimport von Überordnungen muss in dem jeweiligen Vorgang durchgeführt werden. 
