@@ -1,6 +1,6 @@
 # TOP 1 Themen zur Diskussion
 Ziel des Treffens ist, konkrete Themen zu benennen und zu beschreiben, die in den folgenden Treffen im [Community Board](https://github.com/kitodo/kitodo-production/wiki/Community-Board-(Kitodo.Production)) diskutiert und der Community vorgestellt werden sollten. Nach der Besprechung einiger Themen wurden diese Schwerpunkte identifiziert: 
-* Re-Import Metadaten
+* Reimport Metadaten
 * Zeitungen
 
 Insgesamt wurden folgende Themen vorgeschlagen und diskutiert:
@@ -91,7 +91,7 @@ Insgesamt wurden folgende Themen vorgeschlagen und diskutiert:
 * Ziel
   * Einheitliche und zuverlässige Suche
 
-**Re-Import Metadaten**
+**Reimport Metadaten**
 * Eingebracht
   * Kerstin Wendt
 * Beschreibung
