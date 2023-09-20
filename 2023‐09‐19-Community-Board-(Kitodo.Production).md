@@ -1,6 +1,6 @@
 Teilnehmende: André Hohmann, Anja Piller, Armin Möller, Christoph Bartmann, Kerstin Wendt, Lole Westedt, Nils Reichert
 
-Protokollführer: André Hohmann
+Protokoll: André Hohmann
 
 # TOP 1 Aktuelle Fragen in GitHub
 * Sollten Laufzettel besser zugänglich sein? [1]
