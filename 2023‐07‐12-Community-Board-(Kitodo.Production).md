@@ -1,4 +1,6 @@
-Anwesend: Christoph Bartmann, André Hohmann, Matthias Kissler, Anja Piller, Kerstin Wendt
+Teilnehmende: Christoph Bartmann, André Hohmann, Matthias Kissler, Anja Piller, Kerstin Wendt
+
+Protokoll: Anja Piller
 
 # TOP 1 Metadaten-Reimport
 * Matthias Ronge als Ansprechpartner für die Erweiterung
