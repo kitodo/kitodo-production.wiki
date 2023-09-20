@@ -34,7 +34,7 @@ Protokoll: André Hohmann
   * Eine Delete-Funktion wird zunächst zurückgestellt, um die Abstimmung über die anderen Funktionen voranzubringen. 
   * _André Hohmann_ erstellt eine Diskussion, um die Entwürfe, mögliche weiteren Aktivitäten und andere relevante Informationen zusammenzuführen. 
 
-# TOP 2 Vorbereitung Community Treffen
+# TOP 3 Vorbereitung Community Treffen
 * Aufgaben
   * Einladung: _Kerstin Wendt_
     * Versand Einladung: circa: 29.09.2023
