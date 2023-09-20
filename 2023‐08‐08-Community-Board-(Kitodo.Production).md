@@ -1,5 +1,5 @@
 Teilnehmende: Matthias Kissler, André Hohmann, Anja Piller, Christoph Bartmann, Kerstin Wendt, Lole Westedt, Nils Reichert
-Protokollführer: Armin Möller
+Protokoll: Armin Möller
 
 # TOP 1 Bereich Community Board im GitHub-Wiki
 * Der Vorschlag von André Hohmann zur Vorstellung des Community Boards im Wiki wird angenommen 
