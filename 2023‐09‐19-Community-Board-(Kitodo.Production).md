@@ -46,6 +46,9 @@ Protokoll: André Hohmann
   * Erstellung Wiki-Seite für Programm: _André Hohmann_
 * Es steht noch eine Entscheidung aus, wie perspektivisch die Themen zur Abstimmung im Community Board bewertet/priorisiert werden. 
 
+# Allgemeines
+* Dauer der Treffen des Community Board (Kitodo.Production) zukünftig 1,5 Stunden 
+
 # Termine 
 * CB: nächstes Treffen. 17.10.2023 14.00-15:30 Uhr digital
 * Community-Treffen: 16.10.23 9.30 Uhr-11.30 Uhr: „Kitodo am Montag“
