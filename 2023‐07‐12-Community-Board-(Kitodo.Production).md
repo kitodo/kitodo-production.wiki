@@ -9,7 +9,7 @@ Anwesend: Christoph Bartmann, André Hohmann, Matthias Kissler, Anja Piller, Ker
 * für das Archiv eher als Skript für Trefferlisten nötig in der Bibliothek eher Einzelfälle
 * Skript müsste an eine spezifische Berechtigung geknüpft werden
 
-# TOP 2 aktuelle Fragen im git
+# TOP 2 Aktuelle Fragen in GitHub
 ## Einstellbarkeit der Spalten in der Vorgangsliste
 * Derzeit mandantenbasiert, d.h. für alle Nutzer des Mandanten gleich
 * Nachfrage Solth: ist nutzerweite Einstellung ausreichend oder muss die mandantenweite Einstellung erhalten bleiben
