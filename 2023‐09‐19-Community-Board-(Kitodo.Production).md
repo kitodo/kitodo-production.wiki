@@ -43,7 +43,7 @@ Protokoll: André Hohmann
   * Moderation Reimport: _André Hohmann_
   * Bereitstellung Webex-Raum: _Lole Westedt_
   * Protokoll: _Anja Piller_
-  * Erstellung Wiki-Seite für Programm: _André Hohmann_
+  * Erstellung Wiki-Seite für Programm: _André Hohmann_ - Siehe: [Community Treffen (Kitodo.Production) 2023‐10‐16 ‐ Programm](https://github.com/kitodo/kitodo-production/wiki/Community-Treffen-(Kitodo.Production)-2023%E2%80%9010%E2%80%9016-%E2%80%90-Programm)
 * Es steht noch eine Entscheidung aus, wie perspektivisch die Themen zur Abstimmung im Community Board bewertet/priorisiert werden. 
 
 # Allgemeines
