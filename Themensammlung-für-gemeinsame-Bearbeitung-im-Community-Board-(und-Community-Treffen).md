@@ -1,0 +1,21 @@
+* **Bearbeitung von Zeitungen in Kitodo 3** Verbesserung von Funktionalität und Usability / offene Punkte _verstärktes Interesse bei: ULB Halle, SUB Hamburg, SLUB Dresden_
+
+***
+
+* **Workflow-Verzweigungen** Ermöglichen von paralleler Abarbeitung von Prozessschritten _verstärktes Interesse bei: Hessisches Landesarchiv_
+
+***
+
+* **Active-MQ** Ansteuerung von außen für Kitodo Funktionen im Massenbetrieb (in K2 vorhanden)  _verstärktes Interesse bei: Hessisches Landesarchiv_
+
+***
+
+* **Kitodo.Production als Repository**  _verstärktes Interesse bei: Hessisches Landesarchiv_
+
+***
+* **Entwicklung von noch fehlenden K2-Funktionen für Kitodo.Production 3** Zusammentragen und gemeinsam bewerten _verstärktes Interesse bei: Stabi Berlin, SLUB Dresden, ULB Halle_
+
+***
+* **Verbesserung der Such- und Filtermöglichkeiten** gemeinsame Analyse der Fehler und offenen Punkte auf Basis dieses [Tickets](https://github.com/kitodo/kitodo-production/issues/5020) _verstärktes Interesse bei: SLUB Dresden_
+
+***
