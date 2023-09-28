@@ -30,9 +30,10 @@ Protokoll: André Hohmann
   * Es sollte geprüft werden, ob der +-Button zum Hinzufügen der Metadaten ebenfalls in die Zeile im Metadaten-Frame eingefügt wird
 * Übersicht der importierten Werte
   * Es besteht bisher keine Delete-Funktion
-  * An der ULB Sachsen-Anahlt ist es auch nicht erwünscht, weil zum Teil viele Daten in Kitodo.Production erstellt werden, die nicht gelöscht werden dürfen
+  * An der ULB Sachsen-Anhalt ist es auch nicht erwünscht, weil zum Teil viele Daten in Kitodo.Production erstellt werden, die nicht gelöscht werden dürfen
   * Eine Delete-Funktion wird zunächst zurückgestellt, um die Abstimmung über die anderen Funktionen voranzubringen. 
   * _André Hohmann_ erstellt eine Diskussion, um die Entwürfe, mögliche weiteren Aktivitäten und andere relevante Informationen zusammenzuführen. 
+    * [Reimport von Titelmetadaten einzelner Vorgänge](https://github.com/kitodo/kitodo-production/discussions/5790)
 
 # TOP 3 Vorbereitung Community Treffen
 * Aufgaben
