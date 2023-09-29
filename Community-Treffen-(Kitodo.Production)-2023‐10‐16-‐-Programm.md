@@ -9,7 +9,7 @@
 **09:35-10:00**
 * Aufgaben und Ziele [Community Board](https://github.com/kitodo/kitodo-production/wiki/Community-Board-(Kitodo.Production))
 * Aufgaben und Ziele [Community Treffen](https://github.com/kitodo/kitodo-production/wiki/Community-Board-(Kitodo.Production))
-* Vorstellung der[ Themen](https://github.com/kitodo/kitodo-production/wiki/2023%E2%80%9006%E2%80%9005-Community-Board-(Kitodo.Production)), die im Community Board bereits zur intensiveren Diskussion/Untersuchung vorgeschlagen wurden
+* Vorstellung der[ Themen](https://github.com/kitodo/kitodo-production/wiki/Themensammlung-Community-Board), die im Community Board bereits zur intensiveren Diskussion/Untersuchung vorgeschlagen wurden
 
 **10:00-10:45**
 * Diskussion “Reimport” 
