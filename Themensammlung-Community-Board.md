@@ -1,5 +1,8 @@
-_Hier werden alle größeren Themen jenseits von Fehlern/konkreten Issues gesammelt, die einen vertieften Austausch in der Community brauchen:_
+_Hier werden alle größeren Themen jenseits von Fehlern/konkreten Issues gesammelt, die einen vertieften Austausch in der Community brauchen. Diese Themensammlung wurde beim [ersten Treffen des Community Boards](https://github.com/kitodo/kitodo-production/wiki/2023%E2%80%9006%E2%80%9005-Community-Board-(Kitodo.Production)) begonnen:_
 
+* IN ARBEIT **Reimport von Katalogdaten zu Vorgängen**  siehe [Diskussion](https://github.com/kitodo/kitodo-production/discussions/5790) 
+
+***
 
 * **Bearbeitung von Zeitungen in Kitodo 3** Verbesserung von Funktionalität und Usability / offene Punkte _verstärktes Interesse bei: ULB Halle, SUB Hamburg, SLUB Dresden_
 
