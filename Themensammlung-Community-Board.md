@@ -1,3 +1,6 @@
+Hier werden alle größeren Themen jenseits von Fehlern/konkreten Issues gesammelt, die einen vertieften Austausch in der Community brauchen:
+
+
 * **Bearbeitung von Zeitungen in Kitodo 3** Verbesserung von Funktionalität und Usability / offene Punkte _verstärktes Interesse bei: ULB Halle, SUB Hamburg, SLUB Dresden_
 
 ***
