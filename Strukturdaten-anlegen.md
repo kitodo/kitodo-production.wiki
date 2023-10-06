@@ -60,7 +60,7 @@ Ein Image kann nur einem Strukturelement zugewiesen werden. Wenn auf einem Image
 
 ![Strukturierung-Mehrfach-Elemente](https://user-images.githubusercontent.com/66619864/170945404-a6ca60b1-e965-4cb0-9d99-678ad545ccff.gif)
 
-Ein Image kann auch mehreren Strukturelementen zugewiesen werden. 
+Ein Image kann auch mehreren Strukturelementen zugewiesen werden. Zum Beispiel, falls sich mehrere Abbildungen auf einer Seite befinden. 
 
 ![VerknüpfungImages](https://github.com/kitodo/kitodo-production/assets/14835770/bbfdfad9-b3ed-4c98-ae8a-34876d403a8c)
 
