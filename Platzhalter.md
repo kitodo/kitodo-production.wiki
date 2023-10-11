@@ -12,12 +12,11 @@ Für einige innere Werte der Software gibt es Platzhalter, die bei der Nutzung e
 | processid | ID des Vorgangs | `(processid)` |
 | processtitle | Titel des Vorgangs | `(processtitle)` |
 | projectid | ID des Projekt | `(projectid)` |
-| projectdmsexportpath | METS Exportpfad des Projektes vom Vorgang  (⏳ _Aktuell noch Bestandteil des [PR #5697](https://github.com/kitodo/kitodo-production/pull/5697)_) | `(projectdmsexportpath)` |
 | stepid | ID der Aufgabe | `(stepid)` |
 | stepname | Name der Aufgabe | `(stepname)` |
 | generatorsource | Relativer Pfad vom Unterverzeichnis des Vorgangs, welches als Quelle zum Generieren von Inhalten verwendet wird | `(generatorsource)` |
 | generatorsourcepath | Absoluter Pfad vom Unterverzeichnis des Vorgangs, welches als Quelle zum Generieren von Inhalten verwendet wird | `(generatorsourcepath)` |
-| ocrprofilefile | Relativer Pfad der Datei aus dem OCR Profil, welches dem Vorgang der Aufgabe direkt oder indirekt (über die Produktionsvorlage) zugeordnet ist (⏳ _Aktuell noch Bestandteil des [PR #5697](https://github.com/kitodo/kitodo-production/pull/5697)_)  | `(ocrprofilefile)` |
+| ocrdworkflowid | Relativer Pfad der Datei aus dem OCR-D Workflow-Ordner, welcher dem Vorgang der Aufgabe direkt oder indirekt (über die Produktionsvorlage) zugeordnet ist (⏳ _Aktuell noch Bestandteil des [PR #5697](https://github.com/kitodo/kitodo-production/pull/5697)_)  | `(ocrprofilefile)` |
 | filename | Dateiname einer Mediendatei<br/>ℹ️ _Nur in der Konfiguration von Mets-Pfaden verfügbar_   | `(filename)`  |
 | basename | Dateiname einer Mediendatei ohne Suffix<br/>ℹ️ _Nur in der Konfiguration von Mets-Pfaden verfügbar_ | `(basename)`  |
 | relativepath | Relativer Pfad einer Mediendatei<br/>ℹ️ _Nur in der Konfiguration von Mets-Pfaden verfügbar_  | `(relativepath)`  |
