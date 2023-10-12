@@ -6,4 +6,6 @@ Zur Aktivierung muss `anonymize=false` gewählt werden. Bitte beachten Sie dabei
 
 
 # Beispiel
+![Aufgabeneigenschaften02](https://github.com/kitodo/kitodo-production/assets/14835770/87c6fe3f-01b5-43cf-a0ef-00d0576d3efd)
+
 ![Aufgabeneigenschaften01](https://github.com/kitodo/kitodo-production/assets/14835770/50cafa4c-2b09-4018-9fb5-405753244990)
