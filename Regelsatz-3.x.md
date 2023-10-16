@@ -766,6 +766,7 @@ Zu guter Letzt können auch Bearbeitungseinstellungen für einzelne Metadatensch
 * `alwaysShowing`: Der Metadatenschlüssel wird immer angezeigt, auch wenn er leer ist. Normalerweise werden Metadatenschlüssel nur angezeigt, wenn sie einen Wert haben oder der Bearbeiter sie manuell hinzugefügt hat. Bei sehr häufigen Metadatenfeldern können Sie das manuelle Hinzufügen sparen, indem Sie den Schlüssel auf alwaysShowing setzen. 
 * `editable`: Der Metadatenschlüssel kann so eingestellt werden, dass er nicht bearbeitet werden kann. Er wird dann angezeigt, ist aber für Änderungen gesperrt. Dies ist beispielsweise für Werte geeignet, die nach dem Import nicht geändert werden sollen.
 * `excluded`: Der Metadatenschlüssel wird nicht angezeigt, auch wenn er einen Wert hat. Dadurch können Metadateneinträge vor dem Bearbeiter ausgeblendet werden.
+* `filterable`: Diese Einstellung funktioniert nur im Zusammenhang mit Metadatenschlüsseln, die mehrere Optionen haben und über eine Einfach- oder Mehrfachauswahl ausgewählt werden können. Wenn die Filterung eingeschaltet ist, dann wird über der Auswahl ein Filter angezeigt, um die auszuwählenden Einträge zu filtern. Die Filterung vergleicht dazu das jeweilige Label der Option mit dem eingegebenen Filtertext und zeigt danach nur noch die Optionen an, welche mit dem Filtertext beginnen. Groß- und Kleinschreibung spielt dabei keine Rolle. Standardmäßig ist diese Option deaktiviert und muss explizit aktiviert werden.
 * `multiline`: Dadurch wird das Eingabefeld vergrößert. Für einige Metadateneinträge ist viel Text erforderlich, beispielsweise Abstracts. Bei Auswahlfeldern wird anstelle einer Dropdown-Auswahl eine Listenauswahl angezeigt.
 
 Die Bearbeitungseinstellungen werden in einem dritten Hauptteil des Regelsatzes, `<editing>`, definiert:
@@ -786,6 +787,7 @@ Die Bearbeitungseinstellungen werden in einem dritten Hauptteil des Regelsatzes,
         <setting key="origCatalogId" editable="false"/>
         <setting key="origImportXmlData" excluded="true"/>
         <setting key="abstract" multiline="true"/>
+        <setting key="digitalCollection" filterable="true"/>
     </editing>
 </ruleset>
 ```
@@ -797,12 +799,12 @@ Durch Angabe von Erfassungsphasen können Metadatenschlüssel zu unterschiedlich
 ```xml
     <editing>
         <setting key="OcrMode" excluded="true"/>
-        <setting key="DigitizationDevice" editable="false"/>
+        <setting key="DigitizationDevice" editable="false" filterable="true" />
         <setting key="Billing" excluded="true"/>
 
         <acquisitionStage name="create">
             <setting key="OcrMode" excluded="false"/>
-            <setting key="DigitizationDevice" editable="true"/>
+            <setting key="DigitizationDevice" editable="true" />
         </acquisitionStage>
 
         <acquisitionStage name="digitize">
