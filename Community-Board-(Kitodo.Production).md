@@ -3,6 +3,7 @@ Das Community Board für Kitodo.Production besteht aus Kitodo-Anwender:innen unt
 **Community Board** - Organisation und Ziele:
 * Treffen: monatlich
 * Teilnehmer:innen: Christoph Bartmann, André Hohmann, Matthias Kissler, Anja Piller, Nils Reichert, Kerstin Wendt, Lole Westedt
+* GitHub-Kontakt: https://github.com/orgs/kitodo/teams/kitodo-community-board
 * Beratung aktueller Themen aus der Softwareentwicklung (GitHub-[Issues](https://github.com/kitodo/kitodo-production/issues) und [Pull requests](https://github.com/kitodo/kitodo-production/pulls))
 * Beratung aktueller Diskussionen (GitHub-[Issues](https://github.com/kitodo/kitodo-production/issues) und [Diskussionen](https://github.com/kitodo/kitodo-production/discussions))
 * Verbesserung der Dokumentation
