@@ -4,7 +4,7 @@ Auf dieser Seite werden die für den Metadaten-Import (Kitodo.Production 3.x) in
 Siehe auch: [Import-Konfigurationen](https://github.com/kitodo/kitodo-production/wiki/Projektauswahl-und-Katalogsuche#import-konfigurationen)
 
 # K10plus (SWB)
-## SRU-Schnittstelle
+## SRU-Schnittstellen
 
 * Basis-URL: https://sru.k10plus.de/opac-de-627
 * Beispiel Anfrage: https://sru.k10plus.de/opac-de-627?version=1.1&operation=searchRetrieve&maximumRecords=10&recordSchema=picaxml&query=pica.ppn%3d1755428529
