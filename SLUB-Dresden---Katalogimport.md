@@ -9,6 +9,9 @@ Siehe auch: [Import-Konfigurationen](https://github.com/kitodo/kitodo-production
 * Basis-URL: https://sru.k10plus.de/opac-de-627
 * Beispiel Anfrage: https://sru.k10plus.de/opac-de-627?version=1.1&operation=searchRetrieve&maximumRecords=10&recordSchema=picaxml&query=pica.ppn%3d1755428529
 
+* Basis-URL: https://sru.bsz-bw.de/swb
+* Beispiel Anfrage: https://sru.bsz-bw.de/swb?version=1.1&operation=searchRetrieve&maximumRecords=10&recordSchema=picaxml&query=pica.ppn%3d1755428529
+
 ## Beispiele 
 
 * [1755428529](https://sru.k10plus.de/opac-de-627?version=1.1&operation=searchRetrieve&maximumRecords=10&recordSchema=picaxml&query=pica.ppn%3d1755428529) Handschrift
