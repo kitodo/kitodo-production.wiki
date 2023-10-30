@@ -40,7 +40,7 @@ Protokoll: Christoph Bartmann
  * Klärungsbedarf besteht darüber hinaus im Hinblick auf die Visualisierung des Re-Imports von komplexen Gruppen-Schlüsseln, z.B. Personen
  * das Community Board schlägt vor in der ersten Iterationsstufe keinen Abgleich von Unterfeldern (Vorname, Rolle etc.) zu versuchen, sondern sich auf minimale Information zu beschränken
    * Beschränkung auf die Informationen, dass es Änderungen an komplexen Schlüssel gab; im Zweifel muss das Katalogsystem konsultiert werden
-   * Information über Veränderung der Anzahl der Einträge in einer Metadatengruppe. Beispiel: Zusätzliche Person in Katalog ergänzt
+   * Information über Veränderung der Anzahl der Einträge in einer Metadatengruppe. Beispiel: Importierte Katalogaufnahme ergänzt einen weiteren Autor 
    * Evtl. Anzeige nur eines Elements zur besseren Vergleichbarkeit (Personen: displayname); dies erfordert Konfigurierbarkeit des "Anzeige-Schlüssels"
     
 # Top 4 Weiteres Vorgehen und Zielstellungen
