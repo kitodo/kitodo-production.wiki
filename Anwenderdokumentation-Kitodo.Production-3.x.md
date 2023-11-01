@@ -139,6 +139,8 @@ Berechtigungen und Rollen
 
 [Regelsatz 3.x](https://github.com/kitodo/kitodo-production/wiki/Regelsatz-3.x)
 
+[Tastenkombinationen (Shortcut, Tastenkürzel)](https://github.com/kitodo/kitodo-production/wiki/Tastenkombinationen-(Shortcut,-Tastenk%C3%BCrzel))
+
 [Vorgänge löschen](https://github.com/kitodo/kitodo-production/wiki/Vorgänge-löschen)
 
 [Workflow-Editor](https://github.com/kitodo/kitodo-production/wiki/Workflow-Editor)
