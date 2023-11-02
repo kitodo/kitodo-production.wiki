@@ -16,7 +16,7 @@ Der Vorgang kann über die Projektliste angelegt werden, wenn das Symbol <img sr
 
 ## Import-Konfigurationen
 
-In Kitodo.Production können nun sogenannte "Import-Konfigurationen" als eigentständige Objekte direkt über die UI des Systems erzeugt werden. Diese entsprechen den Katalog- bzw. OPAC-Konfigurationen, die bisher über die Datei `kitodo_opac.xml` definiert wurden. 
+In Kitodo.Production können nun sogenannte "Import-Konfigurationen" als eigentständige Objekte direkt über die UI des Systems erzeugt werden. Diese entsprechen den Katalog- bzw. OPAC-Konfigurationen, die in früheren Versionen über die Datei `kitodo_opac.xml` definiert wurden. 
 
 ![Bildschirmfoto 2022-06-24 um 13 57 15](https://user-images.githubusercontent.com/19183925/175529595-221ec5ec-ec69-465f-9b38-6f2c56f6d587.png)
 
