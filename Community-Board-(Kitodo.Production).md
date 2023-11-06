@@ -20,6 +20,8 @@ Das Community Board für Kitodo.Production besteht aus Kitodo-Anwender:innen unt
 * Abstimmung über die strategische Weiterentwicklung von Kitodo (Feature-Wünsche)
 * gegebenenfalls Abstimmung für gemeinsame Beauftragungen
 * Impulse zur gemeinsamen Verbesserung der Dokumentation
+**Treffen**
+* [2023-10-16 Community-Treffen - Programm](https://github.com/kitodo/kitodo-production/wiki/Community-Treffen-(Kitodo.Production)-2023%E2%80%9010%E2%80%9016-%E2%80%90-Programm)
 
 
 
