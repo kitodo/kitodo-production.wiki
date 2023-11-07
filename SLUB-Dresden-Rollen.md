@@ -40,14 +40,14 @@ Mandantberechtigungen:
 * Alle Projekte anzeigen
 * Alle Vorgänge anzeigen
 * Aufgabe bearbeiten
-* ~~Aufgabe löschen~~ (Berechtigung wird nicht benötigt)
+* ~~Aufgabe löschen~~ (wurde nachträglich entfernt - Berechtigung wird nicht benötigt)
 * Laufzettel anzeigen
 * Spalten konfigurieren
 * Vorgang anzeigen
 * Vorgang bearbeiten
-* ~~Vorgang exportieren~~ (Siehe Rolle _Vorgang exportieren_)
+* ~~Vorgang exportieren~~ (wurde nachträglich entfernt - siehe Rolle _Vorgang exportieren_)
 * Vorgang hinzufügen
-* ~~Vorgang löschen~~ (Siehe Rolle _Vorgang löschen_)
+* ~~Vorgang löschen~~ (wurde nachträglich entfernt - siehe Rolle _Vorgang löschen_)
 
 ## Vorgang anlegen
 Aufgaben: 
@@ -63,14 +63,14 @@ Mandantberechtigungen:
 
 ## Vorgang exportieren
 Aufgaben: 
-* Exportieren von Vorgängen. _In Kombination mit anderen Berechtigungen (Vorgang anlegen, Prozessverwaltung)._
+* Exportieren von Vorgängen. _In Kombination mit anderen Berechtigungen (Vorgang anlegen, Prozessverwaltung) - wurde nachträglich aus der Rolle Prozessverwaltung extrahiert, um fehlerhafte Anwendung zu vermeiden._
 
 Mandantberechtigungen:
 * Vorgang exportieren
 
 ## Vorgang löschen
 Aufgaben: 
-* Löschen von Vorgängen. _In Kombination mit anderen Berechtigungen (Vorgang anlegen, Prozessverwaltung)._
+* Löschen von Vorgängen. _In Kombination mit anderen Berechtigungen (Vorgang anlegen, Prozessverwaltung) - wurde nachträglich aus der Rolle Prozessverwaltung extrahiert, um fehlerhafte Anwendung zu vermeiden._
 
 Mandantberechtigungen:
 * Vorgang löschen
