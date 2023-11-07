@@ -40,14 +40,14 @@ Mandantberechtigungen:
 * Alle Projekte anzeigen
 * Alle Vorgänge anzeigen
 * Aufgabe bearbeiten
-* ~~Aufgabe löschen~~
+* ~~Aufgabe löschen~~ (Berechtigung wird nicht benötigt)
 * Laufzettel anzeigen
 * Spalten konfigurieren
 * Vorgang anzeigen
 * Vorgang bearbeiten
-* ~~Vorgang exportieren~~
+* ~~Vorgang exportieren~~ (Siehe Rolle _Vorgang exportieren_)
 * Vorgang hinzufügen
-* ~~Vorgang löschen~~
+* ~~Vorgang löschen~~ (Siehe Rolle _Vorgang löschen_)
 
 ## Vorgang anlegen
 Aufgaben: 
