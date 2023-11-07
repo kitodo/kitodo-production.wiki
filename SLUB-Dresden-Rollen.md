@@ -33,21 +33,21 @@ Mandantberechtigungen:
 
 ## Prozessverwaltung
 Aufgaben: 
-* Anlegen von Vorgängen. Bearbeitung abgeschlossener Vorgänge. Administrativer Export oder Löschen von Vorgängen. 
+* Anlegen von Vorgängen. Bearbeitung abgeschlossener Vorgänge. ~~Administrativer Export oder Löschen von Vorgängen.~~ 
 
 Mandantberechtigungen:
 * Alle Aufgaben anzeigen
 * Alle Projekte anzeigen
 * Alle Vorgänge anzeigen
 * Aufgabe bearbeiten
-* Aufgabe löschen
+* ~~Aufgabe löschen~~
 * Laufzettel anzeigen
 * Spalten konfigurieren
 * Vorgang anzeigen
 * Vorgang bearbeiten
-* Vorgang exportieren
+* ~~Vorgang exportieren~~
 * Vorgang hinzufügen
-* Vorgang löschen
+* ~~Vorgang löschen~~
 
 ## Vorgang anlegen
 Aufgaben: 
@@ -60,6 +60,20 @@ Mandantberechtigungen:
 * Spalten konfigurieren
 * Vorgang bearbeiten
 * Vorgang hinzufügen
+
+## Vorgang exportieren
+Aufgaben: 
+* Exportieren von Vorgängen. _In Kombination mit anderen Berechtigungen (Vorgang anlegen, Prozessverwaltung)._
+
+Mandantberechtigungen:
+* Vorgang exportieren
+
+## Vorgang löschen
+Aufgaben: 
+* Löschen von Vorgängen. _In Kombination mit anderen Berechtigungen (Vorgang anlegen, Prozessverwaltung)._
+
+Mandantberechtigungen:
+* Vorgang löschen
 
 ## Import DMS (Automatische Aufgabe)
 Aufgaben: 
