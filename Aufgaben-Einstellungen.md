@@ -1,6 +1,21 @@
 Auf dieser Seite werden die Einstellungen der [Aufgaben](https://github.com/kitodo/kitodo-production/wiki/Aufgaben) einer Produktionsvorlage beispielhaft aufgeführt. Dies soll zeigen, welche Aktionen in einer Aufgabe möglich sind. So wird durch Aktivierung von _Images lesen_ und _Images schreiben_ die Verlinkung ins Homeverzeichnis ermöglicht, um Images nach Kitodo.Production verschieben zu können. Durch Aktivierung von _Metadaten_ wird der Metadateneditor gestartet, wenn eine Aufgabe übernommen wird.
 Kurzum, kann aus folgender Tabelle eine Einstellung übernommen werden, die die grundlegenden Funktionen der Aufgaben ermöglicht. 
 
+## Kitodo.Production 3
+
+Aufgabenliste (Standard-Workflows)
+1. Anlegen eines Vorganges
+2. Scannen
+3. LZA Validierung nach Scannen
+4. Generierung Vorschaubilder
+5. Erfassen der Meta- und Strukturdaten
+6. LZA Validierung vor Export
+7. OCR durchführen
+8. Export / Import in das DMS
+9. Archivierung LZA SLUB
+
+
+## Kitodo.Production 2
 
 | Details | Aufgabe1 | Aufgabe2 | Aufgabe3 | Aufgabe4 | Aufgabe5 | Aufgabe6 | Aufgabe7 |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
