@@ -3,7 +3,7 @@ Kurzum, kann aus folgender Tabelle eine Einstellung übernommen werden, die die 
 
 ## Kitodo.Production 3
 
-Aufgabenliste (Standard-Workflows)
+Aufgabenliste (Standard-Workflow)
 1. Anlegen eines Vorganges
 2. Scannen
 3. LZA Validierung nach Scannen
