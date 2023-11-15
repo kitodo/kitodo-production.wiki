@@ -75,6 +75,13 @@ Aufgaben:
 Mandantberechtigungen:
 * Vorgang löschen
 
+## Vorgangsliste anzeigen
+Aufgaben: 
+* Anzeige der Vorgangsliste. _In Kombination mit anderen Rollen (Scannen, Metadaten)_
+
+Mandantberechtigungen:
+* Alle Vorgänge anzeigen
+
 ## Import DMS (Automatische Aufgabe)
 Aufgaben: 
 * Bei Bedarf manuelles Ausführen der Aufgabe. 
