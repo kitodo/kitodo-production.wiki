@@ -100,7 +100,8 @@ Metadateneditor Allgemein
 
 <!--[Export](https://github.com/kitodo/kitodo-production/wiki/Export_3x)-->
 
-
+## Medien umbenennen
+[Im Metadaten-Editor](https://github.com/kitodo/kitodo-production/wiki/Medien-eines-Vorgangs-im-Metadaten%E2%80%90Editor-umbenennen)
 
 ## Korrekturmeldungen
 
