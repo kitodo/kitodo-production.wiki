@@ -3,6 +3,7 @@ Die Dateinamen von in einem Vorgang verlinkten Medien (d.h. z.b. Bild-, Audio- u
 Der Dateiname von Medien wird im Strukturbaum des Metadaten-Editors vor dem Doppelpunkt in der Beschriftung eines Blattknotens angezeigt:
 
 ![Bildschirmfoto 2023-11-16 um 14 39 23](https://github.com/kitodo/kitodo-production/assets/19183925/da5ccc3d-3a53-4101-87fd-125a3581e4e0)
+In diesem Beispiel ist also das Bild mit dem Namen "02.png" an erster Stelle bzw. hat als `ORDER`-Attribut den Wert "1".
 
 Um die Umbenennung auszulösen, klickt man auf den entsprechenden Knopf mit der Beschriftung "Medien umbenennen" in der Kopfzeile des Metadaten-Editors:
 
