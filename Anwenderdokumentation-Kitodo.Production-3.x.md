@@ -102,6 +102,7 @@ Metadateneditor Allgemein
 
 ## Medien umbenennen
 [Im Metadaten-Editor](https://github.com/kitodo/kitodo-production/wiki/Medien-eines-Vorgangs-im-Metadaten%E2%80%90Editor-umbenennen)
+[Als Listenfunktion](https://github.com/kitodo/kitodo-production/wiki/Medien-umbenennen-als-Listenfunktion)
 
 ## Korrekturmeldungen
 
