@@ -12,7 +12,7 @@ _Hier werden alle größeren Themen jenseits von Fehlern/konkreten Issues gesamm
 
 ***
 
-* **Active-MQ** Ansteuerung von außen für Kitodo Funktionen im Massenbetrieb (in K2 vorhanden)  _verstärktes Interesse bei: Hessisches Landesarchiv_
+* **Active-MQ** Ansteuerung von außen für Kitodo Funktionen im Massenbetrieb (in K2 vorhanden) - Konkretisierung beim Barcamp 2023 für das **Anlegen von Vorgängen über ActiveMQ**  _verstärktes Interesse bei: Hessisches Landesarchiv_
 
 ***
 
@@ -22,9 +22,10 @@ _Hier werden alle größeren Themen jenseits von Fehlern/konkreten Issues gesamm
 * **Entwicklung von noch fehlenden K2-Funktionen für Kitodo.Production 3** Zusammentragen und gemeinsam bewerten _verstärktes Interesse bei: Stabi Berlin, SLUB Dresden, ULB Halle_
 
 ***
-* **Verbesserung der Such- und Filtermöglichkeiten** gemeinsame Analyse der Fehler und offenen Punkte auf Basis dieses [Tickets](https://github.com/kitodo/kitodo-production/issues/5020) _verstärktes Interesse bei: SLUB Dresden_
+* **Verbesserung der Such- und Filtermöglichkeiten** gemeinsame Analyse der Fehler und offenen Punkte auf Basis dieses [Tickets](https://github.com/kitodo/kitodo-production/issues/5020) und der von Matthias Ronge angeregten [Diskussion](https://github.com/kitodo/kitodo-production/discussions/5836) zum **unterschiedlichen Verhalten der beiden Suchfelder** _verstärktes Interesse bei: SLUB Dresden_
 
 ***
 *  **Hierarchischer Massenimport von Archiv-Metadaten** auf Basis eines [Vorschlages](https://github.com/kitodo/kitodo-production/discussions/5829) von Arved Solth
 
 ***
+* **Verbesserung des Metadateneditors für zügiges Arbeiten** - Fortsetzung der Reflektionen vom Barcamp 2023
