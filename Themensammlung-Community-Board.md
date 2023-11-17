@@ -25,3 +25,6 @@ _Hier werden alle größeren Themen jenseits von Fehlern/konkreten Issues gesamm
 * **Verbesserung der Such- und Filtermöglichkeiten** gemeinsame Analyse der Fehler und offenen Punkte auf Basis dieses [Tickets](https://github.com/kitodo/kitodo-production/issues/5020) _verstärktes Interesse bei: SLUB Dresden_
 
 ***
+*  **Hierarchischer Massenimport von Archiv-Metadaten** auf Basis eines [Vorschlages](https://github.com/kitodo/kitodo-production/discussions/5829) von Arved Solth
+
+***
