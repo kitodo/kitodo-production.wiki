@@ -29,3 +29,5 @@ _Hier werden alle größeren Themen jenseits von Fehlern/konkreten Issues gesamm
 
 ***
 * **Verbesserung des Metadateneditors für zügiges Arbeiten** - Fortsetzung der Reflektionen vom Barcamp 2023
+***
+* **Vorbereitung der Metadaten in Kitodo.Production für eine technische Durchsetzung von konkreten Zugriffsbeschränkungen** / Begleitung eines evtl. DFG-Vorhabens
