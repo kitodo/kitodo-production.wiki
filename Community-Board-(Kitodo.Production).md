@@ -11,7 +11,7 @@ Das Community Board für Kitodo.Production besteht aus Kitodo-Anwender:innen unt
 * Verbesserung der Dokumentation
 * Einflussnahme auf die Trennung von inhaltlicher [Diskussion](https://github.com/kitodo/kitodo-production/discussions) und [Fehlermeldung](https://github.com/kitodo/kitodo-production/issues), um die Anzahl der “toten” Issues zu begrenzen/reduzieren und Entwicklungswünsche transparenter zu beschreiben
 * Planung und Vorbereitung von virtuellen Community-Treffen für alle interessierten Anwender:innen
-* aktuelle [Themensammlung](https://github.com/kitodo/kitodo-production/wiki/2023%E2%80%9011%E2%80%9014-Community-Board-(Kitodo.Production))
+* aktuelle [Themensammlung](https://github.com/kitodo/kitodo-production/wiki/Themensammlung-Community-Board)
 
 **Community-Treffen** - Themen und Ziele:
 * Durchführung: circa alle zwei Monate
