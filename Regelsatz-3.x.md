@@ -876,27 +876,18 @@ Durch Angabe von Erfassungsphasen können Metadatenschlüssel zu unterschiedlich
         <setting key="DigitizationDevice" editable="false" filterable="true" />
         <setting key="Billing" excluded="true"/>
 
+        <!-- ergänzend / abweichend beim Anlegen von Vorgängen -->
         <acquisitionStage name="create">
             <setting key="OcrMode" excluded="false"/>
             <setting key="DigitizationDevice" editable="true" />
         </acquisitionStage>
 
-        <acquisitionStage name="digitize">
-            <setting key="Billing" excluded="false"/>
-        </acquisitionStage>
-
+        <!-- ergänzend / abweichend im Metadateneditor -->
         <acquisitionStage name="edit">
             <setting key="DigitizationDevice" excluded="true"/>
         </acquisitionStage>
-
-        <acquisitionStage name="control">
-            <setting key="OcrMode" excluded="false" editable="false"/>
-            <setting key="Billing" excluded="false" editable="false"/>
-        </acquisitionStage>
     </editing>
 ```
-
-⚠️ Die Erfassungsstufen sind Stand November 2020 noch nicht vollständig implementiert, siehe 🪲[#3155](../issues/3155), 🪲[#3156](../issues/3156)
 
 ## Zeitungsvorgänge konfigurieren
 
