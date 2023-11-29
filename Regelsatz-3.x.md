@@ -10,6 +10,7 @@
     * [Schlüssel mit besonderer Verwendung](#schl%C3%BCssel-mit-besonderer-verwendung)
     * [Verwenden mehrerer Metadatendomänen](#verwenden-mehrerer-metadatendom%C3%A4nen)
 * [Beziehungen definieren](#beziehungen-definieren)
+    * [Voneinander abhängig erlaubte Metadatenwerte](#voneinander-abh%C3%A4ngig-erlaubte-metadatenwerte)
 * [Bearbeitungseinstellungen](#bearbeitungseinstellungen)
     * [Erfassungsstufen verwenden](#erfassungsstufen-verwenden)
 * [Zeitungsvorgänge konfigurieren](#zeitungsvorg%C3%A4nge-konfigurieren)
@@ -760,6 +761,78 @@ Wir können nun die Person wie zuvor zu den Gliederungselementen als Feld zulass
 ```
 
 Durch Weglassen des Attributs `unspecified="forbidden"` am XML-Element `<permit key="person">` bleiben die anderen Unterschlüssel der Person erhalten, ohne dass sie jedes Mal mittels `<permit key="authorityValue"/> <permit key="family"/> <permit key="given"/> <permit key="termsOfAddress"/> <permit key="displayForm"/> <permit key="date"/>` aufgeführt werden müssen. Die `minOccurs`- und `maxOccurs`-Angaben werden aus der `<restriction key="person">` geerbt.
+
+### Voneinander abhängig erlaubte Metadatenwerte
+
+Mit dieser Funktion können in einem Metadatenfeld nur Werte ausgewählt werden, die von einem anderen Feld vorgegeben werden. Im Beispiel werden Flurstücke und Adressen mit Straßen und Hausnummern deklariert. (Der gruppierte Schlüssel “Adresse” soll außerdem wiederholbar sein.) Nach Auswahl des Flurstücks sollen nur Straßen gewählt werden können, die es auf dem Flurstück tatsächlich gibt, und nach Auswahl einer Straße sollen nur Hausnummern gewählt werden können, die es an dieser Straße auf dem Flurstück tatsächlich gibt.
+
+```xml
+<declaration>
+    <key id="area">
+        <label>Area code</label>
+        <label lang="de">Flurstücknummer</label>
+        <option value="1234-2a"/>
+        <option value="1234-2b"/>
+        <!-- ... -->
+    </key>
+    <key id="address">
+        <label>Address</label>
+        <label lang="de">Adresse</label>
+        <key id="street">
+            <label>Street</label>
+            <label lang="de">Straße</label>
+            <option value="Buschweg"/>
+            <option value="Pastor-Luis-Straße"/>
+            <option value="Rosenstraße"/>
+            <option value="Vereinsstraße"/>
+            <!-- ... -->
+        </key>
+        <key id="house">
+            <label>House no.</label>
+            <label lang="de">Hausnummer</label>
+            <option value="1"/>
+            <option value="1a"/>
+            <option value="1b"/>
+            <option value="2"/>
+            <option value="2 Rgb.">
+                <label>2, rear building</label>
+                <label lang="de">2, Rückgebäude</label>
+            </option>
+            <option value="2a"/>
+            <option value="3"/>
+            <!-- ... -->
+        </key>
+    </key>
+</declaration>
+<correlation>
+    <restriction key="address">
+        <permit key="street" minOccurs="1" maxOccurs="1" unspecified="forbidden">
+            <condition key="../area" equals="1234-2b">
+                <permit value="Rosenstraße"/>
+                <permit value="Vereinsstraße"/>
+            </condition>
+        </permit>
+        <permit key="house" minOccurs="1" maxOccurs="1" unspecified="forbidden">
+            <condition key="../area" equals="1234-2b">
+                <condition key="street" equals="Rosenstraße">
+                    <permit value="3"/>
+                    <permit value="5"/>
+                    <permit value="7"/>
+                </condition>
+                <condition key="street" equals="Vereinsstraße">
+                    <permit value="2"/>
+                    <permit value="2 Rgb."/>
+                    <permit value="4"/>
+                    <permit value="4a"/>
+                </condition>
+             </condition>
+        </permit>
+    </restriction>
+</correlation>
+```
+
+`<condition key="…">` verweist auf einen Eintrag auf der selben Ebene, im Falle gruppierter Schlüssel innerhalb desselben Elternteils. Ein vorangestelltes `../` verweist auf die nächsthöhere Ebene, so vorhanden (wiederholbar).
+
 
 ## Bearbeitungseinstellungen
 
