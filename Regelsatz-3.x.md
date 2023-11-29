@@ -13,6 +13,7 @@
 * [Bearbeitungseinstellungen](#bearbeitungseinstellungen)
     * [Erfassungsstufen verwenden](#erfassungsstufen-verwenden)
 * [Zeitungsvorgänge konfigurieren](#zeitungsvorg%C3%A4nge-konfigurieren)
+* [Regelsätze aufeinander aufbauen](#regels%C3%A4tze-aufeinander-aufbauen)
 * [Weitere Informationen](weitere-informationen)
 
 ## Hinweis zur Verwendung von XML-Editoren
@@ -893,6 +894,41 @@ Darstellung periodisch veröffentlichter Veröffentlichungen nach Geschäftsjahr
         </subdivisionByDate>
     </division>
 ```
+
+## Regelsätze aufeinander aufbauen
+
+Regelsätze können einen anderen Regelsatz inkludieren. So können gemeinsame Elemente in einem gemeinsamen Regelsatz verwaltet werden, für einen speziellen Zweck aber einzelne Elemente ergänzt oder umdefiniert werden. Diese werden mit dem `<include>`-Element in den Regelsatz geladen. Die in dem Regelsatz definierten Elemente prioritär vor den geladenen. Sie ergänzen oder ersetzen diese.
+
+```xml
+<!-- basis.xml -->
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<ruleset xmlns="http://names.kitodo.org/ruleset/v2">
+    <declaration>
+        <division id="division"> <label>Division</label> </division>
+        <key id="singleDigCollection">
+            <option value="Kollektion1"/>
+            <option value="Kollektion2"/>
+            <option value="Kollektion3"/>
+            <option value="Kollektion4"/>
+        </key>
+    </declaration>
+</ruleset>
+
+<!-- projekt_a.xml -->
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<ruleset xmlns="http://names.kitodo.org/ruleset/v2">
+    <include>basis.xml</include>
+    <correlation>
+        <restriction division="division">
+            <permit key="singleDigCollection" unspecified="forbidden">
+                <permit value="Kollektion2"/>
+                <permit value="Kollektion3"/>
+            </permit>
+        </restriction>
+    </correlation>
+</ruleset>
+```
+
 ## Weitere Informationen
 
 Einen guten ersten Überblick über den neuen Regelsatz von Kitodo.Production 3.x erhalten Sie auch auf dem Youtube-Kanal des Kitodo-Vereins: https://youtu.be/NCg6PeFti8I?t=2395
