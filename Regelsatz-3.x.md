@@ -826,7 +826,7 @@ Durch Angabe von Erfassungsphasen können Metadatenschlüssel zu unterschiedlich
 
 ## Zeitungsvorgänge konfigurieren
 
-Zeitungsvorgänge können vereinfacht und klar konfiguriert werden. Zu diesem Zweck wird innerhalb der Division eine Unterkonstruktion gebildet. Die dort genannten Divisionen dienen der Gliederung nach Kalenderdaten.
+Zeitungsvorgänge können vereinfacht und klar konfiguriert werden. Zu diesem Zweck werden die innerhalb des Zeitungsvorgangs für die Gliederung nach Kalenderdaten zu verwendenden Divisionen innerhalb der Division deklariert.
 
 ```xml
     <division id="Newspaper">
@@ -850,6 +850,26 @@ Zeitungsvorgänge können vereinfacht und klar konfiguriert werden. Zu diesem Zw
 ```
 
 `dates` (dt. “datiert”) gibt an, unter welchem Schlüssel das Datum gespeichert wird, `scheme` sein Format.
+
+⚠️ Anders als bei den `<key>`-Definitionen, die eine Schachtelung erlauben, sind die `<division>`-Definitionen eine einfache Liste. Die innerhalb von `<subdivisionByDate>` deklarierten `<division>`s fügen sich in die Menge der übrigen `<division>`s ein. Achten Sie darauf, dass es hier nicht zu Doppelungen kommt. Insbesondere wenn Sie mehrere Divisionen für Zeitungsvorgänge definieren, dürfen auch die darunter definierten Divisionen für die Datumselemente nur ein Mal definiert werden. Beispiel:
+
+```xml
+    <division id="Newspaper"> …
+        <subdivisionByDate>
+            <division id="NewspaperYear" …> … </division>
+            <division id="NewspaperMonth" …> … </division>
+            <division id="NewspaperDay" …> … </division>
+        </subdivisionByDate>
+    </division>
+
+    <division id="Newspaper2"> …
+        <subdivisionByDate>
+            <division id="NewspaperYear2" …> … </division>
+            <division id="NewspaperMonth2" …> … </division>
+            <division id="NewspaperDay2" …> … </division>
+        </subdivisionByDate>
+    </division>
+```
 
 Darstellung periodisch veröffentlichter Veröffentlichungen nach Geschäftsjahren (Doppeljahre), hier mit Geschäftsjahr beginnend am 1. August:
 
