@@ -1,3 +1,5 @@
+(_Diese Funktion wurde in Version_ [3.6.0](https://github.com/kitodo/kitodo-production/releases/tag/kitodo-production-3.6.0) _hinzugefügt_.)
+
 Die Dateinamen von in einem Vorgang verlinkten Medien (d.h. z.b. Bild-, Audio- und Video-Dateien) und OCR-Volltextdateien können im Metadaten-Editor gemäß ihrer Reihenfolge in dem Vorgang umbenannt werden. Die Reihenfolge der Medien in einem Vorgang entspricht dem `ORDER`-Attribut der dazugehörenden `mets:div`-Elemente in der `mets:structMap TYPE="PHYSICAL"` in der METS-Datei eines Vorgangs. D.h. die Dateinamen entsprechen nach der Umbenennung den `ORDER`-Attributen und damit der Reihenfolge der Medien.
 
 Der Dateiname von Medien wird im Strukturbaum des Metadaten-Editors vor dem Doppelpunkt in der Beschriftung eines Blattknotens angezeigt:
