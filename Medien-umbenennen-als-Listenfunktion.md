@@ -1,6 +1,6 @@
 (_Diese Funktion wurde in Version_ [3.6.1](https://github.com/kitodo/kitodo-production/releases/tag/kitodo-production-3.6.1) _hinzugefügt_.)
 
-Medien können für einzelne Vorgänge über den Metadaten-Editor gemäß ihrer Reihenfolge umbenannt werden (siehe [Medien umbenennen im Metadaten-Editor](https://github.com/kitodo/kitodo-production/wiki/Medien-eines-Vorgangs-im-Metadaten%E2%80%90Editor-umbenennen)). Um die Medien größerer Mengen von Vorgängen auf einmal umzubenennen, existiert außerdem eine entsprechende Funktion für die Vorgangsliste. Diese Listenfunktion wird über "Aktionen" -> "Medien umbenennen" für alle ausgewählten Vorgänge gestartet:
+Medien können für einzelne Vorgänge über den Metadaten-Editor gemäß ihrer Reihenfolge umbenannt werden (siehe [Medien umbenennen im Metadaten-Editor](https://github.com/kitodo/kitodo-production/wiki/Medien-eines-Vorgangs-im-Metadaten%E2%80%90Editor-umbenennen)). Um die Medien mehrerer Vorgänge auf einmal umzubenennen, existiert außerdem eine entsprechende Funktion für die Vorgangsliste. Diese Listenfunktion wird über "Aktionen" -> "Medien umbenennen" für alle ausgewählten Vorgänge gestartet:
 
 <img width="1498" alt="Bildschirmfoto 2023-11-16 um 15 18 34" src="https://github.com/kitodo/kitodo-production/assets/19183925/de7e19ac-b711-42ca-944f-19708af20e4e">
 
