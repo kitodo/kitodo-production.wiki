@@ -9,7 +9,7 @@ Ein dauerhaft nutzbarer digitaler Raum wird von Anja Piller / Nils Reichert zur 
 Das neue Release wird derzeit in der SBB getestet und in der Uni Köln produktiv eingesetzt. In der ULB Sachsen-Anhalt soll das Testen zeitnah starten.
 
 # TOP 3 Suchfeatures
-Wie beim letzten Termin besprochen, sollen die Suchfeatures vereinheitlicht werden. Generelle Funktionalitäten (und/oder, Suche nach ID,…) sollen nicht verloren gehen. Die derzeitige Suche wird als zu komplex empfunden.
+Wie beim letzten Termin besprochen, sollen die Suchfeatures vereinheitlicht werden. Generelle Funktionalitäten (und/oder, Suche nach ID,…) sollen nicht verloren gehen. Die derzeitige Suche wird als zu komplex empfunden. Die gemeinsame Perspektive nach dem Austausch zwischen einem Teil des Community Boards und den Entwicklern ist in einem [Kommentar zur Diskussion zu den uneinheitlichen Suchfeatures](https://github.com/kitodo/kitodo-production/discussions/5836#discussioncomment-7693821) zusammengefasst.
 
 # TOP 4 Ankündigung: Usability Metadateneditor
 Nachdem es hierzu im letzten Praxistreffen ausgiebige Diskussionen gab, wird Kerstin Wendt die unterschiedlichen Stränge sammeln und aufarbeiten, mit dem Release Management vorbesprechen und im Januar in das Community Board einbringen.
@@ -33,7 +33,7 @@ Eine striktere Reihenfolge wäre wünschenswert und sollte im Zusammenhang mit d
 Community Board: 23.01.2024, 14 Uhr
 
 ## Vorläufige Tagesordnung
-1. Reimport der Metadaten  
+1. Reimport der Metadaten (inkl. Austausch zu möglicher gemeinsamer Finanzierung)
 2. Sortierung der Metadatenschlüssel
 3. Suchfeatures
 4. Metadatenimport für einzelne Strukturelemente
