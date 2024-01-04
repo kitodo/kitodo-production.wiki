@@ -43,3 +43,4 @@ a) Ein- und Ausblenden von abgeschlossenen Vorgängen
 b) Der [Massenimport funktioniert bei uns nicht](https://github.com/kitodo/kitodo-production/issues/5341), da wir Openjdk 17 nutzen (nicht Java 11). Dieses Problem soll in künftigen Versionen behoben werden.  
 c) Es fehlt eine Meldung, wenn man sich Vorgänge ins Homeverzeichnis verlinkt hat  
 d) Nachdem man einen Vorgang angelegt hat, landet man in der Gesamt-Vorgangsliste  
+e) Fehler bei der Paginierung
