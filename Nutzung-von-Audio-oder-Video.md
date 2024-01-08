@@ -30,9 +30,9 @@ In der Konfigurationsdatei `kitodo_fileFormats.xml` muss das gewünschte Medienf
 
 ## Konfiguration des Projektes
 
-Im Dialog zum Hinzufügen eines Unterordners werden alle Dateiformate aus der Konfigurationsdatei `kitodo_fileFormats.xml` in der Auswahl des Dateityps angezeigt.
+Im Dialog zum Hinzufügen eines Unterordners werden alle Dateiformate aus der Konfigurationsdatei `kitodo_fileFormats.xml` sortiert in der Auswahl des Dateityps angezeigt.
 
-![image](https://github.com/kitodo/kitodo-production/assets/3832618/a7b02cd6-d745-4899-b99d-1e1b8af027a6)
+![image](https://github.com/kitodo/kitodo-production/assets/3832618/8bbb1dd3-6b2c-4f35-819b-72a06f896742)
 
 Falls ein Unterordner mit einem Audio oder Video-Dateitypen hinzugefügt wurden, dann erscheinen je Typ neue Konfigurationsfelder unter dem Punkt Ordnerverwendung.
 
