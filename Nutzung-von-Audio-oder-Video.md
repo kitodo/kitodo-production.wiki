@@ -36,7 +36,12 @@ Im Dialog zum Hinzufügen eines Unterordners werden alle Dateiformate aus der Ko
 
 Falls ein Unterordner mit einem Audio oder Video-Dateitypen hinzugefügt wurden, dann erscheinen je Typ neue Konfigurationsfelder unter dem Punkt Ordnerverwendung.
 
+**Konfigurationsfelder für Audio-Dateityp**
 ![image](https://github.com/kitodo/kitodo-production/assets/3832618/bc9a7b69-eaa1-4937-bfa9-df1ad36630b9)
+
+**Konfigurationsfelder für Video-Dateityp**
+![image](https://github.com/kitodo/kitodo-production/assets/3832618/e00f4b82-e70c-4ebb-8b37-be3b435152d4)
+
 
 Hier können jetzt die Ordner zur Vorschau und zur Medienansicht des Videos konfiguriert werden. Es ist z.B. möglich in der Listenansicht ein generiertes Thumbnail aus dem Video und für die Detailansicht das Video anzuzeigen.
 
