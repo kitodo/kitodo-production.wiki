@@ -34,7 +34,7 @@ Im Dialog zum Hinzufügen eines Unterordners werden alle Dateiformate aus der Ko
 
 ![image](https://user-images.githubusercontent.com/3832618/205120050-4c75a782-8ba9-4040-a704-9d9587950110.png)
 
-Falls ein Unterordner mit einem Video Typen existiert, dann erscheinen zwei neue Konfigurationsfelder unter dem Punkt Ordnerverwendung.
+Falls ein Unterordner mit einem Audio oder Video-Dateitypen hinzugefügt wurden, dann erscheinen je Typ neue Konfigurationsfelder unter dem Punkt Ordnerverwendung.
 
 ![image](https://user-images.githubusercontent.com/3832618/205121441-ad2c3649-7c78-48ef-ab14-94993ca1a515.png)
 
