@@ -30,21 +30,19 @@ In der Konfigurationsdatei `kitodo_fileFormats.xml` sollte das gewünschte Medie
 
 ## Konfiguration des Projektes
 
-Innerhalb des Dialogs zum Hinzufügen eines Unterordners in der Bearbeitungsansicht eines Projekts werden alle Dateiformate gemäß der Konfigurationsdatei kitodo_fileFormats.xml sortiert in der Dateityp-Auswahl dargestellt.
+Innerhalb des Dialogs zum Hinzufügen eines Unterordners in der Bearbeitungsansicht eines Projekts werden alle Dateiformate gemäß der Konfigurationsdatei `kitodo_fileFormats.xml` sortiert in der Dateityp-Auswahl dargestellt.
 
 ![image](https://github.com/kitodo/kitodo-production/assets/3832618/8bbb1dd3-6b2c-4f35-819b-72a06f896742)
 
 Wenn ein Unterordner mit Audio- oder Video-Dateitypen hinzugefügt wurde, werden unter dem Abschnitt 'Ordnerverwendung' entsprechend dem jeweiligen Typ neue Konfigurationsfelder angezeigt.
 
-**Konfigurationsfelder für Audio-Dateityp**
+### Konfigurationsfelder für den Audio-Dateityp
 ![image](https://github.com/kitodo/kitodo-production/assets/3832618/bc9a7b69-eaa1-4937-bfa9-df1ad36630b9)
 
-**Konfigurationsfelder für Video-Dateityp**
+### Konfigurationsfelder für den Video-Dateityp
 ![image](https://github.com/kitodo/kitodo-production/assets/3832618/e00f4b82-e70c-4ebb-8b37-be3b435152d4)
 
-Hier können die Unterordner der Dateien zur Vorschau (Listenansicht) und zur Medienansicht konfiguriert werden. Dabei muss die Auswahl des Unterordners nicht zwangsläufig dem Medium selbst entsprechen. Beispielsweise ist es möglich in der Vorschau ein generiertes Thumbnail vom Video aus einem Bilderunterordner und in der Detailansicht das Video selbst anzuzeigen. Die Zuordnung der Dateien erfolgt dabei über den Namen der Medien. Falls keine Unterordner zur Anzeige ausgewählt wurden, wird ein Icon des Mediums anzeigt. 
-
-Falls für die Vorschau des Videos der Unterordner mit dem Videotypen gewählt wird, dann erscheinen die Videos neben den Bildern von Seiten in der Listenansicht.
+Hier können die Unterordner der Dateien zur Vorschau (Listenansicht) und zur Medienansicht konfiguriert werden. Die Auswahl des Unterordners muss nicht zwingend dem Medium selbst entsprechen. Es ist beispielsweise möglich, in der Vorschau ein generiertes Thumbnail des Videos aus einem Bilderunterordner anzuzeigen und in der Detailansicht das eigentliche Video selbst zu präsentieren. Die Zuordnung der Dateien erfolgt dabei über den Namen der Medien. Falls kein Unterordner zur Anzeige ausgewählt wurde, wird ein Icon des Mediums anzeigt. 
 
 ## Ansichten im Metadataeditor
 
@@ -56,4 +54,6 @@ Falls für die Vorschau des Videos der Unterordner mit dem Videotypen gewählt w
 
 ## Medienteil (Media Partial)
 
+## Audio-Wellenform
 
+Um beispielsweise für das setzen von Media Partials Pausen besser zu erkennen, besteht für Audiodateiformate in der Medienansicht die Möglichkeit die Wellenform anzuzeigen. Dazu muss unter
