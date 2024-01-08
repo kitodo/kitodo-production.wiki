@@ -3,9 +3,9 @@
 
 ## Konfiguration der Medienformate
 
-Aktuell werden die Audioformate MP3, WAV oder OGG (https://www.w3schools.com/tags/tag_audio.asp) und Videoformate MP4, WebM und OGG (https://www.w3schools.com/tags/tag_video.asp) durch die gängigsten Browser und damit auch von Kitodo.Production unterstützt.
+Derzeit werden die [Audioformate MP3, WAV oder OGG](https://www.w3schools.com/tags/tag_audio.asp) sowie die [Videoformate MP4, WebM und OGG](https://www.w3schools.com/tags/tag_video.asp) durch die gängigsten Browser und damit auch von Kitodo.Production unterstützt.
 
-In der Konfigurationsdatei `kitodo_fileFormats.xml` muss das gewünschte Medienformat als `<fileFormat>` existieren. Bei einem neu aufgesetzten Kitodo.Production sind alle unterstützten Formate bereits in der Konfigurationsdatei vorhanden. Falls nicht, dann kann die Konfigurationsdatei mit einem oder mehreren der folgenden unterstützten Dateiformate erweitert werden:
+In der Konfigurationsdatei `kitodo_fileFormats.xml` sollte das gewünschte Medienformat als `<fileFormat>` existieren. Bei einer neu aufgesetzten Kitodo.Production-Instanz sind bereits alle unterstützten Formate in der Konfigurationsdatei enthalten. Falls dies nicht der Fall ist, kann die Konfigurationsdatei um eines oder mehrere der folgenden unterstützten Dateiformate erweitert werden:
 
 ```
     <fileFormat extension="mp4" formatName="mp4" mimeType="video/mp4">
@@ -30,11 +30,11 @@ In der Konfigurationsdatei `kitodo_fileFormats.xml` muss das gewünschte Medienf
 
 ## Konfiguration des Projektes
 
-Im Dialog zum Hinzufügen eines Unterordners werden alle Dateiformate aus der Konfigurationsdatei `kitodo_fileFormats.xml` sortiert in der Auswahl des Dateityps angezeigt.
+Innerhalb des Dialogs zum Hinzufügen eines Unterordners in der Bearbeitungsansicht eines Projekts werden alle Dateiformate gemäß der Konfigurationsdatei kitodo_fileFormats.xml sortiert in der Dateityp-Auswahl dargestellt.
 
 ![image](https://github.com/kitodo/kitodo-production/assets/3832618/8bbb1dd3-6b2c-4f35-819b-72a06f896742)
 
-Falls ein Unterordner mit einem Audio oder Video-Dateitypen hinzugefügt wurden, dann erscheinen je Typ neue Konfigurationsfelder unter dem Punkt Ordnerverwendung.
+Wenn ein Unterordner mit Audio- oder Video-Dateitypen hinzugefügt wurde, werden unter dem Abschnitt 'Ordnerverwendung' entsprechend dem jeweiligen Typ neue Konfigurationsfelder angezeigt.
 
 **Konfigurationsfelder für Audio-Dateityp**
 ![image](https://github.com/kitodo/kitodo-production/assets/3832618/bc9a7b69-eaa1-4937-bfa9-df1ad36630b9)
@@ -42,8 +42,7 @@ Falls ein Unterordner mit einem Audio oder Video-Dateitypen hinzugefügt wurden,
 **Konfigurationsfelder für Video-Dateityp**
 ![image](https://github.com/kitodo/kitodo-production/assets/3832618/e00f4b82-e70c-4ebb-8b37-be3b435152d4)
 
-
-Hier können jetzt die Ordner zur Vorschau und zur Medienansicht des Videos konfiguriert werden. Es ist z.B. möglich in der Listenansicht ein generiertes Thumbnail aus dem Video und für die Detailansicht das Video anzuzeigen.
+Hier können die Unterordner der Dateien zur Vorschau (Listenansicht) und zur Medienansicht konfiguriert werden. Dabei muss die Auswahl des Unterordners nicht zwangsläufig dem Medium selbst entsprechen. Beispielsweise ist es möglich in der Vorschau ein generiertes Thumbnail vom Video aus einem Bilderunterordner und in der Detailansicht das Video selbst anzuzeigen. Die Zuordnung der Dateien erfolgt dabei über den Namen der Medien. Falls keine Unterordner zur Anzeige ausgewählt wurden, wird ein Icon des Mediums anzeigt. 
 
 Falls für die Vorschau des Videos der Unterordner mit dem Videotypen gewählt wird, dann erscheinen die Videos neben den Bildern von Seiten in der Listenansicht.
 
