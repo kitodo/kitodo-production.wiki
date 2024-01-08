@@ -1,11 +1,26 @@
-## Hinzufügen des Video Typs
+## Konfiguration der Medienformate
 
-In der kitodo_fileFormats.xml muss der Video Type als neuer `fileformat` Tag hinzufügt werden.
+Aktuell werden die Audioformate MP3, WAV oder OGG und Videoformate MP4, WebM und OGG unterstützt.
 
-```
+
+Dazu muss in der Konfigurationsdatei `kitodo_fileFormats.xml` der jeweilige Medientyp hinzugefügt werden.
+
   <fileFormat extension="mp4" formatName="mp4" mimeType="video/mp4">
      <label>MP4 (video/mp4, *.mp4)</label>
   </fileFormat>
+```
+
+
+```
+    <fileFormat extension="mp3" formatName="mp3" mimeType="audio/mpeg">
+        <label>MP3 (audio/mpeg, *.mp3)</label>
+    </fileFormat>
+    <fileFormat extension="oga" formatName="oga" mimeType="audio/ogg">
+        <label>OGG (audio/ogg, *.oga)</label>
+    </fileFormat>
+    <fileFormat extension="weba" formatName="weba" mimeType="audio/webm">
+        <label>WEBM (audio/webm, *.weba)</label>
+    </fileFormat>
 ```
 
 ## Konfiguration des Projektes
