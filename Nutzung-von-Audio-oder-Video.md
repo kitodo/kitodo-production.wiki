@@ -1,17 +1,19 @@
 ## Konfiguration der Medienformate
 
-Aktuell werden die Audioformate MP3, WAV oder OGG und Videoformate MP4, WebM und OGG unterstützt.
+Aktuell werden die Audioformate MP3, WAV oder OGG (https://www.w3schools.com/tags/tag_audio.asp) und Videoformate MP4, WebM und OGG (https://www.w3schools.com/tags/tag_video.asp) durch die gängigsten Browser und damit auch von Kitodo.Production unterstützt.
 
-
-Dazu muss in der Konfigurationsdatei `kitodo_fileFormats.xml` der jeweilige Medientyp hinzugefügt werden.
-
-  <fileFormat extension="mp4" formatName="mp4" mimeType="video/mp4">
-     <label>MP4 (video/mp4, *.mp4)</label>
-  </fileFormat>
-```
-
+In der Konfigurationsdatei `kitodo_fileFormats.xml` muss das gewünschte Medienformat als `<fileFormat>` existieren. Bei einem neu aufgesetzten Kitodo.Production sind alle unterstützten Formate bereits in der Datei vorhanden. Falls das gewünschte Medienformat nicht vorhanden ist, dann kann die Datei mit folgenden Formaten erweitert werden:
 
 ```
+    <fileFormat extension="mp4" formatName="mp4" mimeType="video/mp4">
+        <label>MP4 (video/mp4, *.mp4)</label>
+    </fileFormat>
+    <fileFormat extension="ogv" formatName="ogv" mimeType="video/ogg">
+        <label>OGG (video/ogg, *.ogv)</label>
+    </fileFormat>
+    <fileFormat extension="webm" formatName="webm" mimeType="video/webm">
+        <label>WEBM (video/webm, *.webm)</label>
+    </fileFormat>
     <fileFormat extension="mp3" formatName="mp3" mimeType="audio/mpeg">
         <label>MP3 (audio/mpeg, *.mp3)</label>
     </fileFormat>
