@@ -56,10 +56,10 @@ Hier können die Unterordner der Dateien zur Vorschau (Listenansicht) und zur Me
 
 ## Audio-Wellenform
 
-Um beispielsweise für das setzen von Media Partials Pausen besser zu erkennen, besteht für Audiodateiformate in der Medienansicht die Möglichkeit die Wellenform anzuzeigen. Dazu muss wie im Punkt [Konfigurationsfelder für den Audio-Dateityp](#konfigurationsfelder-für-den-audio-dateityp) gezeigt die Option für die Wellenform aktiviert werden.
+Um beispielsweise Pausen für das Setzen von Media Partials besser zu erkennen, besteht in der Medienansicht für Audiodateiformate die Möglichkeit, deren Wellenform anzuzeigen. Dazu muss, wie im Abschnitt [Konfigurationsfelder für den Audio-Dateityp](#konfigurationsfelder-für-den-audio-dateityp) gezeigt, die Option für die Wellenform aktiviert werden.
 
 ![image](https://github.com/kitodo/kitodo-production/assets/3832618/d9b48c16-06ba-4cd9-bb90-5c81fe14ff52)
 
-Der Browser dekodiert die gesamte Audiodatei und mithilfe eines JavaScript Plugins wir anschließend die Wellenform dargestellt. Oberhalb der Wellenform erscheint nun ein Slider um in die Wellenform zu zoomen und daneben die Option um den Cursor zentriert anzuzeigen.
+Der Browser dekodiert die gesamte Audiodatei, und mithilfe eines JavaScript-Plugins wird anschließend die Wellenform dargestellt. Oberhalb der Wellenform erscheint nun ein Slider, um in die Wellenform zu zoomen, und daneben die Option, um den Cursor beim Abspielen zentriert anzuzeigen.
 
 _Falls es bei sehr großen Audiodateien zu Problemen kommt, die Wellenform anzuzeigen, könnte eine Anpassung vorgenommen werden, um die sogenannten Peaks der Wellenform vorab zu generieren und als Datei im Unterordner abzulegen. Diese Datei könnte dann ausgelesen und durch das JavaScript-Plugin verwendet werden. Derzeit wird dieser Mechanismus verwendet, um die dekodierte Audiodatei innerhalb des Metadateneditors zwischenzuspeichern. Weitere Informationen dazu finden Sie hier: [https://github.com/katspaugh/wavesurfer.js](https://github.com/katspaugh/wavesurfer.js)_
