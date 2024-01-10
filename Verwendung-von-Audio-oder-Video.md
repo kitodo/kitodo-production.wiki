@@ -46,14 +46,6 @@ Wenn ein Unterordner mit Audio- oder Video-Dateitypen hinzugefügt wurde, werden
 
 Hier können die Unterordner der Dateien zur Vorschau (Listenansicht) und zur Medienansicht konfiguriert werden. Die Auswahl des Unterordners muss nicht zwingend dem Medium selbst entsprechen. Es ist beispielsweise möglich, in der Vorschau ein generiertes Thumbnail des Videos aus einem Bilderunterordner anzuzeigen und in der Detailansicht das eigentliche Video selbst zu präsentieren. Die Zuordnung der Dateien erfolgt dabei über den Namen der Medien. Falls kein Unterordner zur Anzeige ausgewählt wurde, wird ein Icon des Mediums anzeigt. 
 
-## Ansichten im Metadataeditor
-
-### Listenansicht
-![image](https://user-images.githubusercontent.com/3832618/205124634-883550d0-99d1-4345-afb5-7d64b426670d.png)
-
-### Detailansicht
-![image](https://user-images.githubusercontent.com/3832618/205123670-211b71a3-78a3-4031-9ed8-25c4deae2959.png)
-
 ## Nutzung der Medienteile (Media Partials)
 
 Mit diesem Feature können Audio- und Video-Sprungmarken gesetzt werden. Dies ermöglicht beispielsweise das Setzen von Kapiteln für Videos, ähnlich wie es mit YouTube möglich ist oder das Unterteilen von Stücken einer Schallplattenseite in Abschnitte für Audios.
