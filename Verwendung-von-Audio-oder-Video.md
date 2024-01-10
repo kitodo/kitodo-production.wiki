@@ -72,7 +72,7 @@ Dafür muss im Regelsatz der Division, welche für die Repräsentation der Sprun
 </declaration>
 ```
 
-Die damit ausgezeichnete Division muss als Kind einer weiteren Division untergeordnet werden.
+Die damit ausgezeichnete Division muss ein "LABEL" Key (mit der Domain "mets:div") und als Kind einer weiteren Division (im Beispiel "volume") untergeordnet werden.
 
 ```
 <correlation>
@@ -80,17 +80,30 @@ Die damit ausgezeichnete Division muss als Kind einer weiteren Division untergeo
    <restriction division="volume" unspecified="forbidden">
       <permit division="section"/>
    </restriction>
+   <restriction division="section" unspecified="forbidden">
+      <permit key="LABEL" maxOccurs="1"/>
+   </restriction>
    ...
 </correlation>
 ```
 
 ### Verwendung im Metadateneditor
 
+Um die Media Partials im Metadateneditor letztendlich verwenden zu können, müssen in den Strukturdaten die übergeordnete Division (im Beispiel "volume") vorhanden sein und dieser ein Audio- oder Videomedium zugeordnet sein.
+
+![image](https://github.com/kitodo/kitodo-production/assets/3832618/b797cf55-fee7-465f-a4a9-16730ac2bfdf)
+
+Danach ändert sich die Medienansicht für das Medium.
+
+![image](https://github.com/kitodo/kitodo-production/assets/3832618/8ebb4ae8-bb10-48d2-9a04-5bf8128d6f81)
+
+Unterhalb des Players wird die aktuelle Zeit im Format "HH:mm:ss.SSS" angezeigt. Über die Buttons darunter kann eine Sekunde oder 100, 10, 1 Millisekunde im Player vor oder zurückgesprungen werden. Das dient zur genauen Positionierung der Marke z.B. bei einzelnen Frames von Videos. 
+
+![image](https://github.com/kitodo/kitodo-production/assets/3832618/feb11e71-d346-4477-9af6-eeacb57b7af5)
+
+Mit dem Klick auf das "Plus" Icon in der rechten unteren Ecke der Medienansicht, öffnet sich das abgebildete Formular und ein Media Partial kann hinzugefügt werden. Zur vereinfachten Erfassung, wird die aktuelle Abspielposition des Players als Startzeitpunkt vorbelegt.
+
 ![image](https://github.com/kitodo/kitodo-production/assets/3832618/ef3afcdd-66af-4b09-bce0-8525d5f95fd1)
-
-
-
-Danach wird ein "Plus" Icon in der Medienansicht angezeigt. Mit dem Klick auf dieses Icon öffnet sich das abgebildete Formular und ein Media Partial kann hinzugefügt werden. Zur vereinfachten Erfassung, wird die aktuelle Abspielposition des Players als Startzeitpunkt vorbelegt.
 
 ### Export in die METS
 
