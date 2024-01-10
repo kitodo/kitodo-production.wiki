@@ -60,7 +60,7 @@ Mit diesem Feature können Audio- und Video-Sprungmarken gesetzt werden. Dies er
 
 ### Anpassungen im Regelsatz
 
-Dafür muss im Regelsatz der Division, welche für die Repräsentation der Sprungmarke in der METS verwendet werden soll, ein "use" Attribut "mediaPartial" in der `<declaration>` hinzugefügt werden. 
+Dafür muss im Regelsatz der Division, welche für die Repräsentation der Sprungmarke in der METS verwendet werden soll, ein `use` Attribut "mediaPartial" in der `<declaration>` hinzugefügt werden. 
 
 ```
 <declaration>
@@ -102,6 +102,7 @@ Unterhalb des Players wird die aktuelle Zeit im Format "HH:mm:ss.SSS" angezeigt.
 ![image](https://github.com/kitodo/kitodo-production/assets/3832618/feb11e71-d346-4477-9af6-eeacb57b7af5)
 
 Mit dem Klick auf das "Plus" Icon in der rechten unteren Ecke der Medienansicht, öffnet sich das abgebildete Formular und ein Media Partial kann hinzugefügt werden. Zur vereinfachten Erfassung, wird die aktuelle Abspielposition des Players als Startzeitpunkt vorbelegt.
+_Falls im Regelsatz der übergeordnete Division (im Beispiel "volume") mehrere Divisions mit dem `use` "mediaPartial" zugeordnet wurden, dann erscheint zusätzlich ein Auswahlfeld in dem dann der Name der Division als Typ ausgewählt werden kann._
 
 ![image](https://github.com/kitodo/kitodo-production/assets/3832618/ef3afcdd-66af-4b09-bce0-8525d5f95fd1)
 
