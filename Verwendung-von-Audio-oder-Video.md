@@ -130,7 +130,7 @@ Ein Medienteil besteht nach dem Export in die METS aus einer "Logical Division" 
 
 ## Nutzung der Audio-Wellenform
 
-Um beispielsweise Pausen für das Setzen von Medienteile besser zu erkennen, besteht in der Medienansicht für Audiodateiformate die Möglichkeit, deren Wellenform anzuzeigen. Dazu muss, wie im Abschnitt [Konfigurationsfelder für den Audio-Dateityp](#konfigurationsfelder-für-den-audio-dateityp) gezeigt, die Option für die Wellenform aktiviert werden.
+Um beispielsweise Pausen für das Setzen von [Medienteilen (Media Partials)](#nutzung-der-medienteile-media-partials) besser zu erkennen, besteht in der Medienansicht für Audiodateiformate die Möglichkeit, deren Wellenform anzuzeigen. Dazu muss, wie im Abschnitt [Konfigurationsfelder für den Audio-Dateityp](#konfigurationsfelder-für-den-audio-dateityp) gezeigt, die Option für die Wellenform aktiviert werden.
 
 ![image](https://github.com/kitodo/kitodo-production/assets/3832618/e4a7e5eb-b085-4db1-a09a-fcfc728324ef)
 
