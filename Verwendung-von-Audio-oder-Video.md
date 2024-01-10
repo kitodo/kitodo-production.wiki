@@ -1,5 +1,7 @@
 * [Konfiguration der Medienformate](#konfiguration-der-medienformate)
 * [Konfiguration des Projektes](#konfiguration-des-projektes)
+* [Nutzung der Media Partials](#nutzung-der-media-partials)
+* [Nutzung der Audio-Wellenform](#nutzung-der-audio-wellenform)
 
 ## Konfiguration der Medienformate
 
@@ -52,7 +54,7 @@ Hier können die Unterordner der Dateien zur Vorschau (Listenansicht) und zur Me
 ### Detailansicht
 ![image](https://user-images.githubusercontent.com/3832618/205123670-211b71a3-78a3-4031-9ed8-25c4deae2959.png)
 
-## Media Partials
+## Nutzung der Media Partials
 
 Mit diesem Feature können Audio- und Video-Sprungmarken gesetzt werden. Dies ermöglicht beispielsweise das Setzen von Kapiteln für Videos, ähnlich wie es mit YouTube möglich ist oder das Unterteilen von Stücken einer Schallplattenseite in Abschnitte für Audios.
 
@@ -106,7 +108,7 @@ Ein Media Partial besteht nach dem Export in die METS aus einer "Logical Divisio
 </mets:structMap>
 ```
 
-## Audio-Wellenform
+## Nutzung der Audio-Wellenform
 
 Um beispielsweise Pausen für das Setzen von Media Partials besser zu erkennen, besteht in der Medienansicht für Audiodateiformate die Möglichkeit, deren Wellenform anzuzeigen. Dazu muss, wie im Abschnitt [Konfigurationsfelder für den Audio-Dateityp](#konfigurationsfelder-für-den-audio-dateityp) gezeigt, die Option für die Wellenform aktiviert werden.
 
