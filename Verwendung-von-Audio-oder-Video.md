@@ -60,7 +60,7 @@ Mit diesem Feature können Audio- und Video-Sprungmarken gesetzt werden. Dies er
 
 ### Anpassungen im Regelsatz
 
-Dafür muss im Regelsatz der Division, welche für die Repräsentation der Sprungmarke in der METS verwendet werden soll, ein das "use" Attribut "mediaPartial" in der `<declaration>` hinzugefügt werden. 
+Dafür muss im Regelsatz der Division, welche für die Repräsentation der Sprungmarke in der METS verwendet werden soll, ein "use" Attribut "mediaPartial" in der `<declaration>` hinzugefügt werden. 
 
 ```
 <declaration>
