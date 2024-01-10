@@ -1,6 +1,6 @@
 * [Konfiguration der Medienformate](#konfiguration-der-medienformate)
 * [Konfiguration des Projektes](#konfiguration-des-projektes)
-* [Nutzung der Media Partials](#nutzung-der-media-partials)
+* [Nutzung der Medienteile (Media Partials)](#nutzung-der-medienteile-media-partials)
 * [Nutzung der Audio-Wellenform](#nutzung-der-audio-wellenform)
 
 ## Konfiguration der Medienformate
