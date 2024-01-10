@@ -52,7 +52,28 @@ Hier können die Unterordner der Dateien zur Vorschau (Listenansicht) und zur Me
 ### Detailansicht
 ![image](https://user-images.githubusercontent.com/3832618/205123670-211b71a3-78a3-4031-9ed8-25c4deae2959.png)
 
-## Medienteil (Media Partial)
+## Media Partials
+
+Mit diesem Feature können Audio- und Video-Sprungmarken gesetzt werden. Dies ermöglicht beispielsweise das Setzen von Kapiteln für Videos, ähnlich wie es mit YouTube möglich ist oder das Unterteilen von Stücken einer Schallplattenseite in Abschnitte für Audios.
+
+Dafür muss im Regelsatz der Division, welche für die Repräsentation der Sprungmarke in der METS verwendet werden soll ein das use Attribut "mediaPartial" hinzugefügt werden. Ein Media Partial besteht nach dem Export in die METS aus einer "Logical Division" mit dem Typen der Division aus dem Regelsatz und einer "Physical Division" mit Verweis auf die Mediendatei sowie dem Startzeitpunkt und der Länge der Sprungmarke. Das Format für diese zeitlichen Angaben ist auf "HH:mm:ss.SSS" festgelegt und wird entsprechend validiert.
+
+```
+<mets:structMap TYPE="PHYSICAL">
+   <mets:div ID="uuid-21f22887-e5b6-4402-acec-125bb52602f2" DMDID="uuid-effd7264-d989-3401-a38a-020a8ab3ca7f">
+      ...
+      <mets:div ID="uuid-8a38c125-8820-414d-9887-5fbbcc83dc87" TYPE="track" ORDER="1" ORDERLABEL=" - ">
+         <mets:fptr>
+            <mets:area FILEID="uuid-05509da1-761c-4b42-983b-5dc0b68d6803" BEGIN="00:00:44.920" BETYPE="TIME" EXTENT="00:03:06.378" EXTTYPE="TIME"/>
+         </mets:fptr>
+      </mets:div>
+      ...
+   </mets:div>
+</mets:structMap>
+```
+
+Danach wird ein "Plus" Icon in der Medienansicht angezeigt. Mit dem Klick auf dieses Icon öffnet sich das abgebildete Formular und ein Media Partial kann hinzugefügt werden. Zur vereinfachten Erfassung, wird die aktuelle Abspielposition des Players als Startzeitpunkt vorbelegt.
+
 
 ## Audio-Wellenform
 
