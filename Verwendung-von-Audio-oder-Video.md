@@ -56,7 +56,34 @@ Hier können die Unterordner der Dateien zur Vorschau (Listenansicht) und zur Me
 
 Mit diesem Feature können Audio- und Video-Sprungmarken gesetzt werden. Dies ermöglicht beispielsweise das Setzen von Kapiteln für Videos, ähnlich wie es mit YouTube möglich ist oder das Unterteilen von Stücken einer Schallplattenseite in Abschnitte für Audios.
 
-Dafür muss im Regelsatz der Division, welche für die Repräsentation der Sprungmarke in der METS verwendet werden soll ein das use Attribut "mediaPartial" hinzugefügt werden. Ein Media Partial besteht nach dem Export in die METS aus einer "Logical Division" mit dem Typen der Division aus dem Regelsatz und einer "Physical Division" mit Verweis auf die Mediendatei sowie dem Startzeitpunkt und der Länge der Sprungmarke. Das Format für diese zeitlichen Angaben ist auf "HH:mm:ss.SSS" festgelegt und wird entsprechend validiert.
+### Anpassungen im Regelsatz
+
+Dafür muss im Regelsatz der Division, welche für die Repräsentation der Sprungmarke in der METS verwendet werden soll, ein das "use" Attribut "mediaPartial" in der `<declaration>` hinzugefügt werden. 
+
+```
+<declaration>
+   <division id="section" use="mediaPartial">
+      <label>section</label>
+   </division>
+```
+
+Die damit ausgezeichnete Division muss als Kind einer weiteren Division untergeordnet werden.
+
+```
+<restriction division="volume" unspecified="forbidden">
+   <permit division="section"/>
+</restriction>
+```
+
+### Verwendung im Metadateneditor
+
+
+
+Danach wird ein "Plus" Icon in der Medienansicht angezeigt. Mit dem Klick auf dieses Icon öffnet sich das abgebildete Formular und ein Media Partial kann hinzugefügt werden. Zur vereinfachten Erfassung, wird die aktuelle Abspielposition des Players als Startzeitpunkt vorbelegt.
+
+### Export in die METS
+
+Ein Media Partial besteht nach dem Export in die METS aus einer "Logical Division" mit dem Typen der Division aus dem Regelsatz und einer "Physical Division" mit Verweis auf die Mediendatei sowie dem Startzeitpunkt und der Länge der Sprungmarke. Das Format für diese zeitlichen Angaben ist auf "HH:mm:ss.SSS" festgelegt und wird entsprechend validiert.
 
 ```
 <mets:structMap TYPE="PHYSICAL">
@@ -71,9 +98,6 @@ Dafür muss im Regelsatz der Division, welche für die Repräsentation der Sprun
    </mets:div>
 </mets:structMap>
 ```
-
-Danach wird ein "Plus" Icon in der Medienansicht angezeigt. Mit dem Klick auf dieses Icon öffnet sich das abgebildete Formular und ein Media Partial kann hinzugefügt werden. Zur vereinfachten Erfassung, wird die aktuelle Abspielposition des Players als Startzeitpunkt vorbelegt.
-
 
 ## Audio-Wellenform
 
