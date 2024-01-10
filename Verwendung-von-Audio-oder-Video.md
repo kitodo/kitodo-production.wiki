@@ -60,11 +60,11 @@ Dafür muss im Regelsatz der Division, welche für die Repräsentation der Sprun
 
 ```
 <mets:structMap TYPE="PHYSICAL">
-   <mets:div ID="uuid-21f22887-e5b6-4402-acec-125bb52602f2" DMDID="uuid-effd7264-d989-3401-a38a-020a8ab3ca7f">
+   <mets:div ID="UUID" DMDID="UUID">
       ...
-      <mets:div ID="uuid-8a38c125-8820-414d-9887-5fbbcc83dc87" TYPE="track" ORDER="1" ORDERLABEL=" - ">
+      <mets:div ID="UUID" TYPE="track" ORDER="1" ORDERLABEL=" - ">
          <mets:fptr>
-            <mets:area FILEID="uuid-05509da1-761c-4b42-983b-5dc0b68d6803" BEGIN="00:00:44.920" BETYPE="TIME" EXTENT="00:03:06.378" EXTTYPE="TIME"/>
+            <mets:area FILEID="UUID" BEGIN="00:00:44.920" BETYPE="TIME" EXTENT="00:03:06.378" EXTTYPE="TIME"/>
          </mets:fptr>
       </mets:div>
       ...
