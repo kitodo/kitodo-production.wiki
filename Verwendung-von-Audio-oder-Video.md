@@ -54,7 +54,7 @@ Hier können die Unterordner der Dateien zur Vorschau (Listenansicht) und zur Me
 ### Detailansicht
 ![image](https://user-images.githubusercontent.com/3832618/205123670-211b71a3-78a3-4031-9ed8-25c4deae2959.png)
 
-## Nutzung der Media Partials
+## Nutzung der Medienteile (Media Partials)
 
 Mit diesem Feature können Audio- und Video-Sprungmarken gesetzt werden. Dies ermöglicht beispielsweise das Setzen von Kapiteln für Videos, ähnlich wie es mit YouTube möglich ist oder das Unterteilen von Stücken einer Schallplattenseite in Abschnitte für Audios.
 
@@ -89,7 +89,7 @@ Die damit ausgezeichnete Division muss ein "LABEL" Key (mit der Domain "mets:div
 
 ### Verwendung im Metadateneditor
 
-Um die Media Partials im Metadateneditor letztendlich verwenden zu können, müssen in den Strukturdaten die übergeordnete Division (im Beispiel "volume") vorhanden sein und dieser ein Audio- oder Videomedium zugeordnet sein.
+Um die Medienteile im Metadateneditor letztendlich verwenden zu können, müssen in den Strukturdaten die übergeordnete Division (im Beispiel "volume") vorhanden sein und dieser ein Audio- oder Videomedium zugeordnet sein.
 
 ![image](https://github.com/kitodo/kitodo-production/assets/3832618/b797cf55-fee7-465f-a4a9-16730ac2bfdf)
 
@@ -101,7 +101,7 @@ Unterhalb des Players wird die aktuelle Zeit im Format "HH:mm:ss.SSS" angezeigt.
 
 ![image](https://github.com/kitodo/kitodo-production/assets/3832618/feb11e71-d346-4477-9af6-eeacb57b7af5)
 
-Mit dem Klick auf das "Plus" Icon in der rechten unteren Ecke der Medienansicht, öffnet sich das abgebildete Formular und ein Media Partial kann hinzugefügt werden. Zur vereinfachten Erfassung, wird die aktuelle Abspielposition des Players als Startzeitpunkt vorbelegt.
+Mit dem Klick auf das "Plus" Icon in der rechten unteren Ecke der Medienansicht, öffnet sich das abgebildete Formular und ein Medienteil kann hinzugefügt werden. Zur vereinfachten Erfassung, wird die aktuelle Abspielposition des Players als Startzeitpunkt vorbelegt.
 _Falls im Regelsatz der übergeordnete Division (im Beispiel "volume") mehrere Divisions mit dem `use` "mediaPartial" zugeordnet wurden, dann erscheint zusätzlich ein Auswahlfeld in dem dann der Name der Division als Typ ausgewählt werden kann._
 
 Nach dem Hinzufügen des Medienteils, wird dieser sortiert nach Startzeitpunkt in der Liste angezeigt. Die Laufzeit des Medienteils wird automatisch zum nächsten Medienteil oder zu Länge des Mediums berechnet. 
@@ -112,7 +112,7 @@ In den Strukturdaten und den Listenansichten werden die Medienteile mit einer Re
 
 ### Export in die METS
 
-Ein Media Partial besteht nach dem Export in die METS aus einer "Logical Division" mit dem Typen der Division aus dem Regelsatz inklusive des Namens als `LABEL` Attribut und einer "Physical Division" mit Verweis auf die Mediendatei sowie dem Startzeitpunkt und der Länge der Sprungmarke. Das Format für diese zeitlichen Angaben ist auf "HH:mm:ss.SSS" festgelegt und wird entsprechend validiert.
+Ein Medienteil besteht nach dem Export in die METS aus einer "Logical Division" mit dem Typen der Division aus dem Regelsatz inklusive des Namens als `LABEL` Attribut und einer "Physical Division" mit Verweis auf die Mediendatei sowie dem Startzeitpunkt und der Länge der Sprungmarke. Das Format für diese zeitlichen Angaben ist auf "HH:mm:ss.SSS" festgelegt und wird entsprechend validiert.
 
 ```
 <mets:structMap TYPE="PHYSICAL">
@@ -130,7 +130,7 @@ Ein Media Partial besteht nach dem Export in die METS aus einer "Logical Divisio
 
 ## Nutzung der Audio-Wellenform
 
-Um beispielsweise Pausen für das Setzen von Media Partials besser zu erkennen, besteht in der Medienansicht für Audiodateiformate die Möglichkeit, deren Wellenform anzuzeigen. Dazu muss, wie im Abschnitt [Konfigurationsfelder für den Audio-Dateityp](#konfigurationsfelder-für-den-audio-dateityp) gezeigt, die Option für die Wellenform aktiviert werden.
+Um beispielsweise Pausen für das Setzen von Medienteile besser zu erkennen, besteht in der Medienansicht für Audiodateiformate die Möglichkeit, deren Wellenform anzuzeigen. Dazu muss, wie im Abschnitt [Konfigurationsfelder für den Audio-Dateityp](#konfigurationsfelder-für-den-audio-dateityp) gezeigt, die Option für die Wellenform aktiviert werden.
 
 ![image](https://github.com/kitodo/kitodo-production/assets/3832618/e4a7e5eb-b085-4db1-a09a-fcfc728324ef)
 
