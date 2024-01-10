@@ -104,7 +104,11 @@ Unterhalb des Players wird die aktuelle Zeit im Format "HH:mm:ss.SSS" angezeigt.
 Mit dem Klick auf das "Plus" Icon in der rechten unteren Ecke der Medienansicht, öffnet sich das abgebildete Formular und ein Media Partial kann hinzugefügt werden. Zur vereinfachten Erfassung, wird die aktuelle Abspielposition des Players als Startzeitpunkt vorbelegt.
 _Falls im Regelsatz der übergeordnete Division (im Beispiel "volume") mehrere Divisions mit dem `use` "mediaPartial" zugeordnet wurden, dann erscheint zusätzlich ein Auswahlfeld in dem dann der Name der Division als Typ ausgewählt werden kann._
 
+Nach dem Hinzufügen des Medienteils, wird dieser sortiert nach Startzeitpunkt in der Liste angezeigt. Die Laufzeit des Medienteils wird automatisch zum nächsten Medienteil oder zu Länge des Mediums berechnet. 
+
 ![image](https://github.com/kitodo/kitodo-production/assets/3832618/ef3afcdd-66af-4b09-bce0-8525d5f95fd1)
+
+In den Strukturdaten und den Listenansichten werden die Medienteile mit einer Reißzwecke als Icon versehen.
 
 ### Export in die METS
 
