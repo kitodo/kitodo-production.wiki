@@ -62,17 +62,24 @@ Dafür muss im Regelsatz der Division, welche für die Repräsentation der Sprun
 
 ```
 <declaration>
+   ...
    <division id="section" use="mediaPartial">
       <label>section</label>
    </division>
+   ...
+</declaration>
 ```
 
 Die damit ausgezeichnete Division muss als Kind einer weiteren Division untergeordnet werden.
 
 ```
-<restriction division="volume" unspecified="forbidden">
-   <permit division="section"/>
-</restriction>
+<correlation>
+   ...
+   <restriction division="volume" unspecified="forbidden">
+      <permit division="section"/>
+   </restriction>
+   ...
+</correlation>
 ```
 
 ### Verwendung im Metadateneditor
