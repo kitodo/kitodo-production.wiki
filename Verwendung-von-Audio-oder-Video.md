@@ -112,7 +112,7 @@ In den Strukturdaten und den Listenansichten werden die Medienteile mit einer Re
 
 ### Export in die METS
 
-Ein Media Partial besteht nach dem Export in die METS aus einer "Logical Division" mit dem Typen der Division aus dem Regelsatz und einer "Physical Division" mit Verweis auf die Mediendatei sowie dem Startzeitpunkt und der Länge der Sprungmarke. Das Format für diese zeitlichen Angaben ist auf "HH:mm:ss.SSS" festgelegt und wird entsprechend validiert.
+Ein Media Partial besteht nach dem Export in die METS aus einer "Logical Division" mit dem Typen der Division aus dem Regelsatz inklusive des Namens als `LABEL` Attribut und einer "Physical Division" mit Verweis auf die Mediendatei sowie dem Startzeitpunkt und der Länge der Sprungmarke. Das Format für diese zeitlichen Angaben ist auf "HH:mm:ss.SSS" festgelegt und wird entsprechend validiert.
 
 ```
 <mets:structMap TYPE="PHYSICAL">
@@ -132,7 +132,7 @@ Ein Media Partial besteht nach dem Export in die METS aus einer "Logical Divisio
 
 Um beispielsweise Pausen für das Setzen von Media Partials besser zu erkennen, besteht in der Medienansicht für Audiodateiformate die Möglichkeit, deren Wellenform anzuzeigen. Dazu muss, wie im Abschnitt [Konfigurationsfelder für den Audio-Dateityp](#konfigurationsfelder-für-den-audio-dateityp) gezeigt, die Option für die Wellenform aktiviert werden.
 
-![image](https://github.com/kitodo/kitodo-production/assets/3832618/d9b48c16-06ba-4cd9-bb90-5c81fe14ff52)
+![image](https://github.com/kitodo/kitodo-production/assets/3832618/e4a7e5eb-b085-4db1-a09a-fcfc728324ef)
 
 Der Browser dekodiert die gesamte Audiodatei, und mithilfe eines JavaScript-Plugins wird anschließend die Wellenform dargestellt. Oberhalb der Wellenform erscheint nun ein Slider, um in die Wellenform zu zoomen, und daneben die Option, um den Cursor beim Abspielen zentriert anzuzeigen.
 
