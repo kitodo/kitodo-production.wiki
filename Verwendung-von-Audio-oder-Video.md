@@ -86,6 +86,8 @@ Die damit ausgezeichnete Division muss als Kind einer weiteren Division untergeo
 
 ### Verwendung im Metadateneditor
 
+![image](https://github.com/kitodo/kitodo-production/assets/3832618/ef3afcdd-66af-4b09-bce0-8525d5f95fd1)
+
 
 
 Danach wird ein "Plus" Icon in der Medienansicht angezeigt. Mit dem Klick auf dieses Icon öffnet sich das abgebildete Formular und ein Media Partial kann hinzugefügt werden. Zur vereinfachten Erfassung, wird die aktuelle Abspielposition des Players als Startzeitpunkt vorbelegt.
