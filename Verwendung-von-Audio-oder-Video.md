@@ -89,7 +89,7 @@ Danach ändert sich die Medienansicht für das Medium.
 
 ![image](https://github.com/kitodo/kitodo-production/assets/3832618/8ebb4ae8-bb10-48d2-9a04-5bf8128d6f81)
 
-Unterhalb des Players wird die aktuelle Zeit im Format "HH:mm:ss.SSS" angezeigt. Über die Buttons darunter kann eine Sekunde oder 100, 10, 1 Millisekunde im Player vor oder zurückgesprungen werden. Das dient zur genauen Positionierung der Marke z.B. bei einzelnen Frames von Videos. 
+Unterhalb des Players wird die aktuelle Zeit im Format "HH:mm:ss.SSS" angezeigt. Über die Buttons darunter kann eine Sekunde oder 100, 10, 1 Millisekunde im Player vor- oder zurückgesprungen werden. Das dient zur genauen Positionierung der Marke z.B. bei einzelnen Frames von Videos. 
 
 ![image](https://github.com/kitodo/kitodo-production/assets/3832618/feb11e71-d346-4477-9af6-eeacb57b7af5)
 
