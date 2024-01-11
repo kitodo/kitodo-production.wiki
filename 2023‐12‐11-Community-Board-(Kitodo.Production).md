@@ -37,7 +37,7 @@ Community Board: 23.01.2024, 14 Uhr
 2. Sortierung der Metadatenschlüssel
 3. Suchfeatures
 4. Metadatenimport für einzelne Strukturelemente
-5. Usability Metadateneditor
+5. Usability Metadateneditor - Sichtung der [Diskussionspunkte](https://github.com/kitodo/kitodo-production/wiki/Barcamp-2023:-Usability-Metadateneditor) vom Barcamp 2023
 6. Vorstellung verschiedener Probleme mit 3.6 in der SBB. Haben das die anderen auch und stört es?  
 a) Ein- und Ausblenden von abgeschlossenen Vorgängen  
 b) Der [Massenimport funktioniert bei uns nicht](https://github.com/kitodo/kitodo-production/issues/5341), da wir Openjdk 17 nutzen (nicht Java 11). Dieses Problem soll in künftigen Versionen behoben werden.  
