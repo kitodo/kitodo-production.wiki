@@ -94,7 +94,7 @@ Unterhalb des Players wird die aktuelle Zeit im Format "HH:mm:ss.SSS" angezeigt.
 ![image](https://github.com/kitodo/kitodo-production/assets/3832618/feb11e71-d346-4477-9af6-eeacb57b7af5)
 
 Mit dem Klick auf das "Plus" Icon in der rechten unteren Ecke der Medienansicht, öffnet sich das abgebildete Formular und ein Medienteil kann hinzugefügt werden. Zur vereinfachten Erfassung, wird die aktuelle Abspielposition des Players als Startzeitpunkt vorbelegt.
-_Falls im Regelsatz der übergeordnete Division (im Beispiel "volume") mehrere Divisions mit dem `use` "mediaPartial" zugeordnet wurden, dann erscheint zusätzlich ein Auswahlfeld in dem dann der Name der Division als Typ ausgewählt werden kann._
+_Falls im Regelsatz der übergeordnete Division (im Beispiel "volume") mehrere Divisions mit dem `use` "mediaPartial" zugeordnet wurden, dann erscheint zusätzlich ein Auswahlfeld um den Namen der Division als Typ des Medienteils auszuwählen._
 
 Nach dem Hinzufügen des Medienteils, wird dieser sortiert nach Startzeitpunkt in der Liste angezeigt. Die Laufzeit des Medienteils wird automatisch zum nächsten Medienteil oder zu Länge des Mediums berechnet. Über die Aktionsbuttons auf der rechten Seite eines Medienteils in der Liste kann dieses bearbeitet, gelöscht und für die Länge der Laufzeit abgespielt werden.
 
