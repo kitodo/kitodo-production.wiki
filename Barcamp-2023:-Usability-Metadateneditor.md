@@ -7,8 +7,8 @@ _Kommentar / Frage:_ Kombination aus Strukturtyp und Haupttitel war eigentlich i
 
 # Paginierung
 * funktioniert nicht robust / logisch inkonsistent 
-* Seitenübersicht unzureichend
-* begrenzbar machen für Strukturelement -_was genau gemeint??_
+* Box mit der Seitenübersicht unzureichend
+* Als zusätzliches Feature die Paginierungsaktivität auf ein ausgewähltes Strukturelement begrenzbar zu machen (weil dieses z.B. unnummeriert ist), ohne umständlich die zugehörigen Seiten einzeln anhaken zu müssen.
 
 # Metadatentab
 * Ergänzung von Metadatenfeldern über das Pluszeichen => direkte Eingabe des Wertes an dieser Stelle ermöglichen!
@@ -20,8 +20,8 @@ _Kommentar / Frage:_ Kombination aus Strukturtyp und Haupttitel war eigentlich i
 * Feststellmöglichkeit für eine bestimmte Einzelseite wie Inhaltsverzeichnis - siehe auch letzten Punkt "Integrierte Nutzung von Galerie und Detailseite"
 
 # Galerie
-* Seitenzahl fest sichtbar als Option einstellbar - _was genau gemeint?_
-* Verknüpfen von Seiten über Hierachiestufen hinweg nicht möglich - _zu testen_
+* physische Seitenzahl bei den Thumbnails immer sichtbar statt nur beim Hovern - als einstellbare Option vorsehen
+* Verknüpfen von Seiten über Hierachiestufen hinweg nicht möglich - _noch zu testen_
 
 # Integrierte Nutzung von Galerie und Detailseite
 => Gleichzeitige Nutzung von Galerie und Detailseite ermöglichen 
