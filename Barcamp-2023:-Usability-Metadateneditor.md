@@ -30,9 +30,9 @@ _Kommentar / Frage:_ Kombination aus Strukturtyp und Haupttitel war eigentlich i
 
 # Allgemeine Punkte
 * Benutzereinstellungen mit Doku hinterlegen
-* Schritt zurück ermöglichen - wahrscheinlich zu aufwändig in der Programmierung
+* Schritt zurück ermöglichen - wahrscheinlich zu aufwändig in der Programmierung??
 
-## gelöst
+## gelöst in neuster Version
 * Eingabe des Fragezeichens in einem Metadatenfeld => [Issue 5819](https://github.com/kitodo/kitodo-production/issues/5819)
 
 
