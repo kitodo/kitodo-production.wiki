@@ -6,9 +6,9 @@ Diskutierte Punkte am 8.11.2023
 _Kommentar / Frage:_ Kombination aus Strukturtyp und Haupttitel war eigentlich in der [Diskussion 4925](https://github.com/kitodo/kitodo-production/discussions/4925) vorgesehen - Umsetzung mangels Auftrag unvollständig?
 
 # Paginierung
-* funktioniert nicht robust / logisch inkonsistent 
+* funktioniert nicht robust / logisch inkonsistent / 2 Scrollbalken bei Mausbenutzung 
 * Box mit der Seitenübersicht unzureichend
-* Als zusätzliches Feature die Paginierungsaktivität auf ein ausgewähltes Strukturelement begrenzbar zu machen (weil dieses z.B. unnummeriert ist), ohne umständlich die zugehörigen Seiten einzeln anhaken zu müssen.
+* Als zusätzliches Feature die Paginierungsaktivität auf ein ausgewähltes Strukturelement begrenzbar zu machen (weil dieses z.B. unnummeriert ist), ohne umständlich die zugehörigen Seiten einzeln anhaken zu müssen. (Praxiskommentar aus HH: alternativ in der Galerie mit Shift Bilder markieren  => werden im Seitenfenster der Paginierung angehakt)
 
 # Metadatentab
 * Ergänzung von Metadatenfeldern über das Pluszeichen => direkte Eingabe des Wertes an dieser Stelle ermöglichen!
@@ -17,7 +17,7 @@ _Kommentar / Frage:_ Kombination aus Strukturtyp und Haupttitel war eigentlich i
 * Zoomfaktor merken
 * einfaches Weiterblättern über Pfeiltasten
 * Bildlaufleiste verbreitern können für mehr Überblick siehe auch letzten Punkt "Integrierte Nutzung von Galerie und Detailseite"
-* Feststellmöglichkeit für eine bestimmte Einzelseite wie Inhaltsverzeichnis - siehe auch letzten Punkt "Integrierte Nutzung von Galerie und Detailseite"
+* Feststellmöglichkeit für eine bestimmte Einzelseite wie Inhaltsverzeichnis - siehe auch letzten Punkt "Integrierte Nutzung von Galerie und Detailseite" 
 
 # Galerie
 * physische Seitenzahl bei den Thumbnails immer sichtbar statt nur beim Hovern - als einstellbare Option vorsehen
