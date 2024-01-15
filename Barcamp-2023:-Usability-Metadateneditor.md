@@ -15,7 +15,7 @@ _Kommentar / Frage:_ Kombination aus Strukturtyp und Haupttitel war eigentlich i
 
 # Detailseite
 * Zoomfaktor merken - siehe auch dieses [Issue](https://github.com/kitodo/kitodo-production/issues/5796)
-* einfaches Weiterblättern über Pfeiltasten - _Praxis: alternativ abfangen über Konfiguration von Tastaturkürzeln_
+* einfaches Weiterblättern über Pfeiltasten - _Praxis: alternativ abfangen über Konfiguration von [Tastaturkürzeln](https://github.com/kitodo/kitodo-production/wiki/Tastenkombinationen-(Shortcut,-Tastenk%C3%BCrzel))_
 * Bildlaufleiste verbreitern können für mehr Überblick siehe auch letzten Punkt "Integrierte Nutzung von Galerie und Detailseite"
 * Feststellmöglichkeit für eine bestimmte Einzelseite wie Inhaltsverzeichnis - siehe auch letzten Punkt "Integrierte Nutzung von Galerie und Detailseite" 
 * Parallele Ansicht in Detail und Galerie (auf zwei Bildschirmen) ermöglichen
