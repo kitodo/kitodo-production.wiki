@@ -25,4 +25,4 @@ Im Metadateneditor kann die festgelegte Tastenkombination gedrückt werden, um d
 Einige Tastatenkombinationen können genutzt werden, um durch die Liste der Struktur- und Medienelemente zu navigieren. Das funktioniert im Strukturbaum, der Strukturierten Ansicht und der Galerie. Da die Navigation durch die unterschiedliche Darstellung/Anordnung der Elemente in den Bereichen leicht unterschiedlich funktioniert, wird durch einen gestrichelten Rahmen um den jeweiligen Bereich angezeigt, worauf der Fokus liegt. Diese Tastenkombinationen können nur genutzt werden, wenn einer der Bereich fokussiert ist.
 
 ![Hier ist der Strukturbaum fokussiert.](https://github.com/kitodo/kitodo-production/assets/32509444/6e8a0119-c6c2-472b-91f9-ccedf83f698a)
-_Hier ist der Strukturbaum fokussiert_
+_Hier ist der Strukturbaum fokussiert._
