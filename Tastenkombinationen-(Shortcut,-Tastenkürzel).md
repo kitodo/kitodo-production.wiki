@@ -19,6 +19,9 @@ In Kitodo.Production können in den Benutzer-Einstellungen im Reiter "Metadatene
 ![Tastenkombinationen01](https://github.com/kitodo/kitodo-production/assets/14835770/c42cdfcf-11e2-4baf-bb80-5b7204cf2000)
 _In diesem Dialog werden die einzelnen Tastenkombinationen definiert._
 
+>**ℹ️ Aktuell werden bei manchen Tasten im Eingabefeld die technischen Tasten-Identifikatoren angezeigt. Das ist insbesondere bei Sonderzeichen der Fall und ist technischen Limitierungen durch den Browser sowie Unterschieden zwischen den internationalen Tastaturlayouts geschuldet. So wird beispielsweise beim Tippen der Ziffer `2` der Wert `Digit2` und beim Tippen des Buchstabens `Ä` der Wert `Quote` angezeigt.  
+>Dies betrifft nur die Anzeige der Tastenkombinationen; sie funktionieren mit den tatsächlich gedrückten Tasten.**
+
 ## Tastenkombinationen verwenden
 Im Metadateneditor kann die festgelegte Tastenkombination gedrückt werden, um die entsprechende Aktion durchzuführen.
 
