@@ -1,5 +1,28 @@
-In Kitodo.Production können in den Einstellungen Tastenkombinationen angepasst werden. 
+## Übersicht der Tastenkombinationen
+Für folgende Aktionen können Tastaturkürzel definiert werden:
+* **Detailansicht anzeigen**: Es wird von der Strukturierten Ansicht zur Detailansicht gewechselt.
+* **Ein Element nach unten**: Die Auswahl springt ein Strukturelement/Medienelement nach unten (Strukturbaum, Strukturierte Ansicht und Detailansicht).
+* **Mehrere Elemente nach unten**: Die Auswahl springt um 20 Strukturelemente/Medienelemente nach unten (Strukturbaum, Strukturierte Ansicht und Detailansicht).
+* **Hilfe anzeigen**: Es wird ein Dialog mit der Übersicht über alle gesetzten Tastaturkürzel eingeblendet.
+* **Ein Element weiter springen**: Die Auswahl springt Medienelement weiter/nach rechts (Strukturierte Ansicht und Detailansicht).
+* **Mehrere Elemente weiter springen**: Die Auswahl springt um 20 Medienelemente weiter/nach rechts (Strukturierte Ansicht und Detailansicht).
+* **Ein Element zurück springen**: Die Auswahl springt um ein Medienelement zurück/nach links (Strukturierte Ansicht und Detailansicht).
+* **Mehrere Elemente zurück springen**: Die Auswahl springt um 20 Medienelemente zurück/nach links (Strukturierte Ansicht und Detailansicht).
+* **Strukturierte Ansicht anzeigen**: Es wird von der Detailansicht zur Strukturierten Ansicht gewechselt.
+* **Ein Element nach oben**: Die Auswahl springt ein Strukturelement/Medienelement nach oben (Strukturbaum, Strukturierte Ansicht und Detailansicht).
+* **Mehrere Elemente nach oben**: Die Auswahl springt um 20 Strukturelemente/Medienelemente nach oben (Strukturbaum, Strukturierte Ansicht und Detailansicht).
 
-* Vergleiche: [Kommentar an Issue #5819](https://github.com/kitodo/kitodo-production/issues/5819#issuecomment-1788974553)
+## Tastenkombinationen editieren
+In Kitodo.Production können in den Benutzer-Einstellungen im Reiter "Metadateneditor" die Tastenkombinationen für den jeweiligen Account angepasst werden.  
+(Vergleiche auch: [Kommentar an Issue #5819](https://github.com/kitodo/kitodo-production/issues/5819#issuecomment-1788974553))
 
 ![Tastenkombinationen01](https://github.com/kitodo/kitodo-production/assets/14835770/c42cdfcf-11e2-4baf-bb80-5b7204cf2000)
+_In diesem Dialog werden die einzelnen Tastenkombinationen definiert._
+
+## Tastenkombinationen verwenden
+Im Metadateneditor kann die festgelegte Tastenkombination gedrückt werden, um die entsprechende Aktion durchzuführen.
+
+Einige Tastatenkombinationen können genutzt werden, um durch die Liste der Struktur- und Medienelemente zu navigieren. Das funktioniert im Strukturbaum, der Strukturierten Ansicht und der Galerie. Da die Navigation durch die unterschiedliche Darstellung/Anordnung der Elemente in den Bereichen leicht unterschiedlich funktioniert, wird durch einen gestrichelten Rahmen um den jeweiligen Bereich angezeigt, worauf der Fokus liegt. Diese Tastenkombinationen können nur genutzt werden, wenn einer der Bereich fokussiert ist.
+
+![Hier ist der Strukturbaum fokussiert.](https://github.com/kitodo/kitodo-production/assets/32509444/6e8a0119-c6c2-472b-91f9-ccedf83f698a)
+_Hier ist der Strukturbaum fokussiert_
