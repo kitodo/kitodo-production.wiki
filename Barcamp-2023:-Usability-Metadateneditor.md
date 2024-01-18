@@ -30,6 +30,7 @@ _Kommentar aus der Entwicklung: als [Issue](https://github.com/kitodo/kitodo-pro
 # Allgemeine Punkte
 * Benutzereinstellungen mit Doku hinterlegen _(Bedarf noch genauer klären)_
 * Schritt zurück ermöglichen - _Kommentar aus der Entwicklung, da Webapplikation und nicht Desktopanwendung in der Tat sehr aufwändig_
+* Nicht beim Praxistreffen besprochen: Konfigurierbarkeit des Layouts für den Metadateneditor auch für den Aufruf von der Vorgangsliste aus _Praxis: Aktuell lässt sich über das Werkzeugsymbot im ME nur bei Aufruf aus der Aufgabenliste das Layout für weitere Aufrufe speichern. Hier ist der Clou, dass pro Aufgabe ein unterschiedliches Layout festgelegt werden kann (z.B. QK oder Erfassung)_
 
 ## gelöst in neuster Version
 * Eingabe des Fragezeichens in einem Metadatenfeld => [Issue 5819](https://github.com/kitodo/kitodo-production/issues/5819)
