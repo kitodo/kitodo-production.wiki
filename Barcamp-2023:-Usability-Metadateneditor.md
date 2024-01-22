@@ -27,7 +27,7 @@ _=> allg. Kommentar aus der Entwicklung: Diese Funktion sollte auf jeden Fall gr
 * Verknüpfen von Seiten über verschiedene Hierachiestufen hinweg nicht möglich - _Kommentar aus der Entwicklung: Hierarchieübergreifend in der Tat im Code unterbunden => von Anwenderseite noch genauer festzulegen, was ermöglicht werden soll bzw. ob es auch auszuschließende Szenarien gibt_
 
 # Integrierte Nutzung von Galerie und Detailseite
-=> Gleichzeitige Nutzung von Galerie und Detailseite ermöglichen 
+=> Gleichzeitige Nutzung von Galerie und Detailseite ermöglichen - _evtl. nicht mehr notwendig mit dem zukünftigen größeren Bild beim Hovern in der Galerie und dem Angebot, eine Einzelseite in einem separaten Browserfenster öffnen zu können_
 
 # Allgemeine Punkte
 * Benutzereinstellungen mit Doku hinterlegen _(Bedarf noch genauer klären)_
