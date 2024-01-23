@@ -15,7 +15,7 @@ Wie beim letzten Termin besprochen, sollen die Suchfeatures vereinheitlicht werd
 Nachdem es hierzu im letzten Praxistreffen ausgiebige Diskussionen gab, wird Kerstin Wendt die unterschiedlichen Stränge sammeln und aufarbeiten, mit dem Release Management vorbesprechen und im Januar in das Community Board einbringen.
 
 # TOP 5 Nutzung des Metadatenimports für einzelne Strukturdatenelemente
-Hamburg, Köln und Berlin nutzen in der Zweierversion den Download von Metadaten zu einem Strukturelement (Aufsatzdaten, Einzelkarten) aus dem Katalog. Das Thema soll in Zukunft auf unsere Agenda gesetzt werden.
+Hamburg und Berlin nutzen in der Zweierversion den Download von Metadaten zu einem Strukturelement (Aufsatzdaten, Einzelkarten) aus dem Katalog. Das Thema soll in Zukunft auf unsere Agenda gesetzt werden.
 
 # TOP 6 Reimport von Metadaten
 Es wurde der Vorschlag eingebracht, nur solche Metadatenschlüssel anzuzeigen, die sich geändert haben. Dies ist in unserer Runde konsensfähig und soll im Entwurf eindeutiger herausgestellt werden. Unveränderte Schlüssel sollen nach dieser Idee im Reimport-Dialog grundsätzlich nicht angezeigt werden.  
