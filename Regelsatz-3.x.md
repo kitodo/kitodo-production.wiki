@@ -324,6 +324,7 @@ Schlüssel können in der Anwendung eine speziellen Verwendung (engl. „use“)
  * `use="dataSource"` Interne Kennung der Datenquelle, um später die importierten Metadateneinträge aus der Datenquelle aktualisieren zu können.
  * `use="displaySummary"` wird beim Anlegen eines neuen Prozesses als Zusammenfassung auf der Registerkarte Title Record Link angezeigt.
  * `use="higherlevelIdentifier"` muss beim Holen eines Datensatzes aus einer Datenquelle vorhanden sein, um auch einen übergeordneten Datensatz zu holen.
+ * `use="mediaPartial"` Dieses Feld aktiviert das Feature um Audio- und/oder Video-Sprungmarken zu setzen. Mehr Informationen dazu finden sie unter dem Punkt [Nutzung der Medienteile](https://github.com/kitodo/kitodo-production/wiki/Verwendung-von-Audio-oder-Video#nutzung-der-medienteile-media-partials) in der Dokumentation [Verwendung von Audio oder Video](https://github.com/kitodo/kitodo-production/wiki/Verwendung-von-Audio-oder-Video) 
  * `use="processTitle"` In dieses Feld wird der generierte Autor-Titel-Schlüssel geschrieben.
  * `use="recordIdentifier"` Identifier des aus einer externen Datenquelle geholten Datensatzes, damit die importierten Metadateneinträge aus der Datenquelle später aktualisiert werden können.
  * `use="title"` Dieses Feld wird als Titel zur Bildung des Autor-Titel-Schlüssels verwendet.
