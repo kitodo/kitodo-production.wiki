@@ -16,7 +16,7 @@ Protokoll: Matthias Kissler
 * Board wartet die ersten Entwicklungsergebnisse ab, um das weitere Vorgehen zu besprechen
 
 # TOP 4 Metadatenimport für einzelne Strukturelemente
-* In Kitodo 2 vorhandenes Feature, das von Hamburg und Berlin genutzt wird (Issue)
+* In Kitodo 2 vorhandenes Feature, das von Hamburg und Berlin genutzt wird (Issue?)
 * Kerstin erkundigt sich bei Arved, ob die Umsetzung in Kitodo 3 aufwändig ist
 
 # TOP 5 Usability Metadateneditor - Sichtung der [Diskussionspunkte](https://github.com/kitodo/kitodo-production/wiki/Barcamp-2023:-Usability-Metadateneditor) vom Barcamp 2023
