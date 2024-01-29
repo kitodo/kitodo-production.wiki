@@ -2,7 +2,7 @@ Diskutierte Punkte am 8.11.2023
 
 # Strukturbaum
 * Es wird für die Anzeige der Strukturelemente im Tab des Strukturbaum vehement als Option die Kombination "Strukturtyp: Haupttitel" vermisst -  
-_Kommentar aus der Entwicklung: als [Issue](https://github.com/kitodo/kitodo-production/issues/5882) für den Entwicklungsfonds formuliert / Frage: Wie wird der Vorschlag von M. Ronge in der Diskussion für ein Durchzählen von Strukturelementen ohne Titel eingeschätzt?_
+_Kommentar aus der Entwicklung: als [Issue](https://github.com/kitodo/kitodo-production/issues/5882) für den Entwicklungsfonds formuliert / Frage: Wie wird der Vorschlag von M. Ronge in der Diskussion für ein Durchzählen von Strukturelementen ohne Titel eingeschätzt? Im Community Board zunächst kein akuter Bedarf dafür gesehen_
 
 # Paginierung
 * funktioniert nicht robust / logisch inkonsistent - _Praxis: Es ist aus Anwendersicht nicht ersichtlich, wann die Auswahlfelder sich zurücksetzen und wann nicht, dadurch entstehen häufig Fehler bei der Paginierung.
@@ -14,10 +14,10 @@ _=> allg. Kommentar aus der Entwicklung: Diese Funktion sollte auf jeden Fall gr
 
 
 # Metadatentab
-* Ergänzung von Metadatenfeldern über das Pluszeichen - -von der Entwicklung umgesetzt in ein [Issue](https://github.com/kitodo/kitodo-production/issues/5886)_
+* Ergänzung von Metadatenfeldern über das Pluszeichen - _von der Entwicklung umgesetzt in ein [Issue](https://github.com/kitodo/kitodo-production/issues/5886)_
 
 # Detailseite
-* Zoomfaktor merken - siehe auch dieses [Issue](https://github.com/kitodo/kitodo-production/issues/5796)
+* Zoomfaktor merken - siehe auch dieses [Issue](https://github.com/kitodo/kitodo-production/issues/5796) - _vor Umsetzung von Konfigurierbarkeit und/oder weiterem Button zum Zurücksetzen auf Defaultzoomstufe sollten wir noch Andrés im Issue formulierten Ansatz zum Zurücksetzen auf Default beim nächsten Vorgang diskutieren_  
 * einfaches Weiterblättern über Pfeiltasten - _Praxis: lösbar über Konfiguration von [Tastaturkürzeln](https://github.com/kitodo/kitodo-production/wiki/Tastenkombinationen-(Shortcut,-Tastenk%C3%BCrzel))_
 * Bildlaufleiste verbreitern können für mehr Überblick siehe auch letzten Punkt "Integrierte Nutzung von Galerie und Detailseite"
 * Feststellmöglichkeit für eine bestimmte Einzelseite wie Inhaltsverzeichnis - siehe auch letzten Punkt "Integrierte Nutzung von Galerie und Detailseite" _Kommentar aus der Entwicklung: Ergänzung des Kontextmenüs in Galerie und Strukturbaum für Aufruf einer Einzelseite in ein separates Browserfenster - Idee niedergelegt in [Issue](https://github.com/kitodo/kitodo-production/issues/5887)_
