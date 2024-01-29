@@ -36,7 +36,7 @@ Community Board: 14.02.2024, 15 Uhr
 ## Vorläufige Tagesordnung
 1. Reimport der Metadaten (inkl. Austausch zu möglicher gemeinsamer Finanzierung)
 2. Usability Metadateneditor - Sichtung der [Diskussionspunkte](https://github.com/kitodo/kitodo-production/wiki/Barcamp-2023:-Usability-Metadateneditor) vom Barcamp 2023 - Fortsetzung von der letzten Sitzung
-3. Vorstellung verschiedener Probleme mit 3.6 in der SBB
+3. Vorstellung verschiedener Probleme mit 3.6 in der SBB:
 a) Ein- und Ausblenden von abgeschlossenen Vorgängen  
 b) Der [Massenimport funktioniert bei uns nicht](https://github.com/kitodo/kitodo-production/issues/5341), da wir Openjdk 17 nutzen (nicht Java 11). Dieses Problem soll in künftigen Versionen behoben werden.  
 c) Es fehlt eine Meldung, wenn man sich Vorgänge ins Homeverzeichnis verlinkt hat  
