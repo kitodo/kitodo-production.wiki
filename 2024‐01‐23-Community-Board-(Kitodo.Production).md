@@ -31,7 +31,7 @@ Protokoll: Matthias Kissler
 ***
 
 ## Termine
-Community Board: 14.02.2024, 14 Uhr
+Community Board: 20.02.2024, 14 Uhr
 
 ## Vorläufige Tagesordnung
 1. Reimport der Metadaten (inkl. Austausch zu möglicher gemeinsamer Finanzierung)
