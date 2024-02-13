@@ -264,5 +264,14 @@ Script:  `action:updateImagePath`
 
 Erläuterung: Zu diesem Befehl liegen keine gesicherten Informationen vor.
 
+### importProcesses
+Sriptname: *importProcesses*
 
+Script:  `action:importProcesses indir:/path/to/directory/ project:#id template:#id [errors:/path/to/directory/]`
 
+Erläuterung: Importiert Vorgänge, die nur als Vorgangsverzeichnisse existieren, aber noch nicht, oder nicht mehr, in der Datenbank.
+
+- `indir` = Pfad zu dem Ordner, in dem die zu importierenden Vorgangsordner liegen
+- `project` = Nummer des Projektes, in dem die Vorgänge erstellt werden sollen
+- `template` = Nummer der Produktionsvorlage, auf Basis derer die Vorgänge erstellt werden sollen
+- `errors` = (optional) Pfad zu einem Ordner, in den nicht importierbare Vorgänge kopiert werden sollen. In den Vorgangsordnern wird jeweils eine Textdatei erstellt, die angibt, warum der Import nicht möglich war.
