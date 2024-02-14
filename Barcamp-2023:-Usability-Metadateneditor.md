@@ -5,7 +5,7 @@ Diskutierte Punkte am 8.11.2023
 _Kommentar aus der Entwicklung: als [Issue](https://github.com/kitodo/kitodo-production/issues/5882) für den Entwicklungsfonds formuliert / Frage: Wie wird der Vorschlag von M. Ronge in der Diskussion für ein Durchzählen von Strukturelementen ohne Titel eingeschätzt? Im Community Board zunächst kein akuter Bedarf dafür gesehen_
 
 # Paginierung
-* funktioniert nicht robust / logisch inkonsistent - _Praxis: Es ist aus Anwendersicht nicht ersichtlich, wann die Auswahlfelder sich zurücksetzen und wann nicht, dadurch entstehen häufig Fehler bei der Paginierung.
+* funktioniert nicht robust / logisch inkonsistent - _Praxis: Es ist aus Anwendersicht nicht ersichtlich, wann die Auswahlfelder sich zurücksetzen und wann nicht, dadurch entstehen häufig Fehler bei der Paginierung. - Ist das schon partiell bearbeitet durch [Issue 5853](https://github.com/kitodo/kitodo-production/issues/5853)?
 2 Scrollbalken führen bei Mausbenutzung zu Irritationen_
 * Box mit der Seitenübersicht unzureichend und gleichzeitig zu groß für den wenigen Platz- _Praxis: Im Vergleich zu Kitodo 2, ist der Abschnitt der Paginierung unter Kitodo 3 sehr gestaucht und je nach Bildschirmgröße bzw. Auflösung sehr gestaucht_
 * Als zusätzliches Feature die Paginierungsaktivität auf ein ausgewähltes Strukturelement begrenzbar zu machen (weil dieses z.B. unnummeriert ist), ohne umständlich die zugehörigen Seiten einzeln anhaken zu müssen. (Praxiskommentar aus HH: alternativ in der Galerie mit Shift Bilder markieren  => werden im Seitenfenster der Paginierung angehakt)
