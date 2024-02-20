@@ -34,8 +34,7 @@ Protokoll: Matthias Kissler
 Community Board: 20.02.2024, 14 Uhr
 
 ## Vorläufige Tagesordnung
-1. Reimport der Metadaten (inkl. Austausch zu möglicher gemeinsamer Finanzierung)
-Rückmeldung eww:
+1. Reimport der Metadaten (inkl. Austausch zu möglicher gemeinsamer Finanzierung) - bisher nur Rückmeldung eww:
 - Abfrage der Katalog-Schnittstelle und Verarbeitung der Antwort im Metadaten-Editor: 2 Tage
 - UI-Anpassungen, inkl. "Pfeil"-Interaktions-Buttons zur Auswahl alter bzw. neuer Metadaten: 2 Tage
 - Ersetzungsmechanismus, d.h. Funktionalität, die beim Klick auf "Übernehmen" die ausgewählten Metadaten in den aktuellen Vorgang einfügen: 0,5 Tage
