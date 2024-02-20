@@ -38,4 +38,4 @@ _=> allg. Kommentar aus der Entwicklung: Diese Funktion sollte auf jeden Fall gr
 * Eingabe des Fragezeichens in einem Metadatenfeld => [Issue 5819](https://github.com/kitodo/kitodo-production/issues/5819)
 
 
-
+Ergänzung André Hohmann: Hinweis auf Diskussion: [Barcamp: Usability Metadateneditor](https://github.com/kitodo/kitodo-production/discussions/5881)
