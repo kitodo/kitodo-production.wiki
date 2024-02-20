@@ -35,6 +35,14 @@ Community Board: 20.02.2024, 14 Uhr
 
 ## Vorläufige Tagesordnung
 1. Reimport der Metadaten (inkl. Austausch zu möglicher gemeinsamer Finanzierung)
+Rückmeldung eww:
+- Abfrage der Katalog-Schnittstelle und Verarbeitung der Antwort im Metadaten-Editor: 2 Tage
+- UI-Anpassungen, inkl. "Pfeil"-Interaktions-Buttons zur Auswahl alter bzw. neuer Metadaten: 2 Tage
+- Ersetzungsmechanismus, d.h. Funktionalität, die beim Klick auf "Übernehmen" die ausgewählten Metadaten in den aktuellen Vorgang einfügen: 0,5 Tage
+- Speichern des ImportConfiguration-/Catalog-Identifiers in der "process"-Tabelle: 0,5 Tage
+- Hinzufügen von ImportConfiguration/Catalog-Identifier zu bestehenden Vorgängen (als Listenfunktion): 1,5 Tage
+- Test(s): 1 Tag 
+
 2. Usability Metadateneditor - Sichtung der [Diskussionspunkte](https://github.com/kitodo/kitodo-production/wiki/Barcamp-2023:-Usability-Metadateneditor) vom Barcamp 2023 - Fortsetzung von der letzten Sitzung
 3. Vorstellung verschiedener Probleme mit 3.6 in der SBB:
 a) Ein- und Ausblenden von abgeschlossenen Vorgängen  
