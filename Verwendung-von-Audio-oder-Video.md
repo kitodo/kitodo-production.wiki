@@ -138,4 +138,6 @@ Wenn Sie eine VBR (variable Bitrate) Audiodatei verwenden, könnte es eine Diskr
 
 #### Der Browser bleibt hängen, während die Peaks generiert werden
 
-Falls es bei sehr großen Audiodateien zu Problemen kommt, die Wellenform anzuzeigen, könnte eine Anpassung vorgenommen werden, um die sogenannten Peaks der Wellenform vorab zu generieren und als Datei im Unterordner abzulegen. Diese Datei könnte dann ausgelesen und durch das JavaScript-Plugin verwendet werden. Derzeit wird dieser Mechanismus verwendet, um die dekodierte Audiodatei innerhalb des Metadateneditors zwischenzuspeichern. 
+Wenn die Datei zu groß bzw. zu lang ist kann es vorkommen, dass die Dekodierung im Browser nicht mehr stattfinden kann. Die verwendeten Ressourcen des Browser sind abhäng von dem jeweiligen System auf dem der Browser installiert ist. Ein Lösung für dieses Problem gibt es derzeit nicht aber einen möglichen Lösungsvorschlag.
+
+Falls es zu Problemen kommt die Wellenform anzuzeigen, müssten die sogenannten Peaks der Wellenform vorab generiert und als Datei im Unterordner abgelegt werden. Diese Datei könnte dann durch ein noch zu entwickelndes Feature im `Kitodo.Production` ausgelesen und durch das [JavaScript-Plugin](https://github.com/katspaugh/wavesurfer.js) verwendet werden.
