@@ -23,7 +23,7 @@ _=> allg. Kommentar aus der Entwicklung: Diese Funktion sollte auf jeden Fall gr
 * Feststellmöglichkeit für eine bestimmte Einzelseite wie Inhaltsverzeichnis - siehe auch letzten Punkt "Integrierte Nutzung von Galerie und Detailseite" _Kommentar aus der Entwicklung: Ergänzung des Kontextmenüs in Galerie und Strukturbaum für Aufruf einer Einzelseite in ein separates Browserfenster - Idee niedergelegt in [Issue 5887](https://github.com/kitodo/kitodo-production/issues/5887)_
 
 # Galerie
-* physische Seitenzahl bei den Thumbnails immer sichtbar statt nur beim Hovern - _Kommentar aus der Entwicklung: überschaubarer Aufwand - leichte Verkleinerung des Bildes für Rahmen ist hinzunehmen, da vergrößterte Ansicht des Thumbnails beim Hovern Teil des nächten Releases sein wird._
+* physische Seitenzahl bei den Thumbnails immer sichtbar statt nur beim Hovern - _Kommentar aus der Entwicklung: überschaubarer Aufwand - leichte Verkleinerung des Bildes für Rahmen ist hinzunehmen, da vergrößterte Ansicht des Thumbnails beim Hovern Teil des nächten Releases sein wird._ - _Idee niedergelegt in [Issue 5928](https://github.com/kitodo/kitodo-production/issues/5928)_
 * Verknüpfen von Seiten über verschiedene Hierachiestufen hinweg nicht möglich - _Kommentar aus der Entwicklung: Hierarchieübergreifend in der Tat im Code unterbunden => von Anwenderseite noch genauer festzulegen, was ermöglicht werden soll bzw. ob es auch auszuschließende Szenarien gibt_ , siehe [Issue 5457](https://github.com/kitodo/kitodo-production/issues/5457)
 
 # Integrierte Nutzung von Galerie und Detailseite
