@@ -128,4 +128,14 @@ Um beispielsweise Pausen für das Setzen von [Medienteilen (Media Partials)](#nu
 
 Der Browser dekodiert die gesamte Audiodatei, und mithilfe eines JavaScript-Plugins wird anschließend die Wellenform dargestellt. Oberhalb der Wellenform erscheint nun ein Slider, um in die Wellenform zu zoomen, und daneben die Option, um den Cursor beim Abspielen zentriert anzuzeigen.
 
-_Falls es bei sehr großen Audiodateien zu Problemen kommt, die Wellenform anzuzeigen, könnte eine Anpassung vorgenommen werden, um die sogenannten Peaks der Wellenform vorab zu generieren und als Datei im Unterordner abzulegen. Diese Datei könnte dann ausgelesen und durch das JavaScript-Plugin verwendet werden. Derzeit wird dieser Mechanismus verwendet, um die dekodierte Audiodatei innerhalb des Metadateneditors zwischenzuspeichern. Weitere Informationen dazu finden Sie hier: [https://github.com/katspaugh/wavesurfer.js](https://github.com/katspaugh/wavesurfer.js)_
+### Bekannte Probleme
+
+Hier finden Sie Informationen zu Problemen die während der Implementierung und Nutzung aufgefallen sind. Weitere Informationen dazu finden Sie beim Hersteller des verwendeten Plugins: [https://github.com/katspaugh/wavesurfer.js](https://github.com/katspaugh/wavesurfer.js)
+
+#### Diskrepanz zwischen Audio und der Wellenform
+
+Wenn Sie eine VBR (variable Bitrate) Audiodatei verwenden, könnte es eine Diskrepanz zwischen dem Audio und der Wellenform geben. Dies kann behoben werden, indem die Datei in CBR (konstante Bitrate) konvertiert wird.
+
+#### Der Browser bleibt hängen, während die Peaks generiert werden
+
+Falls es bei sehr großen Audiodateien zu Problemen kommt, die Wellenform anzuzeigen, könnte eine Anpassung vorgenommen werden, um die sogenannten Peaks der Wellenform vorab zu generieren und als Datei im Unterordner abzulegen. Diese Datei könnte dann ausgelesen und durch das JavaScript-Plugin verwendet werden. Derzeit wird dieser Mechanismus verwendet, um die dekodierte Audiodatei innerhalb des Metadateneditors zwischenzuspeichern. 
