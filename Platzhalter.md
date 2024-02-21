@@ -16,7 +16,7 @@ Für einige innere Werte der Software gibt es Platzhalter, die bei der Nutzung e
 | stepname | Name der Aufgabe | `(stepname)` |
 | generatorsource | Relativer Pfad vom Unterverzeichnis des Vorgangs, welches als Quelle zum Generieren von Inhalten verwendet wird | `(generatorsource)` |
 | generatorsourcepath | Absoluter Pfad vom Unterverzeichnis des Vorgangs, welches als Quelle zum Generieren von Inhalten verwendet wird | `(generatorsourcepath)` |
-| ocrdworkflowid | Relativer Pfad der Datei aus dem OCR-D Workflow-Ordner, welcher dem Vorgang der Aufgabe direkt oder indirekt (über die Produktionsvorlage) zugeordnet ist (⏳ _Aktuell noch Bestandteil des [PR #5809](https://github.com/kitodo/kitodo-production/pull/5809)_)  | `(ocrdworkflowid)` |
+| ocrdworkflowid | Relativer Pfad der Datei aus dem OCR-D Workflow-Ordner, welcher dem Vorgang der Aufgabe direkt oder indirekt (über die Produktionsvorlage) zugeordnet ist | `(ocrdworkflowid)` |
 | filename | Dateiname einer Mediendatei<br/>ℹ️ _Nur in der Konfiguration von Mets-Pfaden verfügbar_   | `(filename)`  |
 | basename | Dateiname einer Mediendatei ohne Suffix<br/>ℹ️ _Nur in der Konfiguration von Mets-Pfaden verfügbar_ | `(basename)`  |
 | relativepath | Relativer Pfad einer Mediendatei<br/>ℹ️ _Nur in der Konfiguration von Mets-Pfaden verfügbar_  | `(relativepath)`  |
