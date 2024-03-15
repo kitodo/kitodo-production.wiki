@@ -96,7 +96,7 @@ In diesem Abschnitt werden Informationen zu administrativen Aufgaben verzeichnet
 
 [Benutzerkonfiguration](https://github.com/kitodo/kitodo-production/wiki/Benutzerkonfiguration)
 
-[GoobiScript](https://github.com/kitodo/kitodo-production/wiki/GoobiScript)
+[GoobiScript](https://github.com/kitodo/kitodo-production/wiki/KitodoScript)
 
 [Löschen von Vorgängen](https://github.com/kitodo/kitodo-production/wiki/L%C3%B6schen-von-Vorg%C3%A4ngen)
 
