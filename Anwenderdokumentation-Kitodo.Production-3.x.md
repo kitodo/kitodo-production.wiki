@@ -139,6 +139,7 @@ Berechtigungen und Rollen
 * [Berechtigungen](https://github.com/kitodo/kitodo-production/wiki/Berechtigungen)
 * [Rechte (Berechtigungen) und Rollen](https://github.com/kitodo/kitodo-production/wiki/Rechte-(Berechtigungen)-und-Rollen)
 * [SLUB Dresden Rollen](https://github.com/kitodo/kitodo-production/wiki/SLUB-Dresden-Rollen)
+* [SUB Hamburg Rollen](https://github.com/kitodo/kitodo-production/wiki/SUB-Hamburg-Rollen)
 
 [Regelsatz 3.x](https://github.com/kitodo/kitodo-production/wiki/Regelsatz-3.x)
 
