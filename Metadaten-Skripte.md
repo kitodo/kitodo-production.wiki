@@ -34,7 +34,7 @@ Mit dem Skript `action:deleteData` werden Metadaten mit den jeweiligen Werten ge
 
 
 # action:overwriteData 
-Mit dem Skript `action:deleteData` werden Metadaten mit den jeweiligen Werten überschrieben. 
+Mit dem Skript `action:overwriteData` werden Metadaten mit den jeweiligen Werten überschrieben. 
 
 `action:overwriteData key:titleDocMain "value:neuerTitel"`	
 * in das Metadatum mit dem key "titleDocMain" wird der vorhandene Wert mit "neuer Titel" überschrieben
