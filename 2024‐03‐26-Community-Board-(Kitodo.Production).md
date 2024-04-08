@@ -19,10 +19,10 @@ Protokoll: André Hohmann
     * Der aktive Austausch (Demonstration und Diskussion der “Mängel”) wird bevorzugt
 * Ergebnisse
      * Struktur:
-       * _Einleitung_: Vorstellung [Metadata editor improvement - Bundle](https://github.com/kitodo/kitodo-production/issues/5935)
+       * _Einleitung_: Vorstellung [Metadata editor improvement - Bundle](https://github.com/kitodo/kitodo-production/issues/5935) (Moderation: Kerstin Wendt)
        * _Impuls_: Vorstellung der Herausforderungen für die Implementierung eines “Zurück-Buttons”, der häufig gewünscht wird
-       * _Hauptteil_: Vorstellung und Diskussion der beiden am dringlichsten bewerteten “Mängel” des Metadateneditors je teilnehmender Einrichtung
-          * Wenn möglich, Einschätzungen von Entwicklern, um die technischen Aufwände zu erläutern 
+       * _Hauptteil_: Vorstellung und Diskussion der beiden am dringlichsten bewerteten “Mängel” des Metadateneditors je teilnehmender Einrichtung (Moderation: André Hohmann)
+          * Wenn möglich, Einschätzungen von Entwicklern, um die technischen Aufwände zu erläutern
        * _Schluss_: Gegebenenfalls ein grobes Feedback oder Einschätzung der Priorisierung der “Mängel”, zum Beispiel, ob eine Einigung auf die “important three” möglich ist
      * Auswertung/Priorisierung: 
        * Eine Auswertung nach dem Community Treffen ist notwendig, weil die Inhalte der Diskussion aufgearbeitet werden müssen
