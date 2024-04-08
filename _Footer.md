@@ -1,1 +1,1 @@
- 
+Allgemeine Informationen zum [Community Board (Kitodo.Production)](https://github.com/kitodo/kitodo-production/wiki/Community-Board-(Kitodo.Production)). 
