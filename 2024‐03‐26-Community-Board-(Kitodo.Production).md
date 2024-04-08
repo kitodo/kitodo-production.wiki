@@ -1,4 +1,4 @@
-Teilnehmende: Christoph Bartmann, André Hohmann, Matthias Kissler, Nils Reichert, Kerstin Wendt, Lole Westedt
+Teilnehmende: Christoph Bartmann, André Hohmann, Matthias Kissler, Anja Piller, Nils Reichert, Kerstin Wendt, Lole Westedt
 
 Protokoll: André Hohmann
 
