@@ -38,3 +38,4 @@ Das Community Board für Kitodo.Production besteht aus Kitodo-Anwender:innen unt
 * [2023-12-11 Community Board (Kitodo.Production)](https://github.com/kitodo/kitodo-production/wiki/2023%E2%80%9012%E2%80%9011-Community-Board-(Kitodo.Production))
 * [2024-01-23 Community Board (Kitodo.Production)](https://github.com/kitodo/kitodo-production/wiki/2024%E2%80%9001%E2%80%9023-Community-Board-(Kitodo.Production))
 * [2024-02-20 Community Board (Kitodo.Production)](https://github.com/kitodo/kitodo-production/wiki/2024%E2%80%9002%E2%80%9020-Community-Board-(Kitodo.Production))
+* [2024‐03‐26 Community Board (Kitodo.Production))](https://github.com/kitodo/kitodo-production/wiki/2024%E2%80%9003%E2%80%9026-Community-Board-(Kitodo.Production))
