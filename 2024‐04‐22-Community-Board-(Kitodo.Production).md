@@ -26,7 +26,11 @@ Protokoll: Anja Piller
 * wichtige Bugs und gute Ideen für weitere Entwicklungen
 * Metadateneditor-Bundle für den Entwicklungsfond war gut zusammengestellt und hat die wichtigsten Probleme abgedeckt
  * berichtete Probleme: s. Protokoll Community-Treffen
+Anmerkungen zu den berichteten Problemen
+TU Berlin
  * Treffen mit der TU Berlin um den konkreten Anwendungsfall zu besprechen
+UB Erlangen-Nürnberg
+ * 
  * todo: Einrichtungen legen Tickets für die gemeldeten Bugs an  
 
 # TOP 3 Organisatorisches
