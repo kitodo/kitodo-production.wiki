@@ -9,7 +9,7 @@ Protokoll: Anja Piller
  * mehrere Einrichtungen betroffen
  * beschriebener Workaround im Ticket funktioniert, aber default-Regelsatz und Doku sollten angepasst werden
  * grundsätzliche Frage: sind Metadaten an physischen Elementen nötig? 
- * Anwendungszenarien scheinen eher ein Sonderfall zu sein und das DFG-Anwendungsprofil nutzt nur Metadten an Strukturelementen
+ * Anwendungszenarien scheinen eher ein Sonderfall zu sein und das DFG-Anwendungsprofil nutzt nur Metadaten an Strukturelementen
  * wahrscheinlich eher ein Rest aus Kitodo 2
  * todo: Diskusssion Sonderfall Metadaten an phys. Elementen oder default-Einstellung
 
