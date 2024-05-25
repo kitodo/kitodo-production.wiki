@@ -4,7 +4,7 @@ Protokoll: Anja Piller
 
 # TOP 1 Aktuelle Fragen in GitHub
 
- * Issue [#6024](https://github.com/kitodo/kitodo-production/issues/6024) - “processTitle”
+ Issue [#6024](https://github.com/kitodo/kitodo-production/issues/6024) - “processTitle”
  * https://github.com/kitodo/kitodo-production/issues/6024
  * mehrere Einrichtungen betroffen
  * beschriebener Workaround im Ticket funktioniert, aber default-Regelsatz und Doku sollten angepasst werden
@@ -13,7 +13,7 @@ Protokoll: Anja Piller
  * wahrscheinlich eher ein Rest aus Kitodo 2
  * todo: Diskusssion Sonderfall Metadaten an phys. Elementen oder default-Einstellung
 
- * Issue [#6024](https://github.com/kitodo/kitodo-production/issues/5927) - Bilder von der Galerie in den Strukturbaum verschieben
+ Issue [#6024](https://github.com/kitodo/kitodo-production/issues/5927) - Bilder von der Galerie in den Strukturbaum verschieben
  * war Teil des Metadateneditor-Tickets für den Entwicklungsfond (#5935)
  * ist problematisch in der Umsetzung
  * Ergebnis der Diskusssion: zunächst andere Teile des bundles bereinigen und dieses Ticket evtl. als separate Ausschreibung danach bearbeiten lassen
