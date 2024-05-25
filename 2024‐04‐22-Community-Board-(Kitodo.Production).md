@@ -7,8 +7,8 @@ Protokoll: Anja Piller
  * Issue [#6024](https://github.com/kitodo/kitodo-production/issues/6024) - “processTitle”
  * https://github.com/kitodo/kitodo-production/issues/6024
  * mehrere Einrichtungen betroffen
- * beschriebener Workaround im Ticket funktioniert, aber default-Regelsatz und Doku sollte angepasst werden
- * grundsätzliche Frage: Sind Metadaten an physischen Elementen nötig? 
+ * beschriebener Workaround im Ticket funktioniert, aber default-Regelsatz und Doku sollten angepasst werden
+ * grundsätzliche Frage: sind Metadaten an physischen Elementen nötig? 
  * Anwendungszenarien scheinen eher ein Sonderfall zu sein und das DFG-Anwendungsprofil nutzt nur Metadten an Strukturelementen
  * wahrscheinlich eher ein Rest aus Kitodo 2
  * todo: Diskusssion Sonderfall Metadaten an phys. Elementen oder default-Einstellung
