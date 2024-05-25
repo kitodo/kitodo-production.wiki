@@ -18,8 +18,6 @@ Protokoll: Anja Piller
  * ist problematisch in der Umsetzung
  * Ergebnis der Diskusssion: zunächst andere Teile des bundles bereinigen und dieses Ticket evtl. als separate Ausschreibung danach bearbeiten lassen
 
-
-
 # TOP 2 Auswertung Community Treffen am 19.04.24
 
 * hohe Teilnehmerzahl
@@ -36,7 +34,13 @@ ULB Sachsen-Anhalt
 * default-Einstellung für Paginierung etc. in der Benutzerconfig einstellbar
 * Löschen der Metadatendaten durch falsche Enter-Taste - bereits im Release 3.6.3 behoben
 SBB-PK
- * todo: Einrichtungen legen Tickets für die gemeldeten Bugs an  
+* Umspringen bei Auswahl in der Paginierung -Bug
+* GND-Import
+USB Köln
+* hierarchische Strukturen bzw. mehrere Strukturelemente gleichzeitig verschieben - Vorschläge und Fallstricke sammeln und Konzept überlegen - separate Diskussion
+
+
+  * todo: Einrichtungen legen Tickets für die gemeldeten Bugs an  
 
 # TOP 3 Organisatorisches
  * Vorstellung CB nach einem Jahr auf der Mitgliederversammlung - Besprechung beim nächsten Treffen
