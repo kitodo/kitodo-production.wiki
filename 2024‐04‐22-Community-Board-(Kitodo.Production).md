@@ -24,18 +24,24 @@ Protokoll: Anja Piller
 * wichtige Bugs und gute Ideen für weitere Entwicklungen
 * Metadateneditor-Bundle für den Entwicklungsfond war gut zusammengestellt und hat die wichtigsten Probleme abgedeckt
  * berichtete Probleme: s. Protokoll Community-Treffen
+
 Anmerkungen zu den berichteten Problemen
+
 TU Berlin
  * Treffen mit der TU Berlin um den konkreten Anwendungsfall zu besprechen
+
 UB Erlangen-Nürnberg
  * Paginierung mit einem Klick sichtbar- evtl. noch einmal separates Gespräch ob Paginierung evtl. als extra-Reiter in Kitodo 
  * multiline Metadaten-Sinnvolle Erweiterung, wahrscheinlich wenig Aufwand
+
 ULB Sachsen-Anhalt
 * default-Einstellung für Paginierung etc. in der Benutzerconfig einstellbar
 * Löschen der Metadatendaten durch falsche Enter-Taste - bereits im Release 3.6.3 behoben
+
 SBB-PK
 * Umspringen bei Auswahl in der Paginierung -Bug
 * GND-Import
+
 USB Köln
 * hierarchische Strukturen bzw. mehrere Strukturelemente gleichzeitig verschieben - Vorschläge und Fallstricke sammeln und Konzept überlegen - separate Diskussion
 
