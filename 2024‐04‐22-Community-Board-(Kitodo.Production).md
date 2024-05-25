@@ -46,7 +46,7 @@ USB Köln
 * hierarchische Strukturen bzw. mehrere Strukturelemente gleichzeitig verschieben - Vorschläge und Fallstricke sammeln und Konzept überlegen - separate Diskussion
 
 
-* todo: Einrichtungen legen Tickets für die gemeldeten Bugs an  
+* todo: Einrichtungen legen Tickets für die gemeldeten Bugs/Features... an  
 
 # TOP 3 Organisatorisches
  * Vorstellung CB nach einem Jahr auf der Mitgliederversammlung - Besprechung beim nächsten Treffen
