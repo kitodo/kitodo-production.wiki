@@ -11,5 +11,5 @@ Es ist default was ist Sonderfall?
 
 # TOP 3 Bericht vom Treffen mit der TU Berlin
 # TOP 4 Bericht CB auf der Mitgliederversammlung
-# TOP 5 Orgnaisatorisches
+# TOP 5 Organisatorisches
 
