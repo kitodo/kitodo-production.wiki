@@ -20,7 +20,7 @@ Neuer Termin ?
  Issue [#6024](https://github.com/kitodo/kitodo-production/issues/6024) - “processTitle”
 
 Es ist default was ist Sonderfall?
-Page - Metadaten lieber Ohne 
+- Page Metadaten lieber Ohne 
     - kann man mit <restriction division="page" unspecified="forbidden"> und <setting key="ORDERLABEL" excluded="true"/> korrigieren
     - PAGE, PhySeq sollte Bestandteil des Regelsatzes sein sonst komisches Verhalten
     - Zukünftig Regelsatz-Überprüfung meldet fehlen Defaults (PAGE usw. )
@@ -35,10 +35,10 @@ Kitodo2 kann mehr Kitodo3
     - Es gibt keine einfache Lösung wurde weiter gemeldet
 
 # TOP 4 Bericht CB auf der Mitgliederversammlung
-    Kerstin übernimmt den Part in der MV
-      - Bundel im Entwicklung
-      - Metadaten-editor Ausschreibung
-      - keine Erweiterung des Gremiums
+- Kerstin übernimmt den Part in der MV
+- Bundel im Entwicklung
+- Metadaten-editor Ausschreibung
+- keine Erweiterung des Gremiums
 - OCR-D mit Kitodo auf Tagesordnung
 # TOP 5 Organisatorisches
 Kitodo-Praxis-Treffen vor November Nils klärt das mit Vorstand
