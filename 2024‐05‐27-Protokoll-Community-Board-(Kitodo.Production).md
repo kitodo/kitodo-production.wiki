@@ -35,7 +35,7 @@ Kitodo2 kann mehr Kitodo3
     - Es gibt keine einfache Lösung wurde weiter gemeldet
 
 # TOP 4 Bericht CB auf der Mitgliederversammlung
-    - Kerstin übernimmt den Part in der MV
+    Kerstin übernimmt den Part in der MV
       - Bundel im Entwicklung
       - Metadaten-editor Ausschreibung
       - keine Erweiterung des Gremiums
