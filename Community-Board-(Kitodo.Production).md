@@ -25,7 +25,7 @@ Das Community Board für Kitodo.Production besteht aus Kitodo-Anwender:innen unt
 **Treffen**
 * [2023‐10‐16 ‐ Programm Community Treffen](https://github.com/kitodo/kitodo-production/wiki/2023%E2%80%9010%E2%80%9016-%E2%80%90-Programm-Community-Treffen-(Kitodo.Production))
 * [2023-10-16 Community-Treffen - Ergebnisprotokoll](https://github.com/kitodo/kitodo-production/wiki/23%E2%80%9010%E2%80%9016-%E2%80%90Community%E2%80%90Treffen%E2%80%90Ergebnisprotokoll)
-
+* [2024-04-19 Community-Treffen - Protokoll](https://docs.google.com/document/d/1_PZPObWGteCetP3rGugno7v6xM3Y-xqCfD0tlshAMDA/edit#heading=h.dg085fkhcfj6)
 
 **Protokolle**
 
