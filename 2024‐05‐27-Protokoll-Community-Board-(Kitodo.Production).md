@@ -19,6 +19,8 @@ https://docs.google.com/document/d/1_PZPObWGteCetP3rGugno7v6xM3Y-xqCfD0tlshAMDA/
 
  Issue [#6024](https://github.com/kitodo/kitodo-production/issues/6024) - “processTitle”
 
+Grundsätzliche Diskussion: https://github.com/kitodo/kitodo-production/discussions/6094
+
 Es ist default. Was ist Sonderfall?
 - Division PAGE lieber ohne Metadaten 
     - kann man mit <restriction division="page" unspecified="forbidden"> und <setting key="ORDERLABEL" excluded="true"/> korrigieren
