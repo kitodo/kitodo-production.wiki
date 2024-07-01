@@ -49,5 +49,4 @@ Kitodo 2 kann mehr als Kitodo 3
 # Tagesordnung: Treffen am 01.07.2024
 - Hibernate Search
 - Dresden: Beauftragung weiterer Metadateneditorverbesserungen
-- SBB: Mehrere Ov-Sätze eines Ob-Ankers lassen sich nicht anlegen
 - Sonstiges
