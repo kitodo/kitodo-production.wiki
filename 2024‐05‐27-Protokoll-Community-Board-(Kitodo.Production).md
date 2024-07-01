@@ -51,4 +51,5 @@ Kitodo 2 kann mehr als Kitodo 3
 - Dresden: Beauftragung weiterer Metadateneditorverbesserungen
 - SBB: Mehrere v-Stufen einer b-Stufe anlegen funktioniert nicht bzw. führt zu Fehlermeldung (mit unspecified: forbidden):„Sie können den Vorgang nicht mit diesem Titelsatz verknüpfen, da der ausgewählte DocType an keiner Stelle als Kind erlaubt ist“. 
 Nimmt man unspecified: forbidden aus dem Regelsatz raus, lassen sich die v-Stufen zwar anlegen, aber es sind beliebige Metadaten / Strukturdatentypen verfügbar.
+Lösungsvorschläge? Ähnliches Problem: https://github.com/kitodo/kitodo-production/issues/5596
 - Sonstiges
