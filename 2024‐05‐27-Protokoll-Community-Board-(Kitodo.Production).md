@@ -49,4 +49,6 @@ Kitodo 2 kann mehr als Kitodo 3
 # Tagesordnung: Treffen am 01.07.2024
 - Hibernate Search
 - Dresden: Beauftragung weiterer Metadateneditorverbesserungen
+- SBB: Mehrere v-Stufen einer b-Stufe anlegen funktioniert nicht bzw. führt zu Fehlermeldung (mit unspecified: forbidden):„Sie können den Vorgang nicht mit diesem Titelsatz verknüpfen, da der ausgewählte DocType an keiner Stelle als Kind erlaubt ist“. 
+Nimmt man unspecified: forbidden aus dem Regelsatz raus, lassen sich die v-Stufen zwar anlegen, aber es sind beliebige Metadaten / Strukturdatentypen verfügbar.
 - Sonstiges
