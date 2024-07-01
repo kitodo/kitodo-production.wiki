@@ -46,3 +46,6 @@ Kitodo 2 kann mehr als Kitodo 3
 - Kitodo-Praxis-Treffen vor November Nils klärt das mit Vorstand
 - Termin Community Board Termin 01.07.2024 14:00 - 15:30
 
+# Tagesordnung: Treffen am 01.07.2024
+- Hibernate Search
+- Dresden: Beauftragung weiterer Metadateneditorverbesserungen
