@@ -13,7 +13,7 @@ Protokoll: Christoph Bartmann
 - Es gibt eine erste testbare Version der "Hibernate Search"-Entwicklung
 - Die im Rahmen der Entwicklung aufgetauchte Frage nach einer nur auf Basis der Datenbank lauffähigen Variante von Kitodo Production wurde entschieden. Kitodo benötigt im Betrieb (u.a. insbesondere für die Suche nach der Überordnung) immer zwingend einen Suchindex. Große Teile der Anwendung werden allerdings vom Index auf die Datenbank umgestellt. Aus Sicht der Anwender soll sich (ausgenommen die Metadatensuche) nichts ändern.
 - Das Community Board wartet eine erste lauffähige Version auf Grundlage der vereinbarten technischen Architektur ab (https://github.com/kitodo/kitodo-production/discussions/6095#discussioncomment-9763461)
-- Im Anschluss wird ein gemeinsames Treffen mit den Entwicklern zur Umsetzung der Metadatensuche vereinbart. In einem gesonderten Dokument werden durch das Community Board Anforderungen der Häuser an die Metadatensuche gesammelt. 
+- Im Anschluss wird ein gemeinsames Treffen mit den Entwicklern zur Umsetzung der Metadatensuche angestrebt. In einem gesonderten Dokument werden durch das Community Board Anforderungen der Häuser an die Metadatensuche gesammelt. 
 
 # TOP3 Weitere Usability-Fragen
 
