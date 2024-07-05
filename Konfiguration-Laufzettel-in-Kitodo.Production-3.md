@@ -1,7 +1,7 @@
 # Einleitung
 In Kitodo.Production 3 können die Metadaten des Regelsatzes für die Konfiguration des Laufzettels ausgewertet werden. In Kitodo.Production 2 konnten nur die Werkstückeigenschaften, Vorlageneigenschaften und weitere Werte aus der Datenbank ausgewertet werden.
 
-Dies unter anderem möglich wegen [Support output of metadata in docket creation](https://github.com/kitodo/kitodo-production/pull/4968)
+Dies wird unter anderem durch [Support output of metadata in docket creation](https://github.com/kitodo/kitodo-production/pull/4968) unterstützt. 
 
 Hinsichtlich einer möglichen [Ablösung der Werkstückeigenschaften und der Vorlageneigenschaften](https://github.com/kitodo/kitodo-production/issues/4317)  ist dies eine wichtige Funktionalität. Im Folgenden wird die grundlegende Konfiguration skizziert. 
 
