@@ -8,6 +8,8 @@ Es gibt zwei Möglichkeiten, den Druck von Laufzetteln in Kitodo.Production ausz
 
 
 # Konfiguration
+**Vergleiche auch [Konfiguration Laufzettel in Kitodo.Production 3](https://github.com/kitodo/kitodo-production/wiki/Konfiguration-Laufzettel-in-Kitodo.Production-3)**
+
 Das Layout oder die Inhalte des Laufzettels kann in Kitodo.Production jedoch nicht bearbeitet werden. Die Laufzettelvorlagen werden im Hintergrund gespeichert und können in Kitodo.Production unter dem Menüpunkt Laufzettel angezeigt werden:
 
 ![](images/Laufzettel1.jpg)
