@@ -3,7 +3,9 @@ In Kitodo.Production 3 können die Metadaten des Regelsatzes für die Konfigurat
 
 Dies wird unter anderem durch [Support output of metadata in docket creation](https://github.com/kitodo/kitodo-production/pull/4968) unterstützt. 
 
-Hinsichtlich einer möglichen [Ablösung der Werkstückeigenschaften und der Vorlageneigenschaften](https://github.com/kitodo/kitodo-production/issues/4317)  ist dies eine wichtige Funktionalität. Im Folgenden wird die grundlegende Konfiguration skizziert. 
+Hinsichtlich einer möglichen [Ablösung der Werkstückeigenschaften und der Vorlageneigenschaften](https://github.com/kitodo/kitodo-production/issues/4317)  ist dies eine wichtige Funktionalität. Es können zudem unvollständige Laufzettel durch [Search - Missing properties for processes of newspaper issues and periodical volumes](https://github.com/kitodo/kitodo-production/issues/5707) vermieden werden. 
+
+Im Folgenden wird die grundlegende Konfiguration skizziert. 
 
 # Konfigurationsdateien
 Es müssen zwei Konfigurationsdateien berücksichtigt werden: 
