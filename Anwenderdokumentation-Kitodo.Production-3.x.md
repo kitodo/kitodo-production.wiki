@@ -109,6 +109,7 @@ Metadateneditor Allgemein
 
 [Korrekturmeldungen (aus)lösen](https://github.com/kitodo/kitodo-production/wiki/Korrekturmeldungen-auslösen)
 
+
 # 4. Administrative Aufgaben, Konfiguration und Eigenschaften
 In diesem Abschnitt werden Informationen zu administrativen Aufgaben verzeichnet. Dies betrifft Funktionen, die über die reinen Anwenderfunktionen wie das Anlegen der Vorgänge und das Bearbeiten der Metadaten hinausgehen, jedoch nicht unbedingt von der IT betreut werden müssen. Es kann sogar von Vorteil sein, wenn eine Person aus dem Anwenderbereich einige dieser Aufgaben übernimmt. Dazu zählen zum Beispiel die Nutzeradministration und das Ausführen einiger Scripte. Die Aufgabenzuweisung obliegt natürlich jeder Einrichtung. Hier werden auch Hinweise aufgeführt, die durch die praktische Arbeit mit Kitodo.Production entstanden sind.
 
@@ -125,8 +126,24 @@ In diesem Abschnitt werden Informationen zu administrativen Aufgaben verzeichnet
 
 [Benutzerkonfiguration](https://github.com/kitodo/kitodo-production/wiki/Benutzerkonfiguration_3x)
 
-[KitodoScript](https://github.com/kitodo/kitodo-production/wiki/KitodoScript_3x)-->
+[KitodoScript](https://github.com/kitodo/kitodo-production/wiki/KitodoScript_3x)
 
+[Scriptschritte](https://github.com/kitodo/kitodo-production/wiki/Metadaten-Skripte)-->
+
+## Berechtigungen und Rollen
+
+* [Berechtigungen](https://github.com/kitodo/kitodo-production/wiki/Berechtigungen)
+* [Rechte (Berechtigungen) und Rollen](https://github.com/kitodo/kitodo-production/wiki/Rechte-(Berechtigungen)-und-Rollen)
+* [SLUB Dresden Rollen](https://github.com/kitodo/kitodo-production/wiki/SLUB-Dresden-Rollen)
+* [SUB Hamburg Rollen](https://github.com/kitodo/kitodo-production/wiki/SUB-Hamburg-Rollen)
+
+## Konfigurationsdateien
+
+* [Regelsatz 3.x](https://github.com/kitodo/kitodo-production/wiki/Regelsatz-3.x)
+* [Konfiguration Laufzettel in Kitodo.Production 3](https://github.com/kitodo/kitodo-production/wiki/Konfiguration-Laufzettel-in-Kitodo.Production-3)
+* [Workflow-Editor](https://github.com/kitodo/kitodo-production/wiki/Workflow-Editor)
+
+## Weitere Informationen
 
 [Anzeige der Aufgabeneigenschaften](https://github.com/kitodo/kitodo-production/wiki/Anzeige-der-Aufgabeneigenschaften)
 
@@ -134,25 +151,8 @@ In diesem Abschnitt werden Informationen zu administrativen Aufgaben verzeichnet
 
 [Metadaten Skripte](https://github.com/kitodo/kitodo-production/wiki/Metadaten-Skripte)
 
-Berechtigungen und Rollen
-
-* [Berechtigungen](https://github.com/kitodo/kitodo-production/wiki/Berechtigungen)
-* [Rechte (Berechtigungen) und Rollen](https://github.com/kitodo/kitodo-production/wiki/Rechte-(Berechtigungen)-und-Rollen)
-* [SLUB Dresden Rollen](https://github.com/kitodo/kitodo-production/wiki/SLUB-Dresden-Rollen)
-* [SUB Hamburg Rollen](https://github.com/kitodo/kitodo-production/wiki/SUB-Hamburg-Rollen)
-
-Konfigurationsdateien
-
-* [Regelsatz 3.x](https://github.com/kitodo/kitodo-production/wiki/Regelsatz-3.x)
-* [Konfiguration Laufzettel in Kitodo.Production 3](https://github.com/kitodo/kitodo-production/wiki/Konfiguration-Laufzettel-in-Kitodo.Production-3)
-
 [Tastenkombinationen (Shortcut, Tastenkürzel)](https://github.com/kitodo/kitodo-production/wiki/Tastenkombinationen-(Shortcut,-Tastenk%C3%BCrzel))
 
 [Vorgänge löschen](https://github.com/kitodo/kitodo-production/wiki/Vorgänge-löschen)
 
-[Workflow-Editor](https://github.com/kitodo/kitodo-production/wiki/Workflow-Editor)
 
-
-
-<!-- [Scriptschritte](https://github.com/kitodo/kitodo-production/wiki/Metadaten-Skripte)
--->
