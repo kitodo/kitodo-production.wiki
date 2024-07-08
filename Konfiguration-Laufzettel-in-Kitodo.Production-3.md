@@ -57,4 +57,8 @@ Im folgenden Beispiel wird Signatur als Beispiel angewendet. Das XSLT kann in je
 ...
 ```
 
+# Weitere Informationen
+Wenn die Werkstückeigenschaften und der Vorlageneigenschaften weiterhin ausgewertet werden sollen, sind diese mit folgenden Pfaden erreichbar: 
+* Werkstückeigenschaften: `kitodo:digitalDocuments/kitodo:digitalDocument/kitodo:properties/kitodo:property`
+* Vorlageneigenschaften: `kitodo:originals/kitodo:original/kitodo:properties/kitodo:property`
 
