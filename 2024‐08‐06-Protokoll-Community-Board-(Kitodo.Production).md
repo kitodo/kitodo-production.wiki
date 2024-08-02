@@ -6,7 +6,7 @@ Protokoll: Kerstin Wendt
 - Kommt Vergabe der SLUB Dresden für weitere Verbesserungen im ME zustande?
 - Info zur Vergabe für den Entwicklungsfonds für das Metadateneditorbundle
 - Eine Koordinierung neuer Bug-Fixes mit dem beauftragten Update von Primefaces (https://github.com/kitodo/kitodo-production/issues/5528) ist notwendig - Infos zum Status dieser Arbeiten bekannt?
-- Was bleibt übrig an Punkten vom letzten Community-Treffen? Fortsetzung des Diskurses sinnvoll?
+- Was bleibt übrig an Punkten vom letzten Community-Treffen? Fortsetzung des Diskurses beim Praxistreffen? (Themen zusammen mit Entwickler:innen: Paginierungseditor / umständliches Platzschaffen im ME / Hierarchie in der Galerie) (Sichtung in diesem Kreis zum Community-Treffen am [27.05.2024](https://github.com/kitodo/kitodo-production/wiki/2024%E2%80%9005%E2%80%9027-Protokoll-Community-Board-(Kitodo.Production)))
 
 # TOP 2 Hibernate Search
 
