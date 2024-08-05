@@ -19,10 +19,6 @@ Beim Anlegen eines neuen Laufzettels kann in Kitodo.Production nur dessen Benenn
 Nach der [Installationsanleitung](https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung-f%C3%BCr-Kitodo.Production-1.10) befindet sich die Datei (oder die Dateien) in dem in *goobi_config.properties* angegebene *xsltFolder*. 
 Eine Beispiel-Datei findet sich unter: [https://github.com/kitodo/kitodo-production/blob/1.11.x/Goobi/config/docket.xsl](https://github.com/kitodo/kitodo-production/blob/1.11.x/Goobi/config/docket.xsl). 
 
-Weitere Informationen befinden sich auf der Seite: [Anpassungen in der docket.xsl](https://github.com/kitodo/kitodo-production/wiki/Anpassungen-in-der-docket.xsl)
-
-
-
 
 # Anwendungsbeispiele
 
