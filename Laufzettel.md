@@ -26,7 +26,7 @@ In der Goobi-Mailing-Liste gibt es einen Thread zu diesem Thema: https://maillis
 # Anwendungsbeispiele
 
 Die folgenden Informationen wurden dem folgenden Listen-Thread entnommen: 
-https://maillist.slub-dresden.de/pipermail/kitodo-community/2017-January/subject.html#23 
+https://maillist.slub-dresden.de/mailman3/hyperkitty/list/kitodo-community@kitodo.org/thread/W4KDNM2FJFCP6TKAOROBA323CHS2BQLU/
 
 ## SLUB 
 In der SLUB werden folgende Felder aus den [Vorlageneigenschaften](https://github.com/kitodo/kitodo-production/wiki/Vorgangsdetails---Physische-Vorlagen) genutzt: 
@@ -39,7 +39,7 @@ In der SLUB werden folgende Felder aus den [Vorlageneigenschaften](https://githu
 * Signatur 
 * Barcode mit Vorgangstitel 
 
-Siehe: https://maillist.slub-dresden.de/pipermail/kitodo-community/2017-January/000023.html
+Siehe: https://maillist.slub-dresden.de/mailman3/hyperkitty/list/kitodo-community@kitodo.org/message/W4KDNM2FJFCP6TKAOROBA323CHS2BQLU/
 
 ## Zeutschel 
 Für Zeutschel sind folgende Angaben zwingend notwendig: 
@@ -57,7 +57,7 @@ zu können einen nützliche Erweiterung.
 * Der Durchgriff auf die Metadaten wäre eine nützliche,
 aber keine zwingende Erweiterung."
 
-Siehe: https://maillist.slub-dresden.de/pipermail/kitodo-community/2017-January/000026.html
+Siehe: https://maillist.slub-dresden.de/mailman3/hyperkitty/list/kitodo-community@kitodo.org/message/AK4JLE5NZK2KD32NLJ4FGGQZJZVVDH54/
 
 ## UB Mannheim
 Genutzt wird bereits: 
@@ -79,7 +79,7 @@ Gewünscht ist:
 * Angaben über den Öffnungswinkel beim Scannen 
 * Allgemeine Vermerke zum Scannen
 
-Siehe: https://maillist.slub-dresden.de/pipermail/kitodo-community/2017-January/000029.html
+Siehe: https://maillist.slub-dresden.de/mailman3/hyperkitty/list/kitodo-community@kitodo.org/message/LT7UYAIUYGZAF5R2TRY6F7G2JYDFO2QR/
 
 
 ## UB Leipzig
@@ -95,3 +95,5 @@ In der UB Leipzig werden folgende Felder aus den [Vorlageneigenschaften](https:/
 
 # Weitere Informationen
 * Tutorial: [Vorgänge anlegen](https://github.com/kitodo/kitodo-tutorials/blob/master/kitodo2/05_vorgaenge-anlegen.md)
+
+
