@@ -19,14 +19,15 @@ Beim Anlegen eines neuen Laufzettels kann in Kitodo.Production nur dessen Benenn
 Nach der [Installationsanleitung](https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung-f%C3%BCr-Kitodo.Production-1.10) befindet sich die Datei (oder die Dateien) in dem in *goobi_config.properties* angegebene *xsltFolder*. 
 Eine Beispiel-Datei findet sich unter: [https://github.com/kitodo/kitodo-production/blob/1.11.x/Goobi/config/docket.xsl](https://github.com/kitodo/kitodo-production/blob/1.11.x/Goobi/config/docket.xsl). 
 
-![](images/Laufzettel2.jpg)
+Weitere Informationen befinden sich auf der Seite: [Anpassungen in der docket.xsl](https://github.com/kitodo/kitodo-production/wiki/Anpassungen-in-der-docket.xsl)
 
-In der Goobi-Mailing-Liste gibt es einen Thread zu diesem Thema: https://maillist.slub-dresden.de/pipermail/goobi-community/Week-of-Mon-20130923/000310.html. 
+
+
 
 # Anwendungsbeispiele
 
 Die folgenden Informationen wurden dem folgenden Listen-Thread entnommen: 
-https://maillist.slub-dresden.de/mailman3/hyperkitty/list/kitodo-community@kitodo.org/thread/W4KDNM2FJFCP6TKAOROBA323CHS2BQLU/
+[Angaben auf dem Laufzettel in Kitodo.Production](https://maillist.slub-dresden.de/mailman3/hyperkitty/list/kitodo-community@kitodo.org/thread/W4KDNM2FJFCP6TKAOROBA323CHS2BQLU/)
 
 ## SLUB 
 In der SLUB werden folgende Felder aus den [Vorlageneigenschaften](https://github.com/kitodo/kitodo-production/wiki/Vorgangsdetails---Physische-Vorlagen) genutzt: 
