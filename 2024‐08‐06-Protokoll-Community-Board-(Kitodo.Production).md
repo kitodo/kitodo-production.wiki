@@ -4,7 +4,7 @@ Protokoll: Kerstin Wendt
 
 # TOP 1 Metadateneditor
 - Vergabe der SLUB Dresden für weitere Verbesserungen im ME ist weiterhin in Vorbereitung
-- Info zur Vergabe für den Entwicklungsfonds für das Metadateneditorbundle
+- Info zur Vergabe für das Metadateneditorbundle
 - Eine Koordinierung neuer Bug-Fixes mit dem beauftragten Update von Primefaces (https://github.com/kitodo/kitodo-production/issues/5528) ist notwendig => Version 3.8 ist für hibernate search geplant. Erst im Anschluss wird die Umstellung auf Prime Faces gestartet.
 
 # TOP 2 Hibernate Search
