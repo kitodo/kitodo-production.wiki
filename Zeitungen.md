@@ -16,6 +16,8 @@ Unter dem Reiter "Vorgangsmetadaten" werden die importierten Metadaten angezeigt
 
 Die Vorgänge für die Ausgaben werden in der Vorgangsliste durch Anklicken des Symbols "Vorgänge mit dem Kalender anlegen" ![IconKalender](https://user-images.githubusercontent.com/66619864/170942348-5dfbe517-e160-4449-8d5e-82a2852e0e9f.jpg) bei dem Vorgang der jeweiligen Zeitung angelegt.
 
+:warning: **Hinweis:** Wenn gleichzeitig Vorgänge für Zeitungsausgaben unterschiedlicher Titel angelegt werden, kann dies dazu führen, dass die Vorgänge mit den falschen übergeordneten Vorgängen verknüpft werden. Um dieses Verhalten zu vermeiden, sollte das gleichzeitige Anlegen der Vorgänge für Zeitungsausgaben vermieden werden. Vergleiche [Paralleles Anlegen von Zeitungsvorgängen führt zu Verknüpfungen mit falschen Überordnungen](https://github.com/kitodo/kitodo-production/discussions/6125)
+
 ![image](https://user-images.githubusercontent.com/66619864/169500735-58470047-c2b4-48c7-94ec-ba639bb60337.png)
 
 Danach wird der Kalender zum Anlegen der Ausgaben angezeigt. 
@@ -24,9 +26,9 @@ Danach wird der Kalender zum Anlegen der Ausgaben angezeigt.
 
 ### Anlegen einer Ausgabe am Tag
 
-Im folgenden wird gezeigt, wie der Block für die Ausgaben einer Zeitung bestimmt werden.
+Im Folgenden wird gezeigt, wie der Block für die Ausgaben einer Zeitung bestimmt werden.
 
-ℹ️ Das Anlegen der Vorgänge ist damit nicht beendet! Es müssen immer Metadaten eingetragen werden.
+:bulb: **Hinweis:** Das Anlegen der Vorgänge ist damit nicht beendet! Es müssen immer Metadaten eingetragen werden.
 
 ![AnlegenZeitungMehrereAusgaben](https://user-images.githubusercontent.com/66619864/169501737-3ed9aa70-5dce-441c-8383-1b97d72f8391.gif)
 
