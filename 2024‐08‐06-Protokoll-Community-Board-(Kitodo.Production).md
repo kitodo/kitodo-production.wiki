@@ -20,16 +20,16 @@ Das Community Board ordnet insbesondere die folgenden Usability-Fragen als dring
 
 - Zu klären ist der Status des Laufzettels in Kitodo. Dieser basiert weiterhin auf den in der Datenbank hinterlegten Properties. (siehe https://github.com/kitodo/kitodo-production/issues/4317) Es wird angestrebt den Laufzettel auf Basis der Metadaten in der meta.xml zu befüllen.
   - Hinweis André Hohmann: Die Metadaten können schon ermittelt werden. Vergleiche: [Konfiguration Laufzettel in Kitodo.Production 3](https://github.com/kitodo/kitodo-production/wiki/Konfiguration-Laufzettel-in-Kitodo.Production-3)
-- Bei der Anlage von Kind-Vorgängen für Eltern-Vorgänge (nicht nur bei komplexen Hierarchien) kommt es oft zu lästigen Bugs bei der Vorgangs-Verknüpfung (https://github.com/kitodo/kitodo-production/issues/5596). Das Auftreten des Fehlers wird von SBB und USB Köln bestätigt. Von der SUB Hamburg ist schon länger ein Bugfixing beauftragt - offensichtlich ist das Reproduzieren des Fehlers in der Entwicklung bisher noch nicht gelungen. 
+- Bei der Anlage von Kind-Vorgängen für Eltern-Vorgänge (nicht nur bei komplexen Hierarchien) kommt es oft zu lästigen Bugs bei der Vorgangs-Verknüpfung (https://github.com/kitodo/kitodo-production/issues/5596). Das Auftreten des Fehlers wird von SBB und USB Köln bestätigt. Von der SUB Hamburg ist ein Bugfixing beauftragt - Kerstin wird das Thema wieder aufrufen beim Dienstleister.
 - Die Anzeige von untergeordneten Vorgängen in der Metadateneditor-Ansicht der Überordnung ist optimierungsbedürftig. Problematisch sind insbesondere 
   - a) die langen Ladezeiten (https://github.com/kitodo/kitodo-production/issues/5934) => Wie im Ticket kommentiert, sieht Christoph eine Lösung in dem Unterbinden von Aufrufen der meta.xml für die Ermittlung des docType - er wird bei Gelegenheit seine vorgeschlagene Änderung testen
   - b) die Tatsache, dass nur der Projekttitel und nicht weitere Informationen angezeigt werden. Das Attribut `use="displaySummary"` (https://github.com/kitodo/kitodo-production/wiki/Regelsatz-3.x#schl%C3%BCssel-mit-besonderer-verwendung) greift nur bei der Anlage des Kind-Vorgangs.
 
 - Geeignete Strategien für die Anreicherung von Vorgängen mit LABEL und ORDERLABEL. (Siehe 
-https://github.com/kitodo/kitodo-production/pull/6143#issuecomment-2262026992, https://github.com/kitodo/kitodo-production/issues/5016#issuecomment-1378852324)
+https://github.com/kitodo/kitodo-production/pull/6143#issuecomment-2262026992, https://github.com/kitodo/kitodo-production/issues/5016#issuecomment-1378852324). An der USB Köln wird der Massenimport auch für Zeitschriftenbände genutzt - daraus ergab sich der Bedarf, sinnvolle Werte für LABEL und ORDERLABEL mitzugeben. 
 
 # TOP4 Verschiedenes
-- Anstarten der Beauftragung für den Katalogreimport durch die SUB Hamburg - Fortsetzung gesichert 
+- Anstarten der Beauftragung für den Katalogreimport durch die SUB Hamburg - Fortsetzung der Beauftragung ist über andere Einrichtungen gesichert 
 
-# TOP 5 Organisatorisches
-Nächster Termin Community Board ??
+# TOP5 Organisatorisches
+Nächster Termin Community Board: 2. September 13.30 - 15.00
