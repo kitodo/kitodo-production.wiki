@@ -4,7 +4,7 @@ Protokoll: ??
 
 
 # TOP 1 Hibernate Search
-- Gemeinsame Bewertung der Antwort von Matthias Ronge auf Christophs Frage in der laufenden Diskussion zu hibernate: https://github.com/kitodo/kitodo-production/discussions/6095#discussioncomment-10261992
+- Gemeinsame Bewertung der Antwort von Matthias Ronge auf Christophs Frage in der laufenden Diskussion zu hibernate: https://github.com/kitodo/kitodo-production/discussions/6095#discussioncomment-10261992 , siehe auch https://github.com/kitodo/kitodo-production/pull/6209
 - Information zur Rückkopplung mit Releasemanagement und Vorstand
 - Fortsetzung des Austausch zum von André initiierten [Dokument zu den Suchstrategien der Poweruser in K3](https://docs.google.com/document/d/1hDx5e_9WdCTUS4nCgf90XPFimcR7fIqIY2DttXJujTQ/edit#heading=h.7msmo5husbcj)  - _immer noch zu früh??_
 - Ebenso wird angestrebt, im Laufe des Septembers vom Matthias Ronge eine Demo des erreichten Standes zu verabreden - _immer noch zu früh??_
