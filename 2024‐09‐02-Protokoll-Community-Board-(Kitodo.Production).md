@@ -27,4 +27,4 @@ Das Community Board ordnet insbesondere die folgenden Usability-Fragen als dring
 - neues Schwerpunktthema?? - siehe auch [Themensammlung](https://github.com/kitodo/kitodo-production/wiki/Themensammlung-Community-Board)
 
 # TOP5 Organisatorisches
-Nächster Termin Community Board: 
+Nächster Termin Community Board: 14.10.2024, 14-15.30 Uhr
