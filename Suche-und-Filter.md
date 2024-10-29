@@ -59,7 +59,7 @@ Ein Filter besteht aus ein oder mehreren Filterkriterien, die als Und-Verknüpfu
 
 `"project:Demoprojekt" "stepinwork:Scanning"`
 
-Eine Beschreibung der möglichen Filterkriterien kann der [Anwenderdokumentation für Kitodo 1.X zur Suche mit Filtern](https://github.com/kitodo/kitodo-production/wiki/Suche-und-Filtern) entnommen werden.
+Eine Beschreibung der möglichen Filterkriterien kann der [Anwenderdokumentation für Kitodo 2.X zur Suche mit Filtern](https://github.com/kitodo/kitodo-production/wiki/Suche-und-Filtern) entnommen werden.
 
 #### Filteralternativen (Oder-Verknüpfung von Filterkriterien)
 
