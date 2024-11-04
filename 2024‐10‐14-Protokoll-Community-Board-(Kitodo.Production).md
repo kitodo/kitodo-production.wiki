@@ -1,6 +1,6 @@
 Teilnehmende: André Homann, Kerstin Wendt, Christoph Bartmann, Anja Piller, Nils Reichert, Matthias Kissler
 
-Protokoll: 
+Protokoll: Nils Reichert
 
 
 # TOP 1 Hibernate Search
