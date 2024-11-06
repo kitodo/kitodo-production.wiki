@@ -39,7 +39,7 @@ Das Community Board ordnet insbesondere die folgenden Usability-Fragen als dring
 * Entwicklungen von Thomas Low fast abgeschlossen
 * Import Active MQ -> Laut Christoph Bartmann und Nils Reichert kann das approved werden
 * Hibernate Search 
-  * Die Indexierung ist nach Christoph Bartmann noch recht langsam
+  * Die Indexierung und das Blättern in Vorgängen ist nach Christoph Bartmann noch recht langsam
   * Die Implementierung wird wohl noch etwas dauern
 
 # TOP5 Organisatorisches
