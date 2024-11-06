@@ -4,7 +4,8 @@ In der Vorgangsliste wird der Vorgang im Metadateneditor geöffnet, wenn in der 
 
 ![image](https://user-images.githubusercontent.com/66619864/169505890-70ecde41-9473-44c3-ad69-e1e59ded9a36.png)
 
-## Aufgabenliste 
+## Aufgabenliste
+### Aufgabe übernehmen
 
 In der Aufgabenliste wird der Vorgang im Metadateneditor geöffnet, wenn in der Spalte "Aktion" das Symbol <img src="https://user-images.githubusercontent.com/14835770/170945259-fe10ba19-18cf-459d-9f37-bcbbb873edfe.jpg" width="20" height="20" /> (Die Bearbeitung dieser Aufgabe übernehmen) geklickt wird. 
 
@@ -13,3 +14,11 @@ In der Aufgabenliste wird der Vorgang im Metadateneditor geöffnet, wenn in der 
 Im nächsten Fenster wird "Metadaten bearbeiten" geklickt. 
  
 ![image](https://user-images.githubusercontent.com/66619864/169506041-640523c7-f48b-4c92-bd1e-d981ca3aca0e.png)
+
+### Aufgabe abschließen
+
+Nach Bearbeitung des Vorgangs im Metadateneditor kann die Aufgabe abgeschlossen oder abgegeben werden. 
+* _Die Bearbeitung dieser Aufgabe abschließen_: Die Aufgabe erhält den Status `Abgeschlossen` und die folgende Aufgabe erhält den Status `Offen`. 
+* _Die Bearbeitung dieser Aufgabe wieder abgeben_: Die Aufgabe behält den Status `Offen` und ist weiterhin für alle berechtigten Nutzerinnen und Nutzer verfügbar.
+
+![AufgabeAbgeben01](https://github.com/user-attachments/assets/8f5abb47-9236-4f60-96df-4db401771b4a)
