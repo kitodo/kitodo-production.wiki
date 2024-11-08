@@ -10,7 +10,9 @@ Diese Auflistung ist work-in-progress und Änderungen sollten bis zur offizielle
     - Version 3.7.x:
       - Oracle Java / OpenJDK: Version 11
       - Apache Tomcat: Version 9
-      - Oracle MySQL oder MariaDB: Oracle MySQL Version 5.5 bis 8.1 oder MariaDB Version 10.5 bis 10.11
+      - Oracle MySQL oder MariaDB:
+        - Oracle MySQL Version 5.5 bis 8.1 (?)
+        - MariaDB Version 10.5 bis 10.11
       - ElasticSearch: Version >= 7.17.10 und < 8.0.0
     - Version 3.8.x:
       - analog zu Version 3.7.x
