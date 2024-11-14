@@ -245,6 +245,15 @@ This action set the processing status of a task to `DONE`.
 | action | yes | the task action as string `"CLOSE"` |
 
 
+# TOOD  / Needs documentation
+
+## Creating processes through ActiveMQ
+
+see https://github.com/kitodo/kitodo-production/pull/6183
+
+## Running KitodoScripts through ActiveMQ
+
+see https://github.com/kitodo/kitodo-production/pull/6013
 
 
 
