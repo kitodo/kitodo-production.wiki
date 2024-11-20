@@ -149,5 +149,19 @@ Man sollte diese Werte so wählen, dass es für den eigenen Einsatzzweck passt.
 ### Nutzung der Stapelverarbeitung
 
 
+## Praxiserfahrungen
+
+### HLA
+
+* x tausend Vorgänge
+* y Nutzende
+* z Digitalisate
+
+laut o.g. Optimierungen im Bereich Hardware und vor allem GarbageCollection Erfolge erzielt.
+
+TODO: Workflowoptimierungen und Stapelverarbeitung implementieren!
+
+
+
 
 
