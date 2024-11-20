@@ -24,7 +24,7 @@ Die nachfolgenden Anforderungen beziehen sich in erster Linie auf ein "All-In-On
 Eine Empfehlung zur Skalierung anhand von Nutzendenzahlen könnte man anhand folgender Faustformel berücksichtigen:
 
 * 4 GiB RAM als Basis
-* + 0.5 GiB pro Nutzende
+* plus 0.5 GiB pro Nutzende
 
 Ein weiterer wichtiger Faktor ist natürlich die Anzahl von Workflows, Workflowschritten etc. die hier aber Eingangs nur schwer beziffert werden können. Daher werden am Ende des Dokuments weitere Beispielszenarien angefügt.
 
