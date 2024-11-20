@@ -42,7 +42,7 @@ dann ergeben sich für ein "vernünftiges Mittelmaß":
 * CPU: 2 Kerne
 * RAM: 16 GiB
 * SWAP: min. 1GiB
-* HDD: xx GiB
+* HDD: min. 50 GiB
 
 #### Anforderungen an Systeme mit größerem Volumen/Workflowaufkommen
 
@@ -51,9 +51,12 @@ Für eine Konfiguration mit 4 parallelen Tasks und ca. 5 Nutzenden
 * CPU: 4 Kerne
 * RAM: 32GiB
 * SWAP: 5GiB
-* HDD: xx GiB
+* HDD:
+** 50 GiB für /root
+** 50 GiB für Datenbankpartition
+** evtl. 20 GiB für Logging
 
-Bei Erhöhung eines Wertes empfiehlt es sich, die anderen Werte entsprechend anzupassen. 
+Bei Erhöhung eines Wertes für Tasks, CPU oder RAM (plus SWAP) empfiehlt es sich, die anderen Werte entsprechend anzupassen. 
 
 Denn zum Beispiel eine Erhöhung der CPU und der parallelen Tasks sorgt auch für einen erhöhten RAM-Verbrauch. 
 (siehe dazu auch: `TaskManager keepThreads` Einstellungen)
