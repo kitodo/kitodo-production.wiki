@@ -48,13 +48,15 @@ dann ergeben sich für ein "vernünftiges Mittelmaß":
 
 Für eine Konfiguration mit 4 parallelen Tasks und ca. 5 Nutzenden
 
+
+
 * CPU: 4 Kerne
 * RAM: 32GiB
 * SWAP: 5GiB
 * HDD:
-** 50 GiB für /root
-** 50 GiB für Datenbankpartition
-** evtl. 20 GiB für Logging
++ 50 GiB für /root
++ 50 GiB für Datenbankpartition
++ evtl. 20 GiB für Logging
 
 Bei Erhöhung eines Wertes für Tasks, CPU oder RAM (plus SWAP) empfiehlt es sich, die anderen Werte entsprechend anzupassen. 
 
