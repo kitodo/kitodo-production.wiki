@@ -39,8 +39,11 @@ Diese sind eher allgemein als Kitodo bezogen:
 
 ### Tomcat
 Es empfiehlt sich die standardmäßig mitgelieferte tomcat9 Systemd Service Datei durch eine eigene zu überschreiben, um in dieser Anpassungen vornehmen zu könne, welche über Updates hinweg erhalten bleiben.
+
 Am einfachsten ist es hierbei, die mitgelieferte Systemd Datei als vorlage zu verwenden.
+
 Diese befindet sich unter "/lib/systemd/system/tomcat9.service"
+
 Im folgenden werden nur die Performancebezogenen Abweichungen erwähnt.
 ```
 [Service]
