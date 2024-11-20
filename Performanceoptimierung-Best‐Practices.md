@@ -1,40 +1,68 @@
-Hallo und Gruß!
 
-Hier entsteht der Wiki-Artikel zum Thema 
+# Performance-Optimierungen für Kitodo (Best Practices)
 
-# Performance-Optimierungen für Kitodo
+Der Artikel fußt auf dem Barcamp-Thema und entstand im Rahmen des Kitodo-Praxistreffens November 2024 in Marburg.
 
-auf Basis des Barcamps im Rahmen des KITODO-Praxistreffens in Marburg November 2024.
+Initiator war das HLA, da es in der Vergangenheit erhebliche Probleme mit unzureichender Leistung und Anwendungsabbrüchen bei der Nutzung von Kitodo hatte.
 
-Das Barcamp-Thema entstand aus den Erfahrungen des HLA mit unzureichender Leistung und Anwendungsabbrüchen von KITODO bei der Ausführung von verschiedenen Workflows.
+Insbesondere bei der Ausführung von verschiedenen, komplexen Workflows trat vermehrt das Phänomen auf, dass selbst mit 48 GiB RAM die Maschine in die Sättigung fuhr bzw. zum stehen kam.
 
 Während des Barcamps konnten wir zwei Bereiche lokalisieren, in denen man weitere Optimierungen hinsichtlich Leistung und damit auch Stabilität durchführen kann.
 
-Eine Information vorab: Dies sind Best-Practies Empfehlungen(!). 
-Diese können genau so auch für andere funktionieren, aber man sollte die Einstellung nicht ungeprüft übernehmen. 
-Es sind eher Richtwerte, an denen sich orientiert werden kann. 
-Diese ersetzen aber keine Tests!
+Die hier aufgezeigten Best-Practices sind lediglich Vorschläge, die größtenteils auf Erfahrungen basieren, sollten aber in eigenen Tests möglichst verifizert werden.
 
 ## Optimierungen von Hardware und Systemunterbau
 
 ### Hardware (phys. oder virtuell)
 
-Im allgemeinen gilt für Kitodo als Tomcat-Applikation: Eher mehr RAM als CPU-Kerne einzusetzen-
+#### Grundsätzliches 
 
-#### größeres System (im Aufbau) mit mehreren parallelen Task (4) [am Beispiel des HLA]
+Im allgemeinen gilt für Kitodo als Tomcat-Applikation: Eher mehr RAM als CPU-Kerne einzusetzen. Tomcat skaliert oft nicht gut über mehrere Kerne, sondern eher über mehr RAM.
+
+Die nachfolgenden Anforderungen beziehen sich in erster Linie auf ein "All-In-One"-System (AIO) zu einfacheren Betrachtung
+
+Eine Empfehlung zur Skalierung anhand von Nutzendenzahlen könnte man anhand folgender Faustformel berücksichtigen:
+
+* 4 GiB RAM als Basis
+* + 0.5 GiB pro Nutzende
+
+Ein weiterer wichtiger Faktor ist natürlich die Anzahl von Workflows, Workflowschritten etc. die hier aber Eingangs nur schwer beziffert werden können. Daher werden am Ende des Dokuments weitere Beispielszenarien angefügt.
+
+#### Mindestanforderungen
+
+Generell sollte ein solches System nicht mit weniger als 4 GiB RAM pro "Rolle" ausgestattet werden, also berücksichtigen wir hierbei
+
+* Tomcat/Kitodo
+* Suchindex
+* Datenbank
+* Betriebssystem
+
+dann ergeben sich für ein "vernünftiges Mittelmaß":
+
+* CPU: 2 Kerne
+* RAM: 16 GiB
+* SWAP: min. 1GiB
+* HDD: xx GiB
+
+#### Anforderungen an Systeme mit größerem Volumen/Workflowaufkommen
+
+Für eine Konfiguration mit 4 parallelen Tasks und ca. 5 Nutzenden
 
 * CPU: 4 Kerne
 * RAM: 32GiB
 * SWAP: 5GiB
+* HDD: xx GiB
 
 Bei Erhöhung eines Wertes empfiehlt es sich, die anderen Werte entsprechend anzupassen. 
+
 Denn zum Beispiel eine Erhöhung der CPU und der parallelen Tasks sorgt auch für einen erhöhten RAM-Verbrauch. 
 (siehe dazu auch: `TaskManager keepThreads` Einstellungen)
 
-### Betriebssystem
-(allgemein)
+### Betriebssystem (allgemein)
+
 * geringen Wert für `vm.swappiness` einstellen z.B. `1`
-* SSD-Storage für Betriebssystem verwenden
+* SSD-Storage für Betriebssystem verwenden (xx GiB)
+* Das System möglichst schlau partitionieren, d.h. eine Trennung von root-Partition / und /tmp, /log etc. kann Sinn machen.
 
 
 ### JAVA
@@ -106,6 +134,10 @@ Man sollte diese Werte so wählen, dass es für den eigenen Einsatzzweck passt.
 ### Script-Tasks
 * Die Ausführungszeit von Scripten über Kitodo sollte möglichst kurz gehalten werden.
 * Bei langlaufenden Scripten sollten diese nur über Kitodo inital gestartet, dann aber nicht weiter ausgeführt werden. Hierbei empfiehlt es sich eine Art von Queue zu verwenden bzw. mit Hilfe von ActiveMQ die Aufgaben im Nachgang über das Script schließen zu lassen.
+* **Achtung: Das Logging kann u.U. das System ausbremsen, wenn man alle Scripte in die `kitodo.log` schreiben lässt**. Der gleichzeitige Zugriff kann bei hoher Schreibfrequenz zu einer Blockade führen! Eine Lösung kann sein, die Scripte jeweils eigene Logs schreiben zu lassen.
+
+
+
 
 ### Workflowschritte granularer Abbilden ?
 
