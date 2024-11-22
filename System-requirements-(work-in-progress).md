@@ -22,5 +22,7 @@ Diese Auflistung ist work-in-progress und Änderungen sollten bis zur offizielle
  - sollte den folgenden Hardware / VM Anforderungen (Minimal-Anforderungen, bei größeren Datenmengen (> 5.000 Vorgänge) sind mehr Ressourcen notwendig) zur Verfügung stellen:
    - Arbeitsspeicher: 4 bis 8 GB
    - CPU Kerne: 2 bis 4 
-   - Festplattenspeicher: je Digitaliserungsmenge und Anforderungen mindestens 25 GB
+   - Festplattenspeicher:
+     - das genutzte Dateisystem sollte zwischen Groß- und Kleinschreibung in Datei- und Verzeichnisnamen unterscheiden können (case sensitive)
+     - je Digitaliserungsmenge und Anforderungen mindestens 25 GB
    - Bei Nutzung von VMs ist eine Aufteilung in mehrere VMs möglich: bspw. Anwendungs-VM, Datenbank-VM, ElasticSearch/OpenSearch-VM
