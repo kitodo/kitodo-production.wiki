@@ -5,7 +5,7 @@
 4. [Install name service switch](#4-install-name-service-switch)  
 5. [Install ElasticSearch](#5-install-elasticsearch)  
 6. [Prepare database](#6-prepare-database)  
-7. [Preapare LDAP for Samba](#7-prepare-ldap-for-samba)  
+7. [Prepare LDAP for Samba](#7-prepare-ldap-for-samba)  
 8. [Configure Samba](#8-configure-samba)  
 9. [Create program folders and files](#9-create-program-folders-and-files)  
 10. [Configure scripts](#10-configure-scripts)  
@@ -40,7 +40,7 @@ sudo apt-get update
 sudo apt-get install tomcat9 mysql-server imagemagick slapd ldap-utils samba apt-transport-https unzip dos2unix
 ```
 
-## 3. Determing Root Distinguished Name
+## 3. Determine Root Distinguished Name
 
 Using the command
 
