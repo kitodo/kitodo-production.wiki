@@ -2,9 +2,10 @@
 
 ## Prerequisites:
 
-* Make sure you have [Java SE Development Kit](http://www.oracle.com/technetwork/java/javase/downloads/index.html) in at least version 11 installed
-* Make sure you have [Git](https://git-scm.com/downloads) installed
-* Make sure you have [Maven](https://maven.apache.org/download.cgi) installed
+* Make sure you have [Java SE Development Kit](http://www.oracle.com/technetwork/java/javase/downloads/index.html) in at least version 11 installed.
+* Make sure you have [Git](https://git-scm.com/downloads) installed.
+* Make sure you have [Maven](https://maven.apache.org/download.cgi) installed.
+* Make sure that the TCP port 8080 which is used for the demo web application is not used otherwise.
 
 ## Get the source code
 
@@ -18,4 +19,8 @@ mvn clean install '-Pdemo,!development'
 ```
 (without ' ' on windows cmd)
 
-This will set up the environment (elastic search, H2 database, Apache Tomcat webserver) and provides some example data. To stop the application just hit Ctrl + c at the command line window. Be aware that every data which has been inserted is lost when the application is stopped. Do not use in a production system!
+This will set up the environment (elastic search, H2 database, Apache Tomcat webserver) and provides some example data.
+Connect to the demo web application with URL http://localhost:8080/.
+To stop the application just hit Ctrl + c at the command line window.
+Be aware that every data which has been inserted is lost when the application is stopped.
+Do not use in a production system!
