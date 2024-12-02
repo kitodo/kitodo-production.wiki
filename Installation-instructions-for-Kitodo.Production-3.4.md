@@ -1,17 +1,17 @@
 ## Contents
-1. [Preliminary steps](#1-preliminary-steps)  
-2. [Install software packages](#2-install-software-packages)  
-3. [Determine Root Distinguished Name](#3-determin-root-distinguished-name)  
-4. [Install name service switch](#4-install-name-service-switch)  
-5. [Install ElasticSearch](#5-install-elasticsearch)  
-6. [Prepare database](#6-prepare-database)  
-7. [Prepare LDAP for Samba](#7-prepare-ldap-for-samba)  
-8. [Configure Samba](#8-configure-samba)  
-9. [Create program folders and files](#9-create-program-folders-and-files)  
-10. [Configure scripts](#10-configure-scripts)  
-11. [Configure Tomcat](#11-configure-tomcat)  
-12. [Configure log rotation](#12-configure-log-rotation)  
-13. [Configuration in the front end](#13-visual-configuration)  
+1. [Preliminary steps](#1-preliminary-steps)
+2. [Install software packages](#2-install-software-packages)
+3. [Determine Root Distinguished Name](#3-determin-root-distinguished-name)
+4. [Install name service switch](#4-install-name-service-switch)
+5. [Install ElasticSearch](#5-install-elasticsearch)
+6. [Prepare database](#6-prepare-database)
+7. [Prepare LDAP for Samba](#7-prepare-ldap-for-samba)
+8. [Configure Samba](#8-configure-samba)
+9. [Create program folders and files](#9-create-program-folders-and-files)
+10. [Configure scripts](#10-configure-scripts)
+11. [Configure Tomcat](#11-configure-tomcat)
+12. [Configure log rotation](#12-configure-log-rotation)
+13. [Configuration in the front end](#13-visual-configuration)
 
 ## 1. Preliminary Steps
 
@@ -21,7 +21,7 @@ Check before installing with the command
 
     sudo hostname -f
 
-whether the fully qualified domain name (FQDN) corresponds to the planned server name. This is used during the LDAP installation to form the Root Distinguished Name (RDN) and the basic configuration of the LDAP, which can only be corrected later with great effort. Here the FQDN, eg `servername.rz.example.com`, should be displayed, not just `servername`. If not, configure `/etc/hostsproperly` first. 
+whether the fully qualified domain name (FQDN) corresponds to the planned server name. This is used during the LDAP installation to form the Root Distinguished Name (RDN) and the basic configuration of the LDAP, which can only be corrected later with great effort. Here the FQDN, eg `servername.rz.example.com`, should be displayed, not just `servername`. If not, configure `/etc/hostsproperly` first.
 
 ### 1b) Setup the data partition
 
@@ -73,7 +73,7 @@ If you want or have to repeat this step, enter the following two commands one af
 
 ## 5. Install ElasticSearch
 
-Note that you must install ElasticSearch version 7. 
+Note that you must install ElasticSearch version 7.
 
 ```sh
 export JAVA_HOME=/usr/lib/jvm/default-java
@@ -224,7 +224,7 @@ sudo mv metadata /mnt/data
 sudo ln -s /mnt/data/metadata
 sudo mkdir logs temp
 # sudo chown -R ‹Admin-User›:users config messages rulesets xslt #optional
-sudo chown -R tomcat9:tomcat9 diagrams logs metadata temp users 
+sudo chown -R tomcat9:tomcat9 diagrams logs metadata temp users
 ```
 
 ## 10. Configure scripts
