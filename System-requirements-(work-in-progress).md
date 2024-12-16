@@ -17,7 +17,7 @@ Diese Auflistung ist work-in-progress und Änderungen sollten bis zur offizielle
     - Version 3.8.x:
       - analog zu Version 3.7.x
       - OpenSearch als Alternative zu ElasticSearch: Version 2
-    - master Branch:
+    - main Branch:
       - analog zu Version 3.7.x bzw. 3.8.x
  - sollte den folgenden Hardware / VM Anforderungen (Minimal-Anforderungen, bei größeren Datenmengen (> 5.000 Vorgänge) sind mehr Ressourcen notwendig) zur Verfügung stellen:
    - Arbeitsspeicher: 4 bis 8 GB
