@@ -19,7 +19,7 @@
 
 ## Hinweis zur Verwendung von XML-Editoren
 
-Es gibt viele XML-Editoren, die das Bearbeiten komplexer XML-Datei vereinfachen, wenn sie Informationen zu ihrer zulässigen Struktur haben. Diese Informationen stehen in Form einer XSD-Datei zur Verfügung. Wenn Sie diese Funktion Ihres XML-Editors verwenden möchten, kopieren Sie die Datei [ruleset.xsd](../blob/master/Kitodo/rulesets/ruleset.xsd) in dasselbe Verzeichnis und fügen Sie die beiden Attribute
+Es gibt viele XML-Editoren, die das Bearbeiten komplexer XML-Datei vereinfachen, wenn sie Informationen zu ihrer zulässigen Struktur haben. Diese Informationen stehen in Form einer XSD-Datei zur Verfügung. Wenn Sie diese Funktion Ihres XML-Editors verwenden möchten, kopieren Sie die Datei [ruleset.xsd](../blob/main/Kitodo/rulesets/ruleset.xsd) in dasselbe Verzeichnis und fügen Sie die beiden Attribute
 
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="http://names.kitodo.org/ruleset/v2 ruleset.xsd"
