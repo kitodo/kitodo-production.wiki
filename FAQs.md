@@ -42,7 +42,7 @@ In der Installationsanleitung finden sich Informationen zu diesem Thema an zwei 
 
 [1] https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung-f%C3%BCr-Goobi.Production-CE-1.10#3-web-infclassesgoobi_configproperties-anpassen
 
-[2] https://github.com/kitodo/kitodo-production/tree/master/Kitodo/scripts
+[2] https://github.com/kitodo/kitodo-production/tree/main/Kitodo/scripts
 
 ---
 
@@ -97,7 +97,7 @@ Zum Beispiel:
 Über einen Identifier werden die Metadaten abgerufen. Je nach Dokumenttyp müssen noch zusätzliche Felder belegt werden [2]. 
 
 
-[1] https://github.com/kitodo/kitodo-production/blob/master/Goobi/config/goobi_opac.xml
+[1] https://github.com/kitodo/kitodo-production/blob/main/Goobi/config/goobi_opac.xml
 
 [2] https://github.com/kitodo/kitodo-production/wiki/Neuen-Vorgang-anlegen
 
@@ -137,7 +137,7 @@ Zum Beispiel kann das Digitalisat einer Handschrift durch die Inhalte der beiden
 
 [1] http://www.goobi.org/fileadmin/groups/goobi/dokumentation/TS-1105_Weiterentwicklungen-GOOBI-WLB.pdf
 
-[2] https://github.com/kitodo/kitodo-production/blob/master/Goobi/config/goobi_opac.xml
+[2] https://github.com/kitodo/kitodo-production/blob/main/Goobi/config/goobi_opac.xml
 
 ---
 
