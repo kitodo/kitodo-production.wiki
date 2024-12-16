@@ -10,8 +10,8 @@ Im Folgenden wird die grundlegende Konfiguration skizziert.
 # Konfigurationsdateien
 Es müssen zwei Konfigurationsdateien berücksichtigt werden: 
 
-* [kitodo_exportXml.xml](https://github.com/kitodo/kitodo-production/blob/master/Kitodo/src/main/resources/kitodo_exportXml.xml)
-* [docket.xsl](https://github.com/kitodo/kitodo-production/blob/master/Kitodo/src/main/resources/docket.xsl)
+* [kitodo_exportXml.xml](https://github.com/kitodo/kitodo-production/blob/main/Kitodo/src/main/resources/kitodo_exportXml.xml)
+* [docket.xsl](https://github.com/kitodo/kitodo-production/blob/main/Kitodo/src/main/resources/docket.xsl)
 
 
 # Konfiguration
