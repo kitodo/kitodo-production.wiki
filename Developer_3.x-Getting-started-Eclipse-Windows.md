@@ -2,13 +2,16 @@
 
 ## Prerequisites:
 
-* Make sure you have Java SE Development Kit in at least version 11 installed
+* Make sure you have Java Development Kit in version 11.0.2 downloaded and unzipped ([get it here](https://jdk.java.net/archive/))
 * Make sure you have Git installed
 * Make sure you have Maven installed
 * Make sure you have Eclipse IDE for Java EE Developers installed
 
 ## Configure the PATHs
-Make sure the Maven `bin` directory is on your `PATH`, and that `JAVA_HOME` points to the root directory of the JDK (not the JRE). Right-click the start menu, select _System, Extended system settings, Environment variables_ to do so. Be careful when you try to add an entry to the path: Click _New_, then type at least one character into the appearing text box before clicking _Browse_…. Otherwise, instead, the last entry in the list will be replaced. You need to restart an open `cmd.exe` window for the changes to take effect.
+Make sure the Maven `bin` directory is on your `PATH`. Right-click the start menu, select _System, Extended system settings, Environment variables_ to do so. Be careful when you try to add an entry to the path: Click _New_, then type at least one character into the appearing text box before clicking _Browse_…. Otherwise, instead, the last entry in the list will be replaced. You need to restart an open `cmd.exe` window for the changes to take effect.
+
+Since JDK 11 is no longer maintained, **do not** point your system-wide `JAVA_HOME` to it. Instead, create a file `%userprofile%\mavenrc_pre.bat` with the line pointing to the place where you unzipped it:
+`SET JAVA_HOME=C:\path\to\your\jdk-11.0.2`
 
 Make sure the path of your Eclipse Workspace does not contain any dot. To check this, right-click on your Eclipse workspace folder in Windows Explorer, select Properties, Security, and examine the object name. If necessary, move your workspace or create a new one in a suitable location.
 
