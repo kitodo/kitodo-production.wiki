@@ -15,6 +15,8 @@ Make sure the path of your Eclipse Workspace does not contain any dot. To check 
 ## Get the source code
 If you have not done yet, [fork](https://help.github.com/articles/fork-a-repo/) the [project repository](https://github.com/kitodo/kitodo-production) on GitHub. Use Git (using a tool like [TortoiseGit](https://tortoisegit.org/), or the command line) to clone the repository as a subdirectory into your Eclipse workspace.
 
+Set `git config --system core.longpaths true` or you will experience the “error: unable to create file Kitodo-LongTermPreservationValidation/src/main/resources/META-INF/services/org.kitodo.api.validation.longtermpreservation.LongTermPreservationValidationInterface: Filename too long”.
+
 ## Create the data-file structure
 
 Create the data-file structure required by Kitodo.Production (outside the Eclipse workspace):
