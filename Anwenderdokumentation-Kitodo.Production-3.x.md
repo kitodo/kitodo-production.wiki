@@ -151,6 +151,8 @@ In diesem Abschnitt werden Informationen zu administrativen Aufgaben verzeichnet
 
 [Basisdaten und Metadaten](https://github.com/kitodo/kitodo-production/wiki/Basisdaten-und-Metadaten)
 
+[Benutzerkonfiguration](https://github.com/kitodo/kitodo-production/wiki/Benutzerkonfiguration)
+
 [Metadaten Skripte](https://github.com/kitodo/kitodo-production/wiki/Metadaten-Skripte)
 
 [Tastenkombinationen (Shortcut, Tastenkürzel)](https://github.com/kitodo/kitodo-production/wiki/Tastenkombinationen-(Shortcut,-Tastenk%C3%BCrzel))
