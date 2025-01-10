@@ -94,7 +94,7 @@ In diesem Abschnitt werden Informationen zu administrativen Aufgaben verzeichnet
 
 [Bearbeitung Projekte](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Projekte)
 
-[Benutzerkonfiguration](https://github.com/kitodo/kitodo-production/wiki/Benutzerkonfiguration)
+[Benutzerkonfiguration](https://github.com/kitodo/kitodo-production/wiki/Benutzerkonfiguration-2.x)
 
 [KitodoScript](https://github.com/kitodo/kitodo-production/wiki/KitodoScript)
 
