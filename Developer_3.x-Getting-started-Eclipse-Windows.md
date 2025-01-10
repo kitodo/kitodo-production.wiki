@@ -95,6 +95,8 @@ Eclipse’s Maven import will create a lot of projects in your workspace which a
 
 Add projects: In Eclipse, select _File, Import, Maven, Existing Maven project_. Point the root directory to your project directory and import all projects.
 
+**Git**: Go to Preferences → Version Control (Team) → Git → Configuration and add keys `user.name` with your full name and `user.email` with your e-mail address.
+
 **Tomcat**: You have to increase the Tomcat startup time-out. You can do so from the server in the Servers view. If the Tomcat is not yet listed, select _Window, Preferences, Server, Runtime Environments_ and add it there. Double-click the server in the _Servers_ view, extend the time-out on the appearing page under _Timeouts_. You have to click _save_ for the changes to take effect. I also recommend to open the _launch configuration_ (from the same page), _Arguments_, and add `-Xmx3g` to _VM arguments_.
 
 **Code formatter**: Import `config\Kitodo-IDE-formatting-Eclipse.xml` and set the code formatter to use the imported Kitodo-Java Formatter Settings.
