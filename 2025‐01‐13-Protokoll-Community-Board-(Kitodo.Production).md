@@ -13,6 +13,8 @@ Protokoll: Anja Piller
 * Diskussionen am Pull request 
   * https://github.com/kitodo/kitodo-production/pull/6283
 
+* zu prüfende Anforderungen, von Matthias notiert:
+
 ## Re-Import
 * Aus [2024‐11‐04 Protokoll Community Board (Kitodo.Production)](https://github.com/kitodo/kitodo-production/wiki/2024%E2%80%9011%E2%80%9004-Protokoll-Community-Board-(Kitodo.Production)) übernommen - bezüglich der Abstimmung über Massenbearbeitung: 
   * Es sollte geprüft werden, ob Abhängigkeiten zum Index bestehen; Wenn ja, muss auch Hibernate Search berücksichtigt werden
@@ -37,3 +39,33 @@ Protokoll: Anja Piller
 Nächster Termin Community Board - TT.MM.JJJJ HH:MM Uhr
 
 Dafür vorgemerkt:
+
+Anhang: Anforderungen Hibernate:
+
+Blauer Suchschlitz springt auf Vorgangsliste: okay
+ 
+Suche in Vorgängen:
+
+    Titel: Trennung an Unterstrich und Bindestrich, einzelne Token sind rechtstrunkiert oder linkstrunkiert suchbar, mindestens drei Zeichen.
+        “process:Lore 123” findet Vorgang “LoremIpsum_1234567X”
+        “process:67x” findet Vorgang “LoremIpsum_1234567X”
+    Projekt: Es wird einerseits die Suche nach Projektstichwörtern aber andererseits auch die Suche nach dem exakten Projekttitel benötigt. Umsetzung von Letzterem vsl. über eigenes Suchfeld, z.B. „projectexact:“
+    Batch: Suche nach Namensstichwort sowie ID möglich
+        Off Topic 1: Batches-Seite erlaubt nicht das Erstellen von Batches ohne Titel (sollte möglich sein)
+        Off Topic 2: Batches-Seite zeigt bei Batches mit Titel die ID nicht an (sollte ergänzt werden)
+    Task: vorgesehene Möglichkeiten (Stichwort oder Schrittzustand oder Schrittzustand + Stichwort) okay
+    Metadaten:
+        Freitextsuche sucht in Metadaten
+        Suche in Metadatenfeldern mit key (z.B. „titledocmain:reformen“)
+        Suche in Metadatenfeldern mit übersetztem Key (z.B. „haupttitel:reformen“ bzw. „main title:reformen“)
+        Es sollen nur dmdSec indexiert werden, keine amdSec
+        → dementsprechend keine Suche nach „workpiece:…“ / „source:…“ / „processproperty:…“
+    Korrekturkommentare: nur wortweise indexieren
+
+
+Suche in Aufgaben:
+
+    Ziel ist dass Aufgaben nicht mehr indexiert werden müssen!
+    Alles ermöglichen was mit Datenbankabfragen selbst möglich ist (z.B. exakter Aufgabentitel)
+    Alles andere, insbesondere Suche auf Metadaten, ist verzichtbar
+
