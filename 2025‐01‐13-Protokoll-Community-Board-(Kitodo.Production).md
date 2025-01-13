@@ -1,4 +1,4 @@
-Teilnehmende: ...
+Teilnehmende: André Hohmann, Christoph Bartmann, Matthias Kissler, Armin Möller, Lole Westedt, Kerstin Wendt, Anja Piller
 
 Protokoll: Anja Piller
 
