@@ -13,7 +13,7 @@ Protokoll: Anja Piller
 * Diskussionen am Pull request 
   * https://github.com/kitodo/kitodo-production/pull/6283
 
-* zu prüfende Anforderungen, von Matthias notiert:
+* zu prüfende Anforderungen, von Matthias notiert. Siehe unten.
 
 ## Re-Import
 * Aus [2024‐11‐04 Protokoll Community Board (Kitodo.Production)](https://github.com/kitodo/kitodo-production/wiki/2024%E2%80%9011%E2%80%9004-Protokoll-Community-Board-(Kitodo.Production)) übernommen - bezüglich der Abstimmung über Massenbearbeitung: 
