@@ -2,7 +2,7 @@
 
 In Kitodo.Production gibt es verschiedene nutzerspezifische Einstellungen, welche nur für das jeweilige Benutzerkonto gelten.  Benutzerkonten mit entsprechender Berechtigung können diese Einstellungen anpassen, indem sie über die Seite "Benutzer" beim entsprechenden Benutzer über die Aktion "Bearbeiten" die Seite "Benutzer bearbeiten" aufrufen.
 
-Viele nutzerspezifische Einstellungen können von Benutzern auch ohne spezielle Berechtigungen für ihr eigenes Konto bearbeitet werden. Um die eigenen Benutzereinstellungen zu bearbeiten, kann der Benutzer oben rechts auf der Benutzersymbol klicken und im Menu "Benutzerdaten & Einstellungen" wählen.
+Viele nutzerspezifische Einstellungen können von Benutzern auch ohne spezielle Berechtigungen für ihr eigenes Konto bearbeitet werden. Um die eigenen Benutzereinstellungen zu bearbeiten, kann der Benutzer oben rechts auf das Benutzersymbol klicken und im Menu "Benutzerdaten & Einstellungen" wählen.
 
 ## Tab "Details"
 ### Tabellengröße
