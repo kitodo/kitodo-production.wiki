@@ -101,7 +101,7 @@ Add projects: In Eclipse, select _File, Import, Maven, Existing Maven project_. 
 
 **Code formatter**: Import `config\Kitodo-IDE-formatting-Eclipse.xml` and set the code formatter to use the imported Kitodo-Java Formatter Settings.
 
-**Imports**: The project has decided not to import packages, but only to explicitly import used classes, and to sort them alphabetically. Go to the Organize Imports page, remove all packages to be handled specially from the list, and set the both _Number of inputs needed_ values to something like `2147483647`.
+**Imports**: The project has decided not to import packages, but only to explicitly import used classes, and to sort them alphabetically. Go to the Organize Imports page, add all base packages sorted alphabetically (com, de, edu, io, java, javax, junit, net, org), and set the both _Number of inputs needed_ values to something like `2147483647`.
 
 **Checkstyle**: Get the Checkstyle plug-in and configure it to use the config file `config\checkstyle.xml`.
 
