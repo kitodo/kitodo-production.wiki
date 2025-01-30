@@ -35,7 +35,7 @@ Matthias und Anja kümmern sich um die Vorbereitung und die Organisation eines e
 
 # TOP4 Verschiedenes
 * André Hohmann: Sollten wir ein Kommunikationsmittel anwenden, in dem der schriftliche Austausch übersichtlicher abgebildet wird?
-* 2. System zusätzlich zu den hausintern genutzten Diensten ist wahrscheinlich nicht nicht übersichtlich. Dazu kommen unterschiedliche Präferenzen. 
+* Ein zweites System zusätzlich zu den hausintern genutzten Diensten ist wahrscheinlich nicht nicht übersichtlich. Dazu kommen unterschiedliche Präferenzen. 
 * Bis zum übernächsten Termin sollen Vorschläge gesammelt werden. 
 
 # TOP5 Organisatorisches
