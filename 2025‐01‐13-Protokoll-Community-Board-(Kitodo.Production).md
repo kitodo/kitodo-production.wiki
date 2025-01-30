@@ -4,18 +4,19 @@ Protokoll: Anja Piller
 
 # TOP 1 Nachbesprechung Kitodo Praxistreffen
 * deutlich mehr Archivthemen als bei den vorherigen Treffen
-* Ergebnisse der BarCamps:
+
+Ergebnisse der BarCamps:
  * Image Ware möchte Vorgänge von Scanner direkt in Kitodo 3 anlegen und importieren:Actice MQ zum Anlegen der Vorgänge? Ist eine API für OCR nötig? Hat das CB die Kapazität die Spezifikation für die Schnittstelle beizusteuern? Welche Optionen der Finazierung würde es geben? - Erster Schritt: Sammlung der Nutzungsszenarien um technische Details und fachl. Aspekte/Bedarfe zu ermitteln - Termin nach der Priorisierungsrunde für den Entwicklungsfond (Sammlung der Szenarien und Bedarfe im Wiki unter Discussions, zu klären: Verantwortung )
 
  * Usability Paginierung (siehe: https://github.com/kitodo/kitodo-production/discussions/6359): evtl. Finanzierung durch den Entwicklungsfond möglich. todo zum nächsten Treffen: inhaltl. Aufbereitung und Überführung in issues (evtl mit Hilfe von eww), notfalls in mehrere kleine Beauftragungen splitten um eine verteilte Finanzierung zu ermöglichen. 
 
 # TOP2 Aktuelle neue Themen
 ## hibernate-search
-* aktueller Stand:bugs noch vorhanden, 
+* aktueller Stand: bugs noch vorhanden, Anpassung an den aktuellen main branch stehen noch aus
 * Welche Suchen müssen im Titelfeld ermöglicht werden? Ergebnis: * und boolsche Operatoren. Zunächst ist eine einfache Suche ausreichend. Notfalls kann bei Bedarf ergänzt werden. 
-* Diskussionen am Pull request 
-  * https://github.com/kitodo/kitodo-production/pull/6283
 
+* Pull request 
+  * https://github.com/kitodo/kitodo-production/pull/6283
 * zu prüfende Anforderungen, von Matthias notiert. Siehe unten.
 
 ## Re-Import
@@ -24,14 +25,14 @@ Protokoll: Anja Piller
   * Christoph Bartmann erstellt ein [Google-Dokument](https://docs.google.com/document/d/1YbpuLTkAobm4xqaMCHc_zoAOJg0WCI4W2bR-i-DBb9U/edit?tab=t.0#heading=h.u2pxaefxvtjn), um die Anforderungen zusammenzuführen; Armin Möller ergänzt das Dokuments
 * Frage André Hohmann: Ist es für SWB-Einrichtungen ein Problem, dass durch die K10plus-Umstellung Titelaufnahmen eine andere PPN zugewiesen wurde? 
   * Die vorige PPN wird in Pica-Feld 0110 als [SWB-Pica-Produktionsnummer](https://swbtools.bsz-bw.de/cgi-bin/k10plushelp.pl?cmd=kat&val=0110&katalog=Standard) nachgewiesen
-* aktueller Stand: Spezifikation für Beauftragung noch ausstehend. todo: Ergänzung bis zur nächsten CB-Sitzung und dann Prüfung ob die Heransgehensweise bei allen Einrichtungen funktionieren würde.
+* aktueller Stand: Spezifikation für Beauftragung noch ausstehend. todo: Ergänzung bis zur nächsten CB-Sitzung und dann Prüfung ob die Herangehensweise bei allen Einrichtungen funktionieren würde.
 
 ## LABEL, ORDERLABEL
 * Diskussion vertagt.
 
 # TOP3 Dokumentation
 * Anja Piller regt aus gegebenen Anlass an, die Dokumentation über Regelsätze, XSLT-Dateien, ... anzupassen und vorhandene Informationen übersichtlicher zusammenzuführen, sowie aktuellere Beispiele bereitzustellen. 
-Matthias und Anja kümmern sich um die Vorbereitung und die Organisation eines eintägigen Workshops. Kerstin prüft die Verfügbarkeit des Raumes an der SUB.
+Matthias und Anja kümmern sich um die Vorbereitung und die Organisation eines eintägigen Workshops (Mittag-Mittag). Kerstin prüft die Verfügbarkeit des Raumes an der SUB.
 
 # TOP4 Verschiedenes
 * André Hohmann: Sollten wir ein Kommunikationsmittel anwenden, in dem der schriftliche Austausch übersichtlicher abgebildet wird?
