@@ -3,9 +3,10 @@ Teilnehmende: André Hohmann, Christoph Bartmann, Matthias Kissler, Armin Mölle
 Protokoll: Anja Piller
 
 # TOP 1 Nachbesprechung Kitodo Praxistreffen
-* Bei Bedarf: Prüfung der Ergebnisse der BarCamps
-* Wie kommen wir zu einer API? Sinnvoller erster Schritt für den Entwicklungsfonds? Spezifikation vom Community Board zu leisten?
-* Usability Paginierung - siehe: https://github.com/kitodo/kitodo-production/discussions/6359
+* deutlich mehr Archivthemen als bei den vorherigen Treffen
+* Ergebnisse der BarCamps:
+* * Wie kommen wir zu einer API? Sinnvoller erster Schritt für den Entwicklungsfonds? Spezifikation vom Community Board zu leisten?
+* * Usability Paginierung - siehe: https://github.com/kitodo/kitodo-production/discussions/6359
 
 # TOP2 Aktuelle neue Themen
 ## hibernate-search
