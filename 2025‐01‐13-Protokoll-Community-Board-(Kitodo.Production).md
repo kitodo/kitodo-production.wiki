@@ -48,7 +48,7 @@ Dafür vorgemerkt: 1. Sammlung der Szenarien für automatisches Anlegen von Vorg
 4. LABEL-ORDERLABEL-Debatte
 5. Re-Import für die Massenbearbeitung
 
-#Anhang: Anforderungen Hibernate:
+# Anhang: Anforderungen Hibernate:
 
 Blauer Suchschlitz springt auf Vorgangsliste: okay
  
