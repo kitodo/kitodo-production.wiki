@@ -11,7 +11,7 @@ https://github.com/kitodo/kitodo-production/discussions/6359
 # TOP 3 Doku-Hackathon
 * Termin: 31.3./01.04. in Hamburg
 * Abgrenzung des Themas: weder Entwicklerdoku noch einzelne Arbeitsschritte im Frontend
-* Sammlung IST-Zustand und Beurteilung der Notwendigkeit
+* Sammlung IST-Zustand und Beurteilung der Notwendigkeit: https://miro.com/app/board/uXjVLjCNK48=/?utm_source=notification&utm_medium=email&utm_campaign=daily-updates&utm_content=board-name&lid=0ogpezhq4vym
 # TOP 4 LABEL-ORDERLABEL-Debatte
 # TOP 5 Re-Import für die Massenbearbeitung
 # TOP 6 Verschiedenes
