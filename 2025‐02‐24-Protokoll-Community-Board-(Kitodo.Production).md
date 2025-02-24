@@ -9,7 +9,7 @@ Diskussionsgrundlage
 https://github.com/kitodo/kitodo-production/discussions/6359
 
 # TOP 3 Doku-Hackathon
-* Termin: 31.3./01.04. in Hamburg
+* Termin: 31.3./01.04. in Hamburg - wer kann zum Präsenztreffen kommen?
 * Abgrenzung des Themas: weder Entwicklerdoku noch einzelne Arbeitsschritte im Frontend
 * Sammlung IST-Zustand und Beurteilung der Notwendigkeit: https://miro.com/app/board/uXjVLjCNK48=/?utm_source=notification&utm_medium=email&utm_campaign=daily-updates&utm_content=board-name&lid=0ogpezhq4vym
 # TOP 4 LABEL-ORDERLABEL-Debatte
@@ -20,5 +20,6 @@ https://github.com/kitodo/kitodo-production/discussions/6359
 # TOP 6 Verschiedenes
 - Zeitungsvorgänge Massenimport: Stand der Dinge bei Hallenser Beauftragung?
 - Entwicklungsfonds: Schwerpunkte
+- LLM/OLR&OCR für die Struktur- und Metadatenerfassung in Kitodo.Production - realistisches Szenario? 
 # TOP 7 Organisatorisches
 * nächstes Treffen CB: TT.MM.JJJJ von XX Uhr bis XX Uhr
