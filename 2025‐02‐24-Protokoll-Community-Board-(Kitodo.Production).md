@@ -31,7 +31,7 @@ https://github.com/kitodo/kitodo-production/discussions/6359
 * aktueller Stand
   * Frage André Hohmann: 
     * Können Personen-Metadatengruppen ersetzt werden?
-    * In meinen Tests wird immer eine neue Metadatengruppe angelegt. 
+    * In meinen Tests wird immer eine neue Metadatengruppe angelegt, wenn in den bestehenden Datensätzen weniger Informationen vorhanden sind. 
 * Google-Dokument: https://docs.google.com/document/d/1YbpuLTkAobm4xqaMCHc_zoAOJg0WCI4W2bR-i-DBb9U/edit?tab=t.0#heading=h.u2pxaefxvtjn
 
 # TOP 7 Verschiedenes
