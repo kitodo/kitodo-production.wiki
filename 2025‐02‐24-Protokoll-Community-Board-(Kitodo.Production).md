@@ -13,6 +13,7 @@ https://github.com/kitodo/kitodo-production/discussions/6359
 * Abgrenzung des Themas: weder Entwicklerdoku noch einzelne Arbeitsschritte im Frontend
 * Sammlung IST-Zustand und Beurteilung der Notwendigkeit: https://miro.com/app/board/uXjVLjCNK48=/?utm_source=notification&utm_medium=email&utm_campaign=daily-updates&utm_content=board-name&lid=0ogpezhq4vym
 # TOP 4 LABEL-ORDERLABEL-Debatte
+* vertagtes Thema vom 13.1.25
 # TOP 5 Re-Import für die Massenbearbeitung
 * aktueller Stand, 
 * Google-Dokument: https://docs.google.com/document/d/1YbpuLTkAobm4xqaMCHc_zoAOJg0WCI4W2bR-i-DBb9U/edit?tab=t.0#heading=h.u2pxaefxvtjn
