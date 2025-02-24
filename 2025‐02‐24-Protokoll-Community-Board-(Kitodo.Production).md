@@ -3,7 +3,7 @@ Teilnehmende: André Hohmann, Christoph Bartmann, Matthias Kissler, Armin Mölle
 Protokoll: Armin Möller
 
 # TOP 1 Szenariensammlung für automatisches Anlegen und Anliefern vom Scanner
-
+*übernommen aus dem Protokoll vom 13.1.
 # TOP 2 Paginierungseditor
 Diskussionsgrundlage
 https://github.com/kitodo/kitodo-production/discussions/6359
