@@ -16,7 +16,7 @@ https://github.com/kitodo/kitodo-production/discussions/6359
 # TOP 5 Re-Import für die Massenbearbeitung
 * aktueller Stand, 
 # TOP 6 Verschiedenes
-- Entwicklungsfonds: Schwerpunkte
 - Zeitungsvorgänge Massenimport: Stand der Dinge bei Hallenser Beauftragung?
+- Entwicklungsfonds: Schwerpunkte
 # TOP 7 Organisatorisches
 * nächstes Treffen CB: TT.MM.JJJJ von XX Uhr bis XX Uhr
