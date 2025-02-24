@@ -15,6 +15,7 @@ https://github.com/kitodo/kitodo-production/discussions/6359
 # TOP 4 LABEL-ORDERLABEL-Debatte
 # TOP 5 Re-Import für die Massenbearbeitung
 * aktueller Stand, 
+* Google-Dokument: https://docs.google.com/document/d/1YbpuLTkAobm4xqaMCHc_zoAOJg0WCI4W2bR-i-DBb9U/edit?tab=t.0#heading=h.u2pxaefxvtjn
 # TOP 6 Verschiedenes
 - Zeitungsvorgänge Massenimport: Stand der Dinge bei Hallenser Beauftragung?
 - Entwicklungsfonds: Schwerpunkte
