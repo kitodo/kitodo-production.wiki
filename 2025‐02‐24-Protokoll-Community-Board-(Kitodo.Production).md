@@ -50,8 +50,8 @@ ist durch nächste Version Anja ist am testen
   - https://github.com/kitodo/kitodo-production/labels/development%20fund%202025
 - LLM/OLR&OCR für die Struktur- und Metadatenerfassung in Kitodo.Production - realistisches Szenario?
 Wir wollen noch Issue mit PaginierungsEditor / Label/Orderlabel  
+- Lohnt sich die Strukturdatenerfassung? (Hamburg) Möglichkeiten automatischer Strukturdatenerfassung, braucht man das?
 
 # TOP 8 Organisatorisches
 * nächstes Treffen CB: 24.03.2025 von 13:00 Uhr bis 14:30 Uhr
 
-Lohnt sich die Strukturdatenerfassung? (Hamburg)
