@@ -212,8 +212,8 @@ Laden Sie die Software, die Module und die Konfigurationsdateien herunter, erste
 wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.4.0/kitodo-3.4.0.war
 wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.4.0/kitodo_3-4-0_config_modules.zip
 
-sudo unzip kitodo_3-4-0_config_modules.zip -x kitodo_3-4-0/scripts/*.bat -d /usr/local
-sudo mv /usr/local/kitodo_3-4-0 /usr/local/kitodo
+sudo unzip kitodo_3-4-0_config_modules.zip -x kitodo_3-4_config_modules/scripts/*.bat -d /usr/local
+sudo mv /usr/local/kitodo_3-4_config_modules /usr/local/kitodo
 sudo mkdir /usr/local/kitodo/messages
 sudo unzip -j kitodo-3.4-0.war 'WEB-INF/classes/messages/*' -d /usr/local/kitodo/messages
 cd /usr/local/kitodo
