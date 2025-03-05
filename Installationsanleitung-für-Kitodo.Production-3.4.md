@@ -273,13 +273,14 @@ Ergänzen Sie die Zeile `JAVA_OPTS`, um dem Tomcat mehr Arbeitsspeicher (4G, dav
 
     JAVA_OPTS="-Djava.awt.headless=true -XX:+UseConcMarkSweepGC -Xmx4G -XX:MaxPermSize=256m"
 
-Wenn `systemd` im `ProtectSystem`-Modus `full` oder `strict` läuft (neuere Linux-Distributionen), muss der Schreibzugriff auf die Verzeichnishierarchie unter `/usr/local/kitodo/` freigegeben werden, indem eine Datei `/etc/systemd/system/tomcat9.service.d/override.conf` mit den Zeilen
+Wenn `systemd` im `ProtectSystem`-Modus `full` oder `strict` läuft (neuere Linux-Distributionen), muss der Schreibzugriff auf die Verzeichnishierarchie unter `/usr/local/kitodo/` freigegeben werden, indem eine Datei `/etc/systemd/system/tomcat9.service.d/override.conf` zum Beispiel mit den Zeilen
 
     [Service]
     ReadWritePaths=/usr/local/kitodo/
     ReadWritePaths=/mnt/example-nas-mountpoint/
+    ReadWritePaths=/var/www/html/typo3temp/var
 
-hinzugefügt wird. Das Verzeichnis müssen Sie ggf. noch erstellen. Die Zeile `ReadWritePaths=` wird für jeden freizugebenden Pfad wiederholt. Wenn Sie Datenverzeichnisse außerhalb verwenden, müssen Sie diese hier ebenfalls aufzählen, auch dann, wenn symbolische Links darauf verweisen.
+hinzugefügt wird. Das Verzeichnis müssen Sie ggf. noch erstellen. Die Zeile `ReadWritePaths=` wird für jeden freizugebenden Pfad wiederholt. Wenn Sie Datenverzeichnisse außerhalb verwenden, müssen Sie diese hier ebenfalls aufzählen, auch dann, wenn symbolische Links darauf verweisen. Wenn Sie nach Kitodo.Presentation indexieren können wollen, muss auch dessen `var`-Verzeichnis dafür schreibbar sein.
 
 Starten Sie danach den Tomcat neu:
 
