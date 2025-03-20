@@ -19,7 +19,10 @@ _Minimal-Anforderungen, bei größeren Datenmengen (> 5.000 Vorgänge) sind mehr
 - Bei Nutzung von VMs ist eine Aufteilung in mehrere VMs möglich: bspw. Anwendungs-VM, Datenbank-VM, ElasticSearch/OpenSearch-VM
 
 ### Softwarepakete
-**Version 3.7.x**
+<details>
+
+<summary>Version 3.7.x</summary>
+
 - Oracle Java / OpenJDK Version 11
 - Apache Tomcat Version 9
 - Datenbank:
@@ -27,7 +30,12 @@ _Minimal-Anforderungen, bei größeren Datenmengen (> 5.000 Vorgänge) sind mehr
   - MariaDB Version 10.5 bis 10.11
 - ElasticSearch Version >= 7.17.10 und < 8.0.0
 
-**Version 3.8.x**
+</details>
+
+<details open>
+
+<summary>Version 3.8.x</summary>
+
 - Oracle Java / OpenJDK Version 11
 - Apache Tomcat Version 9
 - Datenbank:
@@ -37,7 +45,12 @@ _Minimal-Anforderungen, bei größeren Datenmengen (> 5.000 Vorgänge) sind mehr
   - ElasticSearch Version >= 7.17.10 und < 8.0.0 _oder_
   - OpenSearch Version 2
 
-**main Branch**
+</details>
+
+
+<details>
+<summary>main Branch</summary>
+
 - Oracle Java / OpenJDK Version 11
 - Apache Tomcat Version 9
 - Datenbank:
@@ -47,6 +60,7 @@ _Minimal-Anforderungen, bei größeren Datenmengen (> 5.000 Vorgänge) sind mehr
   - ElasticSearch Version >= 7.17.10 und < 8.0.0 _oder_
   - OpenSearch Version 2
 
+</details>
 
 ## Clients
 
