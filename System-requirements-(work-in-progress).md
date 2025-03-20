@@ -21,7 +21,7 @@ _Minimal-Anforderungen, bei größeren Datenmengen (> 5.000 Vorgänge) sind mehr
 ### Softwarepakete
 <details>
 
-<summary>Version 3.7.x</summary>
+<summary><b>Version 3.7.x</b></summary>
 
 - Oracle Java / OpenJDK Version 11
 - Apache Tomcat Version 9
@@ -34,7 +34,7 @@ _Minimal-Anforderungen, bei größeren Datenmengen (> 5.000 Vorgänge) sind mehr
 
 <details open>
 
-<summary>Version 3.8.x</summary>
+<summary><b>Version 3.8.x</b></summary>
 
 - Oracle Java / OpenJDK Version 11
 - Apache Tomcat Version 9
@@ -49,7 +49,7 @@ _Minimal-Anforderungen, bei größeren Datenmengen (> 5.000 Vorgänge) sind mehr
 
 
 <details>
-<summary>main Branch</summary>
+<summary><b>main Branch</b></summary>
 
 - Oracle Java / OpenJDK Version 11
 - Apache Tomcat Version 9
