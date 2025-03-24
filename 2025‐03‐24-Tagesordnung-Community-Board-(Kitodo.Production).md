@@ -9,7 +9,7 @@ Protokoll: Christoph Bartmann
 ## Sortierung Jahres-Vorgänge in Vorgang der Zeitung
 * https://github.com/kitodo/kitodo-production/pull/6421
 * übernommen aus letztem Protokoll
-  * keine Neuigkeiten bezüglich Aktualisierung der Diskussionen
+  * keine Neuigkeiten bezüglich Aktualisierung der Diskussionen (André Hohmann)
   * [TYP, LABEL und ORDERLABEL in Überordnung speichern](https://github.com/kitodo/kitodo-production/discussions/6184)
   * [Anwendung der METS-Attribute LABEL und ORDERLABEL in Kitodo](https://github.com/kitodo/kitodo-production/discussions/6277)
 
