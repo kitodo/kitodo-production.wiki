@@ -22,7 +22,9 @@ Protokoll: Christoph Bartmann
 # TOP 3 Paginierungseditor
 Diskussionsgrundlage
 https://github.com/kitodo/kitodo-production/discussions/6359
-* übernommen aus letztem Protokoll
+
+* Issue Entwicklungsfond:
+https://github.com/kitodo/kitodo-production/issues/6455
 
 # TOP 4 Doku-Hackathon
 * Termin: 31.3./01.04. 
