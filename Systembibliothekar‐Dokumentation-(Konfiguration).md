@@ -1,4 +1,7 @@
 
+Weitere Informationen für [Anwender](https://github.com/kitodo/kitodo-production/wiki/Anwenderdokumentation-(Benutzung)) oder [Entwickler]()
+
+
 
 1. **Administrative Aufgaben in Kitodo.Production 3.x**: In diesem Abschnitt werden die wichtigsten administrativen Aufgaben beschrieben.
 
