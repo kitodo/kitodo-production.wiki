@@ -1,4 +1,5 @@
---WORK IN PROGRESS __
+--WORK IN PROGRESS --
+
 Weitere Informationen für [Anwender](https://github.com/kitodo/kitodo-production/wiki/Anwenderdokumentation-(Benutzung)) oder [Entwickler]()
 <!--
 ## Übersicht - Konfiguration einer Instanz
