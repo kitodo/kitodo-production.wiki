@@ -328,6 +328,7 @@ Schlüssel können in der Anwendung eine speziellen Verwendung (engl. „use“)
  * `use="mediaPartial"` Kennzeichnet die Division als Medienteil (Media Partial), um diese als Audio- und/oder Video-Sprungmarke zu verwenden. Weitere Informationen dazu sind unter dem Punkt [Nutzung der Medienteile](https://github.com/kitodo/kitodo-production/wiki/Verwendung-von-Audio-oder-Video#nutzung-der-medienteile-media-partials) der Dokumentation [Verwendung von Audio oder Video](https://github.com/kitodo/kitodo-production/wiki/Verwendung-von-Audio-oder-Video) zu finden.
  * `use="processTitle"` In dieses Feld wird der generierte Autor-Titel-Schlüssel geschrieben.
  * `use="recordIdentifier"` Identifier des aus einer externen Datenquelle geholten Datensatzes, damit die importierten Metadateneinträge aus der Datenquelle später aktualisiert werden können.
+ * `use="structureTreeTitle"` Das Feld wird im Strukturbaum des Metadateneditor als Anzeigetext für die Strukturelemente verwendet, falls vom Nutzer die Anzeigeoption "Titel" ausgewählt wurde.
  * `use="title"` Dieses Feld wird als Titel zur Bildung des Autor-Titel-Schlüssels verwendet.
 
 ### Verwenden mehrerer Metadatendomänen
