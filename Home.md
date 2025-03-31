@@ -40,7 +40,7 @@ Weitere Informationen zu Kitodo finden Sie unter:
 
 _Webseite Kitodo_:
 
-* http://www.kitodo.org/ 
+* https://www.kitodo.org/ 
 * Auf dieser Seite finden sich Informationen zum Kitodo-Verein, Anwendertreffen, ....
 
 _Bountysource_:
