@@ -1,38 +1,45 @@
 **Willkommen auf dem Kitodo.Production-Wiki. Es beinhaltet unter anderem:** 
 
-[Anwenderdokumentation Kitodo.Production 1.11](https://github.com/kitodo/kitodo-production/wiki/Anwenderdokumentation-Kitodo.Production-1.11): 
+<!-- [Anwenderdokumentation Kitodo.Production 1.11](https://github.com/kitodo/kitodo-production/wiki/Anwenderdokumentation-Kitodo.Production-1.11) --->
+<!-- Veraltete Informationen -->
 
-Diese Seite enthält Informationen für Benutzer, die in Kitodo.Production Digitalisate erstellen und bearbeiten wollen. 
+[Anwenderdokumentation Kitodo.Production 3](https://github.com/kitodo/kitodo-production/wiki/Anwenderdokumentation-Kitodo.Production-3.X)
+<!-- [Anwender-Dokumentation (Benutzung)] -->
+<!-- [Systembibliothekar-Dokumentation (Konfiguration)] -->
 
-[Anwenderdokumentation Kitodo.Production 3.x](https://github.com/kitodo/kitodo-production/wiki/Anwenderdokumentation-Kitodo.Production-3.X):
+[Community Board (Kitodo.Production)](https://github.com/kitodo/kitodo-production/wiki/Community-Board-(Kitodo.Production))
 
-Hier entsteht die Benutzer-Dokumentation für die Version 3.x von Kitodo.Production.
+<!-- [Dokumentationen der Anwenderbibliotheken](https://github.com/kitodo/kitodo-production/wiki/Dokumentationen-der-Anwenderbibliotheken) -->
+<!-- Überarbeitung notwendig -->
 
-[Community Board (Kitodo.Production)](https://github.com/kitodo/kitodo-production/wiki/Community-Board-(Kitodo.Production)):
+<!-- [Informationen zu Kitodo.Production 3.x](https://github.com/kitodo/kitodo-production/wiki/Informationen-zu-Kitodo.Production-3.x) -->
 
-Diese Seite enthält Informationen über das Community Board für Kitodo.Production sowie über die Community Treffen. 
+<!-- [Installationsanleitung](https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung) -->
+<!-- Aktualisierung hier oder im Code? -->
+<!-- Gegebenenfalls nur Links zu den Code-Zeilen dokumentieren? -->
 
-[Dokumentationen der Anwenderbibliotheken](https://github.com/kitodo/kitodo-production/wiki/Dokumentationen-der-Anwenderbibliotheken): 
+<!-- [Hinweise für Aktualisierungen und Migration 3.x](https://github.com/kitodo/kitodo-production/wiki/Aktualisierungshinweise) -->
+<!-- Überarbeitung notwendig -->
 
-Diese Seite enthält Links zu den Anwenderdokumentationen einzelner Bibliotheken. 
+<!-- [Anwendungsfälle und weitere Themen](https://github.com/kitodo/kitodo-production/wiki/Anwendungsfälle-und-weitere-Themen) -->
+<!-- Veraltete Informationen -->
 
-[Informationen zu Kitodo.Production 3.x](https://github.com/kitodo/kitodo-production/wiki/Informationen-zu-Kitodo.Production-3.x): 
+<!-- [Entwicklungswünsche](https://github.com/kitodo/kitodo-production/wiki/Entwicklungswünsche) -->
+<!-- Alle Seiten löschen -->
+<!-- Das soll zukünftig in Diskussion beschrieben werden -->
 
-Diese Seite enthält Informationen über Kitodo.Production 3.x, die sich in diesem Wiki befinden. 
+[Hinweise für Entwickler](https://github.com/kitodo/kitodo-production/wiki/Hinweise-f%C3%BCr-Entwickler)
+<!-- Überarbeitung notwendig ; Abstimmung mit den Entwicklern notwendig ; Coding Guidelines sind hilfreich -->
 
-[Installationsanleitungen](https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung): 
+<!-- [effective webwork Dokumentation](https://github.com/kitodo/kitodo-production/wiki/effective-webwork-Dokumentation) -->
+<!-- Veraltete Informationen -->
 
-Diese Seite enthält Informationen für Benutzer, die Kitodo.Production installieren wollen. 
+<!-- [Zeutschel Dokumentation](https://github.com/kitodo/kitodo-production/wiki/Zeutschel-Dokumentation) -->
+<!-- Veraltete Informationen -->
 
-[Anwendungsfälle und weitere Themen](https://github.com/kitodo/kitodo-production/wiki/Anwendungsfälle-und-weitere-Themen): 
+<!-- [FAQs](https://github.com/kitodo/kitodo-production/wiki/FAQs) -->
+<!-- Veraltete Informationen -->
 
-Diese Seite enthält Links zu Anwenderthemen. 
-
-[Entwicklungswünsche](https://github.com/kitodo/kitodo-production/wiki/Entwicklungswünsche): 
-
-Diese Seite enthält Links zu Seiten mit Entwicklungswünschen und Verbesserungsvorschlägen. 
-
-Sie finden die Links zu diesen und weiteren Bereichen auch in der Siderbar, die sich immer auf der rechten Seite befindet. Unter "Pages", das sich darüber befindet, können alle vorhandenen Artikel des Wikis alphabetisch aufgelistet werden. 
  
 --- 
  
