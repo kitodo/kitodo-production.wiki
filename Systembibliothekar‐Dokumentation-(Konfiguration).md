@@ -5,18 +5,20 @@ Weitere Informationen für [Anwender](https://github.com/kitodo/kitodo-productio
 ## Übersicht - Konfiguration einer Instanz
 
 - Workflow *Definition Rechter Tab fehlt (Berechtigungen, Schrittkonfiguration. Kitodo 1.1)
-- Importkonfiguration
-- Schnittstellen/Import XSL
-- Regelsatz
+- Importkonfiguration (https://github.com/kitodo/kitodo-production/wiki/Projektauswahl-und-Katalogsuche -- Parameter jensets der Screenshots)
+- Schnittstellen/Import XSL -- Minimal Anleitung (PICA to Kitodo, Zusammenspiel mit Minimal-Regelsatz)
+- Regelsatz --Minimaler Regelsatz, Kurzanleitung, Funktion; Erläuterung Wurzelelement (Benennung?), doctype
 -- Strukturelemente
 -- use-Attribute
 -- Metadaten
 
 - Produktionsvorlage
--- docket.xsl
-- Projekt
+-- Workflow
+-- Regelsatz
+-- docket.xsl (Doku Matthias erweitern,  wie kommt man an Metadataen)
+- Projekt (METS-Parameter-Dokumentation, Image-Konfiguration)
 - Benutzer
-- Rollen/Berechtigunegn
+- Rollen/Berechtigunngen (Neue Berechtigungen? Release Notes? Dokumentation aller Berechtigungen)
 - Export xsl
 -- Fixes Export
 
