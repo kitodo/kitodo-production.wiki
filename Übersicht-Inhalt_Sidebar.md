@@ -3,7 +3,9 @@
 <!-- [Anwenderdokumentation Kitodo.Production 1.11](https://github.com/kitodo/kitodo-production/wiki/Anwenderdokumentation-Kitodo.Production-1.11) --->
 <!-- Veraltete Informationen -->
 
-[Anwenderdokumentation Kitodo.Production 3.X](https://github.com/kitodo/kitodo-production/wiki/Anwenderdokumentation-Kitodo.Production-3.X)
+[Anwenderdokumentation Kitodo.Production 3](https://github.com/kitodo/kitodo-production/wiki/Anwenderdokumentation-Kitodo.Production-3.X)
+<!-- [Anwender-Dokumentation (Benutzung)] -->
+<!-- [Systembibliothekar-Dokumentation (Konfiguration)] -->
 
 [Community Board (Kitodo.Production)](https://github.com/kitodo/kitodo-production/wiki/Community-Board-(Kitodo.Production))
 
