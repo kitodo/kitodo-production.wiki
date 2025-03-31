@@ -5,7 +5,7 @@ Weitere Informationen für [Anwender](https://github.com/kitodo/kitodo-productio
 ## Übersicht - Konfiguration einer Instanz
 
 - Workflow *Definition Rechter Tab fehlt (Berechtigungen, Schrittkonfiguration. Kitodo 1.1)
-- Importkonfiguration (https://github.com/kitodo/kitodo-production/wiki/Projektauswahl-und-Katalogsuche -- Parameter jensets der Screenshots)
+- Importkonfiguration (https://github.com/kitodo/kitodo-production/wiki/Projektauswahl-und-Katalogsuche -- Parameter jensets der Screenshots), Massenimport 
 - Schnittstellen/Import XSL -- Minimal Anleitung (PICA to Kitodo, Zusammenspiel mit Minimal-Regelsatz)
 - Regelsatz --Minimaler Regelsatz, Kurzanleitung, Funktion; Erläuterung Wurzelelement (Benennung?), doctype
 -- Strukturelemente
@@ -18,8 +18,8 @@ Weitere Informationen für [Anwender](https://github.com/kitodo/kitodo-productio
 -- docket.xsl (Doku Matthias erweitern,  wie kommt man an Metadataen)
 - Projekt (METS-Parameter-Dokumentation, Image-Konfiguration)
 - Benutzer
-- Rollen/Berechtigunngen (Neue Berechtigungen? Release Notes? Dokumentation aller Berechtigungen)
-- Export xsl
+- Rollen/Berechtigunngen (Neue Berechtigungen? Release Notes? Dokumentation aller Berechtigungen, Erläuterung; Abgrenzung von Workflow-Rechten für Aufgaben)
+- Export xsl (Benennung, Minimal-Konfiguration?, Beispielinstallation)
 -- Fixes Export
 
 1. **Administrative Aufgaben in Kitodo.Production 3.x**: In diesem Abschnitt werden die wichtigsten administrativen Aufgaben beschrieben.
