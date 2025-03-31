@@ -36,5 +36,4 @@ Sie finden die Links zu diesen und weiteren Bereichen auch in der Siderbar, die 
  
 --- 
  
-Weitere Informationen zu Kitodo finden Sie unter https://www.kitodo.org/
-Anmeldung zur [Mailing-Liste](https://www.kitodo.org/community/ueber-die-community)
+Weitere Informationen zu Kitodo finden Sie unter https://www.kitodo.org/ | Anmeldung zur [Mailing-Liste](https://www.kitodo.org/community/ueber-die-community)
