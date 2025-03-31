@@ -1,7 +1,23 @@
 
 Weitere Informationen für [Anwender](https://github.com/kitodo/kitodo-production/wiki/Anwenderdokumentation-(Benutzung)) oder [Entwickler]()
 
+## Übersicht - Konfiguration einer Instanz
 
+- Workflow *Definition Rechter Tab fehlt (Berechtigungen, Schrittkonfiguration. Kitodo 1.1)
+- Importkonfiguration
+- Schnittstellen/Import XSL
+- Regelsatz
+-- Strukturelemente
+-- use-Attribute
+-- Metadaten
+
+- Produktionsvorlage
+-- docket.xsl
+- Projekt
+- Benutzer
+- Rollen/Berechtigunegn
+- Export xsl
+-- Fixes Export
 
 1. **Administrative Aufgaben in Kitodo.Production 3.x**: In diesem Abschnitt werden die wichtigsten administrativen Aufgaben beschrieben.
 
