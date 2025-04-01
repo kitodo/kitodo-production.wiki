@@ -46,4 +46,4 @@ Hier finden sich Informationen für Entwickler, die an der (Weiter-)Entwicklung 
 
 [Tests](https://github.com/kitodo/kitodo-production/wiki/Developer_3.x-Tests)
 
-[System Requirements](https://github.com/kitodo/kitodo-production/wiki/System-requirements-(work-in-progress))
+[[System Requirements]]
