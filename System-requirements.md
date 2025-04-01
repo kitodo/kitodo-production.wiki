@@ -1,7 +1,5 @@
 # Systemanforderungen
 
-**Diese Auflistung ist work-in-progress und Änderungen sollten bis zur offiziellen Freigabe nur in Abstimmung mit dem Release Management erfolgen.**
-
 Diese Auflistung beschreibt die Mindestanforderungen, die für den Produktivbetrieb von Kitodo.Production erfüllt sein sollten.
 
 ## Server
