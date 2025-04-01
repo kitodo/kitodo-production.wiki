@@ -1,5 +1,3 @@
-# Systemanforderungen
-
 Diese Auflistung beschreibt die Mindestanforderungen, die für den Produktivbetrieb von Kitodo.Production erfüllt sein sollten.
 
 ## Server
