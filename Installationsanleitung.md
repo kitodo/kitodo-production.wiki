@@ -1,4 +1,4 @@
-# Installationsanleitungen für aktuelle Kitodo.Production Versionen
+# Installationsanleitungen für die aktuelle Kitodo.Production Version
 
 - [[Installationsanleitung für Kitodo.Production 3.X]]
 <!-- - [[Installationsanleitung für Kitodo.Production 3.4]]<sup>U,2,3</sup> 🇩🇪
