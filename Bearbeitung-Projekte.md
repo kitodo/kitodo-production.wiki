@@ -1,3 +1,5 @@
+[Archiv]
+
 # Einleitung
 
 [Projekte](https://github.com/kitodo/kitodo-production/wiki/Projekt) dienen der Verwaltung von Digitalisierungsprojekten. Um dies zu ermöglichen, sind mehrere Einstellungen notwendig. Darunter unter anderem die Speicherorte für die Metadaten und Images, die Bildung der PURL, die URL des Rechteinhabers, und weitere. Diese werden in den folgenden Abschnitten erläutert. 
