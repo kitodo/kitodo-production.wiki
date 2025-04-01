@@ -1,3 +1,5 @@
+[Archiv]
+
 # Benutzergruppen
 Benutzer, die dieselbe Aufgabe ausführen sollen, werden in einer Benutzergruppe zusammengefasst.
 
