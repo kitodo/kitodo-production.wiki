@@ -15,8 +15,6 @@
 <!-- [Informationen zu Kitodo.Production 3.x](https://github.com/kitodo/kitodo-production/wiki/Informationen-zu-Kitodo.Production-3.x) -->
 
 [Installationsanleitung](https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung)
-<!-- Aktualisierung hier oder im Code? -->
-<!-- Gegebenenfalls nur Links zu den Code-Zeilen dokumentieren? -->
 
 <!-- [Hinweise für Aktualisierungen und Migration 3.x](https://github.com/kitodo/kitodo-production/wiki/Aktualisierungshinweise) -->
 <!-- Überarbeitung notwendig -->
