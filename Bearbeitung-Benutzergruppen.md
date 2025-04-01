@@ -1,3 +1,5 @@
+[Archiv]
+
 Die Einstiegsseite bietet eine Übersicht über bereits vorhandene Benutzergruppen. Für jede Benutzergruppe werden per Mausklick auf das Symbol ![](images/Icon_plus.gif) die aktuell zugewiesenen Benutzer angezeigt. Die Benutzergruppen lassen sich in der Spalte *Aktionen* über den Button *Bearbeiten* ![](images/Icon_Benutzer_bearbeiten.gif) editieren. Über den Link *Neue Benutzergruppe anlegen* öffnet sich eine neue eingabemaske zum Anlegen einer neuen Benutzergruppe.
 
 ![](images/Benutzergruppe2.jpg) 
