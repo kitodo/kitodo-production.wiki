@@ -16,8 +16,8 @@
 -->
 - [[Installation instructions for Kitodo.Production 2.3.1]]<sup>U</sup> 🇬🇧
 <!-- 
-- [[Installationsanleitung für Kitodo.Production 2.1]]<sup>D,1,2,3</sup> 🇩🇪
-- [[Installationsanleitung für Kitodo.Production 2.0]]<sup>D,1,2,3</sup> 🇩🇪 
+[[Installationsanleitung für Kitodo.Production 2.1]]<sup>D,1,2,3</sup> 🇩🇪
+[[Installationsanleitung für Kitodo.Production 2.0]]<sup>D,1,2,3</sup> 🇩🇪 
 -->
 - [[Installationsanleitung für Kitodo.Production 1.10]]<sup>D,1,2,3</sup> 🇩🇪
 
