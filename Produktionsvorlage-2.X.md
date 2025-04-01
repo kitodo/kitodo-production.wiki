@@ -1,3 +1,5 @@
+[Archiv]
+
 # Produktionsvorlage
 Eine Produktionsvorlage ist ein vorgefertigtes Muster, das alle geplanten [Aufgaben](https://github.com/kitodo/kitodo-production/wiki/Aufgaben) in einer definierten Reihenfolge (zum Beispiel: Anlegen, Scannen, Metadaten, OCR, Export) enthält. Wenn ein Titeldatensatz eines Digitalisats importiert wird, werden diesem automatisch alle Aufgaben in dieser Reihenfolge zugeordnet. Man erspart sich hierdurch das Zusammenstellen der verschiedenen Aufgaben bei jedem neuem Titel. Das Produkt ist der sogenannte Vorgang.
 
