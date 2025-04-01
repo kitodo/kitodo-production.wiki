@@ -1,3 +1,5 @@
+[Archiv]
+
 # Einleitung
 
 Durch den Export wird ein Vorgang (Images und die Meta- und Strukturdaten) in die jeweilige Präsentation exportiert. Es gibt unterschiedliche Möglichkeiten, wie der Export ausgelöst werden kann: 
