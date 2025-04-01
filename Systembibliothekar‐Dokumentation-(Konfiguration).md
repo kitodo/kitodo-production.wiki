@@ -12,6 +12,7 @@ Weitere Informationen für [Anwender](https://github.com/kitodo/kitodo-productio
 (https://github.com/kitodo/kitodo-production/wiki/SLUB-Dresden---Katalogimport)
 - Regelsatz --Minimaler Regelsatz, Kurzanleitung, Funktion; Erläuterung Wurzelelement (Benennung?), doctype
 (https://github.com/kitodo/kitodo-production/wiki/Regelsatz-3.x)
+<!-- Anja -->
 -- Strukturelemente
 -- use-Attribute
 -- Metadaten
@@ -23,9 +24,12 @@ Weitere Informationen für [Anwender](https://github.com/kitodo/kitodo-productio
 (https://github.com/kitodo/kitodo-production/wiki/Konfiguration-Laufzettel-in-Kitodo.Production-3)
 - Projekt (METS-Parameter-Dokumentation, Image-Konfiguration)
 (alte Version: https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Projekte)
+<!-- André -->
 - Benutzer
 (alte Version: https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Benutzer)
-- Rollen/Berechtigunngen (Neue Berechtigungen? Release Notes? Dokumentation aller Berechtigungen, Erläuterung; Abgrenzung von Workflow-Rechten für Aufgaben) (https://github.com/kitodo/kitodo-production/wiki/Berechtigungen, https://github.com/kitodo/kitodo-production/wiki/Rechte-(Berechtigungen)-und-Rollen)
+<!-- Matthias -->
+- Rollen/Berechtigungen (Neue Berechtigungen? Release Notes? Dokumentation aller Berechtigungen, Erläuterung; Abgrenzung von Workflow-Rechten für Aufgaben) (https://github.com/kitodo/kitodo-production/wiki/Berechtigungen, https://github.com/kitodo/kitodo-production/wiki/Rechte-(Berechtigungen)-und-Rollen)
+<!-- Kerstin -->
 - Export xsl (Benennung, Minimal-Konfiguration?, Beispielinstallation)
 -- Fixes Export
 
