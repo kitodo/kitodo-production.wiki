@@ -1,3 +1,5 @@
+[Archiv]
+
 # Einleitung 
 In Kitodo.Production werden Projekteinstellungen in der Datei "goobi_projects.xml" Im KonfigurationVerzeichnis gespeichert. in der [Installationsanleitung](https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung) gibt es Erläuterungen zu den einzelnen Feldern.
 
