@@ -1,3 +1,5 @@
+[Archiv]
+
 Im Menüpunkt *Benutzerkonfiguration* ist es dem Benutzer, unabhängig von seiner Rolle möglich, individuelle Einstellungen für seinen Account vorzunehmen.
 
 ![](images/Benutzerkonfiguration.jpg)
