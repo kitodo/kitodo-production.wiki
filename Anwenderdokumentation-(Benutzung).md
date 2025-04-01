@@ -3,7 +3,7 @@ Hier entsteht die Anwenderdokumentation für Kitodo.Production. Da sich durch di
 
 2. **Anleitung für Kitodo.Production**: In diesem Abschnitt werden die Arbeitsschritte beschrieben, die nötig sind, um ein Digitalisat zu erstellen.
 
-Weitere Informationen für [Systembibliothekare](https://github.com/kitodo/kitodo-production/wiki/Systembibliothekar%E2%80%90Dokumentation-(Konfiguration)) oder [Entwickler]()
+Weitere Informationen für [Systembibliothekare](https://github.com/kitodo/kitodo-production/wiki/Systembibliothekar%E2%80%90Dokumentation-(Konfiguration)) oder [Entwickler](https://github.com/kitodo/kitodo-production/wiki/Hinweise-f%C3%BCr-Entwickler)
 
 
 # 1. Grundlegende Eigenschaften
