@@ -16,6 +16,8 @@
 
 [Installationsanleitung](https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung)
 
+[[Systemanforderungen]]
+
 <!-- [Hinweise für Aktualisierungen und Migration 3.x](https://github.com/kitodo/kitodo-production/wiki/Aktualisierungshinweise) -->
 <!-- Überarbeitung notwendig -->
 
