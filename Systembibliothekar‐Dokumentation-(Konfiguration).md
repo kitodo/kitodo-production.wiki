@@ -5,9 +5,13 @@ Weitere Informationen für [Anwender](https://github.com/kitodo/kitodo-productio
 ## Übersicht - Konfiguration einer Instanz
 
 - Workflow *Definition Rechter Tab fehlt (Berechtigungen, Schrittkonfiguration. Kitodo 1.1)
-- Importkonfiguration (https://github.com/kitodo/kitodo-production/wiki/Projektauswahl-und-Katalogsuche -- Parameter jensets der Screenshots), Massenimport 
+(https://github.com/kitodo/kitodo-production/wiki/Workflow-Editor)
+- Importkonfiguration (https://github.com/kitodo/kitodo-production/wiki/Projektauswahl-und-Katalogsuche -- Parameter jensets der Screenshots), Massenimport (https://github.com/kitodo/kitodo-production/wiki/Massenimport)
 - Schnittstellen/Import XSL -- Minimal Anleitung (PICA to Kitodo, Zusammenspiel mit Minimal-Regelsatz)
+(https://github.com/kitodo/kitodo-production/wiki/effective-webwork-Dokumentation)
+(https://github.com/kitodo/kitodo-production/wiki/SLUB-Dresden---Katalogimport)
 - Regelsatz --Minimaler Regelsatz, Kurzanleitung, Funktion; Erläuterung Wurzelelement (Benennung?), doctype
+(https://github.com/kitodo/kitodo-production/wiki/Regelsatz-3.x)
 -- Strukturelemente
 -- use-Attribute
 -- Metadaten
@@ -16,9 +20,12 @@ Weitere Informationen für [Anwender](https://github.com/kitodo/kitodo-productio
 -- Workflow
 -- Regelsatz
 -- docket.xsl (Doku Matthias erweitern,  wie kommt man an Metadataen)
+(https://github.com/kitodo/kitodo-production/wiki/Konfiguration-Laufzettel-in-Kitodo.Production-3)
 - Projekt (METS-Parameter-Dokumentation, Image-Konfiguration)
+(alte Version: https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Projekte)
 - Benutzer
-- Rollen/Berechtigunngen (Neue Berechtigungen? Release Notes? Dokumentation aller Berechtigungen, Erläuterung; Abgrenzung von Workflow-Rechten für Aufgaben)
+(alte Version: https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Benutzer)
+- Rollen/Berechtigunngen (Neue Berechtigungen? Release Notes? Dokumentation aller Berechtigungen, Erläuterung; Abgrenzung von Workflow-Rechten für Aufgaben) (https://github.com/kitodo/kitodo-production/wiki/Berechtigungen, https://github.com/kitodo/kitodo-production/wiki/Rechte-(Berechtigungen)-und-Rollen)
 - Export xsl (Benennung, Minimal-Konfiguration?, Beispielinstallation)
 -- Fixes Export
 
