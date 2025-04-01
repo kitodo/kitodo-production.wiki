@@ -1,3 +1,5 @@
+[Archiv]
+
 # Einleitung 
 Um die korrekte Präsentation der Zeitungsausgaben zu ermöglichen, müssen alle Ausgaben einer Zeitung in einem Batch exportiert werden. Nur in diesem Fall werden in den drei Metadaten-Dateien Referenzierungen zueinander eingetragen: 
 
