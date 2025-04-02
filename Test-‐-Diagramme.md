@@ -25,27 +25,28 @@ flowchart TD
 ## Version 2
 ```mermaid
 flowchart TD
-    1[Workflow]
-    18{{Docket XSL}} --> 3{{Laufzettel}}
-    3[Laufzettel] --> 2[Produktionsvorlage]
-    19{{Ruleset XML}} -->5[Regelsatz]
-    20{{Export XSL}} -->5[Regelsatz]
-    5[Regelsatz] --> 2[Produktionsvorlage]
-    1  --> 2[Produktionsvorlage]
-    7[Abbildungsdatei] -->6[Importkonfiguration]
-    8{{Import XSL}} -->7[Abbildungsdatei]
-    9[Aufgaben] --> 1[Workflow]
-    10[Rollen] --> 9[Aufgaben]
-    11[Berechtigungen] --> 10[Rollen]
-    10[Rollen] --> 12((Benutzer)) 
-    12((Benutzer)) --> 4((Projekte))
-    4((Projekte)) --> 2[Produktionsvorlage]
-    6[Importkonfiguration] -->4((Projekte))
-    14[METS Parameter] -->4((Projekte))
-    13[Technische Daten] -->4((Projekte))
-    15[Unterordner und METS-Dateigruppen] -->14[METS Parameter]
-    16[Ordnerverwendung] -->14[METS Parameter]
-    17[Vorschau] -->14[METS Parameter]
+    11[Berechtigungen] --> 12[Rollen]
+    12[Rollen] --> 27[Aufgaben]
+    12[Rollen] --------> 10((Benutzer))
+
+    21{{Docket XSL}} --> 22{{Laufzettel}}
+    22[Laufzettel] --> 20[Produktionsvorlage]
+    23{{Ruleset XML}} -->24[Regelsatz]
+    25{{Export XSL}} -->24[Regelsatz]
+    24[Regelsatz] --> 20[Produktionsvorlage]
+    27[Aufgaben] -->26[Workflow]
+    26[Workflow] ---> 20[Produktionsvorlage]
+
+    51{{Import XSL}} -->52[Abbildungsdatei]
+    52[Abbildungsdatei] -->53[Importkonfiguration]
+    53[Importkonfiguration] -->50((Projekte))
+    54[Technische Daten] -->50((Projekte))
+    55[Unterordner und METS-Dateigruppen] -->56[METS Parameter]
+    57[Ordnerverwendung] -->56[METS Parameter]
+    58[Vorschau] -->56[METS Parameter]
+    56[METS Parameter] -->50((Projekte))
+    50((Projekte)) ---> 10((Benutzer))
+    50((Projekte)) ----> 20[Produktionsvorlage]
 ```
 
 
