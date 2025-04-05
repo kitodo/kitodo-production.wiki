@@ -1,7 +1,7 @@
 
 In Kitodo.Production werden **Berechtigungen** für die Nutzung der Software in **Rollen** zusammengefasst. Bei der Konzeption von Rollen durch das Zuordnen von konkreten Berechtigungen für einzelne Arbeitsschritte sollte der Leitgedanke weniger eine konkrete Person mit allen Aufgabenfacetten in der eigenen Einrichtung sein, sondern das Zerlegen des gesamten Digitalisierungsprozesses in die wesentlichen sich klar unterscheidenden Aufgabenbereiche. In der Beispielkonfiguration, die man bei Erstinstallation in Kitodo.Production vorfindet, finden sich neben einer Rolle **Administration** mit uneingeschränkten Berechtigungen die 4 Rollen **Benutzerverwaltung**, **Scannen**, **Metadatenbearbeitung** und **Vorgangsverwaltung** mit jeweils einer Auswahl der dafür notwendigen Berechtigungen. Beim sich anschließenden Anlegen von konkreten Benutzer:innen für die Arbeit mit Kitodo.Production werden sich oft Kombinationen von Rollen ergeben - wie z.B. eine Kombination von Benutzerverwaltung, Vorgangsverwaltung und Metadatenbearbeitung für eine Projektleitung, während z.B. eine studentische Hilfskraft nur mit der Metadatenbearbeitung beauftragt wird. 
 
-In der **Konfigurationsmaske für die Rollen** findet sich eine Unterscheidung von **Globalen Berechtigungen** und **Mandantberechtigungen**, da Kitodo.Production als mandantenfähige Software konzipiert wurde. Man kann also z.B. als Dienstleister für mehrere Einrichtungen in einer Installation mehrere **Mandanten**) konfigurieren mit komplett unterschiedlichen Rollen, Workflows und Importkonfigurationen. Es muss für diese Zielvorstellung also mindestens einen Benutzer mit der Rolle Administration geben, der über globale Rechte rund um die Anlage von Mandanten verfügt. _Vergleichbares gilt für die Berechtigungen rund um einen zentralen LDAP-Server, den sog. Taskmanager, Aufgaben rund um den Index. Für weitere administrative Aufgaben sind Berechtigungen vorgesehen, die einen Überblick über die gesamte Installation erlauben (wie z.B. "Alle Benutzer anzeigen"), aber für die konkrete Arbeit mit einem einzelnen Mandanten keine Auswirkungen haben._ So konzentriert sich dieser Teil der Dokumentation auf die Konfiguration für einen einzelnen Mandanten. 
+In der **Konfigurationsmaske für die Rollen** findet sich eine Unterscheidung von **Globalen Berechtigungen** und **Mandantberechtigungen**, da Kitodo.Production als mandantenfähige Software konzipiert wurde. Man kann also z.B. als Dienstleister für mehrere Einrichtungen in einer Installation mehrere **Mandanten**) konfigurieren mit komplett unterschiedlichen Rollen, Workflows und Importkonfigurationen. Es muss für diese Zielvorstellung also mindestens einen Benutzer mit der Rolle Administration geben, der über globale Rechte rund um die Anlage von Mandanten verfügt. _Vergleichbares gilt für die Berechtigungen rund um einen zentralen LDAP-Server, LDAP-Gruppen, den sog. Taskmanager, das Anstoßen einer Neuindexierung. Für weitere administrative Aufgaben sind Berechtigungen vorgesehen, die einen Überblick über die gesamte Installation erlauben (wie z.B. "Alle Benutzer anzeigen"), aber für die konkrete Arbeit mit einem einzelnen Mandanten keine Auswirkungen haben._ So konzentriert sich dieser Teil der Dokumentation auf die Konfiguration für einen einzelnen Mandanten. 
 
 In der folgenden Tabelle werden alle in Kitodo.Production 3 aktuell verfügbaren Berechtigungen aufgelistet und erläutert. In der letzten Spalte wird gekennzeichnet, ob sie in den 4 Rollen der Beispielkonfiguration - **Benutzerverwaltung, Scannen, Metadatenbearbeitung und Vorgangsverwaltung** - zugeordnet wurden. 
 
@@ -25,22 +25,24 @@ Alle **Aufgaben** anzeigen  | Es wird die Aufgabenliste "Alle Aufgaben" angezeig
 Alle **Batches** anzeigen, Batch anzeigen, Batch bearbeiten, Batch hinzufügen, Batch löschen | ??? Mit der Konfiguration dieser Berechtigungen taucht neben der Vorgangsliste ein Tab **Batches** auf mit Selektionsmöglichkeit für Vorgänge und auszuwählenden Aktionen für die jeweilige Selektion (Gesamten Batch ins DMS exportieren, Vorgänge des/der ausgewählten Batches laden, Alle Vorgänge laden, Laufzettel drucken, Eigenschaft bearbeiten, Batch löschen -  **Bedeutung in der Lebenspraxis von K3???**
 Alle **Benutzer** anzeigen, Benutzer bearbeiten, Benutzer anzeigen, Benutzer hinzufügen, Benutzer löschen | Zum Anlegen von Benutzer:innen in der allgemeinen Benutzerverwaltung | B
 Alle **Berechtigungen anzeigen, Berechtigung anzeigen, Berechtigung bearbeiten, Berechtigung hinzufügen, Berechtigung löschen**  | ??? Ausschließlich Globale Berechtigungen - Verankerung im Code ??? /** Bedeutung im Alltag?**  |- 
-Datenbankstatistik anzeigen | Es wird die Datenbankstatistik auf dem Desktop angezeigt. 
+**Datenbankstatistik** anzeigen | Globale Berechtigung, die das Aufscheinen der Datenbankstatistik auf dem Startbildschirm auslöst
 Images des Vorgangs anzeigen | - 
-Images des Vorgangs bearbeiten | Es wird der Action-Button "ins Homeverzeichnis verlinken" angezeigt. 
+**Images des Vorgangs bearbeiten** | Es wird der Action-Button "ins Homeverzeichnis verlinken" in Aufgaben- und Vorgangsliste angezeigt. 
 Alle **Importkonfigurationen** anzeigen, Importkonfiguration anzeigen, Importkonfiguration bearbeiten, Importkonfiguration hinzufügen, Importkonfiguration löschen  | systembibliothekarische Konfiguration des Importes von Metadaten zu Vorgängen aus ggf. unterschiedlichen Quellsystemen (Verbundkatalog, Kalliope usw.) ... siehe Link 
 **Index** einsehen | Es werden im Tab **Indexierung** im Menu "System" Informationen zum Stand der verschiedenen Indizes gezeigt 
 **editIndex** | Anstoßen einer Neuindexierung ermöglichen im Tab Indexierung im Menu System (Adminaufgabe!)
-KitodoScript ausführen | Die KitodoScripte können angewendet werden. 
+**KitodoScript** ausführen | Die KitodoScripte können auf eine Selektion in der Vorgangsliste angewendet werden - siehe Link ...
 Alle **Laufzettel** anzeigen, Laufzettel anzeigen, Laufzettel bearbeiten, Laufzettel hinzufügen, Laufzettel löschen  | Berechtigungen für die systembibliothekarische Konfiguration eines allgemeinen oder unterschiedlicher Laufzettel(s) mit ausgewählten Meta- und Vorgangsdaten für Vorgänge in **Projekten** -
 Alle LDAP-Gruppen anzeigen, LDAP-Gruppe anzeigen, LDAP-Gruppe bearbeiten, LDAP-Gruppe hinzufügen, LDAP-Gruppe löschen   | - 
 Alle LDAP-Server anzeigen, LDAP-Server anzeigen, LDAP-Server bearbeiten, LDAP-Server hinzufügen, LDAP-Server löschen  | - 
-Alle **Mandanten** anzeigen, Mandant anzeigen, Mandant bearbeiten, Mandanten hinzufügen, Mandanten löschen | Globale Berechtigungen zum Anlegen von Mandanten für selbständige Organisationseinheiten 
+Alle **Mandanten** anzeigen, Mandant anzeigen, Mandant bearbeiten, Mandanten hinzufügen, Mandanten löschen | (überwiegend) Globale Berechtigungen zum Anlegen und Konfigurieren von Mandanten für selbständige Organisationseinheiten 
 **Medien hochladen** | bewirkt bei Auswahl einer Datei und rechter Maustaste Menuoption "Medien hochladen" in Galerie/Strukturbaum: Schritt 1 - Position festlegen (vor/hinter gewählter Datei) und Auswahl von Datei(en) im Explorer; Schritt 2 - "Hochladen" bewirkt das tatsächliche Uploaden samt der automatischen Generierung aller konfigurierten Arbeitsdateien (Metadateneditor) und ggf. sonstiger Derivate
-**Medien löschen** | bewirkt bei Auswahl einer Datei und rechter Maustaste Menuoption "Element entfernen" in Galerie/Strukturbaum: Datei(en) wird/werden im Filesystem unwiederbringlich gelöscht nach dem Auslösen des Speicherns - es finden keine Anpassungen in der Benennung der Folgedateien statt; die ausgewählte(n) Datei(en) wird/werden in allen im Projekt konfigurierten Unterordnern für die Bilder gelöscht 
+**Medien löschen** | bewirkt bei Auswahl einer Datei und rechter Maustaste Menuoption "Element entfernen" in Galerie/Strukturbaum: Datei(en) wird/werden im Filesystem unwiederbringlich gelöscht nach dem Auslösen des Speicherns - es finden keine Anpassungen in der Benennung der Folgedateien statt; die ausgewählte(n) Datei(en) wird/werden in allen im Projekt konfigurierten Unterordnern für die Bilder gelöscht
+**Medien umbenennen** | Button für das Umbenennen von Dateien nach Löschen oder Hochladen von Medien über den Metadateneditor in der für die Installation (?) vorgegebenen Syntax für die Dateinamen (steckt in kitodo_config.properties??), um eine fortlaufende Benennung zu erreichen, die der logischen Seitenordnung entspricht. 
 Metadaten des Vorgangs anzeigen | Editiermodus im Metadateneditor 
 Metadaten des Vorgangs bearbeiten | "viewMode" im Metadateneditor 
-Migrationsseite anzeigen | - 
+**Migrationsseite anzeigen** | Globale Berechtigung - zur Auswahl von auszulösenden Teilschritten für eine Migration von Vorgängen aus Kitodo.Production 2 im Menu System
+OCR-D-Workflow zuweisen | ?? konkrete Wirkung
 **Paginierung** des Vorgangs anzeigen, Paginierung des Vorgangs bearbeiten | Paginierung anzeigen & hinzufügen/bearbeiten im Editiermodus  des Metadateneditors 
 Alle **Produktionsvorlagen** anzeigen, Produktionsvorlage anzeigen, Produktionsvorlage bearbeiten, Produktionsvorlage hinzufügen, Produktionsvorlage löschen | Innerhalb der systembibliothekarischen Konfiguration eines Projektes wird in der **Produktionsvorlage** ein Workflow, ein Regelsatz, ein Laufzettel mit einem oder mehreren Projekten verknüpft
 Alle **Projekte** anzeigen, Projekt anzeigen, Projekt bearbeiten, Projekt hinzufügen, Projekt löschen | Berechtigungen für die systembibliothekarische Konfiguration unterschiedlicher Projekte mit Exportverzeichnis, METS-Parametern für fileGrps, Verknüpfung zu Produktionsvorlagen und Importkonfiguration(en)
@@ -49,16 +51,16 @@ Alle Regelsätze anzeigen, Regelsatz anzeigen, Regelsatz bearbeiten, Regelsatz h
 Alle **Rollen** anzeigen, Rolle anzeigen | Zum Auswählen von Rollen in der allgemeinen Benutzerverwaltung - | B
 **Rolle** bearbeiten, Rolle hinzufügen, Rolle löschen | Systembibliothekarische Konfiguration der Rollen | - 
 **Spalten konfigurieren** | Konfigurationsmöglichkeit der angezeigten Spalten in den Listen "Alle Vorgänge" und "Alle Aufgaben" für die Benutzer:innen. 
-Strukturdaten des Vorgangs anzeigen | "viewMode" im Metadateneditor 
-Strukturdaten des Vorgangs bearbeiten | Editiermodus im Metadateneditor, Strukturelemente hinzufügen im Metadateneditor 
-Taskmanager anzeigen | -
-Alle **Vorgänge** anzeigen | Es wird die Vorgangsliste "Alle Vorgänge" angezeigt. Dies wird benötigt, um Zeitungen und Zeitschriftenbände anzulegen.  
+**Strukturdaten **des Vorgangs anzeigen, Strukturdaten des Vorgangs bearbeiten | Berechtigungen zum Anzeigen und Anlegen von Strukturelementen im Metadateneditor
+**Taskmanager **anzeigen | Globale Berechtigung - zur Anzeige von Informationen nach dem Export (Metadaten nicht valide, keine Bilder vorhanden usw.)
+**Verknüpfungen mit Vorgängen nicht zugewiesener Projekte erstellen** | Berechtigung um Bände mehrteiliger Werke / Zeitschriften über Projektgrenzen hinweg zur Überordnung zu verknüpfen - Richtig so ???
+Alle **Vorgänge** anzeigen | Es wird die Vorgangsliste "Alle Vorgänge" angezeigt. Diese Liste wird benötigt, um Zeitungen und Zeitschriftenbände anzulegen.  
 Vorgang anzeigen | "viewMode" beim Vorgang bearbeiten
 Vorgang bearbeiten | Die Vorgangseigenschaften können bearbeitet werden. Es wird zum Anlegen von Vorgängen benötigt, da ansonsten die Katalogsuche nicht angezeigt wird, nachdem auf + geklickt wurde. 
 Vorgang exportieren | Das Icon zum Exportieren von Vorgängen wird in der Vorgangsliste angezeigt.
 Vorgang hinzufügen | Das Icon zum Anlegen von Vorgängen wird in der Vorgangsliste angezeigt. 
 Vorgang löschen | Das Icon zum Löschen von Vorgängen wird in der Vorgangsliste angezeigt. 
-Alle Workflows anzeigen, Workflow anzeigen, Workflow bearbeiten,  Workflow hinzufügen, Workflow löschen  | Berechtigungen für die systembibliothekarische Konfiguration individueller Workflows - siehe .... - 
+Alle **Workflows** anzeigen, Workflow anzeigen, Workflow bearbeiten,  Workflow hinzufügen, Workflow löschen  | Berechtigungen für die systembibliothekarische Konfiguration individueller Workflows - siehe .... - 
 
 
 
