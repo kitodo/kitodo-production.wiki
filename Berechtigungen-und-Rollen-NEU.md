@@ -17,7 +17,7 @@ Alle **Aufgaben** anzeigen  | Es wird die Aufgabenliste "Alle Aufgaben" angezeig
 **Aufgabe anzeigen** | ??? | - 
 **Aufgabe durchführen** | ??? | - 
 **Aufgabe hinzufügen** | ??? | - 
-**Aufgabe löschen** | ??? | - 
+**Aufgabe löschen** | Mit dieser Berechtigung kann in einem einzelnen Vorgang eine Aufgabe in der Aufgabenliste, die über den Editiermodus von der Vorgangsliste zu erreichen ist, gelöscht werden. | - 
 **Aufgaben zurücksetzen** | ??| - 
 **Aufgaben zuweisen** |??| - 
 **Aufgaben überschreiben** | ??? | - 
