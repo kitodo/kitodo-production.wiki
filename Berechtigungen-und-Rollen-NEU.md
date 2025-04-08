@@ -26,7 +26,7 @@ Alle **Batches** anzeigen, Batch anzeigen, Batch bearbeiten, Batch hinzufügen, 
 Alle **Benutzer** anzeigen, Benutzer bearbeiten, Benutzer anzeigen, Benutzer hinzufügen, Benutzer löschen | Zum Anlegen von Benutzer:innen in der allgemeinen Benutzerverwaltung | B
 Alle **Berechtigungen anzeigen, Berechtigung anzeigen, Berechtigung bearbeiten, Berechtigung hinzufügen, Berechtigung löschen**  | ??? Ausschließlich Globale Berechtigungen - Verankerung im Code ??? /** Bedeutung im Alltag?**  |- 
 **Datenbankstatistik** anzeigen | Globale Berechtigung, die das Aufscheinen der Datenbankstatistik auf dem Startbildschirm auslöst
-Images des Vorgangs anzeigen | - | S, M
+Images des Vorgangs anzeigen | ??? Auch ohne des Berechtigung werden die Bilder im Metadateneditor gezeigt. | S, M
 **Images des Vorgangs bearbeiten** | Es wird der Action-Button "ins Homeverzeichnis verlinken" in Aufgaben- und Vorgangsliste angezeigt. | S, M
 Alle **Importkonfigurationen** anzeigen, Importkonfiguration anzeigen, Importkonfiguration bearbeiten, Importkonfiguration hinzufügen, Importkonfiguration löschen  | systembibliothekarische Konfiguration des Importes von Metadaten zu Vorgängen aus ggf. unterschiedlichen Quellsystemen (Verbundkatalog, Kalliope usw.) ... siehe Link 
 **Index** einsehen | Es werden im Tab **Indexierung** im Menu "System" Informationen zum Stand der verschiedenen Indizes gezeigt 
