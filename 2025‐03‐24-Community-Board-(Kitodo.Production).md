@@ -30,16 +30,12 @@ https://github.com/kitodo/kitodo-production/issues/6455
 # TOP 4 Doku-Hackathon
 * Am 31.3./01.04. fand in Hamburg ein Dokutreffen des Kitodo-Community Boards ein. Beschlossen wurde eine grundsätzliche Überarbeitung der Kitodo-Dokumentation, die in den kommenden Wochen umgesetzt wird.
 
-
 # TOP 6 Re-Import für die Massenbearbeitung
-* aktueller Stand
-  * Frage André Hohmann: 
-    * Können Personen-Metadatengruppen ersetzt werden? 
+* Die SBB arbeitet eine Konzept für die Visualisierung eines Massenupdates von mehreren Vorgängen per Katalog-Reimport aus.
+* Beim Re-Import von Personen-Metadaten kommt es aktuell noch zu Problemen: https://github.com/kitodo/kitodo-production/issues/6473
     
-* Vorstellung SBB: Import anhängender Werke
-
 # TOP 7 Verschiedenes
-- Zeitungsvorgänge Massenimport: Stand der Dinge bei Hallenser Beauftragung?
+- Zeitungsvorgänge Massenimport: Der Pull Request zum Massenimport von Zeitungsvorgängen mit Metadaten ist weiterhin im Review https://github.com/kitodo/kitodo-production/pull/6390
 
 # TOP 8 Organisatorisches
-* nächstes Treffen CB: ???
+* nächstes Treffen CB: 05.05.2025
