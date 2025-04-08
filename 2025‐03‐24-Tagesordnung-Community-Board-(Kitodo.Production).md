@@ -7,7 +7,7 @@ Protokoll: Christoph Bartmann
 * Prozessautomatisierung wie diese würden insbesondere von einer Kitodo-API profitieren. Die SUB Hamburg sammelt generelle Use Cases für eine Kitodo API.
 
 # TOP 2 Aktuelle neue Themen
-## Sortierung Jahres-Vorgänge in Vorgang der Zeitung
+## Sortierung Jahres-Vorgänge in Vorgang der Zeitung, LABEL-ORDERLABEL-Debatte
 * https://github.com/kitodo/kitodo-production/pull/6421
   * keine Neuigkeiten bezüglich Aktualisierung der Diskussionen (André Hohmann)
   * [TYP, LABEL und ORDERLABEL in Überordnung speichern](https://github.com/kitodo/kitodo-production/discussions/6184)
@@ -18,26 +18,23 @@ Protokoll: Christoph Bartmann
 * https://github.com/kitodo/kitodo-production/issues/5932
 * Zur Behebung des Issues wird eine server-seitige Lösung implementiert, wie bei der Validierung im Metadateneditor
 * Dadurch können auch weitere Regelsatz-Regeln validiert werden, allerdings entfällt die Markierung invalider Felder durch einen roten Hintergrund
+* Pull Request ist mittlerweile integriert: https://github.com/kitodo/kitodo-production/pull/6471
+* Institutionen, die zum Zeitpunkt der Anlage des Vorgangs keine vollständig validen Daten haben, können die Validierung optional ausschalten - https://github.com/kitodo/kitodo-production/pull/6497
+* Änderungen müssen noch dokumentiert werden
 
 # TOP 3 Paginierungseditor
-Diskussionsgrundlage
-https://github.com/kitodo/kitodo-production/discussions/6359
-
-* Issue Entwicklungsfond:
+* Issue Entwicklungsfond wurde durch die Mitglieder-Institutionen zur Umsetzung angenommen:
 https://github.com/kitodo/kitodo-production/issues/6455
 
-# TOP 4 Doku-Hackathon
-* Termin: 31.3./01.04. 
-* Letzte Abstimmungen (?)
 
-# TOP 5 LABEL-ORDERLABEL-Debatte
-* übernommen aus letztem Protokoll
+# TOP 4 Doku-Hackathon
+* Am 31.3./01.04. fand in Hamburg ein Dokutreffen des Kitodo-Community Boards ein. Beschlossen wurde eine grundsätzliche Überarbeitung der Kitodo-Dokumentation, die in den kommenden Wochen umgesetzt wird.
+
 
 # TOP 6 Re-Import für die Massenbearbeitung
 * aktueller Stand
   * Frage André Hohmann: 
     * Können Personen-Metadatengruppen ersetzt werden? 
-* übernommen aus letztem Protokoll
     
 * Vorstellung SBB: Import anhängender Werke
 
