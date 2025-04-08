@@ -1,6 +1,6 @@
-Teilnehmende: 
+Teilnehmende: Christoph Bartmann
 
-Protokoll: Christoph Bartmann
+Protokoll: André Hohmann, Christoph Bartmann, Matthias Kissler, Armin Möller, Kerstin Wendt, Anja Piller, Nils Reichert
 
 # TOP 1 Szenariensammlung für automatisches Anlegen und Anliefern vom Scanner, Kitodo-API
 * Die UB Braunschweig sondiert mit Dienstleister die automatische Anlieferung vom Scanner an Kitodo. Ziel ist, existierende Kitodo Vorgänge automatisiert mit den Bilddaten zu beliefern. Das Verfahren befindet sich noch in der Evaluation.
