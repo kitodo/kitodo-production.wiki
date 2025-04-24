@@ -12,7 +12,7 @@ _Hier werden alle größeren Themen jenseits von Fehlern/konkreten Issues gesamm
 
 ***
 
-* **Active-MQ** Ansteuerung von außen für Kitodo Funktionen im Massenbetrieb (in K2 vorhanden) - Konkretisierung beim Barcamp 2023 für das **Anlegen von Vorgängen über ActiveMQ** - dokumentiert im [Issue #4837](https://github.com/kitodo/kitodo-production/issues/4837)  _verstärktes Interesse bei: Hessisches Landesarchiv, USB Köln_
+* **Active-MQ** Ansteuerung von außen für Kitodo Funktionen im Massenbetrieb (in K2 vorhanden) - Konkretisierung beim Barcamp 2023 für das **Anlegen von Vorgängen über ActiveMQ** - dokumentiert im [Issue #4837](https://github.com/kitodo/kitodo-production/issues/4837)  _verstärktes Interesse bei: Hessisches Landesarchiv, USB Köln, UB LMU_
 
 ***
 
