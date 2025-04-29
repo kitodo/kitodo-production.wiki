@@ -17,7 +17,7 @@ Alle **Aufgaben** anzeigen  | Es wird die Aufgabenliste "Alle Aufgaben" angezeig
 **Aufgabe durchführen** | aktuell keine funktionale Bedeutung | - 
 **Aufgabe hinzufügen** | aktuell keine funktionale Bedeutung | - 
 **Aufgabe löschen** | Mit dieser Berechtigung kann in einem einzelnen Vorgang eine Aufgabe in der Aufgabenliste, die über den Editiermodus von der Vorgangsliste zu erreichen ist, gelöscht werden. | - 
-**Aufgaben zurücksetzen** | Mit dieser Berechtigung kann der Status einer Aufgabe z.B. wieder auf offen gesetzt werden, wenn die Bearbeitung noch einer Kollegin / einem Kollegen zugewiesen ist (z.B. bei Krankheit/Urlaub)| - 
+**Aufgaben zurücksetzen** | Mit dieser Berechtigung können in der Liste der BenutzerInnen alle offenen Aufgaben der ausgewählten Person wieder auf offen gesetzt werden oder eine einzelne Aufgabe in der Aufgabenliste (z.B. bei Krankheit/Urlaub) kann im Status verändert werden| - 
 **Aufgaben zuweisen** |aktuell keine funktionale Bedeutung| - 
 **Aufgaben überschreiben** | aktuell keine funktionale Bedeutung | - 
 **Aufgaben überwachen** | aktuell keine funktionale Bedeutung | -
