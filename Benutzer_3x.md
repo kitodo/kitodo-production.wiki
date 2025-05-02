@@ -23,10 +23,9 @@ Benutzereinstellungen können jederzeit bearbeitet werden. Dazu gehören unter a
 
 # Neuen Benutzer anlegen
 
-Wird ein neuer Benutzer über den Link *Neuen Benutzer* angelegt, müssen einige Felder ausgefüllt werden. Pflichtfelder sind mit einem Sternchen markiert. Es folgt eine Beschreibung der auszufüllenden Felder.
+Wird ein neuer Benutzer über den Link *Neuen Benutzer* angelegt, müssen einige Felder ausgefüllt werden. Pflichtfelder sind mit einem Sternchen markiert. Es folgt eine Beschreibung der auszufüllenden Felder, beginnend mit dem ersten Reiter.
 
 ![neuer_benutzer_uebersicht](https://github.com/user-attachments/assets/515dc2f5-71d4-43dd-bf74-b4cbd207b9ef)
-
 
 | Details       | Beschreibung  |
 | ------------- | ------------- |
@@ -34,15 +33,35 @@ Wird ein neuer Benutzer über den Link *Neuen Benutzer* angelegt, müssen einige
 | Vorname | Realer Vorname des Benutzers | 
 | Standort | Ort, an dem die Tätigkeit ausgeführt wird | 
 | LDAP login | Sofern Kitodo an ein LDAP angebunden ist, wird hier das Login für diesen Nutzer hinterlegt |
-| Benutzerkonto aktiv | Über diesen Schieber wird gesteuert, ob ein Benutzerkonto aktiv ist (andernfalls wird es ausgegraut in der Benutzerliste angezeigt und der Nutzer kann das Konto nicht aktiv nutzen | 
+| Benutzerkonto aktiv | Gibt an, ob der Benutzer aktiv ist, d.h aktuell im System arbeiten darf, oder nicht. Das Deaktivieren von Benutzern eignet sich für Personen, die nicht (mehr) im System arbeiten (z.B. Mitarbeiter abgeschlossener Projekte), deren Daten aber noch vorgehalten werden sollen. |
 | LDAP-Konfiguration schreiben | Button wird erst aktiv, wenn eine LDAP-Gruppe im entsprechenden Feld eingetragen wird | 
 | Login | Kürzel bzw. Name für die Benutzeranmeldung | 
 | Passwort | Passwort für die Benutzeranmeldung, sollte vom Benutzer nach der Erstanmeldung selbst geändert werden (im Nutzerkonto gibt es einen Button Passwort zurücksetzen) |
 | Neues Passwort bestätigen | Das initiale Passwort wird noch einmal abgefragt, um Tippfehler zu vermeiden |
 | Tabellengröße | Bestimmt, wieviel Einträge in einer Liste pro Seite angezeigt werden (z.B. Aufgaben, Vorgänge etc.)  | 
-| LDAP-Gruppe | Auswahl der entsprechenden LDAP-Gruppe(n) - Voraussetzung: Anlegen der LDAP-Gruppen. Wenn in der Konfigurationsdatei Konfiguration.properties die LDAP-Option ausgeschaltet wurde, muss hier keine Auswahl erfolgen. |
-| Sprache für Metadaten | Die maßgebliche Sprache für die Metadaten - Voraussetzung: Die Sprache muss in der Metadatenkonfiguration definiert sein. Von der Konfiguration leitet sich ebenfalls ab, was an dieser Stelle eingetragen werden kann (meist ist ‚de’ eine gute Lösung). Diese Einstellung bestimmt die Sprache in der die Felder im Metadateneditor angezeigt werden. |
-| Benutzerkonto aktiv | Gibt an, ob der Benutzer aktiv ist, d.h aktuell im System arbeiten darf, oder nicht. Das Deaktivieren von Benutzern eignet sich für Personen, die nicht (mehr) im System arbeiten (z.B. Mitarbeiter abgeschlossener Projekte), deren Daten aber noch vorgehalten werden sollen. |
+| Sprache für die Nutzeroberfläche | Die maßgebliche Sprache, in der die Oberfläche angezeigt wird. |
+| LDAP-Gruppe | Auswahl der entsprechenden LDAP-Gruppe(n) - Voraussetzung: Anlegen der LDAP-Gruppen. |
 | Massendownload | Mit dieser Berechtigung ist ein Benutzer in der Lage, mehrere Vorgänge gleichzeitig zu übernehmen und zu bearbeiten, was bspw. bei der Imagenachbearbeitung (Stapelverarbeitung von Titeln etc.) von Vorteil sein kann. |
-| Benutzergruppen | Per Mausklick auf den Link öffnet sich ein Fenster mit den aktuell verfügbaren Benutzergruppen - Voraussetzung: [Anlegen der gewünschten Benutzergruppen](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Benutzergruppen). Durch Klick auf den Button *Übernehmen* ![](images/Icon_Benutzergruppe_hinzufuegen.jpg) wird die betreffende Benutzergruppe dem Benutzer zugewiesen; es können mehrere Benutzergruppen in einem Zuge gewählt werden. Übernommen werden diese Benutzergruppen erst nach dem Schließen des externen Fensters über den Link 'schließen’. |
-| Projekte | Per Mausklick auf den Link öffnet sich ein Fenster mit den aktuell verfügbaren Projekten - Voraussetzung: [Anlegen der gewünschten Projekte](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Projekte). Durch Klick auf den Button *Übernehmen* ![](images/Icon_Benutzergruppe_hinzufuegen.jpg) wird das betreffende Projekt dem Benutzer zugewiesen; es können mehrere Projekte in einem Zuge ausgewählt werden. Übernommen werden diese Projekte erst nach dem Schließen des externen Fensters über den Link 'schließen’. |
+| Spalte der Vorgangsdaten in eigenen Aufgaben anzeigen | Standardmäßig deaktivert.Hiermit wird die Anzeige der Aufgaben erweitert. |
+
+Es folgt der Reiter Metadateneditor
+
+![neuer_benutzer_metadaten](https://github.com/user-attachments/assets/5d1c54e3-b78c-485d-ba11-2f99ecbe8dbd)
+
+| Details       | Beschreibung  |
+| ------------- | ------------- |
+| Sprache für Metadaten | Die maßgebliche Sprache, in der die Metadaten angezeigt werden - Voraussetzung: Die Sprache muss in der Metadatenkonfiguration definiert sein. Von der Konfiguration leitet sich ebenfalls ab, was an dieser Stelle ausgewählt werden kann. |
+| Standardansicht Galerie | Hier wird eingestellt, ob die Galerie in der Strukturierten Ansicht oder in der Detailansicht angezeigt wird. | 
+| Tastaturkürzel anpassen | Über diesen Button kann der Nutzer nach Anlegen des Nutzerprofils seine bevorzugten Shortcuts für oft verwendete Tätigkeiten anlegen. |
+| Kommentare standardmässig einblenden | Wenn Kommentare im Metadateneditor ausgeblendet werden sollen, weil diese für den Nutzenden nicht relevant sind, kann das hier eingestellt werden. |
+| Paginierung standardmässig einblenden | Wenn die Paginierungsoberfläche im Metadateneditor ausgeblendet werden soll, weil diese für den Nutzenden nicht relevant ist, kann das hier eingestellt werden. |
+| Standardmässig ab erster markierten Seite paginieren | ??? |
+| Physische Seitennummer unter Thumbnails anzeigen | Hier wird eingestellt, ob der Nutzende die physische Seitennummer in der Thumbnailansicht zu sehen bekommt oder nicht. |
+
+Im Reiter Rollen werden dem Benutzer nun vordefinierte Rollen zugewiesen. Dazu über den Button *Rollen hinzufügen* die Liste der vordefinierten Rollen aufrufen und die benötigten Rollen auswählen - Voraussetzung: (Link zu Rollen)
+
+![neuer_benutzer_rollen](https://github.com/user-attachments/assets/20acbd58-5a86-4c51-8966-294ff6b93158)
+
+Im Reiter Projekte werden analog zu den Rollen die Projekte ausgewählt, für die der Benutzer freigeschaltet werden soll. Dazu über den Button *Projekte hinzufügen* die Liste der vordefinierten Projekte aufrufen und die benötigten Projekte auswählen - Voraussetzung (Link zu Projekten)
+
+![neuer_benutzer_projekte](https://github.com/user-attachments/assets/83b7a949-b2cd-488d-ade4-417980d43022)
