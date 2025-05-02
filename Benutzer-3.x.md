@@ -10,16 +10,17 @@ Benutzer können von Administratoren angelegt werden. Dies ist möglich unter de
 
 Die letzte Spalte der Übersichtstabelle bietet eine Auswahl folgender Aktionen:
 
-
 | Symbol | Aktion | Beschreibung | 
 | ------------- | ------------- | ----- |
 |![benutzer_buttons_bearbeiten](https://github.com/user-attachments/assets/7ae96381-d89e-4d90-a8c5-fe7b189b08b0)| Benutzer bearbeiten | Es öffnet sich ein Formular, in dem die Angaben der Benutzer bearbeitet werden können. Das Formular ist identisch mit dem zum Anlegen eines neuen Benutzers. |
 |![benutzer_buttons_aufgaben](https://github.com/user-attachments/assets/a5131881-cec2-4fd1-a78b-c4ca8fcaa21e)| Aufgaben zurücksetzen | Wenn der ausgewählte Nutzer Aufgaben in Bearbeitung hat, kann hier der Status der jeweiligen Aufgabe zurückgesetzt werden, ansonsten ist der Button ausgegraut. |
 |![benutzer_buttons_löschen](https://github.com/user-attachments/assets/cc37156b-e5cd-40b4-aa2b-d939a16a3350)| Benutzerprofil löschen | Das aktuelle Benutzerprofil wird gelöscht.|
 
+
 # Benutzer bearbeiten
 
 Benutzereinstellungen können jederzeit bearbeitet werden. Dazu gehören unter anderem die Zuweisung neuer Projekte und die Zuweisung neuer Rollen. Der Ablauf ähnelt dem des Anlegen neuer Benutzer, weshalb auf den folgenden Abschnitt verwiesen wird.
+
 
 # Neuen Benutzer anlegen
 
@@ -44,6 +45,7 @@ Wird ein neuer Benutzer über den Link *Neuen Benutzer* angelegt, müssen einige
 | Massendownload | Mit dieser Berechtigung ist ein Benutzer in der Lage, mehrere Vorgänge gleichzeitig zu übernehmen und zu bearbeiten, was bspw. bei der Imagenachbearbeitung (Stapelverarbeitung von Titeln etc.) von Vorteil sein kann. |
 | Spalte der Vorgangsdaten in eigenen Aufgaben anzeigen | Standardmäßig deaktivert.Hiermit wird die Anzeige der Aufgaben erweitert. |
 
+
 Es folgt der Reiter *Metadateneditor*
 
 ![neuer_benutzer_metadaten](https://github.com/user-attachments/assets/5d1c54e3-b78c-485d-ba11-2f99ecbe8dbd)
@@ -58,17 +60,21 @@ Es folgt der Reiter *Metadateneditor*
 | Standardmässig ab erster markierten Seite paginieren | ??? |
 | Physische Seitennummer unter Thumbnails anzeigen | Hier wird eingestellt, ob der Nutzende die physische Seitennummer in der Thumbnailansicht zu sehen bekommt oder nicht. |
 
+
 Im Reiter *Rollen* werden dem Benutzer nun vordefinierte Rollen zugewiesen. Dazu über den Button *Rollen hinzufügen* die Liste der vordefinierten Rollen aufrufen und die benötigten Rollen auswählen - Voraussetzung: (Link zu Rollen)
 
 ![neuer_benutzer_rollen](https://github.com/user-attachments/assets/20acbd58-5a86-4c51-8966-294ff6b93158)
+
 
 Im Reiter *Projekte* werden analog zu den Rollen die Projekte ausgewählt, für die der Benutzer freigeschaltet werden soll. Dazu über den Button *Projekte hinzufügen* die Liste der vordefinierten Projekte aufrufen und die benötigten Projekte auswählen - Voraussetzung (Link zu Projekten)
 
 ![neuer_benutzer_projekte](https://github.com/user-attachments/assets/83b7a949-b2cd-488d-ade4-417980d43022)
 
+
 Schließlich kann der Benutzer noch einem oder mehreren Mandant(en) zugeordnet werden. Die Auswahl erfolgt wie bei Rollen und Projekten über den Button *Zu Mandanten zufügen*
 
 ![neuer_benutzer_mandant](https://github.com/user-attachments/assets/174d9ec9-2513-4b25-bd9d-297b8464c073)
+
 
 Über den *Speichern* Button werden die vorgenommenen Änderungen im System gespeichert. Der Benutzer kann sich nun mit dem gewählten Kürzel und Passwort in Kitodo anmelden.
 
