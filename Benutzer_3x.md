@@ -1,10 +1,10 @@
 # Einleitung
 
-Benutzer können von Administratoren angelegt werden. Dies ist möglich unter dem Dashboard Eintrag Benutzer. Die Einstiegsseite bietet eine Übersichtstabelle über bereits vorhandene Benutzer (die Benutzernamen wurden im Beispiel entfernt). Die inaktiv geschalteten Nutzer sind ausgegraut.
+Benutzer können von Administratoren angelegt werden. Dies ist möglich unter dem Dashboard Eintrag Benutzer. Die Einstiegsseite bietet eine Übersichtstabelle über bereits vorhandene Benutzer (die Benutzernamen wurden im Beispiel entfernt). Die inaktiv geschalteten Benutzer sind ausgegraut.
 
 ![benutzer_liste](https://github.com/user-attachments/assets/56e2b06a-bb12-4887-9333-7531bcf0ae24)
 
-Über den Link *Neu+* rechts oben öffnet sich ein Dropdown-Feld, in dem es einen Eintrag zum Anlegen eines neuen Benutzers gibt (Näheres dazu weiter unten):
+Über den Button *Neu* rechts oben öffnet sich ein Dropdown-Feld, in dem es einen Eintrag zum Anlegen eines neuen Benutzers gibt (Näheres dazu weiter unten):
 
 ![neuer_benutzer](https://github.com/user-attachments/assets/67a56849-7f63-4e3a-9723-0ebda0ebd1d9)
 
@@ -19,11 +19,11 @@ Die letzte Spalte der Übersichtstabelle bietet eine Auswahl folgender Aktionen:
 
 # Benutzer bearbeiten
 
-Benutzereinstellungen können jederzeit bearbeitet werden. Dazu gehören unter anderem die Zuweisung neuer Projekte und die Zuweisung neuer Benutzergruppen. Der Ablauf ähnelt dem des Anlegen neuer Benutzer, weshalb auf den folgenden Abschnitt verwiesen wird.
+Benutzereinstellungen können jederzeit bearbeitet werden. Dazu gehören unter anderem die Zuweisung neuer Projekte und die Zuweisung neuer Rollen. Der Ablauf ähnelt dem des Anlegen neuer Benutzer, weshalb auf den folgenden Abschnitt verwiesen wird.
 
 # Neuen Benutzer anlegen
 
-Wird ein neuer Benutzer über den Link *Neuen Benutzer* angelegt, müssen einige Felder ausgefüllt werden. Pflichtfelder sind mit einem Sternchen markiert. Es folgt eine Beschreibung der auszufüllenden Felder, beginnend mit dem ersten Reiter.
+Wird ein neuer Benutzer über den Link *Neuen Benutzer* angelegt, müssen einige Felder ausgefüllt werden. Pflichtfelder sind mit einem Sternchen markiert. Es folgt eine Beschreibung der auszufüllenden Felder, beginnend mit dem ersten Reiter *Details*.
 
 ![neuer_benutzer_uebersicht](https://github.com/user-attachments/assets/515dc2f5-71d4-43dd-bf74-b4cbd207b9ef)
 
@@ -44,7 +44,7 @@ Wird ein neuer Benutzer über den Link *Neuen Benutzer* angelegt, müssen einige
 | Massendownload | Mit dieser Berechtigung ist ein Benutzer in der Lage, mehrere Vorgänge gleichzeitig zu übernehmen und zu bearbeiten, was bspw. bei der Imagenachbearbeitung (Stapelverarbeitung von Titeln etc.) von Vorteil sein kann. |
 | Spalte der Vorgangsdaten in eigenen Aufgaben anzeigen | Standardmäßig deaktivert.Hiermit wird die Anzeige der Aufgaben erweitert. |
 
-Es folgt der Reiter Metadateneditor
+Es folgt der Reiter *Metadateneditor*
 
 ![neuer_benutzer_metadaten](https://github.com/user-attachments/assets/5d1c54e3-b78c-485d-ba11-2f99ecbe8dbd)
 
@@ -58,10 +58,17 @@ Es folgt der Reiter Metadateneditor
 | Standardmässig ab erster markierten Seite paginieren | ??? |
 | Physische Seitennummer unter Thumbnails anzeigen | Hier wird eingestellt, ob der Nutzende die physische Seitennummer in der Thumbnailansicht zu sehen bekommt oder nicht. |
 
-Im Reiter Rollen werden dem Benutzer nun vordefinierte Rollen zugewiesen. Dazu über den Button *Rollen hinzufügen* die Liste der vordefinierten Rollen aufrufen und die benötigten Rollen auswählen - Voraussetzung: (Link zu Rollen)
+Im Reiter *Rollen* werden dem Benutzer nun vordefinierte Rollen zugewiesen. Dazu über den Button *Rollen hinzufügen* die Liste der vordefinierten Rollen aufrufen und die benötigten Rollen auswählen - Voraussetzung: (Link zu Rollen)
 
 ![neuer_benutzer_rollen](https://github.com/user-attachments/assets/20acbd58-5a86-4c51-8966-294ff6b93158)
 
-Im Reiter Projekte werden analog zu den Rollen die Projekte ausgewählt, für die der Benutzer freigeschaltet werden soll. Dazu über den Button *Projekte hinzufügen* die Liste der vordefinierten Projekte aufrufen und die benötigten Projekte auswählen - Voraussetzung (Link zu Projekten)
+Im Reiter *Projekte* werden analog zu den Rollen die Projekte ausgewählt, für die der Benutzer freigeschaltet werden soll. Dazu über den Button *Projekte hinzufügen* die Liste der vordefinierten Projekte aufrufen und die benötigten Projekte auswählen - Voraussetzung (Link zu Projekten)
 
 ![neuer_benutzer_projekte](https://github.com/user-attachments/assets/83b7a949-b2cd-488d-ade4-417980d43022)
+
+Schließlich kann der Benutzer noch einem oder mehreren Mandant(en) zugeordnet werden. Die Auswahl erfolgt wie bei Rollen und Projekten über den Button *Zu Mandanten zufügen*
+
+![neuer_benutzer_mandant](https://github.com/user-attachments/assets/174d9ec9-2513-4b25-bd9d-297b8464c073)
+
+Über den *Speichern* Button werden die vorgenommenen Änderungen im System gespeichert. Der Benutzer kann sich nun mit dem gewählten Kürzel und Passwort in Kitodo anmelden.
+
