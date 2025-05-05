@@ -27,8 +27,8 @@ Weitere Informationen für [Anwender](https://github.com/kitodo/kitodo-productio
 - Projekt (METS-Parameter-Dokumentation, Image-Konfiguration)
 (alte Version: https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Projekte)
 <!-- André -->
-- Benutzer
-(alte Version: https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Benutzer)
+<!-- - Benutzer
+(alte Version: https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Benutzer) -->
 <!-- Matthias -->
 - Rollen/Berechtigungen (Neue Berechtigungen? Release Notes? Dokumentation aller Berechtigungen, Erläuterung; Abgrenzung von Workflow-Rechten für Aufgaben) (https://github.com/kitodo/kitodo-production/wiki/Berechtigungen, https://github.com/kitodo/kitodo-production/wiki/Rechte-(Berechtigungen)-und-Rollen)
 <!-- Kerstin -->
