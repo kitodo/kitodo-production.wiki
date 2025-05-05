@@ -43,4 +43,4 @@ Teilnehmende: André Hohmann, Christoph Bartmann, Matthias Kissler, Armin Mölle
 * Idee/Anliegen für ein Community-Treffen? Nachfrage aus der LMU
 
 # TOP 8 Organisatorisches
-* nächstes Treffen CB: 
+* nächstes Treffen CB: 13.6. 9h
