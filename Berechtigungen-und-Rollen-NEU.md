@@ -37,27 +37,27 @@ Alle **Mandanten** anzeigen, Mandant anzeigen, Mandant bearbeiten, Mandanten hin
 **Medien hochladen** | bewirkt bei Auswahl einer Datei und rechter Maustaste Menuoption "Medien hochladen" in Galerie/Strukturbaum: Schritt 1 - Position festlegen (vor/hinter gewählter Datei) und Auswahl von Datei(en) im Explorer; Schritt 2 - "Hochladen" bewirkt das tatsächliche Uploaden samt der automatischen Generierung aller konfigurierten Arbeitsdateien (Metadateneditor) und ggf. sonstiger Derivate | ggf. M
 **Medien löschen** | bewirkt bei Auswahl einer Datei und rechter Maustaste Menuoption "Element entfernen" in Galerie/Strukturbaum: Datei(en) wird/werden im Filesystem unwiederbringlich gelöscht nach dem Auslösen des Speicherns - es finden keine Anpassungen in der Benennung der Folgedateien statt; die ausgewählte(n) Datei(en) wird/werden in allen im Projekt konfigurierten Unterordnern für die Bilder gelöscht | ggf. M
 **Medien umbenennen** | Button für das Umbenennen von Dateien nach Löschen oder Hochladen von Medien über den Metadateneditor in der für die Installation  vorgegebenen Syntax für die Dateinamen (steckt in kitodo_config.properties), um eine fortlaufende Benennung zu erreichen, die der logischen Seitenordnung entspricht. | ggf. M
-Metadaten des Vorgangs anzeigen | Editiermodus im Metadateneditor | M
-Metadaten des Vorgangs bearbeiten | "viewMode" im Metadateneditor | M
+**Metadaten des Vorgangs anzeigen** | "viewMode" im Metadateneditor | M
+**Metadaten des Vorgangs bearbeiten** | Editiermodus im Metadateneditor | M
 **Migrationsseite anzeigen** | Globale Berechtigung - zur Auswahl von auszulösenden Teilschritten für eine Migration von Vorgängen aus Kitodo.Production 2 im Menu System
-OCR-D-Workflow zuweisen | ?? konkrete Wirkung
+**OCR-D-Workflow** zuweisen | Diese Berechtigung erlaubt es einem User, in der Oberfläche einer Produktionsvorlage oder einem Vorgang einen "OCR-D-Workflow" zuzuweisen. Bei diesen Workflows handelt es sich, die auf dem Kitodo-Server liegen müssen und die bestimmte für OCR-D benötigte Parameter bündeln. 
 **Paginierung** des Vorgangs anzeigen, Paginierung des Vorgangs bearbeiten | Paginierung anzeigen & hinzufügen/bearbeiten im Editiermodus  des Metadateneditors | M
 Alle **Produktionsvorlagen** anzeigen, Produktionsvorlage anzeigen, Produktionsvorlage bearbeiten, Produktionsvorlage hinzufügen, Produktionsvorlage löschen | Innerhalb der systembibliothekarischen Konfiguration eines Projektes wird in der **Produktionsvorlage** ein Workflow, ein Regelsatz, ein Laufzettel mit einem oder mehreren Projekten verknüpft
 Alle **Projekte** anzeigen, Projekt anzeigen, Projekt bearbeiten, Projekt hinzufügen, Projekt löschen | Berechtigungen für die systembibliothekarische Konfiguration unterschiedlicher Projekte mit Exportverzeichnis, METS-Parametern für fileGrps, Verknüpfung zu Produktionsvorlagen und Importkonfiguration(en)
-Rechtliches anzeigen | - 
-Alle Regelsätze anzeigen, Regelsatz anzeigen, Regelsatz bearbeiten, Regelsatz hinzufügen, Regelsatz löschen   |  - 
+**Rechtliches** anzeigen | Globale Berechtigung, um im Tab "Rechtliches" im Systemmenu Texte in html-Syntax für die Buttons Datenschutz, Impressum und Nutzungsbedingungen (s. unten rechts im Basislayout) zu hinterlegen
+Alle **Regelsätze anzeigen**, Regelsatz anzeigen, Regelsatz bearbeiten, Regelsatz hinzufügen, Regelsatz löschen   |  Systembibliothekarische Konfiguration der Regelsätze 
 Alle **Rollen** anzeigen, Rolle anzeigen | Zum Auswählen von Rollen in der allgemeinen Benutzerverwaltung - | B
 **Rolle** bearbeiten, Rolle hinzufügen, Rolle löschen | Systembibliothekarische Konfiguration der Rollen | - 
 **Spalten konfigurieren** | Konfigurationsmöglichkeit der angezeigten Spalten in den Listen "Alle Vorgänge" und "Alle Aufgaben" für die Benutzer:innen. 
-**Strukturdaten **des Vorgangs anzeigen, Strukturdaten des Vorgangs bearbeiten | Berechtigungen zum Anzeigen und Anlegen von Strukturelementen im Metadateneditor | M
-**Taskmanager **anzeigen | Globale Berechtigung - zur Anzeige von Informationen nach dem Export (Metadaten nicht valide, keine Bilder vorhanden usw.)
-**Verknüpfungen mit Vorgängen nicht zugewiesener Projekte erstellen** | Berechtigung um Bände mehrteiliger Werke / Zeitschriften über Projektgrenzen hinweg zur Überordnung zu verknüpfen - Richtig so ??? | ggf. V
+**Strukturdaten** des Vorgangs anzeigen, Strukturdaten des Vorgangs bearbeiten | Berechtigungen zum Anzeigen und Anlegen von Strukturelementen im Metadateneditor | M
+**Taskmanager** anzeigen | Globale Berechtigung - zur Anzeige von Informationen nach dem Export (Metadaten nicht valide, keine Bilder vorhanden usw.)
+**Verknüpfungen mit Vorgängen nicht zugewiesener Projekte erstellen** | Berechtigung um Bände mehrteiliger Werke / Zeitschriften über Projektgrenzen hinweg zur Überordnung zu verknüpfen | ggf. V
 Alle **Vorgänge** anzeigen | Es wird die Vorgangsliste "Alle Vorgänge" angezeigt. Diese Liste wird benötigt, um Zeitungen und Zeitschriftenbände anzulegen.  | ggf. M, V
-Vorgang anzeigen | "viewMode" beim Vorgang bearbeiten | M
-Vorgang bearbeiten | Die Vorgangseigenschaften können bearbeitet werden. Es wird zum Anlegen von Vorgängen benötigt, da ansonsten die Katalogsuche nicht angezeigt wird, nachdem auf + geklickt wurde. | V
-Vorgang exportieren | Das Icon zum Exportieren von Vorgängen wird in der Vorgangsliste angezeigt. | V, ggf. M
-Vorgang hinzufügen | Das Icon zum Anlegen von Vorgängen wird in der Vorgangsliste angezeigt. | V
-Vorgang löschen | Das Icon zum Löschen von Vorgängen wird in der Vorgangsliste angezeigt. | ggf. V
+**Vorgang anzeigen** | "viewMode" als Basis für das Bearbeiten eines Vorgangs | M
+**Vorgang bearbeiten** | Die Vorgangseigenschaften können bearbeitet werden. Es wird zum Anlegen von Vorgängen benötigt, da ansonsten die Katalogsuche nicht angezeigt wird, nachdem auf + geklickt wurde. | V
+**Vorgang exportieren** | Das Icon zum Exportieren von Vorgängen wird in der Vorgangsliste angezeigt. | V, ggf. M
+**Vorgang hinzufügen** | Das Icon zum Anlegen von Vorgängen wird in der Vorgangsliste angezeigt. | V
+**Vorgang löschen** | Das Icon zum Löschen von Vorgängen wird in der Vorgangsliste angezeigt. | ggf. V
 Alle **Workflows** anzeigen, Workflow anzeigen, Workflow bearbeiten,  Workflow hinzufügen, Workflow löschen  | Berechtigungen für die systembibliothekarische Konfiguration individueller Workflows - siehe .... - 
 
 
