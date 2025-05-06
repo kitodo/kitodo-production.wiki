@@ -11,7 +11,7 @@ Christoph stellt die jüngsten Erfolge bei der Performance vor - validiert von H
 
 # TOP 3 Doku-Hackathon
 * Am 31.3./01.04. fand in Hamburg ein Dokutreffen des Kitodo-Community Boards ein. Beschlossen wurde eine grundsätzliche Überarbeitung der Kitodo-Dokumentation für die systembibliothekarische Perspektive, die in den kommenden Wochen umgesetzt wird - siehe Liste der relevanten [Themen](https://github.com/kitodo/kitodo-production/wiki/Systembibliothekar%E2%80%90Dokumentation-(Konfiguration))
-* bisher verteilte Einzelaufgaben: Christoph - Workflow, Benutzerverwaltung - Matthias, Regelsatzthema - Anja, Berechtigungskonzept - Kerstin, André - Schaubild und ?
+* bisher verteilte Einzelaufgaben: Christoph - Workflow, Benutzerverwaltung - Matthias, Regelsatzthema - Anja, Berechtigungskonzept - Kerstin, Projektkonfiguration - André
 * Es lohnt die Fortsetzung der Arbeit am [Schaubild](https://github.com/kitodo/kitodo-production/wiki/Test-%E2%80%90-Diagramme) 
 
 # TOP 4 Szenariensammlung für automatisches Anlegen und Anliefern vom Scanner, Kitodo-API
