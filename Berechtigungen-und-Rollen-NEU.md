@@ -12,7 +12,7 @@ Berechtigungen nach Themen | Beschreibung | Verwendung in den Bespielrollen
 -------- | -------- | -------
 **Abbildungsdatei** anzeigen, Abbildungsdatei bearbeiten, Abbildungsdatei hinzufügen, Abbildungsdatei löschen, Alle Abbildungsdateien anzeigen | Berechtigungen für eine oder mehrere Abbildungsdatei(e)n innerhalb der systembibliothekarischen **Projektkonfiguration**. Im Tab **Abbildungsdateien** wird die für den Import aus dem jeweiligen Quellsysem zuständige xsl-Datei mit ihrem Dateinamen auf eine sprechende Bezeichnung gemappt und in einem nächsten Schritt mit dieser Bezeichnung im Tab **Importkonfiguration** mit weiteren Parametern verknüpft. | -
 Alle **Aufgaben** anzeigen  | Es wird die Aufgabenliste "Alle Aufgaben" angezeigt und es können die Aufgaben über diese Liste angenommen werden. | V, S, M
-**Aufgabe bearbeiten** | Editiermodus bei der einzelnen Aufgabe in der **Aufgabenliste**- Änderung des Status (offen/gesperrt/in Bearbeitung usw.) und/oder Änderung in der Rollenzuordnung; in der **Vorgangsliste** lässt sich der Status über Pfeile verändern -  kann beispielsweise nützlich sein, wenn Vorgang gesperrt durch andere/n Mitarbeiter:in o.ä. | V (?)
+**Aufgabe bearbeiten** | Editiermodus bei der einzelnen Aufgabe in der **Aufgabenliste**- Änderung des Status (offen/gesperrt/in Bearbeitung usw.) und/oder Änderung in der Rollenzuordnung; in der **Vorgangsliste** lässt sich der Status über Pfeile verändern -  kann beispielsweise nützlich sein, wenn Vorgang gesperrt durch andere/n Mitarbeiter:in o.ä. | V
 **Aufgabe anzeigen** | aktuell keine funktionale Bedeutung | - 
 **Aufgabe durchführen** | aktuell keine funktionale Bedeutung | - 
 **Aufgabe hinzufügen** | aktuell keine funktionale Bedeutung | - 
@@ -37,6 +37,7 @@ Alle **Mandanten** anzeigen, Mandant anzeigen, Mandant bearbeiten, Mandanten hin
 **Medien hochladen** | bewirkt bei Auswahl einer Datei und rechter Maustaste Menuoption "Medien hochladen" in Galerie/Strukturbaum: Schritt 1 - Position festlegen (vor/hinter gewählter Datei) und Auswahl von Datei(en) im Explorer; Schritt 2 - "Hochladen" bewirkt das tatsächliche Uploaden samt der automatischen Generierung aller konfigurierten Arbeitsdateien (Metadateneditor) und ggf. sonstiger Derivate | ggf. M
 **Medien löschen** | bewirkt bei Auswahl einer Datei und rechter Maustaste Menuoption "Element entfernen" in Galerie/Strukturbaum: Datei(en) wird/werden im Filesystem unwiederbringlich gelöscht nach dem Auslösen des Speicherns - es finden keine Anpassungen in der Benennung der Folgedateien statt; die ausgewählte(n) Datei(en) wird/werden in allen im Projekt konfigurierten Unterordnern für die Bilder gelöscht | ggf. M
 **Medien umbenennen** | Button für das Umbenennen von Dateien nach Löschen oder Hochladen von Medien über den Metadateneditor in der für die Installation  vorgegebenen Syntax für die Dateinamen (steckt in kitodo_config.properties), um eine fortlaufende Benennung zu erreichen, die der logischen Seitenordnung entspricht. | ggf. M
+**Metadaten des Vorgangs aktualisieren** | Reimport der Katalogdaten auslösen | M
 **Metadaten des Vorgangs anzeigen** | "viewMode" im Metadateneditor | M
 **Metadaten des Vorgangs bearbeiten** | Editiermodus im Metadateneditor | M
 **Migrationsseite anzeigen** | Globale Berechtigung - zur Auswahl von auszulösenden Teilschritten für eine Migration von Vorgängen aus Kitodo.Production 2 im Menu System
@@ -48,16 +49,16 @@ Alle **Projekte** anzeigen, Projekt anzeigen, Projekt bearbeiten, Projekt hinzuf
 Alle **Regelsätze anzeigen**, Regelsatz anzeigen, Regelsatz bearbeiten, Regelsatz hinzufügen, Regelsatz löschen   |  Systembibliothekarische Konfiguration der Regelsätze 
 Alle **Rollen** anzeigen, Rolle anzeigen | Zum Auswählen von Rollen in der allgemeinen Benutzerverwaltung - | B
 **Rolle** bearbeiten, Rolle hinzufügen, Rolle löschen | Systembibliothekarische Konfiguration der Rollen | - 
-**Spalten konfigurieren** | Konfigurationsmöglichkeit der angezeigten Spalten in den Listen "Alle Vorgänge" und "Alle Aufgaben" für die Benutzer:innen. 
+**Spalten konfigurieren** | Konfigurationsmöglichkeit der angezeigten Spalten in den Listen "Alle Vorgänge" und "Alle Aufgaben" für die Benutzer:innen. | S, V, M
 **Strukturdaten** des Vorgangs anzeigen, Strukturdaten des Vorgangs bearbeiten | Berechtigungen zum Anzeigen und Anlegen von Strukturelementen im Metadateneditor | M
 **Taskmanager** anzeigen | Globale Berechtigung - zur Anzeige von Informationen nach dem Export (Metadaten nicht valide, keine Bilder vorhanden usw.)
-**Verknüpfungen mit Vorgängen nicht zugewiesener Projekte erstellen** | Berechtigung um Bände mehrteiliger Werke / Zeitschriften über Projektgrenzen hinweg zur Überordnung zu verknüpfen | ggf. V
+**Verknüpfungen mit Vorgängen nicht zugewiesener Projekte erstellen** | Berechtigung um Bände mehrteiliger Werke / Zeitschriften über Projektgrenzen hinweg zur Überordnung zu verknüpfen | V
 Alle **Vorgänge** anzeigen | Es wird die Vorgangsliste "Alle Vorgänge" angezeigt. Diese Liste wird benötigt, um Zeitungen und Zeitschriftenbände anzulegen.  | ggf. M, V
 **Vorgang anzeigen** | "viewMode" als Basis für das Bearbeiten eines Vorgangs | M
 **Vorgang bearbeiten** | Die Vorgangseigenschaften können bearbeitet werden. Es wird zum Anlegen von Vorgängen benötigt, da ansonsten die Katalogsuche nicht angezeigt wird, nachdem auf + geklickt wurde. | V
 **Vorgang exportieren** | Das Icon zum Exportieren von Vorgängen wird in der Vorgangsliste angezeigt. | V, ggf. M
 **Vorgang hinzufügen** | Das Icon zum Anlegen von Vorgängen wird in der Vorgangsliste angezeigt. | V
-**Vorgang löschen** | Das Icon zum Löschen von Vorgängen wird in der Vorgangsliste angezeigt. | ggf. V
+**Vorgang löschen** | Das Icon zum Löschen von Vorgängen wird in der Vorgangsliste angezeigt. | V
 Alle **Workflows** anzeigen, Workflow anzeigen, Workflow bearbeiten,  Workflow hinzufügen, Workflow löschen  | Berechtigungen für die systembibliothekarische Konfiguration individueller Workflows - siehe .... - 
 
 
