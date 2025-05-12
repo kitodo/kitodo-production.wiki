@@ -45,6 +45,7 @@ Alle **Mandanten** anzeigen, Mandant anzeigen, Mandant bearbeiten, Mandanten hin
 **Paginierung** des Vorgangs anzeigen, Paginierung des Vorgangs bearbeiten | Paginierung anzeigen & hinzufügen/bearbeiten im Editiermodus  des Metadateneditors | M
 Alle **Produktionsvorlagen** anzeigen, Produktionsvorlage anzeigen, Produktionsvorlage bearbeiten, Produktionsvorlage hinzufügen, Produktionsvorlage löschen | Innerhalb der systembibliothekarischen Konfiguration eines Projektes wird in der **Produktionsvorlage** ein Workflow, ein Regelsatz, ein Laufzettel mit einem oder mehreren Projekten verknüpft
 Alle **Projekte** anzeigen, Projekt anzeigen, Projekt bearbeiten, Projekt hinzufügen, Projekt löschen | Berechtigungen für die systembibliothekarische Konfiguration unterschiedlicher Projekte mit Exportverzeichnis, METS-Parametern für fileGrps, Verknüpfung zu Produktionsvorlagen und Importkonfiguration(en)
+**Alle Projekte anzeigen** | Voraussetzung für das Anlegen von Vorgängen über das Pluszeichen beim Projekt | V
 **Rechtliches** anzeigen | Globale Berechtigung, um im Tab "Rechtliches" im Systemmenu Texte in html-Syntax für die Buttons Datenschutz, Impressum und Nutzungsbedingungen (s. unten rechts im Basislayout) zu hinterlegen
 Alle **Regelsätze anzeigen**, Regelsatz anzeigen, Regelsatz bearbeiten, Regelsatz hinzufügen, Regelsatz löschen   |  Systembibliothekarische Konfiguration der Regelsätze 
 Alle **Rollen** anzeigen, Rolle anzeigen | Zum Auswählen von Rollen in der allgemeinen Benutzerverwaltung - | B
