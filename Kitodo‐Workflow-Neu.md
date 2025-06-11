@@ -44,9 +44,9 @@ Neben dem Namen der Aufgabe sind dies die folgenden Attribute ("Aufgaben Eigensc
 | Export DMS | In der Kitodo-Aufgabe wird die Funktion zum Export des Vorgang in das in den Projekteinstellungen konfigurierte Exportverzeichnis aktiviert.  |
 | Beim Abschluss validieren | Der Workflow-Schritt lässt sich erst dann abschließen, wenn der Vorgang nach Maßgabe des hinterlegten Rulesets valide ist |
 | Nach dem Annehmen schließen | Der Workflow-Schritt wird nach der Übernahme durch den Nutzer nicht in den Zustand "in Bearbeitung versetzt, sondern sofort geschlossen und der nächste Workflow-Schritt gestartet. |
-| Automatisch | Row 10 C2|
-| Stapelverarbeitung | Row 10 C2|
-| Parallele Aufgabe | Row 10 C2|
+| Automatisch | Der Workflow-Schritt läuft grundsätzlich automatisch und ohne Intervention des Nutzers ab. Beispiele sind Shell-Scripts. |
+| Stapelverarbeitung | Unklar |
+| Parallele Aufgabe | Der Workflow-Schritt wird parallel zu einem anderen Workflow Schritt ausgeführt. (siehe unten) |
 
 
 
