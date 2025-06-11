@@ -40,7 +40,7 @@ Neben dem Namen der Aufgabe sind dies die folgenden Attribute ("Aufgaben Eigensc
 | Bilder lesen | Row 4 C2 |
 | Bilder schreiben | Row 5 C2 |
 | Bilder generieren | Row 6 C2 |
-| Bilder validieren | Row 7 C2 |
+| Bilder validieren | Im Rahmen dieser Aufgabe werden die Bilder eines Vorgangs validiert. (Manuell oder automatisch - Erläuterung); aktuell noch in Entwicklung: https://github.com/kitodo/kitodo-production/pull/6505 |
 | Export DMS | In der Kitodo-Aufgabe wird die Funktion zum Export des Vorgang in das in den Projekteinstellungen konfigurierte Exportverzeichnis aktiviert.  |
 | Beim Abschluss validieren | Der Workflow-Schritt lässt sich erst dann abschließen, wenn der Vorgang nach Maßgabe des hinterlegten Rulesets valide ist |
 | Nach dem Annehmen schließen | Der Workflow-Schritt wird nach der Übernahme durch den Nutzer nicht in den Zustand "in Bearbeitung versetzt, sondern sofort geschlossen und der nächste Workflow-Schritt gestartet. |
