@@ -13,18 +13,23 @@ Ein Workflow ist dabei immer eine Abfolge von Prozesschritten und hat einen Star
 
 Für jeden Workflow-Schritt in Kitodo sind grundsätzliche Eigenschaften festzulegen.
 
-1. Ein Workflow-Schritt kann
+1. Ein Workflow-Schritt kann grundsätzlich
 
 a) als manuelle Task 
 
 ![image](https://github.com/user-attachments/assets/2ff074d5-6275-463f-8a4d-71cc753abf80)
 
-b) als Skript-Task 
+b) als Skript-Task (erkennbar an dem kleinen Icon im Workflow-Schritt)
 
 ![image](https://github.com/user-attachments/assets/877a34e2-ce7b-458f-b554-0f44da329dde)
 
+definiert werden. 
+Manuelle Tasks/Workflow-Schritte erfordern eine Aktion des Benutzers, z.B. die Struktuierung eines Objekts. Automatische Workflow-Schritte definieren eine automatisch ablaufende Aktion (i.d.R. ein Shell-Script oder eine Kitodo-Action)
 
-definiert werden
+Weitere Eigenschaften einer Aufgabe werden im rechten Bildbereich festgelegt.
+
+![image](https://github.com/user-attachments/assets/cc460f0e-2219-4e2a-a9b0-acd9bec5cca9)
+
 
 
 
