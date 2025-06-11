@@ -30,6 +30,8 @@ Weitere Eigenschaften einer Aufgabe werden im rechten Bildbereich festgelegt.
 
 ![image](https://github.com/user-attachments/assets/cc460f0e-2219-4e2a-a9b0-acd9bec5cca9)
 
+Neben dem Namen der Aufgabe sind dies die folgenden Attribute ("Task Properties")
+
 
 
 
