@@ -28,14 +28,14 @@ Manuelle Tasks/Workflow-Schritte erfordern eine Aktion des Benutzers, z.B. die S
 
 Weitere Eigenschaften einer Aufgabe werden im rechten Bildbereich festgelegt.
 
-![image](https://github.com/user-attachments/assets/cc460f0e-2219-4e2a-a9b0-acd9bec5cca9)
+![image](https://github.com/user-attachments/assets/bceff066-3aca-46f1-9004-294b434ef4a9)
 
-Neben dem Namen der Aufgabe sind dies die folgenden Attribute ("Task Properties"), die in aller regel zwei Zustände haben (aktiviert/deaktiviert)
+Neben dem Namen der Aufgabe sind dies die folgenden Attribute ("Aufgaben Eigenschaften"/"Task Properties"), die in aller Regel zwei Zustände haben (aktiviert/deaktiviert)
 
 | Task Property | Erläuterung|
 |----------|----------|
-| Correction | Aufgaben mit aktivierter "Correction" werden im Rahmen eines Korrekturlaufs [?] erneut wiederholt. Sollte z.B. im Rahmen der Qualitässicherung ein Fehler auffallen, so kann für den vorangehenden Schritt "Strukturierung" festgelegt werden, ob dieser wiederholt werden muss oder im Korrekturlauf übersprungen wird.|
-| Row 2 C1 | Row 2 C2 |
+| Korrektur/Correction | Aufgaben mit aktivierter "Correction" werden im Rahmen eines Korrekturlaufs [?] erneut wiederholt. Sollte z.B. im Rahmen der Qualitässicherung ein Fehler auffallen, so kann für den vorangehenden Schritt "Strukturierung" festgelegt werden, ob dieser wiederholt werden muss oder im Korrekturlauf übersprungen wird.|
+| Bearbeitungsstatus: Gesperrt | Abgeschlossen | ? -> Zustand in dem Vorgang bei Bearbeitung gesetzt wird  |
 | Row 3 C1 | Row 3 C2 |
 | Row 4 C1 | Row 4 C2 |
 | Row 5 C1 | Row 5 C2 |
