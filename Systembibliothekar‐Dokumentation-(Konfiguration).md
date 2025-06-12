@@ -45,7 +45,7 @@ In diesem Abschnitt werden die wichtigsten administrativen Aufgaben beschrieben.
 
 [Berechtigungsstufen](https://github.com/kitodo/kitodo-production/wiki/Berechtigungsstufen_3x)
 
-[Benutzer](https://github.com/kitodo/kitodo-production/wiki/Benutzer_3x)
+[[Benutzer 3.x]]
 
 
 # 2. Administrative Aufgaben, Konfiguration und Eigenschaften
