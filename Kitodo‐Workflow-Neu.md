@@ -37,8 +37,8 @@ Neben dem Namen der Aufgabe sind dies die folgenden Attribute ("Aufgaben Eigensc
 | Korrektur/Correction | Aufgaben mit aktivierter "Correction" werden im Rahmen eines Korrekturlaufs [?] erneut wiederholt. Sollte z.B. im Rahmen der Qualitässicherung ein Fehler auffallen, so kann für den vorangehenden Schritt "Strukturierung" festgelegt werden, ob dieser wiederholt werden muss oder im Korrekturlauf übersprungen wird.|
 | Bearbeitungsstatus: Gesperrt, Abgeschlossen | ? -> Zustand in dem Vorgang bei Bearbeitung gesetzt wird  |
 | Metadaten | Hier wird festgelegt, ob Nutzer im Rahmen der Aufgabe den Metadateneditor benutzen können|
-| Bilder lesen | Row 4 C2 |
-| Bilder schreiben | Row 5 C2 |
+| Bilder lesen | Im Rahmen dieser Aufgabe werden Bilder automatisch per Symlink ins Home-Verzeichnis des aktuellen Benutzers verlinkt. Schreibzugriff nur für privilegierte Nutzer |
+| Bilder schreiben | Im Rahmen dieser Aufgabe werden Bilder automatisch per Symlink ins Home-Verzeichnis des aktuellen Benutzers verlinkt. Der Nutzer erhält Schreibzugriff |
 | Bilder generieren | Im Rahmen der Aufgabe werden Bildderivate generiert, entweder automatisch oder manuell auf Anfrage |
 | Bilder validieren | Im Rahmen dieser Aufgabe werden die Bilder eines Vorgangs validiert. (Manuell oder automatisch - Erläuterung); aktuell noch in Entwicklung: https://github.com/kitodo/kitodo-production/pull/6505 |
 | Export DMS | In der Kitodo-Aufgabe wird die Funktion zum Export des Vorgang in das in den Projekteinstellungen konfigurierte Exportverzeichnis aktiviert.  |
