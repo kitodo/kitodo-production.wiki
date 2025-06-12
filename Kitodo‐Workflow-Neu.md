@@ -55,6 +55,10 @@ Die Einstellungen für das "Lesen" und "Schreiben" von Bildern als Attribut eine
 
 Wenn eine der beiden Eigenschaften gesetzt ist, wird bei Annahme der entsprechenden Aufgabe, automatisch ein Symlink vom Home-Verzeichnis des enstprechenden Benutzers auf das Kitodo-Bild-Verzeichnis gesetzt. Der Benutzer kann auf diesem Weg von seinem lokalen Windows-PC auf die Bild-Daten im Kitodo-Verzeichnis zugreifen. Je nach Einstellung (Bilder schreiben) wird der Nutzer als nur leseberechtigz oder schreibberechtigt eingestellt. 
 
+Code-Referenz:
+
 https://github.com/kitodo/kitodo-production/blob/99d664e4b42d204b37176bb18d90f96e9d6f3427/Kitodo/src/main/java/org/kitodo/production/services/workflow/WorkflowControllerService.java#L722-L728
  
+Daneben gibt es sowohl aus der Vorgangs- als auch aus der Aufgabenliste die Möglichkeit, Bilder per Symlink in das eigene Home-Verzeichnis zu verlinken. Überprüft wird in diesem Fall die Berechtigung `editProcesImage`.
+
 
