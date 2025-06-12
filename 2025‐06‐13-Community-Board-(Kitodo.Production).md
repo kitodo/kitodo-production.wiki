@@ -26,6 +26,7 @@ Teilnehmende:
 * Die SBB arbeitet eine Konzept für die Visualisierung eines Massenupdates von mehreren Vorgängen per Katalog-Reimport aus. Nach Verfeinerung im CB eine Aufwandsschätzung bei Dienstleistern einholen für anschließende Sondierung von Finanzierungsmöglichkeiten.
 * Das Verschieben der Bearbeitung einer umfangreichen Menge in einen Hintergrundprozess wie beim EAD-Import mitdenken!
 * Protokollierung von (welchen?) Auffälligkeiten analog zum allgemeinen Massenimport, wo eine nachvollziehbare Protokollierung auch noch fehlt, in einer vergleichbaren Abruffunktion innerhalb des Taskmanagers umsetzen. Austausch mit Entwicklern suchen zum Ausbau der Fehlerprotokollierung im Taskmanager etc.
+* [[Massenabgleich-Protokoll---Idee-f%C3%BCrs-Community-Board]]
     
 # TOP 5 Verschiedenes
 
