@@ -59,6 +59,10 @@ Code-Referenz:
 
 https://github.com/kitodo/kitodo-production/blob/99d664e4b42d204b37176bb18d90f96e9d6f3427/Kitodo/src/main/java/org/kitodo/production/services/workflow/WorkflowControllerService.java#L722-L728
  
-Daneben gibt es sowohl aus der Vorgangs- als auch aus der Aufgabenliste die Möglichkeit, Bilder per Symlink in das eigene Home-Verzeichnis zu verlinken. Überprüft wird in diesem Fall die Berechtigung `editProcesImage` (Images des Vorgangs bearbeiten) siehe https://github.com/kitodo/kitodo-production/wiki/Berechtigungen-und-Rollen-NEU.
+Daneben gibt es sowohl aus der Vorgangs- als auch aus der Aufgabenliste die Möglichkeit, Bilder per Symlink in das eigene Home-Verzeichnis zu verlinken. Überprüft wird in diesem Fall die Berechtigung `editProcesImage` (Images des Vorgangs bearbeiten) siehe https://github.com/kitodo/kitodo-production/wiki/Berechtigungen-und-Rollen-NEU. Der Zugriff auf die Bilder ist dann immer schreibend, es sei denn die Bilder des Vorgangs, werden schon im Rahmen einer anderen Aufgabe bearbeitet.
+
+Code-Referenz:
+
+https://github.com/kitodo/kitodo-production/blob/99d664e4b42d204b37176bb18d90f96e9d6f3427/Kitodo/src/main/java/org/kitodo/production/services/data/ProcessService.java#L1960-L1972
 
 
