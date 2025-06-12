@@ -48,6 +48,22 @@ Neben dem Namen der Aufgabe sind dies die folgenden Attribute ("Aufgaben Eigensc
 | Stapelverarbeitung | Unklar |
 | Parallele Aufgabe | Der Workflow-Schritt wird parallel zu einem anderen Workflow Schritt ausgeführt. (siehe unten) |
 
+## Automatische vs. manuelle Aufgaben
+
+Alle Workflow-Schritte können als "automatisch" markiert werden, was bewirkt, dass die mit diesem Schritt verknüpften Funktionen bei Beginn der Aufgabe automatisch gestartet werden. Alle im "automatischen" Workflow-Schritt sind - bei entsprechenden Einstellungen oder im Fall des Scheiterns einer automatischen Aufgabe - allerdings auch manuell aufrufbar.
+
+Dies gilt zunächst für die im Workflow-Editor auswählbaren Aufgaben:
+* Bilder generieren
+* Export DMS
++ Bilder validieren
+
+Wird eine dieser Aufgaben in Kombination mit "Automatisch" ausgewählt, startet bei Beginn der Aufgabe ein automatischer Export der Daten oder eine automatische Generierung, oder eine automatische Validierung der Bilder.  
+
+Ist der Workflowschritt manuell, so kann die assoziierte Aufgabe manuell aus dem entsprechenden Task-Menü gestartet werden.
+
+
+ 
+
 
 ### Exkurs: Lesen und Schreiben von Bildern
 
