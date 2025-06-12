@@ -12,7 +12,7 @@ flowchart TD
     7[Abbildungsdatei] -->8{{Import XSL}}
     9[Aufgaben] --> 1[Workflow]
     10[Rollen] --> 9[Aufgaben]
-    11[Berechtigungen] --> 10[Rollen]
+    11[Berechtigungen] <--> 10[Rollen]
     10[Rollen] --> 12((Benutzer)) 
     12((Benutzer)) --> 4((Projekte))
     4((Projekte)) -->13[Technische Daten]
