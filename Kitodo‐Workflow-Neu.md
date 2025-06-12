@@ -49,6 +49,7 @@ Neben dem Namen der Aufgabe sind dies die folgenden Attribute ("Aufgaben Eigensc
 | Parallele Aufgabe | Der Workflow-Schritt wird parallel zu einem anderen Workflow Schritt ausgeführt. (siehe unten) |
 
 
+Exkurs:
 
-
+Recht zur Bildbearbeitung
  
