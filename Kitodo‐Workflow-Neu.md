@@ -61,9 +61,9 @@ Wird eine dieser Aufgaben in Kombination mit "Automatisch" ausgewählt, startet 
 
 Ist der Workflowschritt manuell, so kann die assoziierte Aufgabe manuell aus dem entsprechenden Task-Menü gestartet werden.
 
+![image](https://github.com/user-attachments/assets/68eaf720-8ee9-47e2-8a0b-3ba7d9fa7dbe)
 
- 
-
+Dasselbe gilt, wenn die automatische Prozessierung scheitert. Die automatische Aufgabe kann dann aus dem Task-Menü erneut manuell gestartet werden.
 
 ### Exkurs: Lesen und Schreiben von Bildern
 
