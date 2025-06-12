@@ -75,10 +75,23 @@ Code-Referenz:
 
 https://github.com/kitodo/kitodo-production/blob/99d664e4b42d204b37176bb18d90f96e9d6f3427/Kitodo/src/main/java/org/kitodo/production/services/workflow/WorkflowControllerService.java#L722-L728
  
-Daneben gibt es sowohl aus der Vorgangs- als auch aus der Aufgabenliste die Möglichkeit, Bilder per Symlink in das eigene Home-Verzeichnis zu verlinken. Überprüft wird in diesem Fall die Berechtigung `editProcesImage` (Images des Vorgangs bearbeiten) siehe https://github.com/kitodo/kitodo-production/wiki/Berechtigungen-und-Rollen-NEU. Der Zugriff auf die Bilder ist dann immer schreibend, es sei denn die Bilder des Vorgangs, werden schon im Rahmen einer anderen Aufgabe bearbeitet.
+Daneben gibt es sowohl aus der Vorgangs- als auch aus der Aufgabenliste die Möglichkeit, Bilder per Symlink in das eigene Home-Verzeichnis zu verlinken. Überprüft wird in diesem Fall die Berechtigung `editProcesImage` (Images des Vorgangs bearbeiten) siehe https://github.com/kitodo/kitodo-production/wiki/Berechtigungen-und-Rollen-NEU. Der Zugriff auf die Bilder ist dann immer schreibend, es sei denn die Bilder des Vorgangs werden schon im Rahmen einer anderen Aufgabe bearbeitet.
 
 Code-Referenz:
 
 https://github.com/kitodo/kitodo-production/blob/99d664e4b42d204b37176bb18d90f96e9d6f3427/Kitodo/src/main/java/org/kitodo/production/services/data/ProcessService.java#L1960-L1972
+
+## Weitere Einstellungen für die Workflow-Schritte
+
+Zwingend auszufüllen ist der Reiter Berechtigungen:
+
+![image](https://github.com/user-attachments/assets/db41d11b-3a47-49b3-891c-214b60cee129)
+
+Jedem Workflow-Schritt muss mindestens eine Rolle hinzugefügt werden. Verfügbar sind alle auf diesem Client definierte Rollen. Der jeweilige Workflowschritt ist in der Task-Liste nur für solche Rollen sichtbar, für welche die entsprechende Berechtigung gesetzt wurde.
+
+Beispiel:
+Wird dem Workflow-Schritt "Scannen" nur die Rolle "Scan-Operator" zugewiesen, so sind in der Liste aller aktiven Tasks, die  "Scannen"-Tasks nur für Nutzer mit der Rolle "Scan-Operator" sichtbar. Weiterhin kann bei einer gescheiterten automatischen Aufgabe, nur eine für diesen WorkflowSchritt berechtigte Rolle, die Funktion erneut ausführen.
+
+
 
 
