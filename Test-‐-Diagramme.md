@@ -4,7 +4,7 @@
 flowchart TD
     1[Workflow]
     1  --> 2[Produktionsvorlage]
-    3{{Laufzettel}} --> 2[Produktionsvorlage]
+    3{{Laufzettel}} -- Testtext --> 2[Produktionsvorlage]
     5{{Regelsatz}} --> 2[Produktionsvorlage]
     4((Projekte)) --> 2[Produktionsvorlage]
     4((Projekte)) -->6[Importkonfiguration] 
