@@ -21,6 +21,7 @@ Teilnehmende:
 * Es wird weiter an einer Konsolidierung der Diskussionsstränge gearbeitet
 
 ## Ideensammlung für API
+* Nur lesend in der ersten Stufe?
 
 # TOP 4 Re-Import für die Massenbearbeitung (cont.)
 * Die SBB arbeitet eine Konzept für die Visualisierung eines Massenupdates von mehreren Vorgängen per Katalog-Reimport aus. Nach Verfeinerung im CB eine Aufwandsschätzung bei Dienstleistern einholen für anschließende Sondierung von Finanzierungsmöglichkeiten.
