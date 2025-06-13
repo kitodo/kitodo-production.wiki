@@ -6,7 +6,7 @@ Weitere Informationen für [Anwender](https://github.com/kitodo/kitodo-productio
 
 - Workflow *Definition Rechter Tab fehlt (Berechtigungen, Schrittkonfiguration. Kitodo 1.1)
 (https://github.com/kitodo/kitodo-production/wiki/Workflow-Editor)
-<!-- Christoph -->
+<!-- Christoph --https://github.com/kitodo/kitodo-production/wiki/Kitodo Workflow-Neu>
 - Importkonfiguration (https://github.com/kitodo/kitodo-production/wiki/Projektauswahl-und-Katalogsuche -- Parameter jensets der Screenshots), Massenimport (https://github.com/kitodo/kitodo-production/wiki/Massenimport)
 <!-- Anja -->
 - Schnittstellen/Import XSL -- Minimal Anleitung (PICA to Kitodo, Zusammenspiel mit Minimal-Regelsatz)
