@@ -34,5 +34,5 @@ Teilnehmende: Armin Möller, Anja Piller, Christoph Bartmann, Kerstin Wendt, Nil
 * Status hibernate?
 
 # TOP 6 Organisatorisches
-* nächstes Treffen CB:
-* aufzugreifende Themen: 
+* nächstes Treffen CB: 14.7. 13.30 Uhr
+* aufzugreifende Themen: Hibernate, Massenbearbeitung, Aktuelle neue Themen
