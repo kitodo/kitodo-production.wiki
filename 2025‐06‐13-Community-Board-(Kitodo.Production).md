@@ -8,7 +8,7 @@ Teilnehmende:
 
 # TOP 2 Doku-Hackathon (cont.)
 * Am 31.3./01.04. fand in Hamburg ein Dokutreffen des Kitodo-Community Boards ein. Beschlossen wurde eine grundsätzliche Überarbeitung der Kitodo-Dokumentation für die systembibliothekarische Perspektive, die in den kommenden Wochen umgesetzt wird - siehe Liste der relevanten [Themen](https://github.com/kitodo/kitodo-production/wiki/Systembibliothekar%E2%80%90Dokumentation-(Konfiguration))
-* bisher verteilte Einzelaufgaben: Christoph - Workflow :ballot_box_with_check:, Benutzerverwaltung - Matthias :ballot_box_with_check:, Regelsatzthema - Anja, Berechtigungskonzept - Kerstin, Projektkonfiguration - André
+* bisher verteilte Einzelaufgaben: Christoph - Workflow :ballot_box_with_check:, Benutzerverwaltung - Matthias :ballot_box_with_check:, Regelsatzthema - Anja, Berechtigungskonzept - Kerstin :ballot_box_with_check:, Projektkonfiguration - André
 * Es lohnt die Fortsetzung der Arbeit am [Schaubild](https://github.com/kitodo/kitodo-production/wiki/Test-%E2%80%90-Diagramme) 
 * https://cloud.tu-braunschweig.de/s/MAotpeGnAXzKCDE (Bilder vom Brainstorming an der Pinwand)
 
