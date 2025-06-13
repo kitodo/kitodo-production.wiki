@@ -1,6 +1,6 @@
 Protokoll: Matthias Kissler
 
-Teilnehmende: 
+Teilnehmende: Armin Möller, Anja Piller, Christoph Bartmann, Kerstin Wendt, Nils Reichert
 
 # TOP 1 Beteiligung des CB an der Mitgliederversammlung auf der BiblioCon (cont.)
 * Welche guten Geschichten könnten wir von uns erzählen? (Reimport von Katalogdaten => differenzierte Leistungsbeschreibung, 2 erfolgreiche Issues im Entwicklungsfonds / Einsatz für Usability, Austausch mit dem Entwickler zur neuen Suche mit dem hibernate-Framework, Dokutreffen in Hamburg)
