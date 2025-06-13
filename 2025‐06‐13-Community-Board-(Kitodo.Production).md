@@ -31,6 +31,7 @@ Teilnehmende:
 * [[Massenabgleich-Protokoll---Idee-fürs-Community-Board]]
     
 # TOP 5 Verschiedenes
+* Status hibernate?
 
 # TOP 6 Organisatorisches
 * nächstes Treffen CB:
