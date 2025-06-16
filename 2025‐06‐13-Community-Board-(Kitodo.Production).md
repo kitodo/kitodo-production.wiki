@@ -31,7 +31,9 @@ Teilnehmende: Armin Möller, Anja Piller, Christoph Bartmann, Kerstin Wendt, Nil
 * [[Massenabgleich-Protokoll---Idee-fürs-Community-Board]]
     
 # TOP 5 Verschiedenes
-* Status hibernate?
+* Status hibernate: (s. auch Mail von Christoph an Matthias und Arved): 
+** Bugfixing muss noch geschehen, Wunsch nach baldigem Produktivgang bei Beschränkung auf zentrale Features
+* 
 
 # TOP 6 Organisatorisches
 * nächstes Treffen CB: 14.7. 13.30 Uhr
