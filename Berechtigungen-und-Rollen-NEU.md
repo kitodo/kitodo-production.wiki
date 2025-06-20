@@ -27,7 +27,8 @@ Alle **Berechtigungen anzeigen, Berechtigung anzeigen, Berechtigung bearbeiten, 
 **Datenbankstatistik** anzeigen | Globale Berechtigung, die das Aufscheinen der Datenbankstatistik auf dem Startbildschirm auslöst
 **Images des Vorgangs anzeigen** |  Bei Fehlen dieses und weiterer Rechte kann ggf. die Galerie im Metadateneditor eingeklappt sein.  | S, M
 **Images des Vorgangs bearbeiten** | Es wird der Action-Button "ins Homeverzeichnis verlinken" in Aufgaben- und Vorgangsliste angezeigt. | S, M
-Alle **Importkonfigurationen** anzeigen, Importkonfiguration anzeigen, Importkonfiguration bearbeiten, Importkonfiguration hinzufügen, Importkonfiguration löschen  | systembibliothekarische Konfiguration des Importes von Metadaten zu Vorgängen aus ggf. unterschiedlichen Quellsystemen (Verbundkatalog, Kalliope usw.) ... siehe Link 
+Alle **Importkonfigurationen** anzeigen, Importkonfiguration anzeigen, Importkonfiguration bearbeiten, Importkonfiguration hinzufügen, Importkonfiguration löschen  | systembibliothekarische Konfiguration des Importes von Metadaten zu Vorgängen aus ggf. unterschiedlichen Quellsystemen (Verbundkatalog, Kalliope usw.) ... siehe Link
+**Importkonfiguration setzen** | Spezielle Berechtigung, um für den Reimport von Katalogdaten bei älteren Vorgängen die benötigte Katalogquelle in der Datenbank festzuhalten | M
 **Index** einsehen | Es werden im Tab **Indexierung** im Menu "System" Informationen zum Stand der verschiedenen Indizes gezeigt 
 **editIndex** | Anstoßen einer Neuindexierung ermöglichen im Tab Indexierung im Menu System (Adminaufgabe!)
 **KitodoScript** ausführen | Die KitodoScripte können auf eine Selektion in der Vorgangsliste angewendet werden - siehe Link ...
