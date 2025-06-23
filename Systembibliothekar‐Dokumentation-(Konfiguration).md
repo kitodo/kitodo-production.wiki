@@ -5,7 +5,8 @@ Weitere Informationen für [Anwender](https://github.com/kitodo/kitodo-productio
 ## Übersicht - Konfiguration einer Instanz
 
 - Workflow *Definition Rechter Tab fehlt (Berechtigungen, Schrittkonfiguration. Kitodo 1.1)
-(https://github.com/kitodo/kitodo-production/wiki/Workflow-Editor)
+(https://github.com/kitodo/kitodo-production/wiki/Workflow-Editor) =>
+[Entwurf für neue Dokumentation WORKFLOW](https://github.com/kitodo/kitodo-production/wiki/Kitodo%E2%80%90Workflow-Neu)
 <!-- Christoph (https://github.com/kitodo/kitodo-production/wiki/Kitodo Workflow-Neu) -->
 - Importkonfiguration (https://github.com/kitodo/kitodo-production/wiki/Projektauswahl-und-Katalogsuche -- Parameter jensets der Screenshots), Massenimport (https://github.com/kitodo/kitodo-production/wiki/Massenimport)
 <!-- Anja -->
@@ -14,11 +15,10 @@ Weitere Informationen für [Anwender](https://github.com/kitodo/kitodo-productio
 (https://github.com/kitodo/kitodo-production/wiki/SLUB-Dresden---Katalogimport)
 - Regelsatz --Minimaler Regelsatz, Kurzanleitung, Funktion; Erläuterung Wurzelelement (Benennung?), doctype
 (https://github.com/kitodo/kitodo-production/wiki/Regelsatz-3.x)
-<!-- Anja -->
 -- Strukturelemente
 -- use-Attribute
 -- Metadaten
-
+<!-- Anja -->
 - Produktionsvorlage
 -- Workflow
 -- Regelsatz
@@ -27,10 +27,9 @@ Weitere Informationen für [Anwender](https://github.com/kitodo/kitodo-productio
 - Projekt (METS-Parameter-Dokumentation, Image-Konfiguration)
 (alte Version: https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Projekte)
 <!-- André -->
-<!-- - Benutzer
-(alte Version: https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Benutzer) -->
+- Benutzer (alte Version: https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Benutzer) => [Entwurf für neue Dokumentation BENUTZER](https://github.com/kitodo/kitodo-production/wiki/Benutzer-3.x)
 <!-- Matthias -->
-- Rollen/Berechtigungen (Neue Berechtigungen? Release Notes? Dokumentation aller Berechtigungen, Erläuterung; Abgrenzung von Workflow-Rechten für Aufgaben) (https://github.com/kitodo/kitodo-production/wiki/Berechtigungen, https://github.com/kitodo/kitodo-production/wiki/Rechte-(Berechtigungen)-und-Rollen)
+- Rollen/Berechtigungen (Neue Berechtigungen? Release Notes? Dokumentation aller Berechtigungen, Erläuterung; Abgrenzung von Workflow-Rechten für Aufgaben) (https://github.com/kitodo/kitodo-production/wiki/Berechtigungen, https://github.com/kitodo/kitodo-production/wiki/Rechte-(Berechtigungen)-und-Rollen) => [Entwurf für neue Dokumention BERECHTIGUNGEN](https://github.com/kitodo/kitodo-production/wiki/Berechtigungen-und-Rollen-NEU)
 <!-- Kerstin (https://github.com/kitodo/kitodo-production/wiki/Berechtigungen-und-Rollen-NEU) -->
 - Export xsl (Benennung, Minimal-Konfiguration?, Beispielinstallation)
 -- Fixes Export
