@@ -92,5 +92,9 @@ Jedem Workflow-Schritt muss mindestens eine Rolle hinzugefügt werden. Verfügba
 Beispiel:
 Wird dem Workflow-Schritt "Scannen" nur die Rolle "Scan-Operator" zugewiesen, so sind in der Liste aller aktiven Tasks, die  "Scannen"-Tasks nur für Nutzer mit der Rolle "Scan-Operator" sichtbar. Weiterhin kann bei einer gescheiterten automatischen Aufgabe, nur eine für diesen WorkflowSchritt berechtigte Rolle, die Funktion erneut ausführen.
 
+## Weitere Aspekte
+
+https://github.com/kitodo/kitodo-production/issues/6588#issuecomment-3052553946
+
 ## Parallele Workflow-Schritte
 
