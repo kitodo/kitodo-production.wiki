@@ -95,6 +95,7 @@ Wird dem Workflow-Schritt "Scannen" nur die Rolle "Scan-Operator" zugewiesen, so
 ## Weitere Aspekte
 
 https://github.com/kitodo/kitodo-production/issues/6588#issuecomment-3052553946
+https://github.com/kitodo/kitodo-production/pull/6505#issuecomment-3062247381
 
 ## Parallele Workflow-Schritte
 
