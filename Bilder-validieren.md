@@ -1,5 +1,5 @@
 > [!Note]
-> Verfügbar ab Kitodo 3.9.0
+> Verfügbar ab Kitodo.Production 3.9.0
 
 Kitodo.Production kann sowohl Originaldateien als auch Derviate automatisiert auf bestimmte Merkmale hin überprüfen. Dies kann entweder als Teil einer Aufgabe des Typs "Bilder validieren" geschehen, oder nach dem Upload einer Datei im Metadateneditor. Um festzulegen, welche Dateien auf welche Merkmale geprüft werden sollen, müssen zunächst Validierungskonfigurationen angelegt und einem oder mehreren Ordnern zugewiesen werden. Mit einem Klick auf "Bilder validieren" werden alle Dateien aller Unterordner eines Vorgangs validiert. Im Anschluss erscheint ein Dialog über den Erfolg oder Misserfolg der Validierung. 
 
