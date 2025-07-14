@@ -82,10 +82,23 @@ Aufgaben:
 Mandantberechtigungen:
 * Alle Vorgänge anzeigen
 
+## Bilddaten entfernen
+Aufgaben: 
+* Löschen einzelner Mediendateien im Metadateneditor. _In Kombination mit anderen Rollen (Metadaten)_
+
+Mandantberechtigungen:
+* Medien löschen
+
+## KitodoScript ausführen
+Aufgaben: 
+* Anwendung der KitodoScripte. _In Kombination mit anderen Rollen (Metadaten)_
+
+Mandantberechtigungen:
+* KitodoScript ausführen
+
 ## Import DMS (Automatische Aufgabe)
 Aufgaben: 
 * Bei Bedarf manuelles Ausführen der Aufgabe. 
 
 Mandantberechtigungen:
 * Alle Aufgaben anzeigen
-
