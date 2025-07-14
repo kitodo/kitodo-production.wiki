@@ -17,6 +17,7 @@ Teilnehmende: André Hohmann, Armin Möller, Matthias Kissler, Anja Piller, Nils
      * [Zählung von Mediendateien #6595](https://github.com/kitodo/kitodo-production/discussions/6595)
      * [Keine Synchronsierung zwischen Datenbank und Suchindex #6543](https://github.com/kitodo/kitodo-production/discussions/6543)
   * Besteht akuter Handlungsbedarf in einer Einrichtung? Soll Lösung 1 in [#6595](https://github.com/kitodo/kitodo-production/discussions/6543) umgesetzt werden? 
+    * Lösung 1 kann angewendet werden. 
   * Wie beschrieben werden dadurch statistische Auswertungen verfälscht. Diese haben aber auch weiterführende Probleme bei Zahlen größer als 10.000, was mit ElasticSearch zusammenhängen könnte.
 
 ## Massenimport von Zeitungen
