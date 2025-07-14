@@ -27,7 +27,7 @@ Vorstellung der Datenflüsse in den Einrichtungen, die Kitodo.Production anwende
 * **Entwicklung von noch fehlenden K2-Funktionen für Kitodo.Production 3** Zusammentragen und gemeinsam bewerten _verstärktes Interesse bei: Stabi Berlin, SLUB Dresden, ULB Halle_
 
 ***
-* **Verbesserung der Such- und Filtermöglichkeiten** gemeinsame Analyse der Fehler und offenen Punkte auf Basis dieses [Tickets](https://github.com/kitodo/kitodo-production/issues/5020) und der von Matthias Ronge angeregten [Diskussion](https://github.com/kitodo/kitodo-production/discussions/5836) zum **unterschiedlichen Verhalten der beiden Suchfelder** _verstärktes Interesse bei: SLUB Dresden_
+* IN BEARBEITUNG **Verbesserung der Such- und Filtermöglichkeiten** gemeinsame Analyse der Fehler und offenen Punkte auf Basis dieses [Tickets](https://github.com/kitodo/kitodo-production/issues/5020) und der von Matthias Ronge angeregten [Diskussion](https://github.com/kitodo/kitodo-production/discussions/5836) zum **unterschiedlichen Verhalten der beiden Suchfelder** _verstärktes Interesse bei: SLUB Dresden_
 
 ***
 *  **Hierarchischer Massenimport von Archiv-Metadaten** auf Basis eines [Vorschlages](https://github.com/kitodo/kitodo-production/discussions/5829) von Arved Solth
