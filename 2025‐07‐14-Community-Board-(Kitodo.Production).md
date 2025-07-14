@@ -36,3 +36,6 @@ Teilnehmende:
 # TOP 4 Organisatorisches
 * nächstes Treffen CB: 
 * aufzugreifende Themen: 
+
+# Verschiedenes
+* Wie bekomme ich am besten den Überblick zu den Möglichkeiten des Massenimports für Zeitungsausgaben - Entwicklung von ULB Halle angestoßen und in Stabi aktiv genutzt?? (Frage von Kerstin)
