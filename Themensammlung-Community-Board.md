@@ -1,6 +1,10 @@
 _Hier werden alle größeren Themen jenseits von Fehlern/konkreten Issues gesammelt, die einen vertieften Austausch in der Community brauchen. Diese Themensammlung wurde beim [ersten Treffen des Community Boards](https://github.com/kitodo/kitodo-production/wiki/2023%E2%80%9006%E2%80%9005-Community-Board-(Kitodo.Production)) begonnen:_
 
-* IN ARBEIT **Reimport von Katalogdaten zu Vorgängen**  siehe [Diskussion](https://github.com/kitodo/kitodo-production/discussions/5790) 
+* BEARBEITET **Reimport (Einzeln) von Katalogdaten zu Vorgängen**  siehe [Diskussion](https://github.com/kitodo/kitodo-production/discussions/5790) 
+
+***
+
+* IN BEARBEITUNG **Reimport (Batch) von Katalogdaten zu Vorgängen**  siehe [Diskussion](https://github.com/kitodo/kitodo-production/discussions/5790) 
 
 ***
 
@@ -12,11 +16,12 @@ _Hier werden alle größeren Themen jenseits von Fehlern/konkreten Issues gesamm
 
 ***
 
-* **Active-MQ** Ansteuerung von außen für Kitodo Funktionen im Massenbetrieb (in K2 vorhanden) - Konkretisierung beim Barcamp 2023 für das **Anlegen von Vorgängen über ActiveMQ** - dokumentiert im [Issue #4837](https://github.com/kitodo/kitodo-production/issues/4837)  _verstärktes Interesse bei: Hessisches Landesarchiv, USB Köln, UB LMU_
+* BEARBEITET **Active-MQ** Ansteuerung von außen für Kitodo Funktionen im Massenbetrieb (in K2 vorhanden) - Konkretisierung beim Barcamp 2023 für das **Anlegen von Vorgängen über ActiveMQ** - dokumentiert im [Issue #4837](https://github.com/kitodo/kitodo-production/issues/4837)  _verstärktes Interesse bei: Hessisches Landesarchiv, USB Köln, UB LMU_
 
 ***
 
-* **Kitodo.Production als Repository**  _verstärktes Interesse bei: Hessisches Landesarchiv_
+* **Kitodo.Production als Repository/Datenhaltung in Kitodo.Production**  _verstärktes Interesse bei: Hessisches Landesarchiv_
+Vorstellung der Datenflüsse in den Einrichtungen, die Kitodo.Production anwenden. 
 
 ***
 * **Entwicklung von noch fehlenden K2-Funktionen für Kitodo.Production 3** Zusammentragen und gemeinsam bewerten _verstärktes Interesse bei: Stabi Berlin, SLUB Dresden, ULB Halle_
@@ -28,7 +33,8 @@ _Hier werden alle größeren Themen jenseits von Fehlern/konkreten Issues gesamm
 *  **Hierarchischer Massenimport von Archiv-Metadaten** auf Basis eines [Vorschlages](https://github.com/kitodo/kitodo-production/discussions/5829) von Arved Solth
 
 ***
-* **Verbesserung des Metadateneditors für zügiges Arbeiten** - Fortsetzung der Reflektionen vom Barcamp 2023
+* BEARBEITET **Verbesserung des Metadateneditors für zügiges Arbeiten** - Fortsetzung der Reflektionen vom Barcamp 2023
+
 ***
 * **Vorbereitung der Metadaten in Kitodo.Production für eine technische Durchsetzung von konkreten Zugriffsbeschränkungen** / Begleitung eines evtl. DFG-Vorhabens
 Siehe: [Barcamp: Rechtemanagement und Rechtebeschreibung](https://github.com/kitodo/kitodo-production/discussions/5840)
