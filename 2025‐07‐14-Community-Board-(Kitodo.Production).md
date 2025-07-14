@@ -10,6 +10,11 @@ Teilnehmende:
   * Vorgangs-/Prozesssuche soll freier gestaltet werden (Suche über den Index) (s. auch https://github.com/kitodo/kitodo-production/issues/6553)
   * Tasksuche (Vorgänge, die sich in einem bestimmten Bearbeitungsschritt befinden) auch nur exakte Suche nach Aufgabenname über die Datenbank
   * Wunsch nach baldiger Testinstanz, um die Vorgaben auf Anwendbarkeit zu testen
+* Zählung Mediendateien
+  * Siehe: 
+     * [Zählung von Mediendateien #6595](https://github.com/kitodo/kitodo-production/discussions/6595)
+     * [Keine Synchronsierung zwischen Datenbank und Suchindex #6543](https://github.com/kitodo/kitodo-production/discussions/6543)
+  * Besteht akuter Handlungsbedarf in einer Einrichtung? Soll Lösung 1 in [#6595](https://github.com/kitodo/kitodo-production/discussions/6543) umgesetzt werden? 
 
 # TOP 2 Re-Import für die Massenbearbeitung (cont.)
 * Wünschenswert wäre eine praktische Anleitung für die Umsetzung im eigenen Haus
