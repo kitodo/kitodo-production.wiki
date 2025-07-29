@@ -237,7 +237,7 @@ In diesem Feld wird die Größe oder Qualität der Derivate bestimmt. Es stehen 
   * Es werden keine Derivate in Kitodo.Production erzeugt. 
 * _DPI ändern_
   * -> Neues Feld: _Auflösung (in DPI)_
-* D_erivat erstellen_
+* _Derivat erstellen_
   * -> Neues Feld: _Skalierung (in %)_
 * _Web-Bild erstellen (Breite px)_
   * -> Neues Feld: _Breite (in px)_
