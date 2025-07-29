@@ -333,10 +333,10 @@ Tooltip Vorschau
 Tooltip Medienansicht
 * Für den Hover-Effekt wird das Derivat der Medienansicht angewendet. 
 
+![KitodoProject09](https://github.com/user-attachments/assets/5005a823-023d-4848-9b5a-e546fb397d9c)
+
 # Produktionsvorlagen
 In diesem Bereich werden die Produktionsvorlagen des Projekts verwaltet.
-
-![KitodoProject09](https://github.com/user-attachments/assets/5005a823-023d-4848-9b5a-e546fb397d9c)
 
 # Importkonfiguration
 In diesem Bereich wird die Importkonfiguration des Projekts verwaltet. Es stehen folgende Möglichkeiten zur Verfügung. 
