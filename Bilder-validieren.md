@@ -76,6 +76,7 @@ Bestimmen Sie dazu die folgenden Angaben:
   - `ist exakt` - prüft, ob das extrahierte Merkmal exakt dem angegebenen Wert entspricht
   - `eines von` - prüft, ob das extrahierte Merkmal einem der angegebenen Werten entspricht
   - `keines von` - prüft, dass das extrahierte Merkmal keines der angegebenen Werten entspricht
+  - `nicht leer` - prüft, ob das extrahierte Merkmal irgendeinen nicht-leeren Wert hat
   - `größer als` - prüft, ob das extrahierte Merkmal eine Zahl und größer als die angebene Zahl ist (oder gleich, `>=`)
   - `kleiner als` - prüft, ob das extrahierte Merkmal eine Zahl und kleiner als die angebene Zahl ist (oder gleich, `<=`)
   - `im Interval von` - prüft, ob das extrahierte Merkmal eine Zahl ist und im Intervall der zwei angegebenen Zahlen liegt (inklusive der Grenzen)
