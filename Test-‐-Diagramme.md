@@ -4,34 +4,37 @@
 ```mermaid
 flowchart TD
 
-    2000[Produktionsvorlage]
-    3000[Benutzer]
-    500[Projekte]
-
-    12[Rollen] --> 3000
-    11[Berechtigungen] --> 12
-    12[Rollen] --> 27
-    27[Aufgaben] --> 26
-
-    200{{Ruleset XML}} --> 240
-    201{{Export XSL}} --> 240
-    240[Regelsatz] --> 2000
-    210{{Docket XSL}} --> 220
-    220[Laufzettel] --> 2000
-    26[Workflow] --> 2000
+    7000[Produktionsvorlage]
+    8000((Projekte))
+    9000((Benutzer))
 
 
-    101[Vorschau] --> 100
-    102[Ordnerverwendung] --> 100
-    103[Unterordner und METS-Dateigruppen] --> 100
-    100[METS Parameter] --> 500
-    54[Technische Daten] --> 500
-    59[Details] --> 500
-    510{{Import XSL}} --> 520
+    10[Berechtigungen] --> 11
+    11[Rollen] --> 9000
+    11[Rollen] --> 12
+    12[Aufgaben] --> 13
+    13[Workflow] --> 7000
+
+
+    20{{Ruleset XML}} ---> 25
+    21{{Export XSL}} ---> 25
+    25[Regelsatz] --> 7000
+
+    30{{Docket XSL}} ---> 31
+    31[Laufzettel] --> 7000
+    7000 <--> 8000
+
+
+    510{{Import XSL}} ---> 520
     520[Abbildungsdatei] --> 530
-    530[Importkonfiguration] --> 500
-    2000 --> 500
-    500 --> 3000
+    530[Importkonfiguration] --> 8000
+    301[Vorschau] --> 400
+    302[Ordnerverwendung] --> 400
+    303[Unterordner und METS-Dateigruppen] --> 400
+    400[METS Parameter] --> 8000
+    54[Technische Daten] --> 8000
+    59[Details] --> 8000
+    8000 <--> 9000
 
 ```
 
