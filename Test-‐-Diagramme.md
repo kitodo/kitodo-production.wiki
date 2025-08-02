@@ -52,6 +52,42 @@ flowchart TD
 
 ```
 
+## Version 3
+```mermaid
+flowchart TD
+
+    2000[Produktionsvorlage]
+    3000((Benutzer))
+    500((Projekte))
+
+
+    12[Rollen] --> 3000
+    11[Berechtigungen] --> 12
+    12[Rollen] --> 27
+    27[Aufgaben] --> 26
+    26[Workflow] --> 2000
+
+    200{{Ruleset XML}} --> 240
+    201{{Export XSL}} --> 240
+    240[Regelsatz] --> 2000
+    210{{Docket XSL}} --> 220
+    220[Laufzettel] --> 2000
+
+
+    59[Details] --> 500
+    54[Technische Daten] --> 500
+    101[Vorschau] --> 100
+    102[Ordnerverwendung] --> 100
+    103[Unterordner und METS-Dateigruppen] --> 100
+    100[METS Parameter] --> 500
+    510{{Import XSL}} --> 520
+    520[Abbildungsdatei] --> 530
+    530[Importkonfiguration] --> 500
+    2000 --> 500
+    500 ----> 3000
+
+```
+
 
 # Mindmap
 ```mermaid
