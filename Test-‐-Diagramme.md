@@ -30,7 +30,7 @@ flowchart TD
     400[METS Parameter] --> 8000
     54[Technische Daten] --> 8000
     59[Details] --> 8000
-    8000 <--> 9000
+    8000 --> 9000
 
 ```
 
@@ -64,7 +64,7 @@ flowchart LR
     400[METS Parameter] --> 8000
     54[Technische Daten] --> 8000
     59[Details] --> 8000
-    8000 <--> 9000
+    8000 --> 9000
 
 ```
 
