@@ -24,9 +24,9 @@ flowchart TD
     510{{Import XSL}} ---> 520
     520[Abbildungsdatei] --> 530
     530[Importkonfiguration] --> 8000
+    303[Unterordner und METS-Dateigruppen] --> 400
     301[Vorschau] --> 400
     302[Ordnerverwendung] --> 400
-    303[Unterordner und METS-Dateigruppen] --> 400
     400[METS Parameter] --> 8000
     54[Technische Daten] --> 8000
     59[Details] --> 8000
@@ -58,9 +58,9 @@ flowchart LR
     510{{Import XSL}} ---> 520
     520[Abbildungsdatei] --> 530
     530[Importkonfiguration] --> 8000
+    303[Unterordner und METS-Dateigruppen] --> 400
     301[Vorschau] --> 400
     302[Ordnerverwendung] --> 400
-    303[Unterordner und METS-Dateigruppen] --> 400
     400[METS Parameter] --> 8000
     54[Technische Daten] --> 8000
     59[Details] --> 8000
