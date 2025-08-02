@@ -132,7 +132,7 @@ Die Adresse wird aus zwei Elementen erstellt:
 * einer Variablen aus dem Regelsatz, wie zum Beispiel dem Identifikator, der das digitale Objekt in dem jeweiligen Katalog eindeutig bestimmt.
   * der Identifikator (zum Beispiel: `$(meta.CatalogIDDigital)`) wird für jeden Vorgang aus den Metadaten ermittelt und an das Präfix angefügt
 
-Der Inhalt des Feldes wird in das METS-Feld `<dv:reference>` eingetragen. 
+Der Inhalt des Feldes wird in das METS-Element `<dv:reference>` eingetragen. 
 Vergleiche[ METS-Anwendungsprofil für digitalisierte Medien Version 2.3.1](https://dfg-viewer.de/fileadmin/groups/dfgviewer/METS-Anwendungsprofil_2.3.1.pdf).
 
 Interner Pfad: 
@@ -146,7 +146,7 @@ Die Adresse wird aus zwei Elementen erstellt:
 * einer Variablen aus dem Regelsatz, wie zum Beispiel dem Identifikator, der das digitale Objekt in dem jeweiligen System eindeutig bestimmt.
   * der Identifikator (zum Beispiel: `$(meta.CatalogIDDigital)`) wird für jeden Vorgang aus den Metadaten ermittelt und an das Präfix angefügt
 
-Der Inhalt des Elements wird in das METS-Feld <dv:presentation> eingetragen. Vergleiche[ METS-Anwendungsprofil für digitalisierte Medien Version 2.3.1](https://dfg-viewer.de/fileadmin/groups/dfgviewer/METS-Anwendungsprofil_2.3.1.pdf).
+Der Inhalt des Elements wird in das METS-Element `<dv:presentation>` eingetragen. Vergleiche[ METS-Anwendungsprofil für digitalisierte Medien Version 2.3.1](https://dfg-viewer.de/fileadmin/groups/dfgviewer/METS-Anwendungsprofil_2.3.1.pdf).
 
 Interner Pfad: 
 `mets:amdSec/mets:digiprovMD/mets:mdWrap/mets:xmlData/kitodo:kitodo/kitodo:metadata[@name='reference']`
@@ -211,7 +211,7 @@ Beispiele:
 * Derivate Metadateneditor
   * `images/derivatives/preview`
   * `images/derivatives/media_view`
-* Derivate METS-Datei nach 
+* Derivate METS-Datei nach Export
   * `images/jpegs/*.tif.original.jpg`
   * `images/jpegs/*.tif.thumbnail.jpg`
   * `ocr/(processtitle)_alto/*.xml`
