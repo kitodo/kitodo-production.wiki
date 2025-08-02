@@ -1,10 +1,5 @@
 # Einleitung
 In Kitodo.Production werden [Projekte](https://github.com/kitodo/kitodo-production/wiki/Projekt) technisch durch mehrere Einstellungen definiert, die entsprechend der Menü-Reiter zur Konfiguration in den folgenden Abschnitten erläutert werden.
-* _Details_
-* _Technische Daten_
-* _METS Parameter_
-* _Produktionsvorlagen_
-* _Importkonfiguration_
 
 * [Details](#Details)
 * [Technische Daten](#Technische-Daten)
