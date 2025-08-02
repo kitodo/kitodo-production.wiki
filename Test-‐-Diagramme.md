@@ -40,7 +40,7 @@ flowchart TD
     57[Ordnerverwendung] --> 56[METS Parameter]
     58[Vorschau] --> 56[METS Parameter]
     56[METS Parameter] --> 50((Projekte))
-    50((Projekte)) --> 20[Produktionsvorlage]
+    50((Projekte)) <--> 20[Produktionsvorlage]
     50((Projekte)) --------> 10((Benutzer))
 
     12[Rollen] -------> 10((Benutzer))
