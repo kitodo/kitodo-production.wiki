@@ -8,22 +8,18 @@ flowchart TD
     8000((Projekte))
     9000((Benutzer))
 
-
     10[Berechtigungen] --> 11
     11[Rollen] --> 9000
     11[Rollen] --> 12
     12[Aufgaben] --> 13
     13[Workflow] --> 7000
 
-
+    30{{Docket XSL}} ---> 31
+    31[Laufzettel] --> 7000
     20{{Ruleset XML}} ---> 25
     21{{Export XSL}} ---> 25
     25[Regelsatz] --> 7000
-
-    30{{Docket XSL}} ---> 31
-    31[Laufzettel] --> 7000
     7000 <--> 8000
-
 
     510{{Import XSL}} ---> 520
     520[Abbildungsdatei] --> 530
