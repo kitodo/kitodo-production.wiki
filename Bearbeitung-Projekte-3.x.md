@@ -7,8 +7,8 @@ In Kitodo.Production werden [Projekte](https://github.com/kitodo/kitodo-producti
 * _Importkonfiguration_
 
 * [Details](#Details)
-* [Technische Daten](#Technische Daten)
-* [METS Parameter](#METS Parameter)
+* [Technische Daten](#Technische-Daten)
+* [METS Parameter](#METS-Parameter)
 * [Produktionsvorlagen](#Produktionsvorlagen)
 * [Importkonfiguration](#Importkonfiguration)
 
