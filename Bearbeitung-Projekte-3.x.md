@@ -6,8 +6,11 @@ In Kitodo.Production werden [Projekte](https://github.com/kitodo/kitodo-producti
 * _Produktionsvorlagen_
 * _Importkonfiguration_
 
-##### Table of Contents  
-[Details](#details)
+* [Details](#Details)
+* [Technische Daten](#Technische Daten)
+* [METS Parameter](#METS Parameter)
+* [Produktionsvorlagen](#Produktionsvorlagen)
+* [Importkonfiguration](#Importkonfiguration)
 
 
 Es stehen generell drei Schaltflächen zur Verfügung, um die Bearbeitung eines Projekts zu steuern.  
