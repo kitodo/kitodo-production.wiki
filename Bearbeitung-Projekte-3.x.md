@@ -6,6 +6,9 @@ In Kitodo.Production werden [Projekte](https://github.com/kitodo/kitodo-producti
 * _Produktionsvorlagen_
 * _Importkonfiguration_
 
+##### Table of Contents  
+[Details](#details)
+
 
 Es stehen generell drei Schaltflächen zur Verfügung, um die Bearbeitung eines Projekts zu steuern.  
 * _Gesperrt/Entsperrt_
