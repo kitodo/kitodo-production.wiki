@@ -281,7 +281,7 @@ _METS-Pfad_
 In diesem Feld wird der METS-Pfad konfiguriert, der in der METS-Datei eingetragen wird. 
 
 Der METS-Pfad definiert die Adresse, unter der die öffentlich zugänglichen Derivate (zum Beispiel nach [METS-Anwendungsprofil für digitalisierte Medien Version 2.3.1](https://dfg-viewer.de/fileadmin/groups/dfgviewer/METS-Anwendungsprofil_2.3.1.pdf)) verfügbar sind. 
-Es können Variablen wie in dem Feld METS Pointer Pfad angewendet werden. 
+Es können Variablen wie in dem Feld _METS Pointer Pfad_ () [METS Pointer Pfad](#METS-Pointer-Pfad) angewendet werden. 
 
 _Inhalt validieren_
 
