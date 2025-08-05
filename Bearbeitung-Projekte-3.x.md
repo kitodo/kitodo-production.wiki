@@ -123,7 +123,7 @@ Der Inhalt des Feldes wird in das METS-Element `<dv:ownerContact>` eingetragen.
 Vergleiche[ METS-Anwendungsprofil für digitalisierte Medien Version 2.3.1](https://dfg-viewer.de/fileadmin/groups/dfgviewer/METS-Anwendungsprofil_2.3.1.pdf).
 
 Interner Pfad: 
-`mets:amdSec/mets:rightsMD/mets:mdWrap/mets:xmlData/kitodo:kitodo/kitodo:metadata[@name='ownerSiteURL']`
+`mets:amdSec/mets:rightsMD/mets:mdWrap/mets:xmlData/kitodo:kitodo/kitodo:metadata[@name='ownerContact']`
 
 ### METS Digiprov Referenz
 In dieses Feld wird die Adresse eingetragen, die zum bibliographischen Nachweis des digitalen Objekts führt. Dies ist zum Beispiel der Katalog der jeweiligen Institution oder ein Verbundkatalog.
