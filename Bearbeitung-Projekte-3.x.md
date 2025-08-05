@@ -137,7 +137,7 @@ Der Inhalt des Feldes wird in das METS-Element `<dv:reference>` eingetragen.
 Vergleiche[ METS-Anwendungsprofil für digitalisierte Medien Version 2.3.1](https://dfg-viewer.de/fileadmin/groups/dfgviewer/METS-Anwendungsprofil_2.3.1.pdf).
 
 Interner Pfad: 
-`mets:amdSec/mets:digiprovMD/mets:mdWrap/mets:xmlData/kitodo:kitodo/kitodo:metadata[@name='presentation']`
+`mets:amdSec/mets:digiprovMD/mets:mdWrap/mets:xmlData/kitodo:kitodo/kitodo:metadata[@name='reference']`
 
 ### METS Digiprov Präsentation
 In dieses Feld wird die Adresse eingetragen, die zu dem digitalen Objekt führt. Dies ist zum Beispiel die lokale Präsentation der Institution.
@@ -150,7 +150,7 @@ Die Adresse wird aus zwei Elementen erstellt:
 Der Inhalt des Elements wird in das METS-Element `<dv:presentation>` eingetragen. Vergleiche[ METS-Anwendungsprofil für digitalisierte Medien Version 2.3.1](https://dfg-viewer.de/fileadmin/groups/dfgviewer/METS-Anwendungsprofil_2.3.1.pdf).
 
 Interner Pfad: 
-`mets:amdSec/mets:digiprovMD/mets:mdWrap/mets:xmlData/kitodo:kitodo/kitodo:metadata[@name='reference']`
+`mets:amdSec/mets:digiprovMD/mets:mdWrap/mets:xmlData/kitodo:kitodo/kitodo:metadata[@name='presentation']`
 
 ### METS Pointer Pfad
 In dieses Feld wird die Regel eingetragen, mit dem der Speicherort der Metadaten-Datei der übergeordneten Vorgänge gebildet wird.
