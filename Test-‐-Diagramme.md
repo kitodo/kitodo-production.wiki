@@ -4,33 +4,29 @@
 ```mermaid
 flowchart TD
 
-    7000[Produktionsvorlage]
-    8000((Projekte))
-    9000((Benutzer))
+    Berechtigungen --> Rollen
+    Rollen --> Benutzer((Benutzer))
+    Rollen --> Aufgaben
+    Aufgaben --> Workflow
+    Workflow --> Produktionsvorlage
 
-    10[Berechtigungen] --> 11
-    11[Rollen] --> 9000
-    11[Rollen] --> 12
-    12[Aufgaben] --> 13
-    13[Workflow] --> 7000
+    DocketXSL{{Docket XSL}} ---> Laufzettel
+    Laufzettel --> Produktionsvorlage
+    RulesetXML{{Ruleset XML}} ---> Regelsatz
+    ExportXSL{{Export XSL}} ---> Regelsatz
+    Regelsatz --> Produktionsvorlage
+    Produktionsvorlage <--> Projekte((Projekte))
 
-    30{{Docket XSL}} ---> 31
-    31[Laufzettel] --> 7000
-    20{{Ruleset XML}} ---> 25
-    21{{Export XSL}} ---> 25
-    25[Regelsatz] --> 7000
-    7000 <--> 8000
-
-    510{{Import XSL}} ---> 520
-    520[Abbildungsdatei] --> 530
-    530[Importkonfiguration] --> 8000
-    303[Unterordner und METS-Dateigruppen] --> 400
-    301[Vorschau] --> 400
-    302[Ordnerverwendung] --> 400
-    400[METS Parameter] --> 8000
-    54[Technische Daten] --> 8000
-    59[Details] --> 8000
-    8000 --> 9000
+    ImportXSL{{Import XSL}} ---> Abbildungsdatei
+    Abbildungsdatei --> Importkonfiguration
+    Importkonfiguration --> Projekte
+    UnterordnerundMETS-Dateigruppen[Unterordner und METS-Dateigruppen] --> METSParameter
+    Vorschau --> METSParameter
+    Ordnerverwendung --> METSParameter
+    METSParameter[METS Parameter] --> Projekte
+    TechnischeDaten[Technische Daten] --> Projekte
+    Details --> Projekte
+    Projekte --> Benutzer
 
 ```
 
@@ -38,33 +34,29 @@ flowchart TD
 ```mermaid
 flowchart LR
 
-    7000[Produktionsvorlage]
-    8000((Projekte))
-    9000((Benutzer))
+    Berechtigungen --> Rollen
+    Rollen --> Benutzer((Benutzer))
+    Rollen --> Aufgaben
+    Aufgaben --> Workflow
+    Workflow --> Produktionsvorlage
 
-    10[Berechtigungen] --> 11
-    11[Rollen] --> 9000
-    11[Rollen] --> 12
-    12[Aufgaben] --> 13
-    13[Workflow] --> 7000
+    DocketXSL{{Docket XSL}} ---> Laufzettel
+    Laufzettel --> Produktionsvorlage
+    RulesetXML{{Ruleset XML}} ---> Regelsatz
+    ExportXSL{{Export XSL}} ---> Regelsatz
+    Regelsatz --> Produktionsvorlage
+    Produktionsvorlage <--> Projekte((Projekte))
 
-    30{{Docket XSL}} ---> 31
-    31[Laufzettel] --> 7000
-    20{{Ruleset XML}} ---> 25
-    21{{Export XSL}} ---> 25
-    25[Regelsatz] --> 7000
-    7000 <--> 8000
-
-    510{{Import XSL}} ---> 520
-    520[Abbildungsdatei] --> 530
-    530[Importkonfiguration] --> 8000
-    303[Unterordner und METS-Dateigruppen] --> 400
-    301[Vorschau] --> 400
-    302[Ordnerverwendung] --> 400
-    400[METS Parameter] --> 8000
-    54[Technische Daten] --> 8000
-    59[Details] --> 8000
-    8000 --> 9000
+    ImportXSL{{Import XSL}} ---> Abbildungsdatei
+    Abbildungsdatei --> Importkonfiguration
+    Importkonfiguration --> Projekte
+    UnterordnerundMETS-Dateigruppen[Unterordner und METS-Dateigruppen] --> METSParameter
+    Vorschau --> METSParameter
+    Ordnerverwendung --> METSParameter
+    METSParameter[METS Parameter] --> Projekte
+    TechnischeDaten[Technische Daten] --> Projekte
+    Details --> Projekte
+    Projekte --> Benutzer
 
 ```
 
