@@ -96,6 +96,14 @@ Das Muster muss als regulärer Ausdruck angegeben werden (siehe [Dokumentation](
 - `^.*\.tif$` - eine beliebiger Dateiname mit Tif-Dateiendung
 - `^image-\d+\.jpg$` - erlaubt die Dateien `image-1.jpg`, `image-2.jpg`, ... `image-101.jpg`, usw.
 
+### Prüfung auf lückenlose, fortlaufende Dateinamen
+
+Kitodo.Production ist in der Lage, für das Standard-Dateimuster "achtstellige Zahlen" (also `00000001.tif`, `00000002.tif`, usw.), die Dateien im Quellordner (TIF-Dateien) auf eine lückenlose, fortlaufende Reihenfolge zu prüfen. Für alle anderen Muster ist dies derzeit nicht möglich.
+
+Die Prüfung für fortlaufende, lückenlose Dateinamen ist aktuell gesondert zur LZA-Validierung umgesetzt und ist nicht mit den Einstellungen zur LZA-Validierung verknüpft. Etwaige Validierungsprobleme werden auch nicht im Validierungsbericht angezeigt, sondern als einfache Fehlermeldungen. Es findet auch keine Prüfung beim Hochladen einer Datei im Metadateneditor statt.
+
+Um die Prüfung zu aktivieren, muss für eine Aufgabe die Eigenschaft `Image Write` und `Validate on Exit` im Workflow aktiv, und in der Kitodo-Konfiguration `kitodo_config.properties` das Muster für achtstellige fortlaufende Zahlen `\\d{8}` im Parameter `image.prefix` festgelegt sein. Beim Abschließen der Aufgabe durch Klick auf `Bearbeitung dieser Aufgabe abschließen` werden die Dateien im Quellordner (TIF-Dateien) auf eine fortlaufende, lückenlose Reihenfolge geprüft. Falls Probleme auftreten, erscheint eine Fehlermeldung, und die Aufgabe wird nicht abgeschlossen.
+
 ## LZA Validierungskonfigurationen zuordnen
 
 Eine Validierungskonfiguration kann einem oder mehreren Ordnern eines Projekts zugeordnet werden. Sie können die Zuordnung auf der Seite `Projekt bearbeiten` im Tab `METS Parameter` im Dialog `Unterordner bearbeiten` vornehmen.
@@ -123,15 +131,12 @@ Nach der Validierung aller Dateien aller Unterordner erscheint ein Bericht mit d
 
 ![image](https://github.com/user-attachments/assets/73317300-7743-4030-91a7-acf7a4445712)
 
-Es werden nur Fehler oder Warnungen aufgelistet. Dateien, die alle Prüfkriterien erfüllen, werden nicht angezeigt. Um die Anzeige nicht zu überfordern, werden außerdem nur maximal 5 Dateien pro Ordner und maximal 3 Ordner mit Fehlern aufgelistet.
+Es werden nur Fehler oder Warnungen aufgelistet. Dateien, die alle Prüfkriterien erfüllen, werden nicht angezeigt. Um die Anzeige nicht zu überfordern, werden außerdem standardmäßig maximal 5 Dateien pro Ordner und 3 Ordner mit Fehlern oder Warnungen aufgelistet. Diese Einschränkung kann in der Konfigurationsdatei `kitodo_config.properties` je nach Belieben abgeändert werden:
+
+- `LongTermPreservationValidation.maxReportedFilesPerFolder=5` - die maximale Anzahl an angezeigten Dateien pro Ordner
+- `LongTermPreservationValidation.maxReportedFolders=3` - die maximale Anzahl an angezeigten Ordnern mit mindestens einer Datei mit Warnungen oder Fehlern
 
 Ist für eine Aufgabe die Eigenschaft `Validate on Exit` im Workflow aktiv, findet die Validierung auch beim Abschließen der Aufgabe statt, wenn in der Validierungskonfiguration zusätzlich die passende Option `Abschließen verhindern` ausgewählt ist. Beim fehlerhaften Abschließen einer Aufgabe wird jedoch kein Bericht angezeigt. Es erscheint lediglich die Fehlermeldung zum zuerst gefundenen Problem.
-
-### Der Konfigurationsparameter `image.prefix`
-
-Ist für eine Aufgabe die Eigenschaft `Validate on Exit` im Workflow aktiv, aber keine Validierungskonfiguration hinterlegt oder die Option `Abschließen verhindern` deaktiviert, werden trotzdem die Dateinamen geprüft, falls in der Kitodo-Konfiguration das Muster (`image.prefix`) für 8-stellige fortlaufende Zahlen (`\\d{8}`) festgelegt ist.
-
-Ist ein anderes Muster als das Muster für 8-stellige fortlaufende Zahlen (`\\d{8}`) hinterlegt, findet keine Prüfung auf Basis des Konfigurationsparameter `image.prefix` statt. 
 
 ## Validieren der Bilder nach dem Upload
 
