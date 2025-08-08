@@ -147,6 +147,12 @@ In diesem Abschnitt werden Informationen zu administrativen Aufgaben verzeichnet
 * [Konfiguration Laufzettel in Kitodo.Production 3](https://github.com/kitodo/kitodo-production/wiki/Konfiguration-Laufzettel-in-Kitodo.Production-3)
 * [Workflow-Editor](https://github.com/kitodo/kitodo-production/wiki/Workflow-Editor)
 
+## Dokumentation-Information in Issues, Pull Requests und Diskussionen
+
+* [Anwendung mehrerer `use`-Attribute für ein `key`-Element im Regelsatz](https://github.com/kitodo/kitodo-production/wiki/Regelsatz-3.x)
+* [DDB-konforme `ADMID` durch XSLT-Anpassung](https://github.com/kitodo/kitodo-production/issues/4739)
+* [Konfiguration der Metadatenaktualisierung](https://github.com/kitodo/kitodo-production/pull/6233)
+
 ## Weitere Informationen
 
 [Anzeige der Aufgabeneigenschaften](https://github.com/kitodo/kitodo-production/wiki/Anzeige-der-Aufgabeneigenschaften)
