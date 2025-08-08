@@ -149,6 +149,8 @@ In diesem Abschnitt werden Informationen zu administrativen Aufgaben verzeichnet
 
 ## Dokumentation-Information in Issues, Pull Requests und Diskussionen
 
+In mehreren Issues, Pull Requests und Diskussionen sind wichtige Informationen enthalten hinsichtlich der Konfiguration oder Funktionalität von Kitodo.Production. In diesem Abschnitt können Links eingetragen werden. 
+
 * [Anwendung mehrerer `use`-Attribute für ein `key`-Element im Regelsatz](https://github.com/kitodo/kitodo-production/wiki/Regelsatz-3.x)
 * [DDB-konforme `ADMID` durch XSLT-Anpassung](https://github.com/kitodo/kitodo-production/issues/4739)
 * [Konfiguration der Metadatenaktualisierung](https://github.com/kitodo/kitodo-production/pull/6233)
