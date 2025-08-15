@@ -320,16 +320,18 @@ Sie können gruppierte Schlüssel erstellen, die wiederum Schlüssel enthalten. 
 
 Schlüssel können in der Anwendung eine speziellen Verwendung (engl. „use“) haben. Diese wird mit dem Attribut `use="…"` in der Definition vermerkt. Derzeit gibt es folgende Schlüsselwörter:
 
- * `use="authorLastName"` Der Wert wird als Nachname des Autors verwendet, um den Autortitelschlüssel zu bilden.
- * `use="childCount"` setzt die (1-basierte) untergeordnete Nummer, wenn untergeordnete Dokumente erstellt werden.
- * `use="dataSource"` Interne Kennung der Datenquelle, um später die importierten Metadateneinträge aus der Datenquelle aktualisieren zu können.
- * `use="displaySummary"` wird beim Anlegen eines neuen Prozesses als Zusammenfassung auf der Registerkarte Title Record Link angezeigt.
- * `use="higherlevelIdentifier"` muss beim Holen eines Datensatzes aus einer Datenquelle vorhanden sein, um auch einen übergeordneten Datensatz zu holen.
+ * `use="authorLastName"` Der Nachname des Autors. Dieser wird in der Anwendung verwendet, um den Autor-Titel-Schlüssel zu generieren.
+ * `use="childCount"` Die Nummer des untergeordneten Prozesses, wenn ein untergeordneter Prozess aus einem übergeordneten Prozess mithilfe der Plus-Schaltfläche erstellt wird. Dadurch wird der Wert bei der Prozesserstellung festgelegt. Der Wert entspricht der aktuellen Anzahl der untergeordneten Prozesse des übergeordneten Prozesses plus eins, d. h. es wird eine einsbasierte Zählung erstellt.
+ * `use="dataSource"` Der Name der Datenquelle, aus der der Datensatz importiert wurde. Dieser wird für einen späteren Vergleich der Datensätze gespeichert.
+ * `use="displaySummary"` Zeigen Sie beim Erstellen eines neuen Prozesses Metadaten als Zusammenfassung auf der Registerkarte „Titeldatensatzverknüpfung“ an.
+ * `use="higherlevelIdentifier"` Der Schlüssel eines übergeordneten Datensatzes in einer hierarchischen Datenstruktur aus 1:n-Beziehungen, die von unten nach oben gespeichert werden.
  * `use="mediaPartial"` Kennzeichnet die Division als Medienteil (Media Partial), um diese als Audio- und/oder Video-Sprungmarke zu verwenden. Weitere Informationen dazu sind unter dem Punkt [Nutzung der Medienteile](https://github.com/kitodo/kitodo-production/wiki/Verwendung-von-Audio-oder-Video#nutzung-der-medienteile-media-partials) der Dokumentation [Verwendung von Audio oder Video](https://github.com/kitodo/kitodo-production/wiki/Verwendung-von-Audio-oder-Video) zu finden.
- * `use="processTitle"` In dieses Feld wird der generierte Autor-Titel-Schlüssel geschrieben.
- * `use="recordIdentifier"` Identifier des aus einer externen Datenquelle geholten Datensatzes, damit die importierten Metadateneinträge aus der Datenquelle später aktualisiert werden können.
- * `use="structureTreeTitle"` Das Feld wird im Strukturbaum des Metadateneditor als Anzeigetext für die Strukturelemente verwendet, falls vom Nutzer die Anzeigeoption "Titel" ausgewählt wurde.
- * `use="title"` Dieses Feld wird als Titel zur Bildung des Autor-Titel-Schlüssels verwendet.
+ * `use="processTitle"` Enthält den bei der Vorgangserstellung generierten Vorgangstitel.
+ * `use="recordIdentifier"` Schlüssel des Datensatzes in der Quelle, damit die importierten Metadateneinträge aus der Datenquelle später aktualisiert werden können.
+ * `use="structureTreeTitle"` Metadatum, das im Strukturbaum des Metadateneditors als Knotenbeschriftung verwendet wird.
+ * `use="title"` Wird zur Bildung des Autor-Titel-Schlüssels oder des Titelschlüssels verwendet.
+ * `use="docType"` Verwendung von Dokumenttyp-Metadaten zur Dokumentklassifizierung während des Prozessimports.
+ * `use="groupDisplayLabel"` Metadaten, die als Bezeichnung für Metadatengruppen verwendet werden, die in verschiedenen UI-Komponenten angezeigt werden sollen.
 
 ### Verwenden mehrerer Metadatendomänen
 
