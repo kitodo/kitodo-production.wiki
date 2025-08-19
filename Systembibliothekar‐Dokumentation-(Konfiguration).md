@@ -28,7 +28,7 @@ Weitere Informationen für [Anwender](https://github.com/kitodo/kitodo-productio
 - Produktionsvorlage
 -- Workflow
 -- Regelsatz
--- docket.xsl (Doku Matthias erweitern,  wie kommt man an Metadaten)
+-- docket.xsl (Doku Matthias erweitern, wie kommt man an Metadaten)
 (https://github.com/kitodo/kitodo-production/wiki/Konfiguration-Laufzettel-in-Kitodo.Production-3)
 
 - Projekt (METS-Parameter-Dokumentation, Image-Konfiguration)
@@ -102,8 +102,4 @@ In diesem Abschnitt werden Informationen zu administrativen Aufgaben verzeichnet
 [Metadaten Skripte](https://github.com/kitodo/kitodo-production/wiki/Metadaten-Skripte)
 
 [Vorgänge löschen](https://github.com/kitodo/kitodo-production/wiki/Vorgänge-löschen)
-
-
-
-
 
