@@ -1,6 +1,6 @@
 # Allgemeine Informationen
 
-Es ist aufgefallen, dass abweichende internen Informationen (Dateien, Strukturelemente, Metadaten) für die Erzeugung der Excel-Dateien in der Datenbank und im Suchindex gespeichert werden. Die Informationen im Suchindex sind derzeit korrekt und werden für die Erzeugung der Excel-Liste angewendet. 
+Es ist aufgefallen, dass abweichende interne Referenz-Informationen (Dateien, Strukturelemente, Metadaten) für die Erzeugung der Excel-Dateien in der Datenbank und im Suchindex gespeichert werden. Die Informationen im Suchindex sind derzeit korrekt und werden für die Erzeugung der Excel-Liste angewendet. 
 Mit Einführung der Hibernate Search werden die Informationen aus der Datenbank ausgewertet. Dies wird zu fehlerhaften Ergebnissen in den Excel Listen führen. Vergleiche Diskussion: 
 * [Keine Synchronsierung zwischen Datenbank und Suchindex #6543](https://github.com/kitodo/kitodo-production/discussions/6543). 
 
@@ -8,6 +8,7 @@ Im folgenden wird die Anwendung der Lösung beschrieben.
 
 # Anwendung
 :exclamation: Die Korrektur wird in einem Thread im Taskmanager ausgeführt und folgende Threads (Export, Skripte, ...) werden blockiert. Insbesondere bei der Korrektur umfangreicher Projekte über mehrere Stunden/Tage kann dies Probleme verursachen. Die Korrektur sollte gut vorbereitet werden. 
+
 
 
 1 In dem Bereich System/Migrieren wird die Schaltfläche "Aktualisieren der internen Meta Informationen" ausgewählt. 
