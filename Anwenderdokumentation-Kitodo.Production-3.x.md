@@ -170,4 +170,6 @@ In mehreren Issues, Pull Requests und Diskussionen sind wichtige Informationen e
 
 [Vorgänge löschen](https://github.com/kitodo/kitodo-production/wiki/Vorgänge-löschen)
 
+[Aktualisieren der internen Meta Informationen](https://github.com/kitodo/kitodo-production/wiki/Aktualisieren-der-internen-Meta-Informationen)
+
 
