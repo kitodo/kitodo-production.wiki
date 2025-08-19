@@ -25,7 +25,8 @@ Weitere Informationen für [Anwender](https://github.com/kitodo/kitodo-productio
 -- docket.xsl (Doku Matthias erweitern,  wie kommt man an Metadataen)
 (https://github.com/kitodo/kitodo-production/wiki/Konfiguration-Laufzettel-in-Kitodo.Production-3)
 - Projekt (METS-Parameter-Dokumentation, Image-Konfiguration)
-(alte Version: https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Projekte) -> [Bearbeitung Projekte 3.x](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Projekte-3.x)
+  - alte Version: [Bearbeitung Projekte][https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Projekte)
+  - neue Version: [Bearbeitung Projekte 3.x](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Projekte-3.x)
 <!-- André -->
 - Benutzer (alte Version: https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Benutzer) => [Entwurf für neue Dokumentation BENUTZER](https://github.com/kitodo/kitodo-production/wiki/Benutzer-3.x)
 <!-- Matthias -->
