@@ -158,6 +158,8 @@ In mehreren Issues, Pull Requests und Diskussionen sind wichtige Informationen e
 
 ## Weitere Informationen
 
+[Aktualisieren der internen Meta Informationen](https://github.com/kitodo/kitodo-production/wiki/Aktualisieren-der-internen-Meta-Informationen)
+
 [Anzeige der Aufgabeneigenschaften](https://github.com/kitodo/kitodo-production/wiki/Anzeige-der-Aufgabeneigenschaften)
 
 [Basisdaten und Metadaten](https://github.com/kitodo/kitodo-production/wiki/Basisdaten-und-Metadaten)
@@ -169,7 +171,4 @@ In mehreren Issues, Pull Requests und Diskussionen sind wichtige Informationen e
 [Tastenkombinationen (Shortcut, Tastenkürzel)](https://github.com/kitodo/kitodo-production/wiki/Tastenkombinationen-(Shortcut,-Tastenk%C3%BCrzel))
 
 [Vorgänge löschen](https://github.com/kitodo/kitodo-production/wiki/Vorgänge-löschen)
-
-[Aktualisieren der internen Meta Informationen](https://github.com/kitodo/kitodo-production/wiki/Aktualisieren-der-internen-Meta-Informationen)
-
 
