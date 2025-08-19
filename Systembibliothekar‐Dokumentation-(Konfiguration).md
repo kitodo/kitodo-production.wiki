@@ -28,9 +28,14 @@ Weitere Informationen für [Anwender](https://github.com/kitodo/kitodo-productio
   - alte Version: [Bearbeitung Projekte](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Projekte)
   - neue Version: [Bearbeitung Projekte 3.x](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Projekte-3.x)
 <!-- André -->
-- Benutzer (alte Version: https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Benutzer) => [Entwurf für neue Dokumentation BENUTZER](https://github.com/kitodo/kitodo-production/wiki/Benutzer-3.x)
+- Benutzer 
+  - alte Version: [Bearbeitung Benutzer](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Benutzer)
+  - neue Version: [Entwurf für neue Dokumentation BENUTZER](https://github.com/kitodo/kitodo-production/wiki/Benutzer-3.x)
 <!-- Matthias -->
-- Rollen/Berechtigungen (Neue Berechtigungen? Release Notes? Dokumentation aller Berechtigungen, Erläuterung; Abgrenzung von Workflow-Rechten für Aufgaben) (https://github.com/kitodo/kitodo-production/wiki/Berechtigungen, https://github.com/kitodo/kitodo-production/wiki/Rechte-(Berechtigungen)-und-Rollen) => [Entwurf für neue Dokumention BERECHTIGUNGEN](https://github.com/kitodo/kitodo-production/wiki/Berechtigungen-und-Rollen-NEU)
+- Rollen/Berechtigungen (Neue Berechtigungen? Release Notes? Dokumentation aller Berechtigungen, Erläuterung; Abgrenzung von Workflow-Rechten für Aufgaben) 
+  - [Berechtigungen](https://github.com/kitodo/kitodo-production/wiki/Berechtigungen)
+  - [Rechte (Berechtigungen) und Rollen](https://github.com/kitodo/kitodo-production/wiki/Rechte-(Berechtigungen)-und-Rollen)
+  -  => [Entwurf für neue Dokumention BERECHTIGUNGEN](https://github.com/kitodo/kitodo-production/wiki/Berechtigungen-und-Rollen-NEU)
 <!-- Kerstin (https://github.com/kitodo/kitodo-production/wiki/Berechtigungen-und-Rollen-NEU) -->
 - Export xsl (Benennung, Minimal-Konfiguration?, Beispielinstallation)
 -- Fixes Export
