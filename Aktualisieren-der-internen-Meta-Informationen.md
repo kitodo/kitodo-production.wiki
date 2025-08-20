@@ -17,4 +17,5 @@ Im folgenden wird die Anwendung der Lösung beschrieben.
 3 Start oder Abbruch der Korrektur
 * `OK`: die Korrektur der ausgewählten Projekten wird begonnen
 * `Abbrechen`: Anzeige des Reiters "Migrieren"
+
 ![AktualisierungReferenzen03](https://github.com/user-attachments/assets/1961d45b-2644-430a-bd1b-4e4dcbc13af7)
