@@ -7,9 +7,6 @@ Mit Einführung der Hibernate Search werden die Informationen aus der Datenbank 
 Im folgenden wird die Anwendung der Lösung beschrieben. 
 
 # Anwendung
-:exclamation: Die Korrektur wird in einem Thread im Taskmanager ausgeführt und folgende Threads (Export, Skripte, ...) werden blockiert. Insbesondere bei der Korrektur umfangreicher Projekte über mehrere Stunden/Tage kann dies Probleme verursachen. Die Korrektur sollte gut vorbereitet werden. 
-
-
 
 1 In dem Bereich System/Migrieren wird die Schaltfläche "Aktualisieren der internen Meta Informationen" ausgewählt. 
 ![AktualisierungReferenzen01](https://github.com/user-attachments/assets/697c0174-02bf-4302-a592-8d952b34d150)
