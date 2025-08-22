@@ -6,7 +6,7 @@ Weitere Informationen für [Anwender](https://github.com/kitodo/kitodo-productio
 
 In diesem Abschnitt werden die wichtigsten administrativen Aufgaben beschrieben.
 
-[[Batches]](https://github.com/kitodo/kitodo-production/wiki/Batches_3x)
+[[Batches]]
 
 [[Benutzergruppen]]
 
