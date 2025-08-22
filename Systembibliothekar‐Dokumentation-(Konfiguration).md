@@ -32,7 +32,7 @@ Weitere Informationen für [Anwender](https://github.com/kitodo/kitodo-productio
 - Benutzer 
   - [Benutzer 3.x](https://github.com/kitodo/kitodo-production/wiki/Benutzer-3.x)
 
-- Rollen/Berechtigungen (Neue Berechtigungen? Release Notes? Dokumentation aller Berechtigungen, Erläuterung; Abgrenzung von Workflow-Rechten für Aufgaben) 
+- Rollen/Berechtigungen <!--(Neue Berechtigungen? Release Notes? Dokumentation aller Berechtigungen, Erläuterung; Abgrenzung von Workflow-Rechten für Aufgaben)--> 
   - [Rechte (Berechtigungen) und Rollen](https://github.com/kitodo/kitodo-production/wiki/Berechtigungen-und-Rollen-3.x)
 
 - Export xsl (Benennung, Minimal-Konfiguration?, Beispielinstallation)
