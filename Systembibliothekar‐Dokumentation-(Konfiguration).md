@@ -1,18 +1,13 @@
---WORK IN PROGRESS --
-
 Weitere Informationen für [Anwender](https://github.com/kitodo/kitodo-production/wiki/Anwenderdokumentation-(Benutzung)) oder [Entwickler](https://github.com/kitodo/kitodo-production/wiki/Hinweise-f%C3%BCr-Entwickler)
 
 ## Übersicht - Konfiguration einer Instanz
 
 - Workflow 
-  * Definition Rechter Tab fehlt [Berechtigungen, Schrittkonfiguration. Kitodo 1.1](https://github.com/kitodo/kitodo-production/wiki/Workflow-Editor)
-  * [Entwurf für neue Dokumentation WORKFLOW](https://github.com/kitodo/kitodo-production/wiki/Kitodo%E2%80%90Workflow-Neu)
-<!-- Christoph (https://github.com/kitodo/kitodo-production/wiki/Kitodo Workflow-Neu) -->
+  * [Dokumentation 3.x](https://github.com/kitodo/kitodo-production/wiki/Kitodo%E2%80%90Workflow-3.x)
 
 - Importkonfiguration 
   - [Projektauswahl und Katalogsuche](https://github.com/kitodo/kitodo-production/wiki/Projektauswahl-und-Katalogsuche) Parameter jenseits der Screenshots), 
   - [Massenimport](https://github.com/kitodo/kitodo-production/wiki/Massenimport)
-<!-- Anja -->
 
 - Schnittstellen/Import XSL -- Minimal Anleitung - PICA to Kitodo, Zusammenspiel mit Minimal-Regelsatz
   - https://github.com/kitodo/kitodo-production/wiki/effective-webwork-Dokumentation
@@ -32,20 +27,13 @@ Weitere Informationen für [Anwender](https://github.com/kitodo/kitodo-productio
 (https://github.com/kitodo/kitodo-production/wiki/Konfiguration-Laufzettel-in-Kitodo.Production-3)
 
 - Projekt (METS-Parameter-Dokumentation, Image-Konfiguration)
-  - alte Version: [Bearbeitung Projekte](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Projekte)
-  - neue Version: [Bearbeitung Projekte 3.x](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Projekte-3.x)
-<!-- André -->
+  - [Bearbeitung Projekte 3.x](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Projekte-3.x)
 
 - Benutzer 
-  - alte Version: [Bearbeitung Benutzer](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Benutzer)
-  - neue Version: [Entwurf für neue Dokumentation BENUTZER](https://github.com/kitodo/kitodo-production/wiki/Benutzer-3.x)
-<!-- Matthias -->
+  - [Benutzer 3.x](https://github.com/kitodo/kitodo-production/wiki/Benutzer-3.x)
 
 - Rollen/Berechtigungen (Neue Berechtigungen? Release Notes? Dokumentation aller Berechtigungen, Erläuterung; Abgrenzung von Workflow-Rechten für Aufgaben) 
-  - [Berechtigungen](https://github.com/kitodo/kitodo-production/wiki/Berechtigungen)
-  - [Rechte (Berechtigungen) und Rollen](https://github.com/kitodo/kitodo-production/wiki/Rechte-(Berechtigungen)-und-Rollen)
-  -  => [Entwurf für neue Dokumention BERECHTIGUNGEN](https://github.com/kitodo/kitodo-production/wiki/Berechtigungen-und-Rollen-NEU)
-<!-- Kerstin (https://github.com/kitodo/kitodo-production/wiki/Berechtigungen-und-Rollen-NEU) -->
+  - [Rechte (Berechtigungen) und Rollen](https://github.com/kitodo/kitodo-production/wiki/Berechtigungen-und-Rollen-3.x)
 
 - Export xsl (Benennung, Minimal-Konfiguration?, Beispielinstallation)
 -- Fixes Export
