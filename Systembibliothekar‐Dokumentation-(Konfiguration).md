@@ -6,17 +6,19 @@ Weitere Informationen für [Anwender](https://github.com/kitodo/kitodo-productio
 
 In diesem Abschnitt werden die wichtigsten administrativen Aufgaben beschrieben.
 
-[Batches](https://github.com/kitodo/kitodo-production/wiki/Batches_3x)
+[[Batches]](https://github.com/kitodo/kitodo-production/wiki/Batches_3x)
 
-[Benutzergruppen](https://github.com/kitodo/kitodo-production/wiki/Benutzergruppen_3x)
+[[Benutzergruppen]]
 
-[Berechtigungsstufen](https://github.com/kitodo/kitodo-production/wiki/Berechtigungsstufen_3x)
+[[Berechtigungsstufen]]
 
 [[Benutzer 3.x]]
 
+[[Bearbeitung Projekte 3.x]]
+
 [[Berechtigungen und Rollen 3.x]]
 
-[[Bearbeitung Projekte 3.x]]
+
 
 # 2. Administrative Aufgaben, Konfiguration und Eigenschaften
 
@@ -54,9 +56,9 @@ In diesem Abschnitt werden Informationen zu administrativen Aufgaben verzeichnet
 
 ## Weitere Informationen
 
-[Metadaten Skripte](https://github.com/kitodo/kitodo-production/wiki/Metadaten-Skripte)
+[[Metadaten Skripte]]
 
-[Vorgänge löschen](https://github.com/kitodo/kitodo-production/wiki/Vorgänge-löschen)
+[[Vorgänge löschen]]
 
 
 # Flowchart Konfiguration
