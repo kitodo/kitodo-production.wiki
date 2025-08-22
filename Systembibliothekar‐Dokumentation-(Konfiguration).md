@@ -50,6 +50,8 @@ In diesem Abschnitt werden die wichtigsten administrativen Aufgaben beschrieben.
 
 [[Benutzer 3.x]]
 
+[[Bearbeitung Projekte 3.x]]
+
 
 # 2. Administrative Aufgaben, Konfiguration und Eigenschaften
 
