@@ -54,7 +54,7 @@ Teilnehmende: André Hohmann, Armin Möller, Matthias Kissler, Anja Piller, Nils
 * nächstes Treffen CB: 22.08.
 * aufzugreifende Themen: [Doku-Seite „Systembibliothekar“](https://github.com/kitodo/kitodo-production/wiki/Systembibliothekar%E2%80%90Dokumentation-(Konfiguration)), Themen fürs Community Board
 
-## Mögliche Themen Communtiy Board
+## Mögliche Themen Community Board
 * Perspektiven für Kitodo.Presentation
 * Suchfunktionen mit Hibernate (RC abwarten)
 * Unterschiedliche Zeitungs-Workflows
