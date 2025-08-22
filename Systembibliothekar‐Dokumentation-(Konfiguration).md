@@ -2,64 +2,37 @@
 
 Weitere Informationen für [Anwender](https://github.com/kitodo/kitodo-production/wiki/Anwenderdokumentation-(Benutzung)) oder [Entwickler](https://github.com/kitodo/kitodo-production/wiki/Hinweise-f%C3%BCr-Entwickler)
 
-# 1. **Administrative Aufgaben in Kitodo.Production 3.x**
+# Administrative Aufgaben, Konfiguration und Eigenschaften in Kitodo.Production 3.x
 
-In diesem Abschnitt werden die wichtigsten administrativen Aufgaben beschrieben.
+In diesem Abschnitt werden Informationen zu administrativen Aufgaben zusammengeführt. Dies betrifft Funktionen, die über die reinen Anwenderfunktionen wie das Anlegen der Vorgänge und das Bearbeiten der Metadaten hinausgehen, jedoch nicht von der IT betreut werden müssen. Es kann sogar von Vorteil sein, wenn eine Person aus dem Anwenderbereich einige dieser Aufgaben übernimmt. Dazu zählen zum Beispiel die Nutzeradministration und das Ausführen einiger Scripte. Die Aufgabenzuweisung obliegt natürlich jeder Einrichtung. Hier werden auch Hinweise aufgeführt, die durch die praktische Arbeit mit Kitodo.Production entstanden sind.
 
-[[Batches]]
+## Benutzer, Berechtigungen und Rollen
 
-[[Benutzergruppen]]
+* [[Benutzer 3.x]]
+* [[Berechtigungen und Rollen 3.x]]
+* [[Rechte (Berechtigungen) und Rollen]]
+* [[SLUB Dresden Rollen]]
+* [[SUB Hamburg Rollen]]
 
-[[Berechtigungsstufen]]
+## Projekte
 
-[[Benutzer 3.x]]
+* [[Bearbeitung Projekte 3.x]]
 
-[[Bearbeitung Projekte 3.x]]
+## Workflow
 
-[[Berechtigungen und Rollen 3.x]]
-
-[[Kitodo‐Workflow 3.x]]
-
-
-# 2. Administrative Aufgaben, Konfiguration und Eigenschaften
-
-In diesem Abschnitt werden Informationen zu administrativen Aufgaben verzeichnet. Dies betrifft Funktionen, die über die reinen Anwenderfunktionen wie das Anlegen der Vorgänge und das Bearbeiten der Metadaten hinausgehen, jedoch nicht unbedingt von der IT betreut werden müssen. Es kann sogar von Vorteil sein, wenn eine Person aus dem Anwenderbereich einige dieser Aufgaben übernimmt. Dazu zählen zum Beispiel die Nutzeradministration und das Ausführen einiger Scripte. Die Aufgabenzuweisung obliegt natürlich jeder Einrichtung. Hier werden auch Hinweise aufgeführt, die durch die praktische Arbeit mit Kitodo.Production entstanden sind.
-
-<!--
-[Bearbeitung Aufgabe](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Aufgabe_3x)
-
-[Bearbeitung Benutzer](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Benutzer_3x)
-
-[Bearbeitung Benutzergruppen](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Benutzergruppen_3x)
-
-[Bearbeitung Produktionsvorlage](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Produktionsvorlage_3x)
-
-[Bearbeitung Projekte](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Projekte_3x)
-
-[Benutzerkonfiguration](https://github.com/kitodo/kitodo-production/wiki/Benutzerkonfiguration_3x)
-
-[KitodoScript](https://github.com/kitodo/kitodo-production/wiki/KitodoScript_3x)
-
-[Scriptschritte](https://github.com/kitodo/kitodo-production/wiki/Metadaten-Skripte)-->
-
-## Berechtigungen und Rollen
-
-* [Berechtigungen](https://github.com/kitodo/kitodo-production/wiki/Berechtigungen)
-* [Rechte (Berechtigungen) und Rollen](https://github.com/kitodo/kitodo-production/wiki/Rechte-(Berechtigungen)-und-Rollen)
-* [SLUB Dresden Rollen](https://github.com/kitodo/kitodo-production/wiki/SLUB-Dresden-Rollen)
-* [SUB Hamburg Rollen](https://github.com/kitodo/kitodo-production/wiki/SUB-Hamburg-Rollen)
+* [[Kitodo‐Workflow 3.x]]
+* [[Workflow-Editor]](https://github.com/kitodo/kitodo-production/wiki/Workflow-Editor)
 
 ## Konfigurationsdateien
 
-* [Regelsatz 3.x](https://github.com/kitodo/kitodo-production/wiki/Regelsatz-3.x)
-* [Konfiguration Laufzettel in Kitodo.Production 3](https://github.com/kitodo/kitodo-production/wiki/Konfiguration-Laufzettel-in-Kitodo.Production-3)
-* [Workflow-Editor](https://github.com/kitodo/kitodo-production/wiki/Workflow-Editor)
+* [[Regelsatz 3.x]]
+* [[Konfiguration Laufzettel in Kitodo.Production 3]]
+
 
 ## Weitere Informationen
 
-[[Metadaten Skripte]]
-
-[[Vorgänge löschen]]
+* [[Metadaten Skripte]]
+* [[Vorgänge löschen]]
 
 
 # Flowchart Konfiguration
@@ -120,3 +93,26 @@ flowchart LR
 - Export xsl (Benennung, Minimal-Konfiguration?, Beispielinstallation)
 -- Fixes Export
 
+# Seiten 2.x
+
+* [[Berechtigungen]]
+* [[Batches]]
+* [[Benutzergruppen]]
+* [[Berechtigungsstufen]]
+
+<!--
+[Bearbeitung Aufgabe](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Aufgabe_3x)
+
+[Bearbeitung Benutzer](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Benutzer_3x)
+
+[Bearbeitung Benutzergruppen](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Benutzergruppen_3x)
+
+[Bearbeitung Produktionsvorlage](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Produktionsvorlage_3x)
+
+[Bearbeitung Projekte](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Projekte_3x)
+
+[Benutzerkonfiguration](https://github.com/kitodo/kitodo-production/wiki/Benutzerkonfiguration_3x)
+
+[KitodoScript](https://github.com/kitodo/kitodo-production/wiki/KitodoScript_3x)
+
+[Scriptschritte](https://github.com/kitodo/kitodo-production/wiki/Metadaten-Skripte)-->
