@@ -18,6 +18,7 @@ In diesem Abschnitt werden die wichtigsten administrativen Aufgaben beschrieben.
 
 [[Berechtigungen und Rollen 3.x]]
 
+[[Kitodo‐Workflow 3.x]]
 
 
 # 2. Administrative Aufgaben, Konfiguration und Eigenschaften
@@ -93,11 +94,7 @@ flowchart LR
 
 ```
 
-
 # Offene Themen
-
-- Workflow 
-  * [Dokumentation 3.x](https://github.com/kitodo/kitodo-production/wiki/Kitodo%E2%80%90Workflow-3.x)
 
 - Importkonfiguration 
   - [Projektauswahl und Katalogsuche](https://github.com/kitodo/kitodo-production/wiki/Projektauswahl-und-Katalogsuche) Parameter jenseits der Screenshots), 
@@ -120,16 +117,6 @@ flowchart LR
 -- docket.xsl (Doku Matthias erweitern, wie kommt man an Metadaten)
 (https://github.com/kitodo/kitodo-production/wiki/Konfiguration-Laufzettel-in-Kitodo.Production-3)
 
-- Projekt (METS-Parameter-Dokumentation, Image-Konfiguration)
-  - [Bearbeitung Projekte 3.x](https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Projekte-3.x)
-
-- Benutzer 
-  - [Benutzer 3.x](https://github.com/kitodo/kitodo-production/wiki/Benutzer-3.x)
-
-- Rollen/Berechtigungen <!--(Neue Berechtigungen? Release Notes? Dokumentation aller Berechtigungen, Erläuterung; Abgrenzung von Workflow-Rechten für Aufgaben)--> 
-  - [Rechte (Berechtigungen) und Rollen](https://github.com/kitodo/kitodo-production/wiki/Berechtigungen-und-Rollen-3.x)
-
 - Export xsl (Benennung, Minimal-Konfiguration?, Beispielinstallation)
 -- Fixes Export
-
 
