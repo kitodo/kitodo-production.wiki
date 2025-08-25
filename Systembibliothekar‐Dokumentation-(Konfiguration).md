@@ -21,7 +21,7 @@ In diesem Abschnitt werden Informationen zu administrativen Aufgaben zusammengef
 ## Workflow
 
 * [[Kitodo‐Workflow 3.x]]
-* [[Workflow-Editor]](https://github.com/kitodo/kitodo-production/wiki/Workflow-Editor)
+* [[Workflow-Editor]]
 
 ## Konfigurationsdateien
 
