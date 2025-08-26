@@ -44,7 +44,7 @@ flowchart LR
     Berechtigungen --> Rollen
     Rollen --> Benutzer((Benutzer))
     Rollen --> Aufgaben
-    Aufgaben --> Workflow
+    Aufgaben --> Workflow(<a href='https://github.com/kitodo/kitodo-production/wiki/Kitodo%E2%80%90Workflow-3.x'>Workflow</a>)
     Workflow --> Produktionsvorlage
 
     DocketXSL{{Docket XSL}} ---> Laufzettel
@@ -62,8 +62,8 @@ flowchart LR
     Ordnerverwendung --> METSParameter
     METSParameter[METS Parameter] --> Projekte
     TechnischeDaten[Technische Daten] --> Projekte
-    Details --> Projekte
-    Projekte --> Benutzer
+    Details --> Projekte(<a href='https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Projekte-3.x'>Projekt</a>)
+    Projekte --> Benutzer(<a href='https://github.com/kitodo/kitodo-production/wiki/Benutzer-3.x'>Benutzer</a>)
 
 ```
 
