@@ -41,7 +41,7 @@ In folgender Flowchart werden die Zusammenhänge und Abhängigkeiten der Konfigu
 ```mermaid
 flowchart LR
 
-    Berechtigungen --> Rollen
+    Berechtigungen(<a href='https://github.com/kitodo/kitodo-production/wiki/Berechtigungen-und-Rollen-3.x'>Berechtigungen</a>) --> Rollen(<a href='https://github.com/kitodo/kitodo-production/wiki/Berechtigungen-und-Rollen-3.x'>Rollen</a>)
     Rollen --> Benutzer((Benutzer))
     Rollen --> Aufgaben
     Aufgaben --> Workflow(<a href='https://github.com/kitodo/kitodo-production/wiki/Kitodo%E2%80%90Workflow-3.x'>Workflow</a>)
@@ -50,7 +50,7 @@ flowchart LR
     DocketXSL{{Docket XSL}} ---> Laufzettel
     Laufzettel --> Produktionsvorlage
     RulesetXML{{Ruleset XML}} ---> Regelsatz
-    ExportXSL{{Export XSL}} ---> Regelsatz
+    ExportXSL{{Export XSL}} ---> Regelsatz(<a href='https://github.com/kitodo/kitodo-production/wiki/Regelsatz-3.x'>Regelsatz</a>)
     Regelsatz --> Produktionsvorlage
     Produktionsvorlage <--> Projekte((Projekte))
 
@@ -62,7 +62,7 @@ flowchart LR
     Ordnerverwendung --> METSParameter
     METSParameter[METS Parameter] --> Projekte
     TechnischeDaten[Technische Daten] --> Projekte
-    Details --> Projekte(<a href='https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Projekte-3.x'>Projekt</a>)
+    Details --> Projekte(<a href='https://github.com/kitodo/kitodo-production/wiki/Bearbeitung-Projekte-3.x'>Projekte</a>)
     Projekte --> Benutzer(<a href='https://github.com/kitodo/kitodo-production/wiki/Benutzer-3.x'>Benutzer</a>)
 
 ```
