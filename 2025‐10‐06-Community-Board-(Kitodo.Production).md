@@ -3,6 +3,7 @@ Protokoll: Kerstin Wendt
 Teilnehmende: André Hohmann, 
 
 # TOP 1 Verschiedenes
+* Recap 22.08.
 * Status hibernate / Version 3.9.: 
   * 
 
