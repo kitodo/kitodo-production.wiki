@@ -3,7 +3,7 @@ Protokoll: Kerstin Wendt
 Teilnehmende: André Hohmann, 
 
 # TOP 1 Verschiedenes
-* Status hibernate: 
+* Status hibernate / Version 3.9.: 
   * 
 
 * Erstellung von CSV-Dateien zusätzlich zu / anstatt  von EXCEL- und PDF-Dateien: 
