@@ -20,16 +20,11 @@ Teilnehmende: Christoph Bartmann, André Hohmann, Armin Möller, Anja Piller, Ni
 * **LABEL / ORDERLABEL - Besetzen der Felder beim Export**
   *  Christoph hat einen guten Vorschlag eingebracht und testweise in einem abgesetzten Branch umgesetzt: https://github.com/kitodo/kitodo-production/discussions/6277#discussioncomment-14543626
   * LABEL wird beim Export nach den indiviuellen Vorgaben des Hause im export.xsl generiert- und im Anschluss in meta.xml ergänzt, so dass beim Export der Überordnung die gewünschten Werte für LABEL bei der Überordnung verzeichnet werden können. Das setzt voraus, dass beim Export die Prozesse nicht parallelisiert werden (Wert für "Autorun" in der kitodo_config.properties) und der Elternvorgang erst am Ende dran kommt.
-  * Das Besetzen der Felder beim Export fängt die Lücke ab, dass LABEL/ORDERLABEL beim manuellen Anlegen von Vorgängen und bei den Strukturelementen nicht gesetzt werden.  
-   
-
-
-
-
-
-
-
-
+  * Das Besetzen der Felder beim Export fängt die Lücke ab, dass LABEL/ORDERLABEL beim manuellen Anlegen von untergeordneten Vorgängen (zum Beispiel Zeitschriften-Bände) maschinell erstellt werden und in den exportierten METS-Dateien des zugehörigen übergeordneten Vorgangs eingetragen werden können. und bei den Strukturelementen nicht gesetzt werden. 
+  * Bestehende Anwendungen 
+    * Innerhalb eines Vorgangs wird die Erstellung der LABEL/ORDERLABEL bereits erfolgreich angewendet [Automatically set outline headings  #5016](https://github.com/kitodo/kitodo-production/issues/5016), [Capture of METS-attributes LABEL and ORDERLABEL #4205
+](https://github.com/kitodo/kitodo-production/issues/4205)
+    * Für Vorgänge, deren Metadaten aus Katalogen importiert werden, kann LABEL/ORDERLAEL ebenfalls mit XSLT erstellt werden. 
 
 # TOP 2 Organisatorisches
 * nächstes Treffen CB: 24.11.25 (Moderation: Kerstin; Protokoll: Armin)
