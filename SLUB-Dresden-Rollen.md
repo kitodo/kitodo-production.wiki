@@ -96,6 +96,15 @@ Aufgaben:
 Mandantberechtigungen:
 * KitodoScript ausführen
 
+## Benutzer bearbeiten
+Aufgaben: 
+* Verwaltung der Projekte von Benutzern, ohne Benutzer-Datensätze erstellen oder löschen zu können. _In Kombination mit anderen Rollen (Metadaten)_
+
+Mandantberechtigungen:
+* Alle Benutzer anzeigen
+* Benutzer anzeigen
+* Benutzer bearbeiten
+
 ## Import DMS (Automatische Aufgabe)
 Aufgaben: 
 * Bei Bedarf manuelles Ausführen der Aufgabe. 
