@@ -28,5 +28,5 @@ Teilnehmende: Christoph Bartmann, André Hohmann, Armin Möller, Anja Piller, Ni
 
 # TOP 2 Organisatorisches
 * nächstes Treffen CB: 24.11.25 (Moderation: Kerstin; Protokoll: Armin)
-* aufzugreifende Themen: [Doku-Seite „Systembibliothekar“](https://github.com/kitodo/kitodo-production/wiki/Systembibliothekar%E2%80%90Dokumentation-(Konfiguration)), Re-Import für die Massenbearbeitung, Ideensammlung für API (Status s. Protokoll vom 14.7.)
+* aufzugreifende Themen: [Doku-Seite „Systembibliothekar“](https://github.com/kitodo/kitodo-production/wiki/Systembibliothekar%E2%80%90Dokumentation-(Konfiguration)), Re-Import für die Massenbearbeitung, Ideensammlung für API (Status s. [Protokoll vom 14.7.](https://github.com/kitodo/kitodo-production/wiki/2025%E2%80%9007%E2%80%9014-Community-Board-(Kitodo.Production)#ideensammlung-f%C3%BCr-api))
 
