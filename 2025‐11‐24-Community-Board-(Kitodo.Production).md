@@ -29,7 +29,15 @@ Teilnehmende:
 
 # Top 2 Priorisierung unserer Aktivitäten
 * Sichtung der Verabredungen vom Praxistreffen für Dokumentation / Unterstützung von neuen Kitodo-Mitgliedern
-  *  
+  * Matthias richtet GitHub Diskussionsliste "Verbesserungsliste" ein
+  * Niels richtet Matrix-Räume ein für EntwicklerInnen, SystembibliothekarInnen und AnwenderInnen
+  * "Dokumentsissuekategorie" in GitHub einrichten ??
+  * Export der Wikis auf flache Struktur (in Zusammenarbeit mit Christoph)
+  * Koordination der Überarbeitung für AnwenderInnen ab nächstem Jahr (CB??)
+  * Matthias Ronge initiiert ein "Wünsch-Dir-was-Treffen"
+  * Daniel Opitz untersucht Konfiguration einer Art Benachrichtigungsdienstes für Wiki-Seiten
+  * Anja kümmert sich um "Getting Started"-Seite für neue AnwenderInnen / Interessenten
+  * 
 * [Doku-Seite „Systembibliothekar“](https://github.com/kitodo/kitodo-production/wiki/Systembibliothekar%E2%80%90Dokumentation-(Konfiguration))
 * Re-Import für die Massenbearbeitung
 * Ideensammlung für API (Status s. [Protokoll vom 14.7.](https://github.com/kitodo/kitodo-production/wiki/2025%E2%80%9007%E2%80%9014-Community-Board-(Kitodo.Production)#ideensammlung-f%C3%BCr-api))
