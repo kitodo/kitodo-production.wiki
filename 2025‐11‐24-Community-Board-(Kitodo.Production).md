@@ -37,7 +37,6 @@ Teilnehmende:
   * Matthias Ronge initiiert ein "Wünsch-Dir-was-Treffen"
   * Daniel Opitz untersucht Konfiguration einer Art Benachrichtigungsdienstes für Wiki-Seiten
   * Anja kümmert sich um "Getting Started"-Seite für neue AnwenderInnen / Interessenten
-  * 
 * [Doku-Seite „Systembibliothekar“](https://github.com/kitodo/kitodo-production/wiki/Systembibliothekar%E2%80%90Dokumentation-(Konfiguration))
 * Re-Import für die Massenbearbeitung
 * Ideensammlung für API (Status s. [Protokoll vom 14.7.](https://github.com/kitodo/kitodo-production/wiki/2025%E2%80%9007%E2%80%9014-Community-Board-(Kitodo.Production)#ideensammlung-f%C3%BCr-api))
