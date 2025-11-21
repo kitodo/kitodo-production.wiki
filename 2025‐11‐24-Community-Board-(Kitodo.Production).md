@@ -13,6 +13,10 @@ Teilnehmende:
     * Indexierung der Metadatenfelder => nur bei Leerzeichen wird getrennt / anders als bei Prozesstitel
     * Für die Umsetzung siehe auch issue von Christoph [Kitodo Search improvement (post Hibernate Search) #6743](https://github.com/kitodo/kitodo-production/issues/6743) - **baldige Umsetzung realistisch??**
 
+* Rückblick Praxistreffen - jenseits vom Dokumentationsthema
+  * Initiative zur Anmeldung von neuen GND-Einträgen von Kitodo aus - Einordnung der Relevanz / des Aufwandes
+  * Wünsch Dir was-Treffen
+
 * **Erstellung von CSV-Dateien** zusätzlich zu / anstatt  von EXCEL- und PDF-Dateien: 
     * CSV-Dateien werden schneller erstellt => Feature mit den CSV-Dateien kommt wahrscheinlich bis zur Version 3.9
     * Wegfall des PDF-Features wird vom Community Board einhellig befürwortet => **issue schreiben??**
