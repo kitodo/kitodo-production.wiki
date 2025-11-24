@@ -30,7 +30,7 @@ Teilnehmende:
   * Bestehende Anwendungen 
     * Innerhalb eines Vorgangs wird die Erstellung der LABEL/ORDERLABEL bereits erfolgreich angewendet [Automatically set outline headings  #5016](https://github.com/kitodo/kitodo-production/issues/5016), [Capture of METS-attributes LABEL and ORDERLABEL #4205
 ](https://github.com/kitodo/kitodo-production/issues/4205)
-    * Für Vorgänge, deren Metadaten aus Katalogen importiert werden, kann LABEL/ORDERLAEL ebenfalls mit XSLT erstellt werden. 
+    * Für Vorgänge, deren Metadaten aus Katalogen importiert werden, kann LABEL/ORDERLAEL ebenfalls mit XSLT (allerdings Import-XLT-Datei) erstellt werden. 
 
 # Top 2 Priorisierung unserer Aktivitäten
 * Sichtung der Verabredungen vom Praxistreffen für Dokumentation / Unterstützung von neuen Kitodo-Mitgliedern
