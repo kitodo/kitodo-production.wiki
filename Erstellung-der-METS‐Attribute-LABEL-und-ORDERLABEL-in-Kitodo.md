@@ -8,4 +8,5 @@ Die Logik des Export XSLT zur Erzeugung der METS-Attribute `LABEL` und `ORDERLAB
 
 # Weitere Informationen
 - [Anwendung der METS-Attribute `LABEL` und `ORDERLABEL` in Kitodo](https://github.com/kitodo/kitodo-production/discussions/6277)
+- [TYP, LABEL und ORDERLABEL in Überordnung speichern](https://github.com/kitodo/kitodo-production/discussions/6184)
 - [[3.9] Add logic for enriching LABELs on export](https://github.com/kitodo/kitodo-production/pull/6705)
