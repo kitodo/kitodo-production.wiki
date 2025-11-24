@@ -154,8 +154,8 @@ In mehreren Issues, Pull Requests und Diskussionen sind wichtige Informationen e
 * [Anwendung mehrerer `use`-Attribute für ein `key`-Element im Regelsatz](https://github.com/kitodo/kitodo-production/discussions/6433)
 * [Abweichungen zwischen den referenzierten Daten im Suchindex und Datenbank - wichtig hinsichtlich Einführung Hibernate Search](https://github.com/kitodo/kitodo-production/discussions/6543)
 * [DDB-konforme `ADMID` durch XSLT-Anpassung](https://github.com/kitodo/kitodo-production/issues/4739)
-* [Konfiguration der Metadatenaktualisierung](https://github.com/kitodo/kitodo-production/pull/6233)
 * [Erstellung und Speicherung der Attribute LABEL und ORDERLABEL während des Exports](https://github.com/kitodo/kitodo-production/pull/6705)
+* [Konfiguration der Metadatenaktualisierung](https://github.com/kitodo/kitodo-production/pull/6233)
 
 ## Weitere Informationen
 
