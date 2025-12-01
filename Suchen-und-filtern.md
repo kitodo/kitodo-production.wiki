@@ -33,6 +33,12 @@ Mit den Suchkriterien können Sie Ihre Suchergebnisse nach bestimmten Kriterien 
 
 Mehrere Suchbedingungen werden gemeinsam angewendet, das heißt, alle Bedingungen gelten für das Ergebnis (sogenannte UND-Suche). Werden dieselben Bedingungen mehrfach gefragt, werden sie als Alternativen behandelt (sogenannte ODER-Suche). Dies geschieht automatisch innerhalb des Suchfelds.
 
+#### Vorgangs-ID suchen
+
+Um die Vorgangs-ID zu suchen, verwenden Sie das Schlüsselwort `id:`. Dadurch wird nach der Vorgangs-ID gesucht. (Es werden keine anderen ID-Nummern durchsucht.) Die Zahl muss immer eine positive ganze Zahl sein; die Suche nach Text ist hier nicht zulässig. Sie können einen Zahlenbereich angeben, indem Sie Punkte zwischen die Zahlen setzen, z. B. `"id:1..99"`.
+
+Normalerweise werden mehrere Einträge ODER-verknüpft. So funktioniert beispielsweise `"id:1" "id:2" "id:8"`. Für längere Listen können Sie jedoch auch `"id:1 2 8"` eingeben. Dieses spezielle Verhalten der Funktion ist nur für die Suche mit `id:` verfügbar, nicht für andere Suchoptionen.
+
 ## Suche über das allgemeine Suchfeld
 
 Das allgemeine Suchfeld ist ein blaues Eingabefeld oben links auf der Seite. Sie können es verwenden, um nach Vorgängen zu suchen. Die Navigation führt Sie zur Vorgangsliste und Ihre Suchbegriffe werden in das Filterfeld eingetragen. Beide Felder haben die gleiche Funktion.
