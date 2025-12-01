@@ -53,6 +53,8 @@ Das allgemeine Suchfeld ist ein blaues Eingabefeld oben links auf der Seite. Sie
 
 ## URL-Suche
 
+Sie können die Suche über den URL-Parameter `&input=` direkt in der Adressleiste Ihres Browsers starten. Dies ist besonders für technisch versierte Benutzer hilfreich. Die Navigation führt Sie zur Vorgangsliste und Ihre Suchbegriffe werden in das Filterfeld eingetragen. (Sie müssen angemeldet sein.)
+
 # Aufgaben suchen
 
 # Weiterführende Informationen
