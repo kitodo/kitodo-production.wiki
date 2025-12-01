@@ -47,6 +47,10 @@ Um die Vorgangs-ID zu suchen, verwenden Sie das Schlüsselwort `id:`. Dadurch wi
 
 Normalerweise werden mehrere Einträge ODER-verknüpft. So funktioniert beispielsweise `"id:1" "id:2" "id:8"`. Für längere Listen können Sie jedoch auch `"id:1 2 8"` eingeben. Dieses spezielle Verhalten der Funktion ist nur für die Suche mit `id:` verfügbar, nicht für andere Suchoptionen.
 
+#### Suche nach Vorgängen zur ID eines übergeordneten Vorgangs
+
+Ebenso können Sie nach Vorgängen mit einer bestimmten übergeordneten Vorgangs-ID suchen. Auch hier gilt: Dies findet nur über die Datenbank-ID des übergeordneten Vorgangs, keine anderen IDs. Sie können gleichermaßen mit den Schlüsselwörtern `elternprozessid:` oder `parentprocessid:` suchen.
+
 ## Suche über das allgemeine Suchfeld
 
 Das allgemeine Suchfeld ist ein blaues Eingabefeld oben links auf der Seite. Sie können es verwenden, um nach Vorgängen zu suchen. Die Navigation führt Sie zur Vorgangsliste und Ihre Suchbegriffe werden in das Filterfeld eingetragen. Beide Felder haben die gleiche Funktion.
