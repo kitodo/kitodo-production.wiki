@@ -41,6 +41,26 @@ Mit den Suchkriterien können Sie Ihre Suchergebnisse nach bestimmten Kriterien 
 
 Mehrere Suchbedingungen werden gemeinsam angewendet, das heißt, alle Bedingungen gelten für das Ergebnis (sogenannte UND-Suche). Werden dieselben Bedingungen mehrfach gefragt, werden sie als Alternativen behandelt (sogenannte ODER-Suche). Dies geschieht automatisch innerhalb des Suchfelds.
 
+### Übersicht der Suchkriterien
+
+| Schlüsselwort deutsch | englisch | Suche nach |
+| --- | --- | --- |
+| `id:` | `id:` | Vorgangs-ID |
+| `elternprozessid:` | `parentprocessid:` | ID des übergeordneten Vorgangs |
+| `prozess:` | `process:` | Vorgangstitel |
+| `projekt:` | `project:` | Exakter Projektname |
+| `projekt_trunkiert:` | `project_loose:` | Projektstichwort |
+| `eigenschaft:` | `property:` | Metadaten |
+| `gruppe:` | `batch:` | Batch-ID oder -Stichwort |
+| `schritt:` | `step:` | Aufgabe |
+| `schrittautomatisch:` | `stepautomatic:` | Automatische Aufgabe |
+| `schrittinarbeit:` | `stepinwork:` | Aufgabe in Bearbeitung |
+| `schrittgesperrt:` | `steplocked:` | gesperrte Aufgabe |
+| `schrittoffen:` | `stepopen:` | offene Aufgabe |
+| `schrittabgeschlossen:` | `stepdone:` | abgeschlossene Aufgabe |
+| `abgeschlossenerschritttitel:` | `stepdonetitle:` | abgeschlossene Aufgabe |
+| `abgeschlossenerschrittbenutzer:` | `stepdoneuser:` | Benutzer der die Aufgabe abschloss |
+
 #### Vorgangs-ID suchen
 
 Um die Vorgangs-ID zu suchen, verwenden Sie das Schlüsselwort `id:`. Dadurch wird nach der Vorgangs-ID gesucht. (Es werden keine anderen ID-Nummern durchsucht.) Die Zahl muss immer eine positive ganze Zahl sein; die Suche nach Text ist hier nicht zulässig. Sie können einen Zahlenbereich angeben, indem Sie Punkte zwischen die Zahlen setzen, z. B. `"id:1..99"`.
