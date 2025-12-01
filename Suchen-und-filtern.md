@@ -14,7 +14,7 @@ Die Suche wird vom Filterdienst durchgeführt. Für die Vorgangssuche wird eine 
 **Standardstichworte** umfassen die ID (die auch ohne Präfix `id:` gesucht werden kann), Kommentare und Metadaten. Letztere müssen jeweils mindestens drei Zeichen lang sein.  
 **Titelstichworte** sind etwas Besonderes, da der Vorgangstitel wichtig ist. Token sind Gruppen aufeinanderfolgender Buchstaben oder Zahlen ohne Längenbegrenzung, wobei jeder Anfang ein Token ist. Dies ermöglicht automatisch eine rechtsbündige Suche, ohne angehängtes `*`.  
 **Projektstichworte** umfassen die Projektnamensworte, die mindestens drei Zeichen lang sind.  
-**Batchstichworte** umfassen die Chargennummer und den Chargennamensworte (falls vorhanden), die mindestens drei Zeichen lang sind.  
+**Batchstichworte** umfassen die Batchnummer und die Worte des Batchnamens (falls vorhanden), die mindestens drei Zeichen lang sind.  
 **Aufgabenstichworte** umfassen die Aufgabentitelworte, die mindestens drei Zeichen lang sind.
 
 ## Schlussfolgerungen und Abhängigkeiten
