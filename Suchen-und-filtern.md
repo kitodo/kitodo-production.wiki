@@ -27,7 +27,7 @@ Sie verwenden hauptsächlich das Filterfeld auf der Vorgangsseite, um die Vorgan
 
 ### Suche mit Suchkriterien
 
-Mit den Suchkriterien können Sie Ihre Suchergebnisse nach bestimmten Kriterien filtern. Geben Sie dazu ein Schlüsselwort, gefolgt von einem Doppelpunkt und dem gewünschten Suchbegriff, Zahlenwert oder Bereich ein. Setzen Sie die Suchbegriffe in Anführungszeichen, um eine korrekte Darstellung zu gewährleisten. Enthält ein Suchbegriff das Zeichen senkrechter Strich (`|`) , setzen Sie ihn in runde Klammern `()`.
+Mit den Suchkriterien können Sie Ihre Suchergebnisse nach bestimmten Kriterien filtern. Geben Sie dazu ein Schlüsselwort, gefolgt von einem Doppelpunkt und dem gewünschten Suchbegriff, Zahlenwert oder Bereich ein. Setzen Sie die Suchbegriffe in Anführungszeichen, um eine korrekte Darstellung zu gewährleisten. Enthält ein Suchbegriff das Zeichen senkrechter Strich (`|`) , setzen Sie ihn in runde Klammern (`()`).
 
 #### Suche nach mehreren Suchbedingungen
 
