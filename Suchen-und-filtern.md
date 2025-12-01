@@ -9,6 +9,14 @@ Die Suche nach Prozessen und Aufgaben in der Produktion wurde ab Version 3.9 gru
 
 Die Suche wird vom Filterdienst durchgeführt. Für die Vorgangssuche wird eine Suchmaschine verwendet. Diese muss mit den Metadaten der Prozesse gefüttert werden, um zu funktionieren. Dieser Vorgang wird als Indexierung bezeichnet. Die Aufgabe der Suchmaschine ist einfach: Sie verwaltet einen Index, vergleichbar mit dem Nachschlagewerk am Ende eines gut geschriebenen Buches, das für jedes Schlüsselwort die entsprechenden Seitenzahlen auflistet. Ähnlich funktioniert der Index einer Suchmaschine: Er listet für jeden möglichen Suchbegriff (Token) die relevanten Vorgänge auf. Wenn das Wort _jeweiligen_ in den Vorgängen 23 und 42 vorkommt, liefert der Index bei der Suche nach `jeweiligen` die Vorgänge 23 und 42 zurück. Der Index kennt weder Mandanten, Projekte noch abgeschlossene Vorgänge. Er übergibt seine Ergebnisse an eine Datenbankabfrage, die dazu dient, die Suchergebnisse zu verfeinern und weitere Bedingungen anzuwenden, beispielsweise die Ergebnisse auf Projekte zu beschränken, denen der aktuelle Benutzende zugeordnet ist.
 
+## Suchbegriffe (Token)
+
+**Standardstichworte** umfassen die ID (die auch ohne Präfix `id:` gesucht werden kann), Kommentare und Metadaten. Letztere müssen jeweils mindestens drei Zeichen lang sein.  
+**Titelstichworte** sind etwas Besonderes, da der Vorgangstitel wichtig ist. Token sind Gruppen aufeinanderfolgender Buchstaben oder Zahlen ohne Längenbegrenzung, wobei jeder Anfang ein Token ist. Dies ermöglicht automatisch eine rechtsbündige Suche, ohne angehängtes `*`.  
+**Projektstichworte** umfassen die Projektnamensworte, die mindestens drei Zeichen lang sind.  
+**Batchstichworte** umfassen die Chargennummer und den Chargennamensworte (falls vorhanden), die mindestens drei Zeichen lang sind.  
+**Aufgabenstichworte** umfassen die Aufgabentitelworte, die mindestens drei Zeichen lang sind.
+
 ## Schlussfolgerungen und Abhängigkeiten
 
 Um Beliebigkeit zu vermeiden, d. h. Indexeinträge, die ohnehin alle oder fast alle Vorgänge auflisten, werden Indexbegriffe mit weniger als drei Zeichen wie _in_, _ja_, _du_, _WC_ oder _wo_ ausgeschlossen. Das bedeutet, dass die Suche nach „in“ immer 0 Treffer liefert (mit Ausnahme von Treffern aus Titeln, für die besondere gelten, mehr dazu unten). Dies ist eine individuelle Designentscheidung, die bei Bedarf umprogrammiert werden könnte.
