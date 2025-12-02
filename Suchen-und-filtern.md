@@ -1,7 +1,3 @@
-# 🚧 Seite in Bearbeitung 🚧
-
-***
-
 Die Suche nach Vorgängen und Aufgaben wurde in Production ab Version 3.9 grundlegend überarbeitet. So finden Sie Vorgänge und Aufgaben in den aktuellen Versionen:
 
 
@@ -59,9 +55,9 @@ Mit den Suchkriterien können Sie Ihre Suchergebnisse nach bestimmten Kriterien 
 | `gruppe:` | `batch:` | Batch-ID oder -Stichwort |
 | `schritt:` | `step:` | Aufgabe |
 | `schrittautomatisch:` | `stepautomatic:` | Automatische Aufgabe |
-| `schrittinarbeit:` | `stepinwork:` | Aufgabe in Bearbeitung |
 | `schrittgesperrt:` | `steplocked:` | gesperrte Aufgabe |
 | `schrittoffen:` | `stepopen:` | offene Aufgabe |
+| `schrittinarbeit:` | `stepinwork:` | Aufgabe in Bearbeitung |
 | `schrittabgeschlossen:` | `stepdone:` | abgeschlossene Aufgabe |
 | `abgeschlossenerschritttitel:` | `stepdonetitle:` | abgeschlossene Aufgabe |
 | `abgeschlossenerschrittbenutzer:` | `stepdoneuser:` | Benutzer der die Aufgabe abschloss |
@@ -119,12 +115,12 @@ Aus der Arbeitsweise des Index wird deutlich, wie die Suchergebnisse zusammenges
 
 #### Suche nach Projekten
 
-Die Projektsuche erfolgt in der Datenbank und erfordert den exakten Projekttitel. Die Filterbox bietet Hilfestellung zur automatischen Vervollständigung. Sie können gleichermaßen mit den Schlüsselwörtern `projekt:` oder `project:` suchen.
+Die Projektsuche erfolgt in der Datenbank und erfordert den exakten Projekttitel. Die Filterbox bietet Hilfestellung zur automatischen Vervollständigung. Sie können gleichermaßen mit den Schlüsselwörtern `projekt:` oder `project:` suchen. Ebenso kann nach der Projekt-ID gesucht werden. Sie können auch einen Zahlenbereich angeben, indem Sie einen Bindestrich (`-`) zwischen die Zahlen setzen, z. B. `"projekt:39-42"`.
 
 
 #### Suche nach Projektstichwort
 
-Die Projektstichwort-Suche nutzt den Index. Sie können jedes Projektstichwort mit mindestens drei Zeichen verwenden. Sie können gleichermaßen mit den Schlüsselwörtern `projekt_trunkiert:` oder `project_loose:` suchen.
+Die Projektstichwort-Suche nutzt den Index. Sie können jedes Projektstichwort mit mindestens drei Zeichen verwenden. Sie können gleichermaßen mit den Schlüsselwörtern `projekt_trunkiert:` oder `project_loose:` suchen. Ebenso kann nach der Projekt-ID gesucht werden. Sie können auch einen Zahlenbereich angeben, indem Sie einen Bindestrich (`-`) zwischen die Zahlen setzen, z. B. `"projekt:39-42"`.
 
 
 #### Suche nach Metadaten
@@ -138,9 +134,20 @@ Die Metadaten werden beim Speichern indexiert. Daher müssen bei spätere Änder
 
 #### Suche nach Vorgängen in einem bestimmten Batch
 
-Suche nach Chargen
+Sie können nach Vorgängen suchen, die zu einem Batch gehören, entweder anhand der Batchnummer oder eines Batchnamensstichwortes (mindestens drei Zeichen). Sie können gleichermaßen mit den Schlüsselwörtern `gruppe:` oder `batch:` suchen.  Sie können auch einen Zahlenbereich angeben, indem Sie einen Bindestrich (`-`) zwischen die Zahlen setzen, z. B. `"gruppe:16244-16265"`.
 
-Sie können nach Vorgängen suchen, die zu einem Batch gehören, entweder anhand der Batchnummer oder eines Batchnamens-Stichwortes (mindestens drei Zeichen). Sie können gleichermaßen mit den Schlüsselwörtern `gruppe:` oder `batch:` suchen.
+
+## Suche nach Vorgängen mit bestimmten Aufgaben
+
+Sie können nach Vorgängen mit bestimmten Aufgaben suchen. So können Sie beispielsweise mit `"schritt:OCR"` oder `"step:OCR"` nach allen Vorgängen suchen, die eine Aufgabe _OCR_ haben. Mit `"-schritt:OCR"` oder `"-step:OCR"` können Sie nach allen Vorgängen suchen, die keine Aufgabe _OCR_ haben. Die Aufgabensuche erfolgt in der Datenbank. Geben Sie dazu den Aufgabennamen exakt ein.
+
+Mit `"schrittautomatisch:Export"` oder `"stepautomatic:Export"` können sie alle Vorgänge finden, in denen eine Aufgabe _Export_ automatisch durchgeführt wird, mit `"-schrittautomatisch:Export"` oder `"-stepautomatic:Export"` alle Vorgänge, in denen sie von Hand durchzuführen ist.
+
+Mit `"schrittgesperrt:"` (`"steplocked:"`), `"schrittinarbeit:"` (`"stepinwork:"`), `"schrittoffen:"` (`"stepopen:"`) und `"schrittabgeschlossen:"` bzw. `"abgeschlossenerschritttitel:"` (`"stepdone:"` / `"stepdonetitle:"`) können sie nach Vorgängen suchen, in denen eine bestimmte Aufgabe gesperrt, offen, in Bearbeitung oder abgeschlossen ist.
+
+Mit `abgeschlossenerschrittbenutzer:` (`stepdoneuser:`) können sie nach Vorgängen suchen, in denen ein bestimmter Bearbeitender eine bestimmte Aufgabe abgeschlossen hat.
+
+Bei all den genannten Suchkriterien kann auch mit der Aufgaben-ID (bei Letztem mit der Benutzer-ID) gesucht werden. Sie können auch einen Zahlenbereich angeben, indem Sie einen Bindestrich (`-`) zwischen die Zahlen setzen, z. B. `"schritt:12300-23400"`.
 
 
 ## Suche über das allgemeine Suchfeld
@@ -155,4 +162,22 @@ Sie können die Suche über den URL-Parameter `&input=` direkt in der Adressleis
 
 # Aufgaben suchen
 
-# Weiterführende Informationen
+Auf der Aufgabenseite können Sie ebenfalls suchen; die Suchbedingungen gelten entsprechend:
+
+| Schlüsselwort deutsch | englisch | Suche nach |
+| --- | --- | --- |
+| `id:` | `id:` | Aufgaben zu einem Vorgang mit der gegebenen ID oder eines ID-Bereichs |
+| `elternprozessid:` | `parentprocessid:` | Aufgaben zu einem Vorgang mit einem übergeordneten Vorgang mit der gegebenen ID oder eines ID-Bereichs |
+| `prozess:` | `process:` | Aufgaben zu einem Vorgang mit dem gegebenen Vorgangstitel |
+| `projekt:` | `project:` | Aufgaben zu einem Projekt, exakte Namenssuche, ID oder ID-Bereich |
+| `projekt_trunkiert:` | `project_loose:` | Aufgaben zu einem Projekt, Stichwortsuche, ID oder ID-Bereich |
+| `eigenschaft:` | `property:` | Aufgaben zu einem Vorgang mit bestimmten Metadaten |
+| `gruppe:` | `batch:` | Aufgaben zu einem Vorgang in einem bestimmten Batch |
+| `schritt:` | `step:` | Aufgaben mit einem bestimmten Namen, einer ID oder eines ID-Bereichs |
+| `schrittautomatisch:` | `stepautomatic:` | Automatische Aufgaben mit einem bestimmten Name, einer ID oder eines ID-Bereichsn |
+| `schrittgesperrt:` | `steplocked:` | gesperrte Aufgaben mit einem bestimmten Namen, einer ID oder eines ID-Bereichs |
+| `schrittoffen:` | `stepopen:` | offene Aufgaben mit einem bestimmten Namen, einer ID oder eines ID-Bereichs |
+| `schrittinarbeit:` | `stepinwork:` | Aufgaben in Bearbeitung mit einem bestimmten Namen, einer ID oder eines ID-Bereichs |
+| `schrittabgeschlossen:` | `stepdone:` | abgeschlossene Aufgaben mit einem bestimmten Namen, einer ID oder eines ID-Bereichs |
+| `abgeschlossenerschritttitel:` | `stepdonetitle:` | abgeschlossene Aufgaben mit einem bestimmten Namen, einer ID oder eines ID-Bereichs |
+| `abgeschlossenerschrittbenutzer:` | `stepdoneuser:` | abgeschlossene Aufgaben, die von einem bestimmten Benutzer abgeschlossen wurden (Name, ID oder ID-Bereich) |
