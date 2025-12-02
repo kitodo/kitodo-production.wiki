@@ -1,3 +1,5 @@
+⚠️ **Diese Seite beschreibt die Such- und Filterfunktionen von Production 2.x. Informationen zur Suche in Production 3.9 finden Sie unter [[Suchen und filtern]].** ⚠️
+
 ## Einfache Suche
 
 Die Einfache Suche befindet sich neben dem Kitodo-Logo und ist immer verfügbar. Die einfache Suche erlaubt es Vorgänge anhand verschiedener Informationen zu finden. Die Suchtreffer verschiedener Merkmale werden dabei gemischt. Folgende Merkmale werden durchsucht:
