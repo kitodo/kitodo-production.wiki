@@ -1,3 +1,26 @@
+### Inhaltsverzeichnis
+* [Eine kurze Einführung zur Funktionsweise der Suche](#eine-kurze-einf%C3%BChrung-zur-funktionsweise-der-suche)  
+  * [Suchbegriffe (Token)](#suchbegriffe-token)
+  * [Schlussfolgerungen und Abhängigkeiten](#schlussfolgerungen-und-abh%C3%A4ngigkeiten)
+* [Vorgänge suchen](#vorg%C3%A4nge-suchen)
+  * [Filtersuche](#filtersuche)
+    * [Suche mit Suchkriterien](#suche-mit-suchkriterien)
+      * [Suche nach mehreren Suchbedingungen](#suche-nach-mehreren-suchbedingungen)
+    * [Übersicht der Suchkriterien](#%C3%BCbersicht-der-suchkriterien)
+      * [Vorgangs-ID suchen](#vorgangs-id-suchen)
+      * [Suche nach Vorgängen zur ID eines übergeordneten Vorgangs](#suche-nach-vorg%C3%A4ngen-zur-id-eines-%C3%BCbergeordneten-vorgangs)
+      * [Suche nach dem Vorgangstitel](#suche-nach-dem-vorgangstitel)
+      * [Suche nach Projekten](#suche-nach-projekten)
+      * [Suche nach Projektstichwort](#suche-nach-projektstichwort)
+      * [Suche nach Metadaten](#suche-nach-metadaten)
+      * [Suche nach Vorgängen in einem bestimmten Batch](#suche-nach-vorg%C3%A4ngen-in-einem-bestimmten-batch)
+      * [Suche nach Vorgängen mit bestimmten Aufgaben](#suche-nach-vorg%C3%A4ngen-mit-bestimmten-aufgaben)
+  * [Suche über das allgemeine Suchfeld](#suche-%C3%BCber-das-allgemeine-suchfeld)
+  * [URL-Suche](#url-suche)
+* [Aufgaben suchen](#aufgaben-suchen)
+
+***
+
 Die Suche nach Vorgängen und Aufgaben wurde in Production ab Version 3.9 grundlegend überarbeitet. So finden Sie Vorgänge und Aufgaben in den aktuellen Versionen:
 
 
@@ -42,7 +65,15 @@ Sie verwenden hauptsächlich das Filterfeld auf der Vorgangsseite, um die Vorgan
 
 Mit den Suchkriterien können Sie Ihre Suchergebnisse nach bestimmten Kriterien filtern. Geben Sie dazu ein Schlüsselwort, gefolgt von einem Doppelpunkt und dem gewünschten Suchbegriff, Zahlenwert oder Bereich ein. Setzen Sie die Suchbegriffe in Anführungszeichen (`""`), um eine korrekte Darstellung zu gewährleisten. Enthält ein Suchbegriff das Zeichen senkrechter Strich (`|`) , setzen Sie ihn in runde Klammern (`()`).
 
-#### Übersicht der Suchkriterien
+
+#### Suche nach mehreren Suchbedingungen
+
+Mehrere Suchbedingungen werden gemeinsam angewendet, das heißt, alle Bedingungen gelten für das Ergebnis (sogenannte UND-Suche). Werden dieselben Bedingungen mehrfach gefragt, werden sie als Alternativen behandelt (sogenannte ODER-Suche). Dies geschieht automatisch innerhalb des Suchfelds.
+
+Es ist auch möglich, Vorgänge mit bestimmten Inhalten des Vorgangstitels aus der Treffermenge auszuschließen. Bei Zeitschriften können so anhand der Bandangabe bestimmte Bände ausgeschlossen werden. Zum Beispiel werden bei der Suche `"elternprozessid:1234"` 185 alle Bände einer Zeitschrift der 1850er Jahre aufgelistet. Wenn jedoch der Band 1855 nicht in der Trefferliste angezeigt werden soll, kann dies mit `"-prozess:1855"` umgesetzt werden. Letztendlich kann ein Suchbefehl so formuliert sein: `"elternprozessid:1234" "-prozess:1855"`
+
+
+### Übersicht der Suchkriterien
 
 | Schlüsselwort deutsch | englisch | Suche nach |
 | --- | --- | --- |
@@ -61,13 +92,6 @@ Mit den Suchkriterien können Sie Ihre Suchergebnisse nach bestimmten Kriterien 
 | `schrittabgeschlossen:` | `stepdone:` | abgeschlossene Aufgabe |
 | `abgeschlossenerschritttitel:` | `stepdonetitle:` | abgeschlossene Aufgabe |
 | `abgeschlossenerschrittbenutzer:` | `stepdoneuser:` | Benutzer der die Aufgabe abschloss |
-
-
-#### Suche nach mehreren Suchbedingungen
-
-Mehrere Suchbedingungen werden gemeinsam angewendet, das heißt, alle Bedingungen gelten für das Ergebnis (sogenannte UND-Suche). Werden dieselben Bedingungen mehrfach gefragt, werden sie als Alternativen behandelt (sogenannte ODER-Suche). Dies geschieht automatisch innerhalb des Suchfelds.
-
-Es ist auch möglich, Vorgänge mit bestimmten Inhalten des Vorgangstitels aus der Treffermenge auszuschließen. Bei Zeitschriften können so anhand der Bandangabe bestimmte Bände ausgeschlossen werden. Zum Beispiel werden bei der Suche `"elternprozessid:1234"` 185 alle Bände einer Zeitschrift der 1850er Jahre aufgelistet. Wenn jedoch der Band 1855 nicht in der Trefferliste angezeigt werden soll, kann dies mit `"-prozess:1855"` umgesetzt werden. Letztendlich kann ein Suchbefehl so formuliert sein: `"elternprozessid:1234" "-prozess:1855"`
 
 
 #### Vorgangs-ID suchen
