@@ -1,3 +1,5 @@
+⚠️ **Diese Seite beschreibt die Such- und Filterfunktionen von Production 2.x. Informationen zur Suche in Production 3.0 − 3.8 finden Sie unter [[Suche und Filter]], Informationen zur Suche in Production 3.9 unter [[Suchen und filtern]].** ⚠️
+
 # Einleitung
 
 In Kitodo.Production kann in einer *Suchmaske* und in dem *Suchfeld* unter *Meine Aufgaben* und *Vorgang Suchen* nach Eigenschaften der Vorgänge gesucht werden. 
