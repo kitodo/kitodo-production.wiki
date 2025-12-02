@@ -1,4 +1,4 @@
-⚠️ **Diese Seite beschreibt die Such- und Filterfunktionen von Production 2.x. Informationen zur Suche in Production 3.9 finden Sie unter [[Suchen und filtern]].** ⚠️
+⚠️ **Diese Seite beschreibt die Such- und Filterfunktionen von Production 3.0 − 3.8. Informationen zur Suche in Production 3.9 finden Sie unter [[Suchen und filtern]].** ⚠️
 
 ## Einfache Suche
 
