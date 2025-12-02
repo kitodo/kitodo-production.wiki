@@ -117,6 +117,16 @@ Dieser Vorgangstitel wird mit 25 verschiedenen Suchbegriffen indexiert, was verd
 Aus der Arbeitsweise des Index wird deutlich, wie die Suchergebnisse zusammengestellt werden. Wenn Sie im ersten Beispiel nach `"prozess:18820512"` suchen, erhalten Sie den Treffer vom 12. Mai 1882. Wenn Sie im zweiten Beispiel nach `"prozess:1882-05-12"` suchen, erhalten Sie alle Treffer aus dem _Monat_ 1882, da intern nach `"prozess:1882" ᴜɴᴅ "prozess:05" ᴜɴᴅ "prozess:12"` gesucht wird, und _12_ auch Teil der rückwärts reduzierten Formen von _1234567x_ ist.
 
 
+#### Suche nach Projekten
+
+Die Projektsuche erfolgt in der Datenbank und erfordert den exakten Projekttitel. Die Filterbox bietet Hilfestellung zur automatischen Vervollständigung. Sie können gleichermaßen mit den Schlüsselwörtern `projekt:` oder `project:` suchen.
+
+
+#### Suche nach Projektstichwort
+
+Die Projektstichwort-Suche nutzt den Index. Sie können jedes Projektstichwort mit mindestens drei Zeichen verwenden. Sie können gleichermaßen mit den Schlüsselwörtern `projekt_trunkiert:` oder `project_loose:` suchen.
+
+
 ## Suche über das allgemeine Suchfeld
 
 Das allgemeine Suchfeld ist ein blaues Eingabefeld oben links auf der Seite. Sie können es verwenden, um nach Vorgängen zu suchen. Die Navigation führt Sie zur Vorgangsliste und Ihre Suchbegriffe werden in das Filterfeld eingetragen. Beide Felder haben die gleiche Funktion.
