@@ -127,6 +127,22 @@ Die Projektsuche erfolgt in der Datenbank und erfordert den exakten Projekttitel
 Die Projektstichwort-Suche nutzt den Index. Sie können jedes Projektstichwort mit mindestens drei Zeichen verwenden. Sie können gleichermaßen mit den Schlüsselwörtern `projekt_trunkiert:` oder `project_loose:` suchen.
 
 
+#### Suche nach Metadaten
+
+Die Metadatensuche ist die Kernfunktion des Suchindex und dessen eigentlicher Zweck. Metadaten werden nicht in der Datenbank gespeichert und sind daher nicht über die Datenbank durchsuchbar. Aus diesem Grund benötigen wir den Index für die Metadatensuche. Sie können beliebige Metadaten als Suchbegriffe eingeben. Die Suche ist auf Wörter mit mindestens drei Zeichen beschränkt. Es gibt keine abgeschnittenen Suchbegriffe, und der Index findet nur exakt die gesuchte Schreibweise. Groß- und Kleinschreibung wird nicht beachtet. Sie können auch weiterhin mit den Schlüsselwörtern `eigenschaft:` oder `property:` suchen, was optional ist.
+
+Bei der feldbezogenen Suche können Sie sowohl in Metadatenfeldern als auch in Schlüsselwörtern suchen. Dies funktioniert mit der Metadaten-Schlüssel-ID des Regelsatzes (`"titledocmain:Dampfkessel"`) oder seinen Übersetzungen (`"Haupttitel:Dampfkessel"`). Groß- und Kleinschreibung wird nicht beachtet, weder für die Schlüssel noch für die Werte.
+
+Die Metadaten werden beim Speichern indexiert. Daher müssen bei spätere Änderungen an den Regelsatzbenennungen die Vorgänge neu indexiert werden, damit die Suche die geänderten Benennungen erkennt.
+
+
+#### Suche nach Vorgängen in einem bestimmten Batch
+
+Suche nach Chargen
+
+Sie können nach Vorgängen suchen, die zu einem Batch gehören, entweder anhand der Batchnummer oder eines Batchnamens-Stichwortes (mindestens drei Zeichen). Sie können gleichermaßen mit den Schlüsselwörtern `gruppe:` oder `batch:` suchen.
+
+
 ## Suche über das allgemeine Suchfeld
 
 Das allgemeine Suchfeld ist ein blaues Eingabefeld oben links auf der Seite. Sie können es verwenden, um nach Vorgängen zu suchen. Die Navigation führt Sie zur Vorgangsliste und Ihre Suchbegriffe werden in das Filterfeld eingetragen. Beide Felder haben die gleiche Funktion.
