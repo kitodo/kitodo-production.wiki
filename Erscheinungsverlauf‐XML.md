@@ -161,20 +161,11 @@ Jedes `<appeared>`-Element repräsentiert eine physisch erschienene Ausgabe. Es 
 
 # Erscheinungsverlauf nach Dateien
 
-Soll der Erscheinungsverlauf, anstatt diesen manuell zu erfassen, aus
-aussagekräftigen Dateinamen extrahiert werden, in denen die einzel-
-nen Zeitungsausgaben codiert sind, so kann eine XML-Datei einfach
-nach den auf einem Computer vorhandenen Imagedateien erzeugt
-und zur weiteren Bearbeitung in Goobi.Production importiert werden.
-Die Imagedateien selbst werden bei diesem Vorgehen nicht berührt.
-Sie müssen auch nicht auf dem Rechner verfügbar sein, auf dem
-Goobi.Production ausgeführt wird. Prinzipiell sind zwei unterschiedli-
-che Geschäftsgänge denkbar:
+Soll der Erscheinungsverlauf, anstatt diesen manuell zu erfassen, aus aussagekräftigen Dateinamen extrahiert werden, in denen die einzelnen Zeitungsausgaben codiert sind, so kann eine XML-Datei einfach nach den auf einem Computer vorhandenen Imagedateien erzeugt und zur weiteren Bearbeitung in Kitodo.Production importiert werden. Die Imagedateien selbst werden bei diesem Vorgehen nicht berührt. Sie müssen auch nicht auf dem Rechner verfügbar sein, auf dem Kitodo.Production ausgeführt wird. Prinzipiell sind zwei unterschiedliche Geschäftsgänge denkbar:
 
 ## Digitalisierung vom Original
 
-Die Dateien der vom Original erzeugten Images wurden während der
-Digitalisierung mit aussagekräftigen Dateinamen versehen.
+Die Dateien der vom Original erzeugten Images wurden während der Digitalisierung mit aussagekräftigen Dateinamen versehen.
 
 Beispiel (hier sind codiert: Jahr, Monat, Tag):
 
@@ -190,8 +181,7 @@ Beispiel (hier sind codiert: Jahr, Monat, Tag):
 | 1982_05_11_0003.tif | |
 | ⁞ | |
 
-Der Erscheinungsverlauf im XML-Format lässt sich beispielsweise
-sehr einfach mit folgendem Perl-Script generieren:
+Der Erscheinungsverlauf im XML-Format lässt sich beispielsweise sehr einfach mit folgendem Perl-Script generieren:
 
 ```pl
 #!/usr/bin/perl
@@ -203,16 +193,11 @@ while(`ls`=~/(\d{4})_(\d{2})_(\d{2})_0001\.tif/g){
 print "</processes></course>\n";
 ```
 
-ⓘ _Es wird ein Erscheinungsverlauf mit der Granularität
-„Ausgaben“ erzeugt. Die verwendete Granularität kann
-in Goobi.Production geändert werden._
+ⓘ _Es wird ein Erscheinungsverlauf mit der Granularität „Ausgaben“ erzeugt. Die verwendete Granularität kann in Kitodo.Production geändert werden._
 
 ## Digitalisierung vom Mikrofilm
 
-Die Dateien der vom Mikrofilm erzeugten Images wurden während der
-Digitalisierung mit fortlaufender Nummerierung im Dateinamen verse-
-hen. Die jeweils ersten Seiten einer Ausgabe wurden durch einen Be-
-arbeiter mit korrekten Dateinamen versehen.
+Die Dateien der vom Mikrofilm erzeugten Images wurden während der Digitalisierung mit fortlaufender Nummerierung im Dateinamen versehen. Die jeweils ersten Seiten einer Ausgabe wurden durch einen Bearbeiter mit korrekten Dateinamen versehen.
 
 Beispiel:
 
@@ -228,8 +213,7 @@ Beispiel:
 | 00016806.tif | |
 | ⁞ | |
 
-Der Erscheinungsverlauf im XML-Format lässt sich in diesem Fall mit
-folgendem Perl-Script generieren:
+Der Erscheinungsverlauf im XML-Format lässt sich in diesem Fall mit folgendem Perl-Script generieren:
 
 ```pl
 #!/usr/bin/perl
@@ -241,6 +225,4 @@ while(`ls`=~/\d+?_(\d{4}-\d{2}-\d{2})\.tif/g){
 print "</processes></course>\n";
 ```
 
-ⓘ _Es wird ein Erscheinungsverlauf mit der Granularität_
-_„Ausgaben“ erzeugt. Die verwendete Granularität kann_
-_in Goobi.Production geändert werden._
+ⓘ _Es wird ein Erscheinungsverlauf mit der Granularität „Ausgaben“ erzeugt. Die verwendete Granularität kann in Kitodo.Production geändert werden._
