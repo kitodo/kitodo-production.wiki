@@ -68,7 +68,7 @@ Jedes `<appeared>`-Element repräsentiert eine physisch erschienene Ausgabe. Es 
 
 **Innerhalb von:** `<appeared>`  
 **Unter-Elemente:** keine  
-**Attribute:** `metadataType` (verpflichtend), `increment` (optional)
+**Attribute:** `metadataType` (verpflichtend), `value` (verpflichtend), `increment` (optional)
 
 `<metadata>` deklariert einen automatisch zählenden Metadatenwert, der dem Vorgang zugewiesen wird, in dem er verwendet wird. Der Zähler beginnt zu zählen, bis er durch einen anderen Zähler ersetzt wird. Ein Zählerwert von `""` deaktiviert den Zähler.
 
