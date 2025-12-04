@@ -1,5 +1,7 @@
 Die Verwendung des visuellen Editors zum Bearbeiten von Zeitungsausgaben bietet Vor- und Nachteile. Sind Ausgabenlisten bereits vorhanden, kann es hilfreich sein, diese als Datei hochzuladen. Die Datei muss UTF-8-kodiert sein.
 
+ⓘ _Das Laden eines Erscheinungsverlaufes_ mit Metadaten _funktioniert in den Versionen vor 3.8.2 nicht._
+
 # Struktur
 
 ## Element `<course>`
