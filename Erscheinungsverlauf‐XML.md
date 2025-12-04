@@ -1,0 +1,86 @@
+Die Verwendung des visuellen Editors zum Bearbeiten von Zeitungsausgaben bietet Vor- und Nachteile. Sind Ausgabenlisten bereits vorhanden, kann es hilfreich sein, diese als Datei hochzuladen. Die Datei muss UTF-8-kodiert sein.
+
+# Struktur
+
+## Element `<course>`
+
+**XML-Wurzelelement.**  
+**Kindelemente:** `<description>` (0−1×), `<processes>` (1×)  
+**Attribute:** `yearBegin` (optional), `yearTerm` (optional)
+
+`<course>` ist das Wurzelelement der XML-Datei. Es kann zwei Kindelemente enthalten, `<description>` (optional, wird nur ausgegeben, nicht importiert) und die Liste der anzulegenden Vorgänge in `<processes>` (verpflichtend).
+
+* Das Attribut `yearBegin` ist optional. Es kann verwendet werden, um einen Jahresbeginn anzugeben, der vom 1. Januar abweicht, beispielsweise für Schuljahre, Geschäftsjahre oder Spielzeiten. Es muss im Format `--MM-dd` vorliegen.
+
+* Das Attribut `yearTerm` ist optional. Es kann verwendet werden, um den Jahrestyp anzugeben, der mit einem anderen Datum als dem 1. Januar beginnt. Mögliche Werte sind beispielsweise „Geschäftsjahr“, „Saison“ oder „Schuljahr“.
+
+## Element `<description>`
+
+**Innerhalb von:** `<course>`  
+**Unter-Elemente:** keine  
+**Attribute:** keine
+
+`<description>` enthält beim Export eine verbale, für Menschen lesbare Beschreibung des Erscheinungsverlaufs in deutscher Sprache, die ausschließlich generiert wird. Beim Import hat der Wert keine Auswirkung. Er wird weder importiert noch irgendwo gespeichert.
+
+## Element `<processes>`
+
+**Innerhalb von:** `<course>`  
+**Unter-Elemente:** `<process>` (0−n×)  
+**Attribute:** keine
+
+Das `<processes>`-Element enthält die Liste der in Production zu generierenden Prozesse. Es kann `<process>`-Elemente in beliebiger Anzahl enthalten.
+
+## Element `<process>`
+
+**Innerhalb von:** `<processes>`  
+**Unter-Elemente:** `<title>` (0−n×)  
+**Attribute:** keine
+
+Jedes `<process>`-Element repräsentiert einen in P3 zu generierenden Prozess. Es kann `<title>`-Elemente (in beliebiger Anzahl) enthalten.
+
+## Element `<title>`
+
+**Innerhalb von:** `<process>`  
+**Unter-Elemente:** `<appeared>` (0−n×)  
+**Attribute:** `index` (optional)
+
+Jedes `<title>`-Element repräsentiert einen Zeitabschnitt, zu dem die erschienenen Ausgaben gehören. Es besitzt das optionale Attribut `index="…"` und kann `<appeared>`-Elemente (in beliebiger Anzahl) enthalten.
+
+* Das Attribut `index` ist optional. Es kann bei Bedarf verwendet werden, um verschiedene Blöcke zu unterscheiden, und kann weggelassen werden, wenn nur ein Block verwendet wird.
+
+_Anmerkung: Ursprünglich sollte das Element Namensänderungen von Titeln abbilden. Dies wurde später verworfen, aber aus historischen Gründen trägt das XML-Element weiterhin den Namen „title“. Das ursprüngliche Design ist unter [#51](../issues/51#issuecomment-38035674) zu finden._
+
+## Element `<appeared>`
+
+**Innerhalb von:** `<title>`  
+**Unter-Elemente:** `<metadata>` (0−n×)  
+**Attribute:** `issue` (verpflichtend), `date` (verpflichtend), `after` (optional)
+
+Jedes `<appeared>`-Element repräsentiert eine physisch erschienene Ausgabe. Es besitzt die Attribute `issue` (erforderlich, kann leer sein) und `date` (erforderlich) und kann `<metadata>`-Unterelemente enthalten.
+
+* Das Attribut `issue` enthält den Namen der Ausgabe. Zeitungen, insbesondere größere, können mehrere Ausgaben haben, die sich beispielsweise in der Erscheinungszeit (Morgenausgabe, Abendausgabe usw.) oder der geografischen Verbreitung (Stuttgarter Ausgabe, Hamburger Ausgabe usw.) unterscheiden.
+
+* Das Attribut `date` gibt das Erscheinungsdatum der physisch erschienenen Ausgabe an. Es muss im Format `yyyy-MM-dd` vorliegen.
+
+* Normalerweise werden die Ausgaben beim Parsen der XML-Datei in der Reihenfolge ihres ersten Erscheinens erstellt. Wenn Sie jedoch eine andere Reihenfolge erzwingen möchten, können Sie diese mit dem Attribut `after` erzwingen. Es enthält die Namen der Ausgaben, die vor dieser Ausgabe angeordnet werden sollen. Mehrere Ausgaben werden durch Leerzeichen getrennt. Ausgabenamen, die Leerzeichen enthalten, müssen in doppelte Anführungszeichen gesetzt werden, die durch zwei aufeinander folgende Apostrophe ersetzt werden (`''`, 2× U+0027).  Noch nicht erwähnte Ausgaben werden davor erstellt, können aber leer sein.
+
+## Element `<metadata>`
+
+**Innerhalb von:** `<appeared>`  
+**Unter-Elemente:** keine  
+**Attribute:** `metadataType` (verpflichtend), `increment` (optional)
+
+`<metadata>` deklariert einen automatisch zählenden Metadatenwert, der dem Vorgang zugewiesen wird, in dem er verwendet wird. Der Zähler beginnt zu zählen, bis er durch einen anderen Zähler ersetzt wird. Ein Zählerwert von `""` deaktiviert den Zähler.
+
+* Das Attribut `metadataType` enthält den Namen des Metadatentyps, in den dieser Zähler geschrieben wird.
+
+* Das Attribut `value` enthält den Startwert des Zählers. Es verwendet dieselbe Syntax wie die Funktion [Paginierung für Fortgeschrittene](Paginieren#paginierung-f%C3%BCr-fortgeschrittene).
+
+* Das Attribut `increment` gibt an, wann der Zähler erhöht werden soll. Mögliche Werte sind:
+
+  `issues`: Der Zähler wird für jede einzelne Ausgabe erhöht.  
+`days`: Der Zähler wird täglich erhöht.  
+`weeks`: Der Zähler wird einmal pro Woche erhöht. Die Woche beginnt hier montags. Beachten Sie, dass Wochengrenzen nicht unbedingt mit Monats- oder Jahresgrenzen übereinstimmen.  
+`months`: Der Zähler wird monatlich erhöht.  
+`quartes`: Der Zähler wird vierteljährlich erhöht.  
+`years`: Der Zähler wird jährlich erhöht.
