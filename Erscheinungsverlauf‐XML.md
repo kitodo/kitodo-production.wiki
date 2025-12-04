@@ -158,3 +158,89 @@ Jedes `<appeared>`-Element repräsentiert eine physisch erschienene Ausgabe. Es 
   </processes>
 </course>
 ```
+
+# Erscheinungsverlauf nach Dateien
+
+Soll der Erscheinungsverlauf, anstatt diesen manuell zu erfassen, aus
+aussagekräftigen Dateinamen extrahiert werden, in denen die einzel-
+nen Zeitungsausgaben codiert sind, so kann eine XML-Datei einfach
+nach den auf einem Computer vorhandenen Imagedateien erzeugt
+und zur weiteren Bearbeitung in Goobi.Production importiert werden.
+Die Imagedateien selbst werden bei diesem Vorgehen nicht berührt.
+Sie müssen auch nicht auf dem Rechner verfügbar sein, auf dem
+Goobi.Production ausgeführt wird. Prinzipiell sind zwei unterschiedli-
+che Geschäftsgänge denkbar:
+
+## Digitalisierung vom Original
+
+Die Dateien der vom Original erzeugten Images wurden während der
+Digitalisierung mit aussagekräftigen Dateinamen versehen.
+
+Beispiel (hier sind codiert: Jahr, Monat, Tag):
+
+| Dateiname | Erläuterung |
+|:---:| --- |
+| 1982_05_10_0001.tif | Ausgabe vom 10. Mai 1982 |
+| 1982_05_10_0002.tif | |
+| 1982_05_10_0003.tif | |
+| ⁞ | |
+| 1982_05_10_00046.tif | |
+| 1982_05_11_0001.tif | Ausgabe vom 11. Mai 1982 |
+| 1982_05_11_0002.tif | |
+| 1982_05_11_0003.tif | |
+| ⁞ | |
+
+Der Erscheinungsverlauf im XML-Format lässt sich beispielsweise
+sehr einfach mit folgendem Perl-Script generieren:
+
+```pl
+#!/usr/bin/perl
+print "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n";
+print "<course><processes>\n";
+while(`ls`=~/(\d{4})_(\d{2})_(\d{2})_0001\.tif/g){
+  print "<process><title><appeared issue=\"\" date=\"$1-$2-$3\"/></title></process>\n";
+}
+print "</processes></course>\n";
+```
+
+ⓘ _Es wird ein Erscheinungsverlauf mit der Granularität
+„Ausgaben“ erzeugt. Die verwendete Granularität kann
+in Goobi.Production geändert werden._
+
+## Digitalisierung vom Mikrofilm
+
+Die Dateien der vom Mikrofilm erzeugten Images wurden während der
+Digitalisierung mit fortlaufender Nummerierung im Dateinamen verse-
+hen. Die jeweils ersten Seiten einer Ausgabe wurden durch einen Be-
+arbeiter mit korrekten Dateinamen versehen.
+
+Beispiel:
+
+| Dateiname | Erläuterung |
+|:---:| --- |
+| 00016758_1982-05-10.tif | Ausgabe vom 10. Mai 1982 |
+| 00016759.tif | |
+| 00016760.tif | |
+| ⁞ | |
+| 16803.tif | |
+| 00016804_1982-05-11.tif | Ausgabe vom 11. Mai 1982 |
+| 00016805.tif | |
+| 00016806.tif | |
+| ⁞ | |
+
+Der Erscheinungsverlauf im XML-Format lässt sich in diesem Fall mit
+folgendem Perl-Script generieren:
+
+```pl
+#!/usr/bin/perl
+print "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n";
+print "<course><processes>\n";
+while(`ls`=~/\d+?_(\d{4}-\d{2}-\d{2})\.tif/g){
+  print "<process><title><appeared issue=\"\" date=\"$1\"/></title></process>\n";
+}
+print "</processes></course>\n";
+```
+
+ⓘ _Es wird ein Erscheinungsverlauf mit der Granularität_
+_„Ausgaben“ erzeugt. Die verwendete Granularität kann_
+_in Goobi.Production geändert werden._
