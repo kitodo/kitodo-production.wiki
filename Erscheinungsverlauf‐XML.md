@@ -36,7 +36,7 @@ Das `<processes>`-Element enthält die Liste der in Production zu generierenden 
 **Unter-Elemente:** `<title>` (0−n×)  
 **Attribute:** keine
 
-Jedes `<process>`-Element repräsentiert einen in P3 zu generierenden Prozess. Es kann `<title>`-Elemente (in beliebiger Anzahl) enthalten.
+Jedes `<process>`-Element repräsentiert einen in Production zu generierenden Prozess. Es kann `<title>`-Elemente (in beliebiger Anzahl) enthalten.
 
 ## Element `<title>`
 
@@ -84,3 +84,77 @@ Jedes `<appeared>`-Element repräsentiert eine physisch erschienene Ausgabe. Es 
 `months`: Der Zähler wird monatlich erhöht.  
 `quartes`: Der Zähler wird vierteljährlich erhöht.  
 `years`: Der Zähler wird jährlich erhöht.
+
+# Beispiel einer ladbaren course.xml-Datei
+
+``` xml
+<?xml version="1.0" encoding="UTF-8"?>
+<course>
+  <processes>
+    <process>
+      <title>
+        <appeared issue="Spätausgabe" date="1960-05-01">
+          <metadata metadataType="Publisher" value="Max Muster"/>
+          <metadata metadataType="IssueNo" value="1" increment="issues"/>
+        <!-- Enthaltene Metadaten:
+               Publisher: Max Muster
+               IssueNo: 1                                                   -->
+        </appeared>
+      </title>
+    </process>
+    <process>
+      <title>
+        <appeared issue="Frühausgabe" date="1960-05-03" before="Spätausgabe"/>
+        <!--                                            ^^^^^^^^^^^^^^^^^^^^
+             Obwohl die Frühausgabe erst später im Ablauf des XML erscheint,
+             wird sie im Verlauf des Erscheinungsblocks vor der Spätausgabe
+             angeordnet.                                                    -->
+        <!-- Enthaltene Metadaten:
+               Publisher: Max Muster
+               IssueNo: 2                                                   -->
+      </title>
+    </process>
+    <process>
+      <title>
+        <appeared issue="Spätausgabe" date="1960-05-03">
+          <metadata metadataType="TitleAdd" value="Leben `im` Blickpunkt"/>
+          <!--                                           ^^^^
+               Um zu verhindern, dass der Zähler „im“ als nicht standardmäßige
+               Darstellung von 999 als kleingeschriebene römische Zahl
+               interpretiert, wurden Rückstriche darum gesetzt. Weitere Details
+               finden Sie in der Syntaxbeschreibung für Zähler.             -->
+        <!-- Enthaltene Metadaten:
+               Publisher: Max Muster
+               IssueNo: 3
+               TitleAdd: Leben im Blickpunkt                                -->
+        </appeared>
+      </title>
+    </process>
+    <process>
+      <title index="2">
+        <!-- ^^^^^^^^^
+             Diese Ausgabe wird einem neuen Block im Kalendereditor
+             zugeordnet.                                                    -->
+        <appeared issue="Frühausgabe" date="1960-05-04">
+          <metadata metadataType="TitleAdd" value=""/><!-- ab hier gelöscht -->
+          <metadata metadataType="Publisher" value="Hans Muster"/>
+        <!-- Enthaltene Metadaten:
+               Publisher: Hans Muster
+               IssueNo: 4                                                   -->
+        </appeared>
+      </title>
+    </process>
+    <process>
+      <title index="2">
+        <!-- ^^^^^^^^^
+             Diese Ausgabe wird ebenso dem zweiten Block im Kalendereditor
+             zugeordnet.                                                    -->
+        <appeared issue="Spätausgabe" date="1960-05-04"/>
+        <!-- Enthaltene Metadaten:
+               Publisher: Hans Muster
+               IssueNo: 5                                                   -->
+      </title>
+    </process>
+  </processes>
+</course>
+```
