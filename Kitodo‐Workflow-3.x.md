@@ -45,7 +45,7 @@ Neben dem Namen der Aufgabe sind dies die folgenden Attribute ("Aufgaben Eigensc
 | Beim Abschluss validieren | Der Workflow-Schritt lässt sich erst dann abschließen, wenn der Vorgang nach Maßgabe des hinterlegten Rulesets valide ist |
 | Nach dem Annehmen schließen | Der Workflow-Schritt wird nach der Übernahme durch den Nutzer nicht in den Zustand "in Bearbeitung versetzt, sondern sofort geschlossen und der nächste Workflow-Schritt gestartet. |
 | Automatisch | Der Workflow-Schritt läuft grundsätzlich automatisch und ohne Intervention des Nutzers ab. Beispiele sind Shell-Scripts. |
-| Stapelverarbeitung | ? - Unklar |
+| Stapelverarbeitung | definiert einen Schritt als Batch-Schritt. Schritte, die als Batch-Schritt konfiguriert sind, können für Vorgänge, die in einem Batch zusammengefasst sind, gemeinsam übernommen und abgeschlossen werden, siehe dazu [[Batches]] (in 2.x: Batches vom Typ „Logistik“). |
 | Parallele Aufgabe | Der Workflow-Schritt wird parallel zu einem anderen Workflow Schritt ausgeführt. (siehe unten) |
 
 ## Automatische vs. manuelle Aufgaben
