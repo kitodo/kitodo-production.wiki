@@ -78,7 +78,8 @@ Jedes `<appeared>`-Element repräsentiert eine physisch erschienene Ausgabe. Es 
 
 * Das Attribut `value` enthält den Startwert des Zählers. Es verwendet dieselbe Syntax wie die Funktion [Paginierung für Fortgeschrittene](Paginieren#paginierung-f%C3%BCr-fortgeschrittene).
 
-* Das Attribut `increment` gibt an, wann der Zähler erhöht werden soll. Mögliche Werte sind:
+* Das optionale Attribut `increment` gibt an, wann der Zähler erhöht werden soll. Für statische Metadaten lassen Sie es weg.  
+Mögliche Werte sind:
 
   `issues`: Der Zähler wird für jede einzelne Ausgabe erhöht.  
 `days`: Der Zähler wird täglich erhöht.  
@@ -96,11 +97,11 @@ Jedes `<appeared>`-Element repräsentiert eine physisch erschienene Ausgabe. Es 
     <process>
       <title>
         <appeared issue="Spätausgabe" date="1960-05-01">
-          <metadata metadataType="Publisher" value="Max Muster"/>
-          <metadata metadataType="IssueNo" value="1" increment="issues"/>
+          <metadata metadataType="EditorInChief" value="Max Muster"/>
+          <metadata metadataType="IssueNo" value="Ausgabe 1" increment="issues"/>
         <!-- Enthaltene Metadaten:
-               Publisher: Max Muster
-               IssueNo: 1                                                   -->
+               EditorInChief: Max Muster
+               IssueNo: Ausgabe 1                                           -->
         </appeared>
       </title>
     </process>
@@ -112,8 +113,8 @@ Jedes `<appeared>`-Element repräsentiert eine physisch erschienene Ausgabe. Es 
              wird sie im Verlauf des Erscheinungsblocks vor der Spätausgabe
              angeordnet.                                                    -->
         <!-- Enthaltene Metadaten:
-               Publisher: Max Muster
-               IssueNo: 2                                                   -->
+               EditorInChief: Max Muster
+               IssueNo: Ausgabe 2                                           -->
       </title>
     </process>
     <process>
@@ -126,8 +127,8 @@ Jedes `<appeared>`-Element repräsentiert eine physisch erschienene Ausgabe. Es 
                interpretiert, wurden Rückstriche darum gesetzt. Weitere Details
                finden Sie in der Syntaxbeschreibung für Zähler.             -->
         <!-- Enthaltene Metadaten:
-               Publisher: Max Muster
-               IssueNo: 3
+               EditorInChief: Max Muster
+               IssueNo: Ausgabe 3
                TitleAdd: Leben im Blickpunkt                                -->
         </appeared>
       </title>
@@ -139,10 +140,11 @@ Jedes `<appeared>`-Element repräsentiert eine physisch erschienene Ausgabe. Es 
              zugeordnet.                                                    -->
         <appeared issue="Frühausgabe" date="1960-05-04">
           <metadata metadataType="TitleAdd" value=""/><!-- ab hier gelöscht -->
-          <metadata metadataType="Publisher" value="Hans Muster"/>
+          <metadata metadataType="EditorInChief"
+                    value="Hans Dampf"/><!-- ab hier neuer Chefredakteur -->
         <!-- Enthaltene Metadaten:
-               Publisher: Hans Muster
-               IssueNo: 4                                                   -->
+               EditorInChief: Hans Dampf
+               IssueNo: Ausgabe 4                                           -->
         </appeared>
       </title>
     </process>
@@ -153,8 +155,8 @@ Jedes `<appeared>`-Element repräsentiert eine physisch erschienene Ausgabe. Es 
              zugeordnet.                                                    -->
         <appeared issue="Spätausgabe" date="1960-05-04"/>
         <!-- Enthaltene Metadaten:
-               Publisher: Hans Muster
-               IssueNo: 5                                                   -->
+               EditorInChief: Hans Dampf
+               IssueNo: Ausgabe 5                                           -->
       </title>
     </process>
   </processes>
