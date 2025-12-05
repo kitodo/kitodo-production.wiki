@@ -30,7 +30,7 @@ Die Verwendung des visuellen Editors zum Bearbeiten von Zeitungsausgaben bietet 
 **Unter-Elemente:** `<process>` (0−n×)  
 **Attribute:** keine
 
-Das `<processes>`-Element enthält die Liste der in Production zu generierenden Prozesse. Es kann `<process>`-Elemente in beliebiger Anzahl enthalten.
+Das `<processes>`-Element enthält die Liste der in Production zu generierenden Vorgänge. Das bedeutet, die Granularität der zu generierenden Vorgänge ist im XML explizit gemacht, und nicht in Form einer Eigenschaft angegeben. Sie kann jedoch später in Production geändert werden. Das `<processes>`-Element kann `<process>`-Elemente in beliebiger Anzahl enthalten.
 
 ## Element `<process>`
 
@@ -38,7 +38,7 @@ Das `<processes>`-Element enthält die Liste der in Production zu generierenden 
 **Unter-Elemente:** `<title>` (0−n×)  
 **Attribute:** keine
 
-Jedes `<process>`-Element repräsentiert einen in Production zu generierenden Prozess. Es kann `<title>`-Elemente (in beliebiger Anzahl) enthalten.
+Jedes `<process>`-Element repräsentiert einen in Production zu generierenden Vorgang. Es kann `<title>`-Elemente (in beliebiger Anzahl) enthalten.
 
 ## Element `<title>`
 
