@@ -72,7 +72,7 @@ Jedes `<appeared>`-Element repräsentiert eine physisch erschienene Ausgabe. Es 
 **Unter-Elemente:** keine  
 **Attribute:** `metadataType` (verpflichtend), `value` (verpflichtend), `increment` (optional)
 
-`<metadata>` deklariert einen automatisch zählenden Metadatenwert, der dem Vorgang zugewiesen wird, in dem er verwendet wird. Der Zähler beginnt zu zählen, bis er durch einen anderen Zähler ersetzt wird. Ein Zählerwert von `""` deaktiviert den Zähler.
+`<metadata>` legt eine Vergaberegel für Metadaten fest, die der Ausgabe, in der die Regel deklariert wird, und allen folgenden Ausgaben zugewiesen werden. Es handelt sich um einen Zähler, der optional verschiedene Zählungen umsetzen kann, wenn `increment` angegeben wurde. Die Vergabe des Metadateneintrags erfolgt, bis die Regel durch einen anderen Zähler mit dem selben `metadataType` ersetzt wird. Ein leerer Wert (`value=""`) deaktiviert die Vergabe ab dort. Mehrere Metadateneinträge mit dem selben `metadataType` (etwa mehrere Kollektionen) sind aktuell nicht möglich.
 
 * Das Attribut `metadataType` enthält den Namen des Metadatentyps, in den dieser Zähler geschrieben wird.
 
