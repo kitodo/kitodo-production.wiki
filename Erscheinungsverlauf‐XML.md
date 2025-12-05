@@ -72,7 +72,7 @@ Jedes `<appeared>`-Element repräsentiert eine physisch erschienene Ausgabe. Es 
 **Unter-Elemente:** keine  
 **Attribute:** `metadataType` (verpflichtend), `value` (verpflichtend), `increment` (optional)
 
-`<metadata>` legt eine Vergaberegel für Metadaten fest, die der Ausgabe, in der die Regel deklariert wird, und allen folgenden Ausgaben zugewiesen werden. Es handelt sich um einen Zähler, der optional verschiedene Zählungen umsetzen kann, wenn `increment` angegeben wurde. Die Vergabe des Metadateneintrags erfolgt, bis die Regel durch einen anderen Zähler mit dem selben `metadataType` ersetzt wird. Ein leerer Wert (`value=""`) deaktiviert die Vergabe ab dort. Mehrere Metadateneinträge mit dem selben `metadataType` (etwa mehrere Kollektionen) sind aktuell nicht möglich.
+`<metadata>` legt eine Vergaberegel für Metadaten fest, die der Ausgabe, in der die Regel deklariert wird, und allen folgenden Ausgaben zugewiesen werden. Es handelt sich um einen Zähler, der optional verschiedene Zählungen umsetzen kann, wenn `increment` angegeben wurde. Die Vergabe des Metadateneintrags erfolgt, bis die Regel durch eine andere Regel mit dem selben `metadataType` ersetzt wird. Ein leerer Wert (`value=""`) deaktiviert die Vergabe ab dort. Mehrere Metadateneinträge mit dem selben `metadataType` (etwa mehrere Kollektionen) sind aktuell nicht möglich.
 
 * Das Attribut `metadataType` enthält die Schlüssel-ID des Metadaten-Eintrags, in den dieser Zähler geschrieben wird. Die Schlüssel-ID sollte im verwendeten Regelsatz deklariert (`<key id="...">`) und, falls Einschränkungen definiert worden sind, auf Ausgabenebene erlaubt (`<permit key="..."/>`) sein.
 
