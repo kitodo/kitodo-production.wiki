@@ -206,16 +206,16 @@ Die Dateien der vom Mikrofilm erzeugten Images wurden während der Digitalisieru
 Beispiel:
 
 | Dateiname | Erläuterung |
-|:---:| --- |
+| --- | --- |
 | 00016758_1982-05-10.tif | Ausgabe vom 10. Mai 1982 |
 | 00016759.tif | |
 | 00016760.tif | |
-| ⁞ | |
-| 16803.tif | |
+|      ⁞ | |
+| 00016803.tif | |
 | 00016804_1982-05-11.tif | Ausgabe vom 11. Mai 1982 |
 | 00016805.tif | |
 | 00016806.tif | |
-| ⁞ | |
+|      ⁞ | |
 
 Der Erscheinungsverlauf im XML-Format lässt sich in diesem Fall mit folgendem Perl-Script generieren:
 
