@@ -76,7 +76,7 @@ Jedes `<appeared>`-Element repräsentiert eine physisch erschienene Ausgabe. Es 
 
 * Das Attribut `metadataType` enthält die Schlüssel-ID des Metadaten-Eintrags, in den dieser Zähler geschrieben wird. Die Schlüssel-ID sollte im verwendeten Regelsatz deklariert (`<key id="...">`) und, falls Einschränkungen definiert worden sind, auf Ausgabenebene erlaubt (`<permit key="..."/>`) sein.
 
-* Das Attribut `value` enthält den Startwert des Zählers. Es verwendet dieselbe Syntax wie die Funktion [Paginierung für Fortgeschrittene](Paginieren#paginierung-f%C3%BCr-fortgeschrittene).
+* Das Attribut `value` enthält den Metadatenwert bzw. den Startwert des Zählers. Es verwendet dieselbe Syntax wie die Funktion [Paginierung für Fortgeschrittene](Paginieren#paginierung-f%C3%BCr-fortgeschrittene).
 
 * Das optionale Attribut `increment` gibt an, wann der Zähler erhöht werden soll. Für statische Metadaten lassen Sie es weg.  
 Mögliche Werte sind:
