@@ -41,6 +41,15 @@ Die Paginierung wird ansonsten mit den gleichen Elementen und Werten durchgefüh
 * _die ausgewählte Zählung wird in eckigen Klammern dargestellt_
 
 
+### Seitenauswahl
+
+Wenn der _Paginierungsumfang_ auf den Wert _"Nur die markierten Seiten"_ gestellt wurde, werden nur die markierten Seiten paginiert.
+Die Seiten können dafür über verschiedene Wege ausgewählt werden. Einzelne Seiten können durch einen Linksklick im Strukturbaum und der Galerie ausgewählt werden.
+Durch folgende Kombinationen können mehrere Seiten ausgewählt werden:
+- `Strg + Linksklick` im Strukturbaum oder Galerie fügt die angeklickte Seite zur bestehenden Auswahl hinzu (oder entfernt diese, wenn diese bereits ausgewählt war)
+- `Umschalttaste + Linksklick` im Strukturbaum oder Galerie wählt alle Seiten zwischen der als erstes und als zweites angeklickten Seite aus, inklusive der beiden angeklickten Seiten (Beim zweiten Klick muss die Umschalttaste/Shift gedrückt gehalten werden).
+- Über das Kontextmenü im Strukturbaum können mit der Option _"Zugewiesene Medien auswählen"_ alle Seite des entsprechenden Strukturelements ausgewählt werden [Ab Version 4.0]
+- Im Paginierungsbereich können die gewünschten Seiten durch markieren der entsprechenden Checkboxen in der Liste aller Seiten ausgewählt werden (Nur Versionen 3.x)
 
 ## Beispiele
 
@@ -61,8 +70,8 @@ Die Paginierung wird ansonsten mit den gleichen Elementen und Werten durchgefüh
 ![PaginierungGalerieEinfach](https://user-images.githubusercontent.com/66619864/170952837-9f75b89e-d78c-4c4f-9943-7efaa21f7992.gif)
 
 ### Bereich Paginierung
-ℹ️ _Die hier gezeigte Seitenauswahl im Paginierungsbereich ist nur in Versionen 3.x verfügbar.  
-Ab Version 4.0 sollten die Seiten über den Strukturbaum oder die Galerie ausgewählt werden. Die Box zur Seitenauswahl im Paginierungsbereich wurde mit Version 4.0 entfernt, da Strukturbaum und Galerie erweitert wurden und die selben Möglichkeiten bieten._
+ℹ️ _Die hier gezeigte Seitenauswahl im Paginierungsbereich ist nur in den Versionen 3.x verfügbar.  
+Ab Version 4.0 sollten die Seiten über den Strukturbaum oder die Galerie ausgewählt werden. Die Box zur Seitenauswahl im Paginierungsbereich wird mit Version 4.0 entfernt, da Strukturbaum und Galerie erweitert werden und die selben Möglichkeiten bieten._
 
 **Paginierung mit Unterbrechungen in der Zählung**
 
