@@ -77,7 +77,7 @@ Falls Sie diesen Schritt wiederholen wollen oder müssen, geben Sie dazu nachein
 
 ## 5. ElasticSearch installieren
 
-Beachten Sie, dass Sie ElasticSearch Version 7 installieren müssen. 
+Beachten Sie, dass Sie ElasticSearch Version 7 oder OpenSearch (s. u.) installieren müssen. 
 
 ```sh
 export JAVA_HOME=/usr/lib/jvm/default-java
@@ -87,6 +87,14 @@ sudo apt-get update
 sudo apt-get install elasticsearch
 sudo systemctl enable elasticsearch
 sudo systemctl start elasticsearch
+```
+
+Seit Kitodo.Production Release 3.8.0 kann statt ElasticSearch auch OpenSearch verwendet werden (siehe auch [Installationsanleitung von OpenSearch](https://docs.opensearch.org/latest/install-and-configure/install-opensearch/debian/)):
+```sh
+curl -fsSL https://artifacts.opensearch.org/publickeys/opensearch-release.pgp  | sudo gpg --dearmor -o /etc/apt/keyrings/opensearch.gpg
+echo "deb [signed-by=/etc/apt/keyrings/opensearch.gpg] https://artifacts.opensearch.org/releases/bundle/opensearch/3.x/apt stable main" | sudo tee /etc/apt/sources.list.d/opensearch-3.x.list
+sudo apt-get update
+sudo apt-get install opensearch
 ```
 
 ## 6. Datenbank vorbereiten
