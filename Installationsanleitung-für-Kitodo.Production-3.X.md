@@ -15,6 +15,8 @@
 
 ## 1. Vorbereitende Schritte
 
+Die folgenden Schritte setzen teilweise eine Debian-ähnliche Linux-Distribution voraus, also beispielsweise ein aktuelles Debian GNU Linux oder Ubuntu.
+
 ### 1a) Host-Konfiguration überprüfen
 
 Prüfen Sie vor der Installation mit dem Kommando
