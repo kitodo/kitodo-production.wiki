@@ -94,6 +94,7 @@ Seit Kitodo.Production Release 3.8.0 kann statt ElasticSearch auch OpenSearch ve
 curl -fsSL https://artifacts.opensearch.org/publickeys/opensearch-release.pgp  | sudo gpg --dearmor -o /etc/apt/keyrings/opensearch.gpg
 echo "deb [signed-by=/etc/apt/keyrings/opensearch.gpg] https://artifacts.opensearch.org/releases/bundle/opensearch/3.x/apt stable main" | sudo tee /etc/apt/sources.list.d/opensearch-3.x.list
 sudo apt-get update
+export OPENSEARCH_INITIAL_ADMIN_PASSWORD=OpenSearch4Kitodo.Production
 sudo apt-get install opensearch
 ```
 
