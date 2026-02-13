@@ -39,8 +39,10 @@ Installieren Sie mit der Paketverwaltung Tomcat 9, MariaDB, ImageMagick, LDAP in
 
 ```sh
 sudo apt-get update
-sudo apt-get install tomcat9 mariadb-server imagemagick slapd ldap-utils samba apt-transport-https unzip dos2unix
+sudo apt-get install tomcat9 mariadb-server imagemagick slapd ldap-utils samba unzip dos2unix
 ```
+
+Sehr alte Linux-Distributionen (z. B. vor Debian bullseye) benötigten zusätzlich das Paket `apt-transport-https`.
 
 ## 3. Root Distinguished Name ermitteln
 
