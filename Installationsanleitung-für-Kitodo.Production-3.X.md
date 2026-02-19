@@ -287,7 +287,13 @@ Ergänzen Sie die Zeile `JAVA_OPTS`, um dem Tomcat mehr Arbeitsspeicher (4G, dav
 
     JAVA_OPTS="-Djava.awt.headless=true -XX:+UseConcMarkSweepGC -Xmx4G -XX:MaxPermSize=256m"
 
-Bearbeiten Sie die Datei `/lib/systemd/system/tomcat9.service`: Fügen Sie im Abschnitt `[Service]` die Zeile `ReadWritePaths=/usr/local/kitodo/` hinzu. (Die Zeile `ReadWritePaths=` darf wiederholt werden.) Ändern Sie den Wert von `NoNewPrivileges` auf `false`.
+Erstellen Sie die Datei `/etc/systemd/system/tomcat9.service.d/override.conf` mit folgendem Inhalt:
+
+```ini
+[Service]
+NoNewPrivileges=false
+ReadWritePaths=/usr/local/kitodo
+```
 
 Starten Sie danach den Tomcat neu:
 
@@ -314,6 +320,19 @@ Erstellen Sie die Datei `/etc/logrotate.d/kitodo` z.B. mit folgendem Inhalt:
     nomail
  }
 ```
+
+In neueren Ubuntu-Versionen müssen Sie auch für `logrotate` untypische Verzeichnisse explizit schreibbar schalten. Bearbeiten oder erstellen Sie dazu die Datei `/etc/systemd/system/logrotate.service.d/override.conf`, beispielsweise wie folgt. Die Anweisung `ReadWritePaths=` darf wiederholt werden. Hier beispielsweise das Log von Kitodo.Production und Typo3. Wenn die Datei bereits vorhanden ist, müssen Sie sie sinnvoll anpassen.
+
+```ini
+[Service]
+ReadWritePaths=/usr/local/kitodo/logs
+ReadWritePaths=/var/www/typo3/var/log
+```
+
+Starten Sie danach den Dienst neu:
+
+    sudo systemctl daemon-reload
+    sudo service logrotate restart
 
 ## 13. Visuelle Konfiguration
 Sie erreichen die Webanwendung im WWW-Browser unter der Adresse: `http://`_host_`:8080/kitodo`. Melden Sie sich mit dem Benutzernamen `testadmin` und dem Passwort `test` an.
