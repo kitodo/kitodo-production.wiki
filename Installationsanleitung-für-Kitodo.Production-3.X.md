@@ -217,10 +217,10 @@ Starten Sie die Samba-Dienste neu:
 Laden Sie die Software, die Module und die Konfigurationsdateien herunter, erstellen Sie einen Programmordner, entpacken Sie die Module und Konfigurationsdateien. Den metadata-Ordner legen Sie auf die Datenpartition. Vergeben Sie die notwendigen Berechtigungen:
 ```sh
 wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.8.5/kitodo-3.8.5.war
-wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.8.5/kitodo_3-8-4_config_modules.zip
+wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.8.5/kitodo_3-8-5_config_modules.zip
 
 sudo mkdir /usr/local/kitodo
-sudo unzip kitodo_3-8-4_config_modules.zip -x scripts/*.bat -d /usr/local/kitodo
+sudo unzip kitodo_3-8-5_config_modules.zip -x scripts/*.bat -d /usr/local/kitodo
 ```
 Wenn Sie die Übersetzungstexte der grafischen Oberfläche lokal verändern wollen, führen Sie die beiden folgenden Kommandos aus. Dies hat den Nachteil, dass bei künftigen Updates neu hinzugekommene Beschriftungen nicht automatisch zur Verfügung stehen. Daher ist dieser Schritt optional. (Wichtig: Wenn Sie die Übersetzungstexte nicht anpassen wollen, darf auch der Ordner `/usr/local/kitodo/messages` nicht erstellt werden.)
 ```sh
