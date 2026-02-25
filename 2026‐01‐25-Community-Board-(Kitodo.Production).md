@@ -1,4 +1,4 @@
-**TeilnehmerInnen:** Anja Piller, Christoph Bartmann, André Hohmann, Nils Reichert, Armin Möller
+**TeilnehmerInnen:** Anja Piller, Christoph Bartmann, André Hohmann, Nils Reichert, Armin Möller, Matthias Kissler
 
 # TOP1 Suche in Kitodo.Production
 Nach ausführlichem Diskurs zu den aktuellen Suchfeatures in Kitodo.Production Version 3 ist als Zielrichtung für die Weiterentwicklung folgendes festzuhalten:
