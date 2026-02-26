@@ -1,3 +1,6 @@
+> [!Note]
+> Verfügbar ab Kitodo.Production [3.2](https://github.com/kitodo/kitodo-production/releases/tag/kitodo-production-3.2)
+
 ## Übersicht der Tastenkombinationen
 Für folgende Aktionen können Tastaturkürzel definiert werden:
 * **Detailansicht anzeigen**: Es wird von der Strukturierten Ansicht zur Detailansicht gewechselt.
