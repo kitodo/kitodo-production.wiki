@@ -1,3 +1,6 @@
+> [!Note]
+> Verfügbar ab Kitodo.Production [3.9.0](https://github.com/kitodo/kitodo-production/releases/tag/kitodo-production-3.9.0)
+
 # Allgemeine Informationen
 
 Es ist aufgefallen, dass abweichende interne Referenz-Informationen (Dateien, Strukturelemente, Metadaten) für die Erzeugung der Excel-Dateien in der Datenbank und im Suchindex gespeichert werden. Die Informationen im Suchindex sind derzeit korrekt und werden für die Erzeugung der Excel-Liste angewendet. 
