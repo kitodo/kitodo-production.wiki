@@ -1,3 +1,6 @@
+> [!Note]
+> Verfügbar ab Kitodo.Production [3.4.3](https://github.com/kitodo/kitodo-production/releases/tag/kitodo-production-3.4.3)
+
 ## Allgemeines
 
 Es ist in Kitodo.Production 3.x möglich, die Anzeige des Strukturbaums anzupassen, in dem auf das Symbol mit den drei Punkten rechts oberhalb des Strukturbaums geklickt wird. Es stehen folgende Möglichkeiten zur Verfügung: 
