@@ -12,5 +12,5 @@ Nach ausführlichem Diskurs zu den aktuellen Suchfeatures in Kitodo.Production V
 * Eine Vereinheitlichung mit den aktuellen in Teilen spezifischen Filtermöglichkeiten bei den Aufgaben wird in einem zweiten Schritt analysiert.
 
 # Top2 Nächstes Treffen
-2026-02-02 - 13.30 - 15.00 - idealerweise schon zusammen mit Thomas Low
+2026-03-02 - 13.30 - 15.00 - idealerweise schon zusammen mit Thomas Low
 
