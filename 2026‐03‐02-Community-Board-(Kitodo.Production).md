@@ -1,4 +1,4 @@
-**Teilnehmende**: André Hohmann (P), Anja Piller, Armin Möller, Christoph Bartmann, Kerstin Wendt, Lole Westedt, Matthias Kissler, Nils Reichert, Thomas Low (Gast)
+**Teilnehmende**: André Hohmann (P), Anja Piller, Armin Möller, Christoph Bartmann, Kerstin Wendt (M), Lole Westedt, Matthias Kissler, Nils Reichert, Thomas Low (Gast)
 
 # TOP 1 Auswertung Einschätzung Thomas Low
 **Vorstellung der Ergebnisse der Einschätzung von Thomas Low bezüglich der Umsetzung der Suche in Kitodo.Production durch Datenbanksuche oder Suchmaschine.**
