@@ -3,6 +3,7 @@
 # TOP 1 Aktuelles (in GitHub)
 - [Actions from dropdown are executed for all processes instead of selected ones #6925](https://github.com/kitodo/kitodo-production/issues/6925)
   - Fachliche Abstimmung notwendig?
+- Vereinfachung der Struktur von Zeitungsvorgängen möglich und sinnvoll? (https://github.com/kitodo/kitodo-production/issues/4362#issuecomment-4075640603)
 - kurzer Bericht zum Austausch mit der UB Bielefeld, die in einem Testlauf mit Kinderbüchern ganz direkt ChatGPT beauftragen, Digitalisate für den Metadateneditor zu strukturieren
 
 # TOP 2 Development Fund
