@@ -1,4 +1,4 @@
-**Teilnehmende**: André Hohmann (M), Anja Piller (P), Armin Möller, Christoph Bartmann, Kerstin Wendt, Lole Westedt, Matthias Kissler, Nils Reichert, Thomas Low (Gast)
+**Teilnehmende**: André Hohmann (M), Anja Piller (P), Armin Möller, Christoph Bartmann, Kerstin Wendt, Lole Westedt, Matthias Kissler, Nils Reichert
 
 # TOP 1 Aktuelles in GitHub
 - [Actions from dropdown are executed for all processes instead of selected ones #6925](https://github.com/kitodo/kitodo-production/issues/6925)
