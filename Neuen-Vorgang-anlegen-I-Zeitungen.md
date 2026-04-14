@@ -44,7 +44,7 @@ Jetzt kann der korrekte Block ausgewählt werden und über das linke Symbol ![](
 Jetzt können die Tage ausgewählt werden, an denen eine Ausgabe der Zeitung erschienen ist und die auch in Kitodo.Production angelegt werden sollen. Unregelmäßigkeiten können durch An- und Abwählen der roten Punkte, bzw. roten Kreise ausgeglichen werden. Mit *Weiter* wird das nächste Fenster geöffnet.
 
 
- 
+ ### Granularität
 
 ![](images/Anlegen_Vorgang_Zeitung_10.jpg)
 
