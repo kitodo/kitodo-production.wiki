@@ -6,6 +6,7 @@
 - Vereinfachung der Struktur von Zeitungsvorgängen möglich und sinnvoll? (https://github.com/kitodo/kitodo-production/issues/4362#issuecomment-4075640603)
 - kurzer Bericht zum Austausch mit der UB Bielefeld, die in einem Testlauf mit Kinderbüchern ganz direkt ChatGPT beauftragen, Digitalisate für den Metadateneditor zu strukturieren
 - [Former post form values are now get values #6963](https://github.com/kitodo/kitodo-production/discussions/6963) - Wollen/Können wir uns dazu äußern und eine Einschätzung formulieren, um die Entwickler/Administratoren zu unterstützen? 
+- Beitrag auf der Mitgliederversammlung?
 
 # TOP 2 Development Fund
 - [Issues](https://github.com/kitodo/kitodo-production/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22development%20fund%202026%22)
