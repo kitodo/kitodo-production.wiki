@@ -99,6 +99,8 @@ Metadateneditor Allgemein
 
 [Metadaten eintragen](https://github.com/kitodo/kitodo-production/wiki/Metadaten-eintragen)
 
+[Metadaten aktualisieren](https://github.com/kitodo/kitodo-production/wiki/Metadaten-aktualisieren)
+
 
 <!--[OCR](https://github.com/kitodo/kitodo-production/wiki/OCR_3x)-->
 
