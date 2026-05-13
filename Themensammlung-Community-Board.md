@@ -8,33 +8,37 @@ _Hier werden alle größeren Themen jenseits von Fehlern/konkreten Issues gesamm
 
 ***
 
-* **Bearbeitung von Zeitungen in Kitodo 3** Verbesserung von Funktionalität und Usability / offene Punkte _verstärktes Interesse bei: ULB Halle, SUB Hamburg, SLUB Dresden_
+* ZURÜCKGESTELLT **Bearbeitung von Zeitungen in Kitodo 3** Verbesserung von Funktionalität und Usability / offene Punkte _verstärktes Interesse bei: ULB Halle, SUB Hamburg, SLUB Dresden_
+  * 13.05.2026: Teilweise ist das eher eine Dokumentation-Lücke. 
+  * 13.05.2026: Ermittlung der Funktionslücken in Kleingruppe notwendig. 
 
 ***
-
-* **Workflow-Verzweigungen** Ermöglichen von paralleler Abarbeitung von Prozessschritten _verstärktes Interesse bei: Hessisches Landesarchiv_
+* ZURÜCKGESTELLT **Workflow-Verzweigungen** Ermöglichen von paralleler Abarbeitung von Prozessschritten _verstärktes Interesse bei: Hessisches Landesarchiv_
+  * 13.05.2026: Workarounds (Vereinfachung Workflows, Auslagern, ...) werden angewendet. 
 
 ***
-
 * BEARBEITET **Active-MQ** Ansteuerung von außen für Kitodo Funktionen im Massenbetrieb (in K2 vorhanden) - Konkretisierung beim Barcamp 2023 für das **Anlegen von Vorgängen über ActiveMQ** - dokumentiert im [Issue #4837](https://github.com/kitodo/kitodo-production/issues/4837)  _verstärktes Interesse bei: Hessisches Landesarchiv, USB Köln, UB LMU_
 
 ***
-
-* **Kitodo.Production als Repository/Datenhaltung in Kitodo.Production**  _verstärktes Interesse bei: Hessisches Landesarchiv_
+* ZURÜCKGESTELLT **Kitodo.Production als Repository/Datenhaltung in Kitodo.Production**  _verstärktes Interesse bei: Hessisches Landesarchiv_
 Vorstellung der Datenflüsse in den Einrichtungen, die Kitodo.Production anwenden. 
+  * 13.05.2026: Das ist eher ein Diskussions-Thema. Gegebenenfalls interessant für ein Praxis-Treffen. 
 
 ***
-* **Entwicklung von noch fehlenden K2-Funktionen für Kitodo.Production 3** Zusammentragen und gemeinsam bewerten _verstärktes Interesse bei: Stabi Berlin, SLUB Dresden, ULB Halle_
+* ZURÜCKGESTELLT **Entwicklung von noch fehlenden K2-Funktionen für Kitodo.Production 3** Zusammentragen und gemeinsam bewerten _verstärktes Interesse bei: Stabi Berlin, SLUB Dresden, ULB Halle_
+  * 13.05.2026: Ermittlung der Funktionen notwendig. Kontaktaufnahme möglich mit Matthias Ronge, weil er einige Funktionen in "Wünsch Dir was" ermittelt hat. 
+  * 13.05.2026: Beispiel: Bearbeitung (Hinzufügen, Löschen, ... von Aufgaben) war möglich. 
 
 ***
 * IN BEARBEITUNG **Verbesserung der Such- und Filtermöglichkeiten** gemeinsame Analyse der Fehler und offenen Punkte auf Basis dieses [Tickets](https://github.com/kitodo/kitodo-production/issues/5020) und der von Matthias Ronge angeregten [Diskussion](https://github.com/kitodo/kitodo-production/discussions/5836) zum **unterschiedlichen Verhalten der beiden Suchfelder** _verstärktes Interesse bei: SLUB Dresden_
+  * 13.05.2026: [#6952](https://github.com/kitodo/kitodo-production/issues/6952)
 
 ***
-*  **Hierarchischer Massenimport von Archiv-Metadaten** auf Basis eines [Vorschlages](https://github.com/kitodo/kitodo-production/discussions/5829) von Arved Solth
+* BEARBEITET **Hierarchischer Massenimport von Archiv-Metadaten** auf Basis eines [Vorschlages](https://github.com/kitodo/kitodo-production/discussions/5829) von Arved Solth
 
 ***
 * BEARBEITET **Verbesserung des Metadateneditors für zügiges Arbeiten** - Fortsetzung der Reflektionen vom Barcamp 2023
 
 ***
-* **Vorbereitung der Metadaten in Kitodo.Production für eine technische Durchsetzung von konkreten Zugriffsbeschränkungen** / Begleitung eines evtl. DFG-Vorhabens
+* IN BEARBEITUNG **Vorbereitung der Metadaten in Kitodo.Production für eine technische Durchsetzung von konkreten Zugriffsbeschränkungen** / Begleitung eines evtl. DFG-Vorhabens
 Siehe: [Barcamp: Rechtemanagement und Rechtebeschreibung](https://github.com/kitodo/kitodo-production/discussions/5840)
