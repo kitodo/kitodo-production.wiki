@@ -66,7 +66,7 @@ flowchart LR
     Projekte --> Benutzer(<a href='https://github.com/kitodo/kitodo-production/wiki/Benutzer-3.x'>Benutzer</a>)
 
 ```
-
+<!-- 
 # Offene Themen
 
 - Importkonfiguration 
@@ -82,7 +82,7 @@ flowchart LR
 -- Strukturelemente
 -- use-Attribute
 -- Metadaten
-<!-- Anja -->
+Anja
 
 - Produktionsvorlage
 -- Workflow
@@ -115,4 +115,5 @@ flowchart LR
 
 [KitodoScript](https://github.com/kitodo/kitodo-production/wiki/KitodoScript_3x)
 
-[Scriptschritte](https://github.com/kitodo/kitodo-production/wiki/Metadaten-Skripte)-->
+[Scriptschritte](https://github.com/kitodo/kitodo-production/wiki/Metadaten-Skripte)
+-->
