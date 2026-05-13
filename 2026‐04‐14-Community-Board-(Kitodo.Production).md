@@ -26,7 +26,7 @@
   - Aktueller Stand, ...
 
 # Top 4 nächste Themen
-- API
+- API (REST-Schnittstelle)
 - KatalogReImport in Masse
 
 
