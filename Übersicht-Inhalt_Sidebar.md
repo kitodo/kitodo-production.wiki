@@ -28,8 +28,10 @@
 <!-- Alle Seiten löschen -->
 <!-- Das soll zukünftig in Diskussion beschrieben werden -->
 
-[Hinweise für Entwickler](https://github.com/kitodo/kitodo-production/wiki/Hinweise-f%C3%BCr-Entwickler)
+[[Hinweise für Entwickler]]
 <!-- Überarbeitung notwendig ; Abstimmung mit den Entwicklern notwendig ; Coding Guidelines sind hilfreich -->
+
+[[Hinweise für Systembibliothekare (Konfiguration)]]
 
 <!-- [effective webwork Dokumentation](https://github.com/kitodo/kitodo-production/wiki/effective-webwork-Dokumentation) -->
 <!-- Veraltete Informationen -->
