@@ -12,9 +12,9 @@ _Hier werden alle größeren Themen jenseits von Fehlern/konkreten Issues gesamm
 Siehe: [Barcamp: Rechtemanagement und Rechtebeschreibung](https://github.com/kitodo/kitodo-production/discussions/5840)
 
 ***
-* ZURÜCKGESTELLT **Bearbeitung von Zeitungen in Kitodo 3** Verbesserung von Funktionalität und Usability / offene Punkte _verstärktes Interesse bei: ULB Halle, SUB Hamburg, SLUB Dresden_
+* ZUR BEARBEITUNG VORGESEHEN **Bearbeitung von Zeitungen in Kitodo 3** Verbesserung von Funktionalität und Usability / offene Punkte _verstärktes Interesse bei: ULB Halle, SUB Hamburg, SLUB Dresden_
   * 13.05.2026: Teilweise ist das eher eine Dokumentation-Lücke. 
-  * 13.05.2026: Ermittlung der Funktionslücken in Kleingruppe notwendig. 
+  * 13.05.2026: Ermittlung der Funktionslücken in Kleingruppe (Christoph, André, Kerstin, Anja, Michael Kubina, Armin) notwendig. 
 
 ***
 * ZURÜCKGESTELLT **Workflow-Verzweigungen** Ermöglichen von paralleler Abarbeitung von Prozessschritten _verstärktes Interesse bei: Hessisches Landesarchiv_
