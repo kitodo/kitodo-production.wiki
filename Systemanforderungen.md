@@ -58,9 +58,9 @@ _Minimal-Anforderungen, bei größeren Datenmengen (> 5.000 Vorgänge) sind mehr
 
 </details>
 
-<details>
+<details open>
 
-<summary><b>main branch</b></summary>
+<summary><b>Version 4.0.x</b></summary>
 
 - Oracle Java / OpenJDK Version 21
 - Apache Tomcat Version 10
