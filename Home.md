@@ -31,7 +31,7 @@
 [Hinweise für Entwickler](https://github.com/kitodo/kitodo-production/wiki/Hinweise-f%C3%BCr-Entwickler)
 <!-- Überarbeitung notwendig ; Abstimmung mit den Entwicklern notwendig ; Coding Guidelines sind hilfreich -->
 
-[[Hinweise für Systembibliothekare (Konfiguration)]]
+[[Hinweise für SystembibliothekarInnen (Konfiguration)]]
 
 <!-- [effective webwork Dokumentation](https://github.com/kitodo/kitodo-production/wiki/effective-webwork-Dokumentation) -->
 <!-- Veraltete Informationen -->
