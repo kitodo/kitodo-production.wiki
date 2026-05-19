@@ -847,6 +847,7 @@ Zu guter Letzt können auch Bearbeitungseinstellungen für einzelne Metadatensch
 * `excluded`: Der Metadatenschlüssel wird nicht angezeigt, auch wenn er einen Wert hat. Dadurch können Metadateneinträge vor dem Bearbeiter ausgeblendet werden.
 * `filterable`: Diese Einstellung funktioniert nur im Zusammenhang mit Metadatenschlüsseln, die mehrere Optionen haben und über eine Einfach- oder Mehrfachauswahl ausgewählt werden können. Wenn die Filterung eingeschaltet ist, dann wird über der Auswahl ein Filter angezeigt, um die auszuwählenden Einträge zu filtern. Die Filterung vergleicht dazu das jeweilige Label der Option mit dem eingegebenen Filtertext und zeigt danach nur noch die Optionen an, welche mit dem Filtertext beginnen. Groß- und Kleinschreibung spielt dabei keine Rolle. Standardmäßig ist diese Option deaktiviert und muss explizit aktiviert werden.
 * `multiline`: Dadurch wird das Eingabefeld vergrößert. Für einige Metadateneinträge ist viel Text erforderlich, beispielsweise Abstracts. Bei Auswahlfeldern wird anstelle einer Dropdown-Auswahl eine Listenauswahl angezeigt.
+* `reimport`: Legt fest, ob der Metatadatenwert bei einem Metadatenreimport aktualisiert (`replace`), ein bestehender Wert beibehalten (`keep`) oder der neue Wert bei einem wiederholbaren Feld zusätzlich importiert (`add`) wird. Ohne Angabe werden bestehende Werte aktualisiert.
 
 Die Bearbeitungseinstellungen werden in einem dritten Hauptteil des Regelsatzes, `<editing>`, definiert:
 
@@ -862,11 +863,11 @@ Die Bearbeitungseinstellungen werden in einem dritten Hauptteil des Regelsatzes,
     </correlation>
 
     <editing>
-        <setting key="title" alwaysShowing="true"/>
-        <setting key="origCatalogId" editable="false"/>
-        <setting key="origImportXmlData" excluded="true"/>
-        <setting key="abstract" multiline="true"/>
-        <setting key="digitalCollection" filterable="true"/>
+        <setting key="title" alwaysShowing="true" reimport="replace"/>
+        <setting key="origCatalogId" editable="false" reimport="keep"/>
+        <setting key="origImportXmlData" excluded="true" reimport="keep"/>
+        <setting key="abstract" multiline="true"/> <!-- wird o. A. bei einem Reimport ersetzt -->
+        <setting key="digitalCollection" filterable="true" reimport="add"/>
     </editing>
 </ruleset>
 ```
