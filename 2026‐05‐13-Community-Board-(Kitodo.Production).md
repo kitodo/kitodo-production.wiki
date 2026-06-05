@@ -12,6 +12,9 @@
 - API (ReST-Schnittstelle)?
 - KatalogReImport in Masse - Vorbereitung eines Community Treffens?
 - Verbesserung des Zeitungsfeature
+- Anregungen von André und Lole: 
+    [Display more meta information for child processes in the parent process](https://github.com/kitodo/kitodo-production/issues/7006)
+    [TYP, LABEL und ORDERLABEL in Überordnung speichern](https://github.com/kitodo/kitodo-production/discussions/6184)
 
 
 # Nächstes Treffen
