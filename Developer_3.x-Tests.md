@@ -60,3 +60,23 @@ After that the [Maven Failsafe Plugin](https://maven.apache.org/surefire/maven-f
 `[INFO] Listening for transport dt_socket at address: 5005`
 
 Once your debugger is connected, the execution will continue. Please do not forget to set the breakpoint beforehand. :wink:
+
+## Execution single Selenium based tests
+
+Precondition: Running Selenium based tests through maven (`mvn verify -Pselenium`) are working.
+
+Running a single Selenium based test class can be executed in this way
+
+```
+mvn verify -Pselenium -pl Kitodo -Dit.test=ListingQueryParameterST 
+```
+
+The command above will run the `ListingQueryParameterST` Selenium based test class as an integration test (`-Dit.test`) inside the `Kitodo` module (`-pl`) with an activated Selenium profile (`-Pselenium`) in the Maven `verify` phase.
+
+Running a single test from a whole Selenium based class is even possible
+
+```
+mvn verify -Pselenium -pl Kitodo -Dit.test=ListingQueryParameterST#listTasksFromUrlParametersTest
+```
+
+With the additional `#<method name>` - in this case `listTasksFromUrlParametersTest` you are only run this particular test.
