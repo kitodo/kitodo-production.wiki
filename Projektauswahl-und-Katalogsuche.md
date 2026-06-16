@@ -25,6 +25,14 @@ Für jede Import-Konfiguration kann einer der folgenden drei Konfigurationstypen
 - `Dateiupload`: hierbei handelt es sich um Katalogkonfigurationen, bei denen Metadaten nicht durch das Abfragen von Suchschnittstellen, sondern über vom lokalen Rechner hochgeladene XML-Dateien importiert werden. Dies entspricht `<catalogue>`-Einträgen in der `kitodo_opac.xml` _mit_ `<fileUpload>true</fileUpload>`
 - `Vorlagenvorgang`: Import-Konfigurationen von diesem Typ erlauben es dem Benutzer, einen bestehenden Vorgang als Vorlage zur Übernahme von Metadaten für das Anlegen neuer Vorgänge festzulegen
 
+### XML-Validierung
+
+Ab Kitodo.Production 4.0 werden die XML-Daten, die bei einer Katalogabfrage von der entsprechenden Suchschnittstelle zurückgeliefert werden, gegen ihre entsprechenden Schema-Definitionen validiert. Tritt bei der Validierung ein Fehler auf, wird der Metadatenimport abgebrochen und eine entsprechende Fehlermeldung angezeigt. 
+
+Da Kitodo-Nutzende im Normalfall keine Kontrolle über die Beschaffenheit der importierten XML-Daten, besteht in der Regel keine Möglichkeit, die Ursache für potentielle Validierungsfehler im abgefragten Katalog oder einer anderen externen Quelle selbst zu beheben. Um eine Verwendung der Daten in einem solchen Fall nicht zu verhindern, besteht für solche Fälle die Möglichkeit, die XML-Validierung in der dazugehörigen Importkonfiguration zu deaktivieren. Dies wird über einen Schalter in der Bearbeitungsmaske von Importkonfigurationen kontrolliert:
+
+<img width="1499" height="auto" alt="Bildschirmfoto 2026-06-16 um 10 34 12" src="https://github.com/user-attachments/assets/ddbfd976-d457-4366-9085-8cd12eada6d6" />
+
 ### Suchfelder
 
 Import-Konfigurationen vom Typ `Katalogsuche` benötigen Suchfelder, die bei der Anfrage an die Suchschnittstelle verwendet werden. Diese können über die Liste "Suchfelder" hinzugefügt werden.
