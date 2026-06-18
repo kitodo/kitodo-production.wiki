@@ -277,7 +277,7 @@ Erläuterung: Importiert Vorgänge, die nur als Vorgangsverzeichnisse existieren
 - `errors` = (optional) Pfad zu einem Ordner, in den nicht importierbare Vorgänge kopiert werden sollen. In den Vorgangsordnern wird jeweils eine Textdatei erstellt, die angibt, warum der Import nicht möglich war.
 
 ### resaveMetadataFile
-Skriptname: *setImportConfiguration*
+Skriptname: *resaveMetadataFile*
 
 Script:  `action:resaveMetadataFile`
 
