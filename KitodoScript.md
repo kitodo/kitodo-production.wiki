@@ -275,3 +275,17 @@ Erläuterung: Importiert Vorgänge, die nur als Vorgangsverzeichnisse existieren
 - `project` = Nummer des Projektes, in dem die Vorgänge erstellt werden sollen
 - `template` = Nummer der Produktionsvorlage, auf Basis derer die Vorgänge erstellt werden sollen
 - `errors` = (optional) Pfad zu einem Ordner, in den nicht importierbare Vorgänge kopiert werden sollen. In den Vorgangsordnern wird jeweils eine Textdatei erstellt, die angibt, warum der Import nicht möglich war.
+
+### resaveMetadataFile
+Skriptname: *setImportConfiguration*
+
+Script:  `action:resaveMetadataFile`
+
+Erläuterung: Speichert die Metadaten-Datei der ausgewählten Vorgänge erneut ab. Wurde entwickelt, um fehlerhafte METS-Strukturen von Vorgängen zu korrigieren, die mit Kitodo-Versionen < 4.x erstellt wurden.
+
+### setImportConfiguration
+Skriptname: *setImportConfiguration*
+
+Script:  `action:setImportConfiguration id:#id`
+
+Erläuterung: Setzt die Importkonfiguration der selektierten Vorgänge anhand der ID der Importkonfiguration.
