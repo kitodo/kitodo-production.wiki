@@ -77,12 +77,12 @@ Falls Sie diesen Schritt wiederholen wollen oder müssen, geben Sie dazu nachein
 
 ## 5. ElasticSearch installieren
 
-Beachten Sie, dass Sie ElasticSearch Version 7 oder OpenSearch (s. u.) installieren müssen. 
+Beachten Sie, dass Sie ElasticSearch Version 8 oder OpenSearch ab Version 2 (s. u.) installieren müssen. 
 
 ```sh
 export JAVA_HOME=/usr/lib/jvm/default-java
 wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -
-sudo add-apt-repository "deb https://artifacts.elastic.co/packages/7.x/apt stable main"
+sudo add-apt-repository "deb https://artifacts.elastic.co/packages/8.x/apt stable main"
 sudo apt-get update
 sudo apt-get install elasticsearch
 sudo systemctl enable elasticsearch
@@ -275,7 +275,7 @@ User_Alias TOMCAT_USER = tomcat
 
 Cmnd_Alias CHOWN_METADATA = /bin/chown -R * /usr/local/kitodo/metadata/*
 Cmnd_Alias CHOWN_USERS = /bin/chown * /usr/local/kitodo/users/*
-Cmnd_Alias CHGRP_USERS = /bin/chgrp tomcat9 /usr/local/kitodo/users/*
+Cmnd_Alias CHGRP_USERS = /bin/chgrp tomcat /usr/local/kitodo/users/*
 
 TOMCAT_USER ALL=NOPASSWD: CHOWN_METADATA, CHOWN_USERS, CHGRP_USERS
 ```
@@ -302,7 +302,7 @@ Starten Sie danach den Tomcat neu:
 
 Installieren Sie die Webanwendung:
 
-    sudo cp kitodo-4.0.0.war /var/lib/tomcat9/webapps/kitodo##4.0.0.war
+    sudo cp kitodo-4.0.0.war /var/lib/tomcat10/webapps/kitodo##4.0.0.war
 
 ## 12. Logrotation konfigurieren
 
