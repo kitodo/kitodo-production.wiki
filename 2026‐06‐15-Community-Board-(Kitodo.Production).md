@@ -26,7 +26,7 @@ Massenupdate Katalog
 * Anregungen von André und Lole: [Display more meta information for child processes in the parent process](https://github.com/kitodo/kitodo-production/issues/7006) [TYP, LABEL und ORDERLABEL in Überordnung speichern](https://github.com/kitodo/kitodo-production/discussions/6184)
 
 
-# Nächstes Treffen
+# Nächstes Treffen 20.7.26
 
 * Protokoll:
-* Moderation und Protokollentwurf: 
+* Moderation und Protokollentwurf: Anja
