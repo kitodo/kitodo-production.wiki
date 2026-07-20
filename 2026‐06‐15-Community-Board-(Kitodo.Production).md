@@ -2,14 +2,18 @@ Teilnehmende:
 
 
 # TOP 1 Aktuelles
+REST-API
 * API-Diskurs -u.a. mit Arved - [Issue für den Entwicklungsfonds 2026](https://github.com/kitodo/kitodo-production/issues/6954)
 * Code vom Schweizer Bundesarchiv liegt vor- aber wahrscheinlich speziellere Anforderungen als üblich
 * wichtig: technishe und inhaltliche Fragen vorher klären: Was genau soll die REST-API dürfen, wofür soll sie eingestezt werden
 * Nutzung der REST-API soll ein zusätzliches Recht werden, so dass eine Kombination aus Rechten nötig ist um die REST-API anzusprechen und die Anfragen abzuarbeiten
-* HinweisAnlegen von Vorgängen über unterschiedliche Wege (Katalog, Excel, csv...) möglich. Ist es evtl nötig diese Wege zu beschränken für einen ersten Aufschlag? Sollen angelegte Vorgänge gegen den Regelsatz validiert werden? 
+* HinweisAnlegen von Vorgängen über unterschiedliche Wege (Katalog, Excel, csv...) möglich. Ist es evtl nötig diese Wege zu beschränken für einen ersten Aufschlag? Sollen angelegte Vorgänge gegen den Regelsatz validiert werden? Ergebnis: Katalogimport als 1. Stufe danach Ausbau
 * Active MQ als Vorlage- hier schon eine Probleme durchdacht und gelöst
 * Metadaten ändern/hinzufügen - analog zum Kitodo-Skript, nicht für Gruppen geeignet
 * Überführen der Funktion der Kitodo-Skripte in die REST-API- gleiche Funktion, unterschiedliche Ansprache
+* Metadatenupdate aus Katalog über REST-API bzw. Kitodo-Skripte? 
+Ergebnis: SB-PK Spezifizeirung der Anforderungen/gepnaten Einsätze- Rücksprache mit Christoph
+Evtl. Ranking für versch. Funktionen nötig?  
 
 
 
