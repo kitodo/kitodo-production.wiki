@@ -6,5 +6,5 @@
 * Tiffwriter.conf-Datei (https://github.com/kitodo/kitodo-production/issues/7099#issuecomment-4855797158)
 
 # Nächstes Treffen
-* Protokoll: 
+* Protokoll: Christoph
 * Moderation und Protokollentwurf: Armin
