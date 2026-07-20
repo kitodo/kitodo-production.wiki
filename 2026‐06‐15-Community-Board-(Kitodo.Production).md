@@ -6,8 +6,13 @@ Teilnehmende:
 * Code vom Schweizer Bundesarchiv liegt vor- aber wahrscheinlich speziellere Anforderungen als üblich
 * wichtig: technishe und inhaltliche Fragen vorher klären: Was genau soll die REST-API dürfen, wofür soll sie eingestezt werden
 * Nutzung der REST-API soll ein zusätzliches Recht werden, so dass eine Kombination aus Rechten nötig ist um die REST-API anzusprechen und die Anfragen abzuarbeiten
-* HinweisAnlegen von Vorgängen über unterschiedliche Wege (Katalog, Excel, csv...) möglich. Ist es evtl nötig diese Wege zu beschränken für einen ersten AUfschlag? Sollen angelegte Vorgänge gegen den Regelsatz validiert werden? 
-* Vielleicht soll
+* HinweisAnlegen von Vorgängen über unterschiedliche Wege (Katalog, Excel, csv...) möglich. Ist es evtl nötig diese Wege zu beschränken für einen ersten Aufschlag? Sollen angelegte Vorgänge gegen den Regelsatz validiert werden? 
+* Active MQ als Vorlage- hier schon eine Probleme durchdacht und gelöst
+* Metadaten ändern/hinzufügen - analog zum Kitodo-Skript, nicht für Gruppen geeignet
+* Überführen der Funktion der Kitodo-Skripte in die REST-API- gleiche Funktion, unterschiedliche Ansprache
+
+
+
 
 * Treffen der Untergruppe zum Zeitungsthema am 27.05. -  [Ergebniszusammenfassung von Christoph Bartmann:](https://github.com/kitodo/kitodo-production/discussions/7037#discussioncomment-17077305)
 * Diskurs auf der Mitgliederversammlung zu einem Community Board für Kitodo.Presentation
