@@ -1,4 +1,4 @@
-Teilnehmende:André Hohmann (M), Anja Piller (P), Armin Möller, Christoph Bartmann , Kerstin Wendt, Lole Westedt, Matthias Kissler
+Teilnehmende: André Hohmann (M), Anja Piller (P), Armin Möller, Christoph Bartmann , Kerstin Wendt, Lole Westedt, Matthias Kissler
 
 
 # TOP 1 Aktuelles
