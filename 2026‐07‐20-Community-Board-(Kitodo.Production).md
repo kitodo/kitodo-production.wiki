@@ -14,6 +14,6 @@
 - Umfrage der Nutzung nochmal über Mailingliste, und dann Entfernung mit Releasemanagement diskutieren
 ## Multispektral Aufnahmen wie mit Kitodo 
 - Andre meldet sich
-## Nächster Termin folgt
+## Nächster Termin am 10.08.2026
 - Protokoll: Christoph
 - Moderation und Tagesordnung: Armin
