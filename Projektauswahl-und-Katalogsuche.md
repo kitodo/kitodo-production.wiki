@@ -29,7 +29,7 @@ Für jede Import-Konfiguration kann einer der folgenden drei Konfigurationstypen
 
 Ab Kitodo.Production 4.0 werden die XML-Daten, die bei einer Katalogabfrage von der entsprechenden Suchschnittstelle zurückgeliefert werden, gegen ihre entsprechenden Schema-Definitionen validiert. Tritt bei der Validierung ein Fehler auf, wird der Metadatenimport abgebrochen und eine entsprechende Fehlermeldung angezeigt. 
 
-Da Kitodo-Nutzende im Normalfall keine Kontrolle über die Beschaffenheit der importierten XML-Daten, besteht in der Regel keine Möglichkeit, die Ursache für potentielle Validierungsfehler im abgefragten Katalog oder einer anderen externen Quelle selbst zu beheben. Um eine Verwendung der Daten in einem solchen Fall nicht zu verhindern, besteht für solche Fälle die Möglichkeit, die XML-Validierung in der dazugehörigen Importkonfiguration zu deaktivieren. Dies wird über einen Schalter in der Bearbeitungsmaske von Importkonfigurationen kontrolliert:
+Da Kitodo-Nutzende im Normalfall keine Kontrolle über die Beschaffenheit der importierten XML-Daten haben, besteht in der Regel keine Möglichkeit, die Ursache für potentielle Validierungsfehler im abgefragten Katalog oder einer anderen externen Quelle selbst zu beheben. Um eine Verwendung der Daten in einem solchen Fall trotzdem zu ermöglichen, besteht für solche Fälle die Option, die XML-Validierung in der dazugehörigen Importkonfiguration zu deaktivieren. Dies wird über einen Schalter in der Bearbeitungsmaske von Importkonfigurationen kontrolliert:
 
 <img width="1499" height="auto" alt="Bildschirmfoto 2026-06-16 um 10 34 12" src="https://github.com/user-attachments/assets/ddbfd976-d457-4366-9085-8cd12eada6d6" />
 
