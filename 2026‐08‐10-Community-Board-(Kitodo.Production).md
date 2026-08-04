@@ -6,6 +6,8 @@
 ## Rest-Api
 
 ## Verschiedenes
+- Anfrage an Community Board:
+  - Rename blacklist to denylist: https://github.com/kitodo/kitodo-production/pull/7149#issuecomment-5180212318
 
 ## Nächstes Treffen
 - Moderation Christoph
