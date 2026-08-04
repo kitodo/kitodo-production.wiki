@@ -80,11 +80,10 @@ Falls Sie diesen Schritt wiederholen wollen oder müssen, geben Sie dazu nachein
 Beachten Sie, dass Sie ElasticSearch Version 8 oder OpenSearch ab Version 2 (s. u.) installieren müssen. 
 
 ```sh
-export JAVA_HOME=/usr/lib/jvm/default-java
-wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -
-sudo add-apt-repository "deb https://artifacts.elastic.co/packages/8.x/apt stable main"
-sudo apt-get update
-sudo apt-get install elasticsearch
+wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-8.12.2-amd64.deb
+wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-8.12.2-amd64.deb.sha512
+shasum -a 512 -c elasticsearch-8.12.2-amd64.deb.sha512 
+sudo dpkg -i elasticsearch-8.12.2-amd64.deb
 sudo systemctl enable elasticsearch
 sudo systemctl start elasticsearch
 ```
