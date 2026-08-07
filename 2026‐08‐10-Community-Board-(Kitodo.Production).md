@@ -6,6 +6,7 @@
 ## Rest-Api
 
 ## Verschiedenes
+- https://github.com/kitodo/kitodo-production/issues/7165 "Alle Treffer": Skripte werden nicht ausgeführt, sobald auch nur ein Treffer aus der Liste abgewählt wird
 - Stand Tiffwriter.conf-Datei
 - Anfragen an Community Board:
   - Rename blacklist to denylist: https://github.com/kitodo/kitodo-production/pull/7149#issuecomment-5180212318
