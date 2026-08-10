@@ -1,7 +1,7 @@
 **Teilnehmende**: André Hohmann, Anja Piller , Armin Möller (M), Christoph Bartmann (P), Kerstin Wendt , Lole Westedt , Matthias Kissler, Nils Reichert
 
 ## Doku-Vorschlag Daniel Opitz
-- TN Opitz an Community Board vrsl. im September
+- TN Opitz und Arved Solth an Community Board vrsl. im September um Votschlag für eine HTML-Version der Github-Doku zu diskutieren. (Technische Machbarkeit und Governance)
 
 ## Rest-Api 
 https://github.com/kitodo/kitodo-production/issues/6954
