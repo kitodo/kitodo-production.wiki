@@ -4,6 +4,7 @@
 - TN Opitz an Community Board vrsl. im September
 
 ## Rest-Api
+- Besprechung mit Arved.
 
 ## Verschiedenes
 - https://github.com/kitodo/kitodo-production/issues/7165 "Alle Treffer": Skripte werden nicht ausgeführt, sobald auch nur ein Treffer aus der Liste abgewählt wird
