@@ -12,6 +12,7 @@
 - Anfragen an Community Board:
   - Rename blacklist to denylist: https://github.com/kitodo/kitodo-production/pull/7149#issuecomment-5180212318
   - Deactivating the option to set the ruleset of a process: https://github.com/kitodo/kitodo-production/issues/4941#issuecomment-5191869224
+(Warnung notwendig)
 
 ## Nächstes Treffen
 - Moderation Christoph
