@@ -17,6 +17,8 @@ https://github.com/kitodo/kitodo-production/issues/6954
 -> Das Community Board unterstützt die Umbenennung.
   - Deactivating the option to set the ruleset of a process: https://github.com/kitodo/kitodo-production/issues/4941#issuecomment-5191869224
 (Warnung notwendig, wenn sich die Einstellungen widersprechen. Soll aber weiter zugelassen werden)
+-> Das Community-Board identifiziert Szenarien, in denen eine Änderung des Rulesets eines Vorgangs notwendig ist. (U.a. bei der Migration von Altdaten). Dabei können im Ergebnis Eltern- und Kindvorgang ein unterschiedliches Ruleset referenzieren. 
+Das Board empfiehlt bei Änderung des Rulesets eines Kind- oder Elternvorgang die Vorgänge in der Hierarchie zu prüfen und bei abweichenden Ruleset-Einstellungen eine Warnung auszugeben. Eine Änderung des Rulesets sollte auch bei einer entsprechenden Warnung immer möglich sein. 
 
 ## Nächstes Treffen
 - Moderation Christoph
