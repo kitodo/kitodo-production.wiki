@@ -16,11 +16,11 @@ The Kitodo server administrator shall be in control which processors are being s
 
 ### Service processor skeleton sample
 ```
-package org.goobi.mq.processores;
+package org.kitodo.production.interfaces.activemq;
 
-import org.goobi.mq.*;
-import de.sub.goobi.config.ConfigCore;
-import de.sub.goobi.helper.enums.ReportLevel;
+import org.kitodo.production.interfaces.activemq.*;
+import org.kitodo.config.ConfigCore;
+import org.kitodo.production.enums.ReportLevel;
 
 public class MyServiceProcessor extends ActiveMQProcessor {
 
@@ -48,7 +48,7 @@ The web service infrastructure is providet by an Active MQ server (see http://ac
 
 The “activeMQ.hostURL” must be set in goobi_config.properties to point to this server. The “activeMQ.createNewProcess.queue” must be set to point to a queue of your choice where Kitodo.Production shall pick up orders to create new processes.
 
-Orders must be javax.jms.MapMessage objects with the following key-value-pairs provided:
+Orders must be jakarta.jms.MapMessage objects with the following key-value-pairs provided:
 ```
 String template
     name of the process template to use
@@ -79,7 +79,7 @@ To run this application, the following JARs from the ActiveMQ server’s /lib fo
 ### Main.java
 ```
 import java.util.*;
-import javax.jms.*;
+import jakarta.jms.*;
 import org.apache.activemq.ActiveMQConnectionFactory;
 
 public class Main {
@@ -147,7 +147,7 @@ For simplified use of ActiveMQ, a Docker image and a Java client are available h
 
 The `activeMQ.finaliseStep.queue` parameter must be commented out in `kitodo_config.properties` or added with value `KitodoProduction.FinalizeStep.Queue`.
 
-Message must be javax.jms.MapMessage objects with the following key-value-pairs provided:
+Message must be jakarta.jms.MapMessage objects with the following key-value-pairs provided:
 ```
 String id
     ID of the step to close (do not mix up with the process ID)
@@ -161,7 +161,7 @@ String message
 
 The `activeMQ.taskAction.queue` parameter must be commented out in `kitodo_config.properties` or added with value `KitodoProduction.TaskAction.Queue`.
 
-Message must be javax.jms.MapMessage objects with the following key-value-pairs provided:
+Message must be jakarta.jms.MapMessage objects with the following key-value-pairs provided:
 
 ```
 Integer id
