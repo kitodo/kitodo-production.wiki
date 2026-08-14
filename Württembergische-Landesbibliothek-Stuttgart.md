@@ -9,7 +9,7 @@ In der Anwenderdokumentation der Württembergischen Landesbibliothek Stuttgart (
 - Anzahl Vorgänge (August 2016): 8123
 - Präsentation: Kitodo.Presentation 2.0.0 seit September 2016 (zuvor Göttinger Präsentation mit DFG-Viewer bzw. Kitodo.Presentation seit April 2012)
 - URL der Digitalisierten Sammlungen: [http://digital.wlb-stuttgart.de](http://digital.wlb-stuttgart.de)
-- OAI-Schnittstelle: [http://digital.wlb-stuttgart.de/oai2](http://digital.wlb-stuttgart.de/oai2)
+- OAI-Schnittstelle: [https://digital.wlb-stuttgart.de/oai2?verb=Identify](https://digital.wlb-stuttgart.de/oai2?verb=Identify)
 
 ---
 
