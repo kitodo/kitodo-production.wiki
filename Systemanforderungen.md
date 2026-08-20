@@ -44,7 +44,7 @@ _Minimal-Anforderungen, bei größeren Datenmengen (> 5.000 Vorgänge) sind mehr
 </details>
 
 
-<details open>
+<details>
 <summary><b>Version 3.9.x</b></summary>
 
 - Oracle Java / OpenJDK Version 11
