@@ -285,7 +285,7 @@ TOMCAT_USER ALL=NOPASSWD: CHOWN_METADATA, CHOWN_USERS, CHGRP_USERS
 Passen Sie die Default-Einstellungen des Tomcat, `/etc/default/tomcat9` an:
 Ergänzen Sie die Zeile `JAVA_OPTS`, um dem Tomcat mehr Arbeitsspeicher (4G, davon 256m für den Programmcode) zu geben:
 
-    JAVA_OPTS="-Djava.awt.headless=true -XX:+UseConcMarkSweepGC -Xmx4G -XX:MaxPermSize=256m"
+    JAVA_OPTS="-Djava.awt.headless=true -XX:+UseG1GC -Xmx4G -XX:MaxPermSize=256m"
 
 Erstellen Sie die Datei `/etc/systemd/system/tomcat9.service.d/override.conf` mit folgendem Inhalt:
 
