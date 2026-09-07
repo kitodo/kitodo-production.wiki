@@ -1,4 +1,4 @@
-**Teilnehmende**: André Hohmann, Anja Piller , Armin Möller (M), Christoph Bartmann (P), Kerstin Wendt , Katharina Gart , Matthias Kissler, Nils Reichert
+**Teilnehmende**: André Hohmann, Anja Piller , Armin Möller (M), Christoph Bartmann (P), Katharina Gart , Matthias Kissler, Nils Reichert
 
 ## Doku-Vorschlag Daniel Opitz
 - TN Opitz und Arved Solth an Community Board vrsl. im September um Vorschlag für eine HTML-Version der Github-Doku zu diskutieren. (Technische Machbarkeit und Governance)
