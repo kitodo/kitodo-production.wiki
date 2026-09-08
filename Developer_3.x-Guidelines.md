@@ -23,4 +23,4 @@
 ## Branch Unterscheidung
 
 * **Branch main**: Hier findet die Haupt-Entwicklung inklusive neuer Features, Bugfixes, ... statt
-* **Branch X.Y.x**: Hier findet die Wartung einer Major-Minor Release Version statt. Bspw. in `3.9.x` die Wartung der Version 3.9.x Versionen
+* **Branch X.Y.x**: Hier findet die Wartung einer Major-Minor Release Version statt. Bspw. in `4.0.x` die Wartung und neue Releases der Version 4.0.x Versionen (bspw. 4.0.1, 4.0.2, ...)
