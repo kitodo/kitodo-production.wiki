@@ -44,9 +44,9 @@ If process() terminates without error, it is meant to have done its job successf
 
 Kitodo.Production is equipped with a web service interface to automatically create new processes based on a given template. This allows the digitization process to be initiated from outside the application, for example by assigning a new digital ID to a record in a library catalogue (or—at choice of the library—by duplicating a record and assigning a new digital ID to the duplicate) and then running a script.
 
-The web service infrastructure is providet by an Active MQ server (see http://activemq.apache.org/ for details) which needs to be downloaded and started. Without further configuration, it provides everything necessary on port 61616 of the machine in question.
+The web service infrastructure is provided by an Active MQ server (see http://activemq.apache.org/ for details) which needs to be downloaded and started. Without further configuration, it provides everything necessary on port 61616 of the machine in question.
 
-The “activeMQ.hostURL” must be set in goobi_config.properties to point to this server. The “activeMQ.createNewProcess.queue” must be set to point to a queue of your choice where Kitodo.Production shall pick up orders to create new processes.
+The `activeMQ.hostURL` must be set in `kitodo_config.properties` to point to this server. The `activeMQ.createNewProcess.queue` must be set to point to a queue of your choice where Kitodo.Production shall pick up orders to create new processes.
 
 Orders must be jakarta.jms.MapMessage objects with the following key-value-pairs provided:
 ```
