@@ -1,4 +1,4 @@
-**Teilnehmende**: André Hohmann, Anja Piller, Armin Möller, Christoph Bartmann (M), Katharina Gart , Kerstin Wendt (P), Matthias Kissler - Gast: Daniel Opitz
+**Teilnehmende**: André Hohmann, Anja Piller, Armin Möller, Christoph Bartmann (M), Katharina Gart , Kerstin Wendt (P), Lole Westedt (E), Matthias Kissler - Gast: Daniel Opitz
 
 ## Doku-Vorschlag Daniel Opitz
 * GitHub kein guter Ort für die Präsentation der Anwenderdokumentation vor allem wegen der engen Grenzen für Strukturierung der Themen und wegen der fehlenden gezielten Durchsuchbarkeit
