@@ -19,7 +19,7 @@
 * Dokuthemen mit Arved - Matthias versucht Einladung
 * Metadatenupdate
 * [Themensichtung allg.](https://github.com/kitodo/kitodo-production/wiki/Themensammlung-Community-Board)
-* Zeitungsthemen  - CB versucht sich an einem Issue auf Basis eines zurückliegenden Diskurses in kleiner Runde
+* Zeitungsthemen  - CB versucht sich an einem Issue auf Basis eines zurückliegenden Diskurses in kleiner Runde. (Die Anforderungen sind nun beim bereits existierenden Issue dokumentiert: https://github.com/kitodo/kitodo-production/issues/4362#issuecomment-5604936001) 
 * Verfeinerung der Idee zu einem nächsten Community-Treffen: Dokumentation / Version 4 - Erfahrungen
 
 ## Nächstes Treffen 05.10. 13.30 - 15.00
