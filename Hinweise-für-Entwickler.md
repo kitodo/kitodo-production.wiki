@@ -34,7 +34,7 @@
 
 Hier finden sich Informationen für Entwickler, die an der (Weiter-)Entwicklung von Kitodo.Production 3.x interessiert sind
 
-[API](https://github.com/kitodo/kitodo-production/wiki/Developer_3.x-API)
+[[Developer_3.x-API]]
 
 [Architecture](https://github.com/kitodo/kitodo-production/wiki/Developer_3.x-Architecture)
 
