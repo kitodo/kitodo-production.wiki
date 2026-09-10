@@ -36,9 +36,12 @@ Hier finden sich Informationen für Entwickler, die an der (Weiter-)Entwicklung 
 
 [[Developer_3.x-API]]
 
-[Architecture](https://github.com/kitodo/kitodo-production/wiki/Developer_3.x-Architecture)
+[[Developer_3.x-Architecture]]
 
-[Getting started](https://github.com/kitodo/kitodo-production/wiki/Developer_3.x-Getting-started)
+Developer_3.x-Getting-started
+
+* [[Developer_3.x Getting started Building]]
+* [[Developer_3.x Getting started MariaDB]]
 
 [Guidelines](https://github.com/kitodo/kitodo-production/wiki/Developer_3.x-Guidelines)
 
