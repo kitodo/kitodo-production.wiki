@@ -1,17 +1,17 @@
 # Allgemein
 
 * Arbeit in GIT nach dem [Forking Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow)
-* Einhaltung der [Coding Guidelines](https://www.kitodo.org/fileadmin/groups/kitodo/Dokumente/Kitodo-EntwicklerLeitfaden_2017-06.pdf)
-* zu entwickelnde Features sollten als Issue vor dem Pull-Request bekannt gemacht werden
+* Einhaltung der [Coding Guidelines](https://github.com/kitodo/coding-guidelines/blob/main/README.md)
+* Zu entwickelnde Features sollten als Issue vor dem Pull-Request bekannt gemacht werden
 * Fork Branch Hinweise:
  * Jeder Branch sollte in sich geschlossen sein und nur genau die Änderungen beinhalten, die nötig sind
  * können zum Bearbeiten eines Features entweder in privaten, persönlichen Forks oder in einem Fork einer GitHub-Organisation  durch mehrere Personen durchgeführt werden
 
 # Commits
 
-* in englischer Sprache, Orientierung an bspw. http://chris.beams.io/posts/git-commit/
+* In englischer Sprache, Orientierung an bspw. http://chris.beams.io/posts/git-commit/
 * Commits sollten nur die Änderungen enthalten, die auch in der Commit Nachricht beschrieben sind
-* eher viele kleine Commits mit jeweils wenigen Änderungen als wenige, große / umfangreiche Commits
+* Eher viele kleine Commits mit jeweils wenigen Änderungen als wenige, große / umfangreiche Commits
 
 # Pull-Requests
 
@@ -20,9 +20,8 @@
 
 # Branch Unterscheidung
 
-* Unterscheidung bezieht sich auf die GitHub Projekte [Kitodo.ContentServer](https://github.com/kitodo/kitodo-contentserver), [Kitodo.Production](https://github.com/kitodo/kitodo-production) und [Kitodo.UGH](https://github.com/kitodo/kitodo-ugh)
-* **Branch 2.x**: ist die Weiterentwicklung der alten Goobi.Production Community Edition (Version 1.11.x) unter dem neuen Namen Kitodo.Production und wird als Version 2.x weiter geführt
-* **Branch main**: die von der DFG geförderte Weiterentwicklung von Kitodo.Production findet hier statt und enthält auch die darauf basierenden Entwicklungen.
+* **Branch main**: Hier findet die Haupt-Entwicklung inklusive neuer Features, Bugfixes, ... statt
+* **Branch X.Y.x**: Hier findet die Wartung einer Major-Minor Release Version statt. Bspw. in `4.0.x` die Wartung und neue Releases der Version 4.0.x Versionen (bspw. 4.0.1, 4.0.2, ...)
 
 # Spezifisch für DFG-basierende Weiterentwicklung
 
@@ -34,14 +33,11 @@
 
 Hier finden sich Informationen für Entwickler, die an der (Weiter-)Entwicklung von Kitodo.Production 3.x interessiert sind
 
-[[Developer_3.x-API]]
+[API](https://github.com/kitodo/kitodo-production/wiki/Developer_3.x-API)
 
-[[Developer_3.x-Architecture]]
+[Architecture](https://github.com/kitodo/kitodo-production/wiki/Developer_3.x-Architecture)
 
-Developer_3.x-Getting-started
-
-* [[Developer_3.x Getting started Building]]
-* [[Developer_3.x Getting started MariaDB]]
+[Getting started](https://github.com/kitodo/kitodo-production/wiki/Developer_3.x-Getting-started)
 
 [Guidelines](https://github.com/kitodo/kitodo-production/wiki/Developer_3.x-Guidelines)
 
