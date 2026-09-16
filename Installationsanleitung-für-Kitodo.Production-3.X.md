@@ -309,6 +309,7 @@ Installieren Sie die Webanwendung:
 Erstellen Sie die Datei `/etc/logrotate.d/kitodo` z.B. mit folgendem Inhalt:
 ```logrotate
 /usr/local/kitodo/logs/kitodo.log {
+    su tomcat tomcat
     copytruncate
     daily
     rotate 7
