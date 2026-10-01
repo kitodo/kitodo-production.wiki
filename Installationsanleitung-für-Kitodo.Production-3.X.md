@@ -113,8 +113,8 @@ exit;
 Anschließend laden Sie die Datenbankinhaltsvorlage herunter und laden sie in die Datenbank:
 
 ```sh
-wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.9.3/kitodo_3-9-3.sql
-mariadb -u kitodo -pkitodo -D kitodo < kitodo_3-9-3.sql
+wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.9.4/kitodo_3-9-4.sql
+mariadb -u kitodo -pkitodo -D kitodo < kitodo_3-9-4.sql
 ```
 
 ## 7. LDAP für Samba vorbereiten
@@ -216,16 +216,16 @@ Starten Sie die Samba-Dienste neu:
 
 Laden Sie die Software, die Module und die Konfigurationsdateien herunter, erstellen Sie einen Programmordner, entpacken Sie die Module und Konfigurationsdateien. Den metadata-Ordner legen Sie auf die Datenpartition. Vergeben Sie die notwendigen Berechtigungen:
 ```sh
-wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.9.3/kitodo-3.9.3.war
-wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.9.3/kitodo_3-9-3_config_modules.zip
+wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.9.4/kitodo-3.9.4.war
+wget https://github.com/kitodo/kitodo-production/releases/download/kitodo-production-3.9.4/kitodo_3-9-4_config_modules.zip
 
 sudo mkdir /usr/local/kitodo
-sudo unzip kitodo_3-9-3_config_modules.zip -x scripts/*.bat -d /usr/local/kitodo
+sudo unzip kitodo_3-9-4_config_modules.zip -x scripts/*.bat -d /usr/local/kitodo
 ```
 Wenn Sie die Übersetzungstexte der grafischen Oberfläche lokal verändern wollen, führen Sie die beiden folgenden Kommandos aus. Dies hat den Nachteil, dass bei künftigen Updates neu hinzugekommene Beschriftungen nicht automatisch zur Verfügung stehen. Daher ist dieser Schritt optional. (Wichtig: Wenn Sie die Übersetzungstexte nicht anpassen wollen, darf auch der Ordner `/usr/local/kitodo/messages` nicht erstellt werden.)
 ```sh
 sudo mkdir /usr/local/kitodo/messages
-sudo unzip -j kitodo-3.9.3.war 'WEB-INF/classes/messages/*' -d /usr/local/kitodo/messages
+sudo unzip -j kitodo-3.9.4.war 'WEB-INF/classes/messages/*' -d /usr/local/kitodo/messages
 ```
 
 Anschließend geht es in jedem Fall so weiter:
@@ -302,7 +302,7 @@ Starten Sie danach den Tomcat neu:
 
 Installieren Sie die Webanwendung:
 
-    sudo cp kitodo-3.9.3.war /var/lib/tomcat9/webapps/kitodo##3.9.3.war
+    sudo cp kitodo-3.9.4.war /var/lib/tomcat9/webapps/kitodo##3.9.4.war
 
 ## 12. Logrotation konfigurieren
 
