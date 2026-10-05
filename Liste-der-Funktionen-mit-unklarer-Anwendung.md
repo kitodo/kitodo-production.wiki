@@ -39,6 +39,7 @@ Weitere Informationen
 # Batch-Aufgaben
 
 - Batches wurden ursprünglich dafür genutzt, um Laufzettel von mehreren Vorgängen gleichzeitig drucken zu können. Eine Weiterentwicklung ermöglicht jetzt den Export von Zeitungen, so dass in den METS-Dateien mehr Referenzierungen zu einander enthalten sind, die die Präsentation erleichtern.
+- [#6917 - "TaskBatches" derzeit sind verbuggt](https://github.com/kitodo/kitodo-production/issues/6917)
 
 Weitere Informationen
 - [[Batchexport-Zeitungen]]
