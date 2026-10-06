@@ -1,22 +1,33 @@
-**Teilnehmende**: André Hohmann, Anja Piller, Armin Möller, Christoph Bartmann, Katharina Gart, Kerstin Wendt (M), Lole Westedt, Matthias Kissler (P), Nils Reichert - Gast: Arved Solth ab 14.30
+**Teilnehmende**: André Hohmann, Anja Piller, Armin Möller (E), Christoph Bartmann, Katharina Gart (E), Kerstin Wendt (M/P), Lole Westedt (E), Matthias Kissler, Nils Reichert (E) - Gast: Arved Solth ab 14.30
 
-## Themen für diese Sitzung
-- Masterarbeit initiieren - nach Barcampdiskurs in Köln: automatische Erschließung im Metadatenedior mit KI-Werkzeugen ausloten (Start mit erzeugtem Volltext oder Übergabe des Scans an multimodales KI-Modell? Evaluierung der Qualität bei verschiedenen Modellen usw.)
-- [Diskurs zu den Zeitungs-Ausgaben](https://github.com/kitodo/kitodo-production/discussions/7250) bzw. [Ticket mit den abgestimmten Anforderungen](https://github.com/kitodo/kitodo-production/pull/7249)
-- Diskurs zur Fortführung der sog. Properties s.a. [Pull request](https://github.com/kitodo/kitodo-production/pull/7258) 
-- Dokuthemen mit Arved 
-  - Allgemein: Weiterarbeit an den Einzelseiten in GitHub in Verbindung mit Nutzung des Tools [Zensical](https://zensical.org/) als static site generator. Die Grundlage für die Struktur der Website ist dazu in einer Markdown-Datei zu konfigurieren und anzupassen (s. https://github.com/danielopitz/kitodocs/blob/main/_nav.md). Die Verlinkung innerhalb der Dokumentation bleibt konsistent und das Tool ist in der Lage nicht funktionierende Links aufzudecken. Das Bauen der Site ist im Umfeld von GitHub möglich nach Aufsetzen eines neuen Repos "Documentation". Das CB möchte diesen Weg gehen und Ergebnis beim Anwendertreffen vorstellen und Brauchbarkeit abfragen. 
-  - Einschätzung von Daniel zu offenen Punkten in der systembibl. Dokumentation: Probleme ergeben sich am ehesten bei sehr spezifischen Details. Er vermisst am meisten gute Beispielen für Regelsatz und xslt zum Export. Die vorhandenen Beispiele sind entweder zu einfach oder zu komplex. Relevantes Thema für CB / Vorstand: Wie erreichen wir eine "Plug and Play-Umgebung" mit Beispielregelsatz/Export.xsl für DDB-Akzeptanz?
-  - Entwicklerdoku? ( Diskurs: nach Ansicht von Christoph Bartman sind Dokumentationsthemen wie Java-Version als Teil des Codes zu organisieren über PRs - weiterer Bedarf nicht zwingend für ihn erkennbar. Universelle Entscheidungen dann doch eher in den Bereich des Wikis ["Hinweise für Entwickler"](https://github.com/kitodo/kitodo-production/wiki/Hinweise-f%C3%BCr-Entwickler) ?)
+## Themen in dieser Sitzung
+- **Automatische Strukturierung in Kitodo.Production mit der Hilfe von LLMs**
+  - Christoph stellt sein vielversprechendes Ergebnis für einen historischen Druck mit mittelkomplexer Struktur inkl. Zweispaltigkeit vor. Er zeigt auch kurz den dahinterliegenden Prompt, der die Scans direkt verarbeitet hat.
+  -  erste Gedanken zu einer Einbindung in Kitodo.Production: 
+     - als skriptgesteuernten Prozess in den Workflow integrieren - vergleichbar zum OCR-Thema
+     - Ergebnisse nicht direkt in die meta.xml schreiben - das Ergebnis aus der KI im JSON-Format ausgeben lassen, als Option im Metadateneditor visualieren lassen mit der Möglichkeit, das Ergebnis zu verwerfen und vollständig selbst tätig zu werden bei der Strukturierung
+     - Wie gut die LLMs mit Hierarchien in der Kapitelgestaltung umgehen können, gilt es auszuprobieren. Alternativ könnte man die Kapitel in flacher Hierarchie aufnehmen lassen und die Hierarchie dann über den Metadateneditor zügig umsetzen. Korrekturen an verunglückten Hierarchien erscheinen aufwändiger. 
+     - Bei den vorzugebenden Strukturelementen ggf. auch stark vereinfacht vorgehen mit "Abschnitt".
+     - Die Übergabe von vorhandenen Metadaten zum Objekt (Dokumenttyp, Sprache, Erscheinungsjahr, Schrifttyp) verbessert ggf. das Ergebnis 
+     - Welches Modell reicht aus für unser Anliegen? Mit kleinem Modell starten - trainieren mit vorhandenen Daten (Groundtruth)
+     - Konkrete (mehr technische) Fragestellungen ggf. unterstützend von Masterarbeit an HAW Hamburg bearbeiten lassen? (z.B. Welches Level an LLM wird benötigt?)
+     - Einbindung der AnwenderInnen und ihrer Erwartung aus der täglichen Praxis (Community-Treffen?)
 
-- 
-## weitere mögliche Themen für dieses Treffen
-- TSL/ATS: https://github.com/kitodo/kitodo-production/discussions/6479
-- Tiffwriter.conf - https://github.com/kitodo/kitodo-production/issues/7099
+- **Dokuthemen mit Arved besprochen**
+  - Transformation der Anwenderdokumentation in GitHub zu einer durchsuchbaren Website (Idee von Daniel Opitz): Weiterarbeit an den Einzelseiten in GitHub in Verbindung mit Nutzung des Tools [Zensical](https://zensical.org/) als static site generator. Die Grundlage für die Struktur der Website ist dazu in einer Markdown-Datei zu konfigurieren und anzupassen (s. https://github.com/danielopitz/kitodocs/blob/main/_nav.md). Die Verlinkung innerhalb der Dokumentation bleibt konsistent und das Tool ist in der Lage nicht funktionierende Links aufzudecken. 
+  - Arved unterstützt den Vorschlag uneingeschränkt. Christoph organisiert Verabredung mit Arved und Daniel zur konkreten Umsetzung.
+  
+- **Wege zur Aufgabe von überholten Features?** 
+  - In der Sitzung wurde von André eine [Liste](https://github.com/kitodo/kitodo-production/wiki/Liste-der-Funktionen-mit-unklarer-Anwendung) mit bekannten Features, die überholt oder mittlerweile problematisch sind, zusammengestellt und mit ihrem jeweiligen Status kommentiert. 
+  - Fragen: Welches Feature sollte als erstes angegangen werden?
+  - Wege der Kommunikation zur "Abkündigung": Praxistreffen, Community-Liste, Wiki, Elements
+  - Beim Zeitungsthema (Abschaffung der möglicherweise nie genutzten Aggregationsmöglichkeiten bei den Vorgängen) ist ggf. noch das Migrationsthema zu bedenken für Vorgänge, die zwar als Einzelvorgang angelegt wurden - aber die überflüssige Datenstruktur mit den Zwischenebenen aufweisen - siehe [Gesamtschau des Problems von Christoph](https://github.com/kitodo/kitodo-production/discussions/7250)
+
+## mögliche Themen für das nächste Treffen
 - Metadatenupdate
 - [Themensichtung allg.](https://github.com/kitodo/kitodo-production/wiki/Themensammlung-Community-Board)
 - Verfeinerung der Idee zu einem nächsten Community-Treffen: Dokumentation / Version 4 - Erfahrungen
 
 ## Nächstes Treffen 
-- Moderation: Matthias Kissler
-- Protokoll: 
+- Moderation: ??
+- Protokoll: ??
