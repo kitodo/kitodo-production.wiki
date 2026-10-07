@@ -24,12 +24,12 @@ Weitere Informationen
 
 # TIFFWriter.conf
 
+- ...
+
 Weitere Informationen
 - [#7099 - Kitodo breaks without kitodo_opac.xml](https://github.com/kitodo/kitodo-production/issues/7099)
 
 
-Weitere Informationen
-- ...
 
 
 # TSL/ATS
