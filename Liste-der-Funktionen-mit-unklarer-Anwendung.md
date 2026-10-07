@@ -1,14 +1,16 @@
 # Zeitungen (Untypisierte Elemente)
 
 - [[Zeutschel-Dokumentation]]
-- Unklar, ob Altdaten, die mit unterschiedlicher Granularität erstellt wurden, existieren
-- Unklar, wie Altdaten, die mit unterschiedlicher Granularität erstellt wurden, angezeigt werden
-- [#7250](https://github.com/kitodo/kitodo-production/discussions/7250)
-- Altdaten mit untypisierten Elementen müssten bei der Migration angepasst werden, mit dem Ziel der Vereinheitlichung der Daten
+- Bestehende Vorgänge
+  - Unklar, ob Altdaten, die mit unterschiedlicher Granularität erstellt wurden, existieren
+  - Unklar, wie Altdaten, die mit unterschiedlicher Granularität erstellt wurden, angezeigt werden
+  - Altdaten mit untypisierten Elementen müssten bei der Migration angepasst werden, mit dem Ziel der Vereinheitlichung der Daten
+  - Siehe: https://github.com/kitodo/kitodo-production/discussions/7250#discussioncomment-18788930
 
 Weitere Informationen
 - [#7250 - Modellierung von Zeitungsausgaben in Kitodo Production](https://github.com/kitodo/kitodo-production/discussions/7250)
-- [#4362](https://github.com/kitodo/kitodo-production/issues/4362)
+- [#4362 - Newspaper Calendar Function - Exported METS does not include "type" for "month" and "day"](https://github.com/kitodo/kitodo-production/issues/4362)
+- [#6024 - metadata "processTitle" creates an an additional mets:dmdSec for some document types](https://github.com/kitodo/kitodo-production/issues/6024)
 
 
 # Properties
