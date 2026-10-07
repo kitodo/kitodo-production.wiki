@@ -21,7 +21,7 @@
   - In der Sitzung wurde von André eine [Liste](https://github.com/kitodo/kitodo-production/wiki/Liste-der-Funktionen-mit-unklarer-Anwendung) mit bekannten Features, die überholt oder mittlerweile problematisch sind, zusammengestellt und mit ihrem jeweiligen Status kommentiert. 
   - Frage: Welches Feature sollte als erstes angegangen werden?
   - Wege der Kommunikation zur "Abkündigung": Praxistreffen, Community-Liste, Wiki, Elements
-  - Beim Zeitungsthema (Abschaffung der möglicherweise nie genutzten Aggregationsmöglichkeiten bei den Vorgängen) ist ggf. noch das Migrationsthema zu bedenken für Vorgänge, die zwar als Einzelvorgang angelegt wurden - aber die überflüssige Datenstruktur mit den Zwischenebenen aufweisen - siehe [Gesamtschau des Problems von Christoph](https://github.com/kitodo/kitodo-production/discussions/7250)
+  - Beim Zeitungsthema (Abschaffung der möglicherweise nie genutzten Aggregationsmöglichkeiten bei den Vorgängen) ist ggf. noch das Migrationsthema zu bedenken für Vorgänge, die zwar als Einzelvorgang angelegt wurden - aber die überflüssige Datenstruktur mit den Zwischenebenen aufweisen - siehe [Gesamtschau des Problems von Christoph](https://github.com/kitodo/kitodo-production/discussions/7250) und [Kommentar zum Umgang mit bestehenden Vorgängen](https://github.com/kitodo/kitodo-production/discussions/7250#discussioncomment-18788930).
 
 ## mögliche Themen für das nächste Treffen
 - Metadatenupdate
