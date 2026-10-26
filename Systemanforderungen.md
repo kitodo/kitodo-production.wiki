@@ -50,7 +50,7 @@ _Minimal-Anforderungen, bei größeren Datenmengen (> 5.000 Vorgänge) sind mehr
 - Oracle Java / OpenJDK Version 11
 - Apache Tomcat Version 9
 - Datenbank:
-  - Oracle MySQL Version 5.5 bis 8.1 (?) _oder_
+  - Oracle MySQL Version >= 8.1 (?) _oder_
   - MariaDB Version 10.5 bis 11.4.2
 - Index:
   - ElasticSearch Version >= 7.17.10 und < 8.0.0 _oder_
@@ -65,7 +65,7 @@ _Minimal-Anforderungen, bei größeren Datenmengen (> 5.000 Vorgänge) sind mehr
 - Oracle Java / OpenJDK Version 21
 - Apache Tomcat Version 10
 - Datenbank:
-  - Oracle MySQL Version 5.5 bis 8.1 (?) _oder_
+  - Oracle MySQL Version >= 8.1 (?) _oder_
   - MariaDB Version 10.5 bis 11.4.2
 - Index:
   - ElasticSearch Version >= 7.17.10 und < 8.0.0 _oder_
