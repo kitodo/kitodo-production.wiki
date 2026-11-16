@@ -50,7 +50,7 @@ Um Klarheiten über die nötigen Anforderungen zu erhalten, wird eine GitHub-Dis
   - Umsetzung des Anlegens von Vorgängen für einzelne Ausgaben ohne untypisierte Elemente für `Monat` und `Tag`. 
   - Anpassung Export: 
     - Erstellung der benötigten `<mets:div>` für Monat und Tag in die METS-Datei der Ausgabe
-    - Ermittlung den Datum-Werte aus der Jahresdatei und Eintrag in die erstellten `<mets:div>`
+    - Ermittlung den Datum-Werte aus der Jahresdatei (via Kitodo-ID des Vorgangs) und Eintrag in die erstellten `<mets:div>`
   - Kitodo.Production muss zunächst beide Varianten verarbeiten können
    - Dadurch besteht kein Druck bezüglich Anpassung der Altdaten
    - Dadurch muss die Funktion für die Granularität/Vorgangsaggregierung nicht ausgebaut werden
