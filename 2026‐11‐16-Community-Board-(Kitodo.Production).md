@@ -1,4 +1,4 @@
-**Teilnehmende**: André Hohmann, Anja Piller, Armin Möller, Christoph Bartmann, Katharina Gart, Kerstin Wendt (M), Matthias Kissler (P), Nils Reichert -
+**Teilnehmende**: André Hohmann, Anja Piller, Armin Möller, Christoph Bartmann, Katharina Gart, Kerstin Wendt (M), Matthias Kissler (E), Nils Reichert (P) -
 
 ## Mögliche Themen in dieser Sitzung
 - **Automatische Strukturierung in Kitodo.Production mit der Hilfe von LLMs**
