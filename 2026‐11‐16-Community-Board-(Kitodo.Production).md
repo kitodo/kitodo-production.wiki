@@ -1,13 +1,13 @@
 **Teilnehmende**: André Hohmann (P), Anja Piller, Armin Möller, Christoph Bartmann, Katharina Gart, Kerstin Wendt (M), Lole Westedt, Matthias Kissler (E), Nils Reichert (bis 14:30) (P)
 
-## Automatische Strukturierung in Kitodo.Production mit der Hilfe von LLMs
-- siehe Notizen aus der [letzten Sitzung](https://github.com/kitodo/kitodo-production/wiki/2026%E2%80%9010%E2%80%9005-Community-Board-%28Kitodo.Production%29)
+## TOP 1 Automatische Strukturierung in Kitodo.Production mit der Hilfe von LLMs
 
-- Fortschritte bei Christoph Bartmann und Kerstin Wendt
-  - Christoph hatte dies in Mannheim auf dem Kitodo-Praxistreffen für einen alten Druck vorgestellt
-  - Kerstin hat mit „Drucksachen der Bürgerschaft“ (200.000 Seiten) experimentiert
-    - Das Vorgehen mit der Vorlage von Christoph und mehreren Änderungen war nicht erfolgreich. 
-    - Der Schlüssel war ein Artikel von Daniel van Strien. Danach wurde mit korrekten Vorbildern (Bilddateien mit Erklärung) angelernt. Anschließend konnte Claude die Sachen (bis auf wenige Ausnahmen, wo auch das Fehlen einer Vorlage gemeldet wurde) sehr gut verarbeiten.
+* siehe Notizen aus der [letzten Sitzung](https://github.com/kitodo/kitodo-production/wiki/2026%E2%80%9010%E2%80%9005-Community-Board-%28Kitodo.Production%29)
+* Fortschritte bei Christoph Bartmann und Kerstin Wendt
+  * Christoph hatte dies in Mannheim auf dem Kitodo-Praxistreffen für einen alten Druck vorgestellt
+  * Kerstin hat mit „Drucksachen der Bürgerschaft“ (200.000 Seiten) experimentiert
+    * Das Vorgehen mit der Vorlage von Christoph und mehreren Änderungen war nicht erfolgreich. 
+    * Der Schlüssel war ein Artikel von Daniel van Strien. Danach wurde mit korrekten Vorbildern (Bilddateien mit Erklärung) angelernt. Anschließend konnte Claude die Sachen (bis auf wenige Ausnahmen, wo auch das Fehlen einer Vorlage gemeldet wurde) sehr gut verarbeiten.
 
 Mit welchen freien/lokalen Modellen kann gearbeitet werden. Christoph hatte gute Ergebnisse mit Qwen.
 
@@ -31,6 +31,38 @@ Austauschformate
   - `page` -> Image-Nummer - Beispiel: _00000011_
   - `type` -> Bezeichnung Strukturelement-Typ - Beispiel: _chapter_
   - `label` -> Metadatum des Strukturelment - Beispiel: _DISPUTATIO I. De materiali objecto Pœnitentiæ._
+  - _Klicken auf Details für Beispiel JSON_
+
+<details>
+
+```json
+[
+  {
+    "page": "00000003",
+    "type": "title",
+    "label": "CURSUS THEOLOGICUS P. DOMINICI VIVA SOCIETATIS JESU. PARS OCTAVA DE POENITENTIA UT VIRTUTE, ET UT SACRAMENTO."
+  },
+  {
+    "page": "00000005",
+    "type": "other",
+    "label": "NOI REFFORMATORI Dello Studio di Padoa."
+  },
+  {
+    "page": "00000009",
+    "type": "index",
+    "label": "INDEX QUÆSTIONUM De Pœnitentia ut Virtute, & ut Sacramento."
+  },
+  {
+    "page": "00000011",
+    "type": "part",
+    "label": "PARS OCTAVA DE POENITENTIA UT VIRTUTE, ET UT SACRAMENTO."
+  }
+]
+```
+</details>
+
+
+
 - Zu entscheiden: welches Element soll für die Übertragung der Metadaten verwendet werden? LABEL? TITLE?
   - LABEL ist naheliegend, kann beim Exportieren umgewandelt werden.
 - Generell soll die Umsetzung zunächst so einfach wie möglich sein
@@ -41,9 +73,9 @@ Austauschformate
   - Keine Abbildung von Struktur-Hierarchien
   - Keine Berücksichtigung von Metadatengruppen
 
-Um Klarheiten über die nötigen Anforderungen zu erhalten, wird eine GitHub-Diskussion erstellt
+Für die Zusammenführung und Spezifizierung der Anforderungen wird eine GitHub-Diskussion erstellt.
 
-## Ausbau von überholten Features - Zeitungen (Untypisierte Elemente)
+## TOP 2 Ausbau von überholten Features - Zeitungen (Untypisierte Elemente)
 - Siehe: https://github.com/kitodo/kitodo-production/wiki/Liste-der-Funktionen-mit-unklarer-Anwendung
 
 - Hauptziele (Einführung neuer Funktionen)
@@ -66,11 +98,10 @@ Um Klarheiten über die nötigen Anforderungen zu erhalten, wird eine GitHub-Dis
   - Christoph kontaktiert Arved hinsichtlich technischer Abstimmung und 
   - Organisation Treffen einer Kleingruppe. Unter Umständen im nächsten Treffen des Kitodo.Community Board
 
-## Beauftragungen SBB-PK
+## TOP 3 Beauftragungen SBB-PK
 Die Ausschreibung der Bearbeitung der folgenden Issues werden derzeit vorbereitet:
-- OCR: https://github.com/kitodo/kitodo-production/issues/5600
-- Platzhalter: https://github.com/kitodo/kitodo-production/issues/7330 
-
+- [Support for OCR results and maybe also OCR-D processing control from the Kitodo side #5600](https://github.com/kitodo/kitodo-production/issues/5600)
+- [Flexible Erweiterung der Platzhalter (Metadaten-Skripte) #7330](https://github.com/kitodo/kitodo-production/issues/7330)
 
 ## Nächstes Treffen
 - Es wurden wegen Abwesenheiten im Dezember zwei Folge-Termine bestimmt
