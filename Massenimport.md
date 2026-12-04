@@ -59,6 +59,8 @@ ID, title, place
 ```
 Da die erste Spalte _immer_ die IDs der zu importierenden Datensätze enthalten muss, ist der Eintrag in der ersten Spalte der ersten Zeile beliebig. Die hier eingetragenen Werte werden immer an das Suchfeld übergeben, das in der verwendenten Importkonfiguration als `ID-Suchfeld` konfiguriert wurde.
 
+Alternativ kann, falls kein Abfragen einer Schnittstelle gewünscht ist, die erste Spalte mit Daten des Typs docType gefüllt werden. Dann werden nur die Metadaten aus der CSV-Datei übernommen.
+
 ### 4. CSV-Spaltentrennzeichen
 Über dieses Menü kann das Trennzeichen ausgwählt werden, welches die einzelnen Spalten in der hochgeladenen CSV-Datei voneinander trennt. (Datensätze in einer CSV-Datei werden über einen Zeilenumbruch voneinander getrennt). Dabei stehen die beiden CSV-Standard-Trennzeichen `,` und `;` zur Auswahl:
 
