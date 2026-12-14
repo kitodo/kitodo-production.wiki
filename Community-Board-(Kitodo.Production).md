@@ -63,3 +63,4 @@ Das Community Board für Kitodo.Production besteht aus Kitodo-Anwender:innen unt
 * [[2026‐08‐10 Community Board (Kitodo.Production)]]
 * [[2026‐09‐07 Community Board (Kitodo.Production)]]
 * [[2026‐10‐05 Community Board (Kitodo.Production)]]
+* [[2026‐11‐16 Community Board (Kitodo.Production)]]
